@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0.0",
+  "id": "letter-at-the-station",
+  "date": "2026-12-16",
+  "category": "fiction",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "駅",
+        "reading": "えき"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "手紙",
+        "reading": "てがみ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "车站的信",
+      "en": "The letter at the station"
+    }
+  },
+  "summary": {
+    "zh-Hans": "一封信让两个人在车站见面。",
+    "en": "A letter brings two people together at a station."
+  },
+  "level": "N5",
+  "topics": [
+    "fiction"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "text": "がありました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "车站里有一封信。",
+            "en": "There was a letter at the station."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "text": "に「"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "っています」とありました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "信上写着“我在车站等你”。",
+            "en": "The letter said, “I am waiting at the station.”"
+          },
+          "grammar_ids": [
+            "g1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "ました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "朋友来了。",
+            "en": "A friend came."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "はうれしかったです。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "两个人都很高兴。",
+            "en": "The two were happy."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "车站里有一封信。\n信上写着“我在车站等你”。\n朋友来了。\n两个人都很高兴。",
+    "en": "There was a letter at the station.\nThe letter said, “I am waiting at the station.”\nA friend came.\nThe two were happy."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "駅",
+      "reading": "えき",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "车站",
+        "en": "station"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "手紙",
+      "reading": "てがみ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "信",
+        "en": "letter"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "友達",
+      "reading": "ともだち",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "朋友",
+        "en": "friend"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "待つ",
+      "reading": "まつ",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "等待",
+        "en": "wait"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "来る",
+      "reading": "くる",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "来",
+        "en": "come"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ています",
+      "explanation": {
+        "zh-Hans": "表示动作正在持续。",
+        "en": "Expresses an action in progress."
+      },
+      "formation": {
+        "zh-Hans": "动词て形后接います。",
+        "en": "Attach います to the verb’s て form."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "text": "に「"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "っています」とありました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "信上写着“我在车站等你”。",
+            "en": "The letter said, “I am waiting at the station.”"
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}

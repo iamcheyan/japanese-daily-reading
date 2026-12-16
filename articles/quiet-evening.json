@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0.0",
+  "id": "quiet-evening",
+  "date": "2026-12-16",
+  "category": "essay",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "静",
+        "reading": "しず"
+      },
+      {
+        "text": "かな"
+      },
+      {
+        "text": "夜",
+        "reading": "よる"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "安静的夜晚",
+      "en": "A quiet evening"
+    }
+  },
+  "summary": {
+    "zh-Hans": "描写安静夜晚中的小小快乐。",
+    "en": "Small pleasures on a quiet evening."
+  },
+  "level": "N5",
+  "topics": [
+    "essay"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "かです。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "夜晚很安静。",
+            "en": "The night is quiet."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "月",
+              "reading": "つき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "えます。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "窗外看得见月亮。",
+            "en": "The moon is visible outside the window."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "わたしはお"
+            },
+            {
+              "text": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "飲",
+              "reading": "の"
+            },
+            {
+              "text": "みます。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我喝茶。",
+            "en": "I drink tea."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "かな"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "好",
+              "reading": "す"
+            },
+            {
+              "text": "きです。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我喜欢安静的时光。",
+            "en": "I like quiet moments."
+          },
+          "grammar_ids": [
+            "g1"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "夜晚很安静。\n窗外看得见月亮。\n我喝茶。\n我喜欢安静的时光。",
+    "en": "The night is quiet.\nThe moon is visible outside the window.\nI drink tea.\nI like quiet moments."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "静か",
+      "reading": "しずか",
+      "part_of_speech": [
+        "na-adjective"
+      ],
+      "meanings": {
+        "zh-Hans": "安静",
+        "en": "quiet"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "夜",
+      "reading": "よる",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "夜晚",
+        "en": "night"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "窓",
+      "reading": "まど",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "窗户",
+        "en": "window"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "外",
+      "reading": "そと",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "外面",
+        "en": "outside"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "月",
+      "reading": "つき",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "月亮",
+        "en": "moon"
+      }
+    },
+    {
+      "id": "v6",
+      "expression": "お茶",
+      "reading": "おちゃ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "茶",
+        "en": "tea"
+      }
+    },
+    {
+      "id": "v7",
+      "expression": "好き",
+      "reading": "すき",
+      "part_of_speech": [
+        "na-adjective"
+      ],
+      "meanings": {
+        "zh-Hans": "喜欢",
+        "en": "liked"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜が好きです",
+      "explanation": {
+        "zh-Hans": "表示喜欢某事物。",
+        "en": "Expresses liking something."
+      },
+      "formation": {
+        "zh-Hans": "喜欢的对象后接が好きです。",
+        "en": "Attach が好きです to the thing liked."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "かな"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "好",
+              "reading": "す"
+            },
+            {
+              "text": "きです。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我喜欢安静的时光。",
+            "en": "I like quiet moments."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}

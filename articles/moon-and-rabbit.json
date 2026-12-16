@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0.0",
+  "id": "moon-and-rabbit",
+  "date": "2026-12-16",
+  "category": "fairy-tale",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "月",
+        "reading": "つき"
+      },
+      {
+        "text": "とうさぎ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "月亮和兔子",
+      "en": "The moon and the rabbit"
+    }
+  },
+  "summary": {
+    "zh-Hans": "一只兔子和月亮分享胡萝卜。",
+    "en": "A rabbit shares a carrot with the moon."
+  },
+  "level": "N5",
+  "topics": [
+    "fairy-tale"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "むかし、"
+            },
+            {
+              "text": "山",
+              "reading": "やま"
+            },
+            {
+              "text": "にうさぎが"
+            },
+            {
+              "text": "住",
+              "reading": "す"
+            },
+            {
+              "text": "んでいました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "从前，山里住着一只兔子。",
+            "en": "Once upon a time, a rabbit lived in the mountains."
+          },
+          "grammar_ids": [
+            "g1"
+          ]
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "ある"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "月",
+              "reading": "つき"
+            },
+            {
+              "text": "が「おなかがすきました」と"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "いました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一天晚上，月亮说：“我饿了。”",
+            "en": "One night, the moon said, “I am hungry.”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "うさぎはにんじんを"
+            },
+            {
+              "text": "半分",
+              "reading": "はんぶん"
+            },
+            {
+              "text": "あげました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "兔子给了月亮半根胡萝卜。",
+            "en": "The rabbit gave the moon half a carrot."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "はいっしょに"
+            },
+            {
+              "text": "食",
+              "reading": "た"
+            },
+            {
+              "text": "べました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他们一起吃了。",
+            "en": "They ate together."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "从前，山里住着一只兔子。\n一天晚上，月亮说：“我饿了。”\n兔子给了月亮半根胡萝卜。\n他们一起吃了。",
+    "en": "Once upon a time, a rabbit lived in the mountains.\nOne night, the moon said, “I am hungry.”\nThe rabbit gave the moon half a carrot.\nThey ate together."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "月",
+      "reading": "つき",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "月亮",
+        "en": "moon"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "山",
+      "reading": "やま",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "山",
+        "en": "mountain"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "住む",
+      "reading": "すむ",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "居住",
+        "en": "live"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "食べる",
+      "reading": "たべる",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "吃",
+        "en": "eat"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "半分",
+      "reading": "はんぶん",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "一半",
+        "en": "half"
+      }
+    },
+    {
+      "id": "v6",
+      "expression": "うさぎ",
+      "reading": "うさぎ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "兔子",
+        "en": "rabbit"
+      }
+    },
+    {
+      "id": "v7",
+      "expression": "にんじん",
+      "reading": "にんじん",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "胡萝卜",
+        "en": "carrot"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ていました",
+      "explanation": {
+        "zh-Hans": "表示过去持续的状态。",
+        "en": "Expresses a state that continued in the past."
+      },
+      "formation": {
+        "zh-Hans": "动词て形后接いました。",
+        "en": "Attach いました to the verb’s て form."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "むかし、"
+            },
+            {
+              "text": "山",
+              "reading": "やま"
+            },
+            {
+              "text": "にうさぎが"
+            },
+            {
+              "text": "住",
+              "reading": "す"
+            },
+            {
+              "text": "んでいました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "从前，山里住着一只兔子。",
+            "en": "Once upon a time, a rabbit lived in the mountains."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}

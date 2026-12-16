@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0.0",
+  "id": "lost-red-hat",
+  "date": "2026-12-16",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "赤",
+        "reading": "あか"
+      },
+      {
+        "text": "いぼうし"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "红帽子",
+      "en": "The red hat"
+    }
+  },
+  "summary": {
+    "zh-Hans": "孩子找到帽子并还给失主。",
+    "en": "A child finds a hat and returns it to its owner."
+  },
+  "level": "N5",
+  "topics": [
+    "story"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "道",
+              "reading": "みち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "赤",
+              "reading": "あか"
+            },
+            {
+              "text": "いぼうしがありました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "路上有一顶红帽子。",
+            "en": "There was a red hat on the road."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "どもがぼうしを"
+            },
+            {
+              "text": "拾",
+              "reading": "ひろ"
+            },
+            {
+              "text": "いました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一个孩子捡起了帽子。",
+            "en": "A child picked up the hat."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "て、「ありがとう」と"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "いました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一位女士走过来，说了声“谢谢”。",
+            "en": "A woman came and said, “Thank you.”"
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "どもはぼうしを"
+            },
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "にあげました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "孩子把帽子给了那位女士。",
+            "en": "The child gave the hat to the woman."
+          },
+          "grammar_ids": [
+            "g1"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "路上有一顶红帽子。\n一个孩子捡起了帽子。\n一位女士走过来，说了声“谢谢”。\n孩子把帽子给了那位女士。",
+    "en": "There was a red hat on the road.\nA child picked up the hat.\nA woman came and said, “Thank you.”\nThe child gave the hat to the woman."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "赤い",
+      "reading": "あかい",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "meanings": {
+        "zh-Hans": "红色的",
+        "en": "red"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "道",
+      "reading": "みち",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "路",
+        "en": "road"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "子ども",
+      "reading": "こども",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "孩子",
+        "en": "child"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "拾う",
+      "reading": "ひろう",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "捡起",
+        "en": "pick up"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "女の人",
+      "reading": "おんなのひと",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "女士",
+        "en": "woman"
+      }
+    },
+    {
+      "id": "v6",
+      "expression": "ぼうし",
+      "reading": "ぼうし",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "帽子",
+        "en": "hat"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜にあげる",
+      "explanation": {
+        "zh-Hans": "表示把东西给某人。",
+        "en": "Expresses giving something to someone."
+      },
+      "formation": {
+        "zh-Hans": "接受者に＋物を＋あげる。",
+        "en": "Recipient に + thing を + あげる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "どもはぼうしを"
+            },
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "にあげました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "孩子把帽子给了那位女士。",
+            "en": "The child gave the hat to the woman."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}

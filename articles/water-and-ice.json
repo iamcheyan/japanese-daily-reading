@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0.0",
+  "id": "water-and-ice",
+  "date": "2026-12-16",
+  "category": "science",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "水",
+        "reading": "みず"
+      },
+      {
+        "text": "と"
+      },
+      {
+        "text": "氷",
+        "reading": "こおり"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "水和冰",
+      "en": "Water and ice"
+    }
+  },
+  "summary": {
+    "zh-Hans": "介绍水冷却后变成冰的现象。",
+    "en": "Water turns into ice when cooled."
+  },
+  "level": "N5",
+  "topics": [
+    "science"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "冷",
+              "reading": "つめ"
+            },
+            {
+              "text": "たいです。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "水很凉。",
+            "en": "The water is cold."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "をとても"
+            },
+            {
+              "text": "冷",
+              "reading": "つめ"
+            },
+            {
+              "text": "たくすると、"
+            },
+            {
+              "text": "氷",
+              "reading": "こおり"
+            },
+            {
+              "text": "になります。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把水冷得很厉害，就会变成冰。",
+            "en": "When water is made very cold, it turns into ice."
+          },
+          "grammar_ids": [
+            "g1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さい"
+            },
+            {
+              "text": "氷",
+              "reading": "こおり"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "にのせます。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把一小块冰放在手上。",
+            "en": "Put a small piece of ice on your hand."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "氷",
+              "reading": "こおり"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "になります。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "冰变成水。",
+            "en": "The ice turns into water."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "水很凉。\n把水冷得很厉害，就会变成冰。\n把一小块冰放在手上。\n冰变成水。",
+    "en": "The water is cold.\nWhen water is made very cold, it turns into ice.\nPut a small piece of ice on your hand.\nThe ice turns into water."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "水",
+      "reading": "みず",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "水",
+        "en": "water"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "氷",
+      "reading": "こおり",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "冰",
+        "en": "ice"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "冷たい",
+      "reading": "つめたい",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "meanings": {
+        "zh-Hans": "冷的",
+        "en": "cold"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "小さい",
+      "reading": "ちいさい",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "meanings": {
+        "zh-Hans": "小的",
+        "en": "small"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "手",
+      "reading": "て",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "手",
+        "en": "hand"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜になる",
+      "explanation": {
+        "zh-Hans": "表示变化后的状态。",
+        "en": "Expresses a resulting state."
+      },
+      "formation": {
+        "zh-Hans": "名词后接になります。",
+        "en": "Attach になります to a noun."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "をとても"
+            },
+            {
+              "text": "冷",
+              "reading": "つめ"
+            },
+            {
+              "text": "たくすると、"
+            },
+            {
+              "text": "氷",
+              "reading": "こおり"
+            },
+            {
+              "text": "になります。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把水冷得很厉害，就会变成冰。",
+            "en": "When water is made very cold, it turns into ice."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}

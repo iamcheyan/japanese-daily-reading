@@ -1,0 +1,269 @@
+{
+  "schema_version": "1.0.0",
+  "id": "morning-walk",
+  "date": "2026-12-16",
+  "category": "diary",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "朝",
+        "reading": "あさ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "散歩",
+        "reading": "さんぽ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "早晨散步",
+      "en": "A morning walk"
+    }
+  },
+  "summary": {
+    "zh-Hans": "一个人在晴朗的早晨散步。",
+    "en": "A person walks on a clear morning."
+  },
+  "level": "N5",
+  "topics": [
+    "diary"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "はいい"
+            },
+            {
+              "text": "天気",
+              "reading": "てんき"
+            },
+            {
+              "text": "でした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天早晨天气很好。",
+            "en": "The weather was nice this morning."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "わたしは"
+            },
+            {
+              "text": "公園",
+              "reading": "こうえん"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "きました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我去了公园。",
+            "en": "I went to the park."
+          },
+          "grammar_ids": [
+            "g1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "公園",
+              "reading": "こうえん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "花",
+              "reading": "はな"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我在公园看了花。",
+            "en": "I saw flowers in the park."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "とてもきれいでした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "花非常美丽。",
+            "en": "They were very beautiful."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "今天早晨天气很好。\n我去了公园。\n我在公园看了花。\n花非常美丽。",
+    "en": "The weather was nice this morning.\nI went to the park.\nI saw flowers in the park.\nThey were very beautiful."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "朝",
+      "reading": "あさ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "早晨",
+        "en": "morning"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "散歩",
+      "reading": "さんぽ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "散步",
+        "en": "walk"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "天気",
+      "reading": "てんき",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "天气",
+        "en": "weather"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "公園",
+      "reading": "こうえん",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "公园",
+        "en": "park"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "花",
+      "reading": "はな",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "花",
+        "en": "flower"
+      }
+    },
+    {
+      "id": "v6",
+      "expression": "見る",
+      "reading": "みる",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "看",
+        "en": "see"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ました",
+      "explanation": {
+        "zh-Hans": "表示过去发生的动作。",
+        "en": "Expresses a past action."
+      },
+      "formation": {
+        "zh-Hans": "动词ます形将ます变为ました。",
+        "en": "Replace ます with ました in the polite verb form."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "わたしは"
+            },
+            {
+              "text": "公園",
+              "reading": "こうえん"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "きました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我去了公园。",
+            "en": "I went to the park."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}

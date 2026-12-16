@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "id": "coffee-after-work",
+  "category": "conversation",
+  "date": "2026-12-16",
+  "language": "ja",
+  "title": {"segments": [{"text": "仕事", "reading": "しごと"}, {"text": "の"}, {"text": "後", "reading": "あと"}, {"text": "のコーヒー"}], "translations": {"zh-Hans": "下班后的咖啡", "en": "Coffee after work"}},
+  "summary": {"zh-Hans": "同事在工作结束后相约喝咖啡。", "en": "Colleagues arrange to have coffee after work."},
+  "level": "N5",
+  "topics": ["work", "daily-life", "invitations"],
+  "paragraphs": [
+    {"id": "p1", "sentences": [
+      {"id": "s1", "segments": [{"text": "今日", "reading": "きょう"}, {"text": "の"}, {"text": "仕事", "reading": "しごと", "vocabulary_ids": ["v-work"]}, {"text": "はもう"}, {"text": "終", "reading": "お"}, {"text": "わりましたか。"}], "translations": {"zh-Hans": "今天的工作已经结束了吗？", "en": "Have you finished work for today?"}},
+      {"id": "s2", "segments": [{"text": "はい、"}, {"text": "先", "reading": "さき"}, {"text": "ほど"}, {"text": "終", "reading": "お"}, {"text": "わりました。"}], "translations": {"zh-Hans": "是的，刚才结束了。", "en": "Yes, I finished a little while ago."}},
+      {"id": "s3", "segments": [{"text": "一緒", "reading": "いっしょ", "vocabulary_ids": ["v-together"]}, {"text": "にコーヒー", "vocabulary_ids": ["v-coffee"]}, {"text": "を"}, {"text": "飲", "reading": "の"}, {"text": "みに"}, {"text": "行", "reading": "い"}, {"text": "きませんか。"}], "grammar_ids": ["g-invitation", "g-purpose"], "translations": {"zh-Hans": "要不要一起去喝咖啡？", "en": "Would you like to go for a coffee together?"}},
+      {"id": "s4", "segments": [{"text": "いいですね。"}, {"text": "駅", "reading": "えき"}, {"text": "の"}, {"text": "近", "reading": "ちか"}, {"text": "くに"}, {"text": "新", "reading": "あたら"}, {"text": "しいカフェ", "vocabulary_ids": ["v-cafe"]}, {"text": "がありますよ。"}], "translations": {"zh-Hans": "好啊。车站附近有一家新咖啡馆哦。", "en": "Sounds good. There is a new café near the station."}}
+    ]}
+  ],
+  "translations": {"zh-Hans": "今天的工作已经结束了吗？\n是的，刚才结束了。\n要不要一起去喝咖啡？\n好啊。车站附近有一家新咖啡馆哦。", "en": "Have you finished work for today?\nYes, I finished a little while ago.\nWould you like to go for a coffee together?\nSounds good. There is a new café near the station."},
+  "vocabulary": [
+    {"id": "v-work", "expression": "仕事", "reading": "しごと", "part_of_speech": ["noun"], "meanings": {"zh-Hans": "工作", "en": "work; job"}},
+    {"id": "v-together", "expression": "一緒に", "reading": "いっしょに", "part_of_speech": ["adverb"], "meanings": {"zh-Hans": "一起", "en": "together"}},
+    {"id": "v-coffee", "expression": "コーヒー", "reading": "コーヒー", "part_of_speech": ["noun"], "meanings": {"zh-Hans": "咖啡", "en": "coffee"}, "loanword": {"japanese_reading": "コーヒー", "origin_status": "known", "source_language": "nl", "source_word": "koffie", "explanation": {"zh-Hans": "日语中的咖啡一词借自荷兰语 koffie。", "en": "The Japanese word for coffee was borrowed from Dutch koffie."}}},
+    {"id": "v-cafe", "expression": "カフェ", "reading": "カフェ", "part_of_speech": ["noun"], "meanings": {"zh-Hans": "咖啡馆", "en": "café"}, "loanword": {"japanese_reading": "カフェ", "origin_status": "known", "source_language": "fr", "source_word": "café", "source_pronunciation_ipa": "kafe", "explanation": {"zh-Hans": "源自法语 café，指咖啡或咖啡馆；日语中常指咖啡馆。", "en": "From French café, meaning coffee or café; in Japanese it often means a café."}}}
+  ],
+  "grammar": [
+    {"id": "g-invitation", "pattern": "〜ませんか", "explanation": {"zh-Hans": "用礼貌的否定疑问形式邀请对方一起做某事。", "en": "A polite negative question used to invite someone to do something."}, "formation": {"zh-Hans": "动词ます形去掉ます，加ませんか。", "en": "Replace ます in the polite verb form with ませんか."}, "examples": [{"segments": [{"text": "一緒", "reading": "いっしょ"}, {"text": "に"}, {"text": "行", "reading": "い"}, {"text": "きませんか。"}], "translations": {"zh-Hans": "要不要一起去？", "en": "Would you like to go together?"}}]},
+    {"id": "g-purpose", "pattern": "〜に行く", "explanation": {"zh-Hans": "表示前往某处做某事。", "en": "Expresses going somewhere to do something."}, "formation": {"zh-Hans": "动词ます形去掉ます，加に行く。", "en": "Attach に行く to the verb's polite stem."}, "examples": [{"segments": [{"text": "飲", "reading": "の"}, {"text": "みに"}, {"text": "行", "reading": "い"}, {"text": "きます。"}], "translations": {"zh-Hans": "去喝东西。", "en": "I am going for a drink."}}]}
+  ],
+  "metadata": {"source_type": "original", "notes": "虚构的日常职场对话。"}
+}

@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/iamcheyan/japanese-daily-reading/schema/article.schema.json",
+  "title": "Japanese Daily Reading article",
+  "type": "object",
+  "required": ["schema_version", "id", "date", "category", "language", "title", "summary", "level", "topics", "paragraphs", "translations", "vocabulary", "grammar"],
+  "properties": {
+    "schema_version": {"type": "string", "pattern": "^1\\.[0-9]+\\.[0-9]+$"},
+    "id": {"type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_-]*$"},
+    "date": {"type": "string", "format": "date"},
+    "category": {"type": "string", "enum": ["diary", "science", "fiction", "story", "essay", "fairy-tale", "conversation"]},
+    "language": {"const": "ja"},
+    "title": {"$ref": "#/$defs/translatedText"},
+    "summary": {"$ref": "#/$defs/translations"},
+    "level": {"type": "string", "enum": ["N5", "N4", "N3", "N2", "N1", "mixed"]},
+    "topics": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "paragraphs": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/paragraph"}},
+    "translations": {"$ref": "#/$defs/translations"},
+    "vocabulary": {"type": "array", "items": {"$ref": "#/$defs/vocabulary"}},
+    "grammar": {"type": "array", "items": {"$ref": "#/$defs/grammar"}},
+    "metadata": {"type": "object", "properties": {"created_at": {"type": "string", "format": "date-time"}, "updated_at": {"type": "string", "format": "date-time"}, "source_type": {"type": "string", "enum": ["user_questions", "original", "mixed"]}, "notes": {"type": "string"}}, "additionalProperties": true},
+    "extensions": {"type": "object"}
+  },
+  "$defs": {
+    "translations": {"type": "object", "required": ["zh-Hans", "en"], "properties": {"zh-Hans": {"type": "string", "minLength": 1}, "en": {"type": "string", "minLength": 1}}, "additionalProperties": {"type": "string", "minLength": 1}},
+    "segment": {"type": "object", "required": ["text"], "properties": {"text": {"type": "string", "minLength": 1}, "reading": {"type": "string", "pattern": "^[ぁ-ゖー]+$"}, "vocabulary_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}}, "additionalProperties": true},
+    "segments": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/segment"}},
+    "translatedText": {"type": "object", "required": ["segments", "translations"], "properties": {"segments": {"$ref": "#/$defs/segments"}, "translations": {"$ref": "#/$defs/translations"}}, "additionalProperties": true},
+    "sentence": {"type": "object", "required": ["id", "segments", "translations"], "properties": {"id": {"type": "string", "minLength": 1}, "segments": {"$ref": "#/$defs/segments"}, "translations": {"$ref": "#/$defs/translations"}, "grammar_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}, "speaker": {"type": "string"}, "audio_url": {"type": "string", "format": "uri"}}, "additionalProperties": true},
+    "paragraph": {"type": "object", "required": ["id", "sentences"], "properties": {"id": {"type": "string", "minLength": 1}, "sentences": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/sentence"}}}, "additionalProperties": true},
+    "vocabulary": {"type": "object", "required": ["id", "expression", "reading", "part_of_speech", "meanings"], "properties": {"id": {"type": "string", "minLength": 1}, "expression": {"type": "string", "minLength": 1}, "reading": {"type": "string", "minLength": 1, "description": "通常为平假名；外来语可为片假名"}, "lemma": {"type": "string"}, "part_of_speech": {"type": "array", "minItems": 1, "items": {"type": "string"}}, "meanings": {"$ref": "#/$defs/translations"}, "usage_notes": {"$ref": "#/$defs/translations"}, "jlpt": {"type": "string", "enum": ["N5", "N4", "N3", "N2", "N1"]}, "pitch_accent": {"type": "object", "description": "可选，仅在可靠时填写", "properties": {"notation": {"type": "string"}, "dialect": {"type": "string"}, "source": {"type": "string"}}}, "loanword": {"type": "object", "required": ["japanese_reading", "origin_status", "explanation"], "properties": {"japanese_reading": {"type": "string", "minLength": 1}, "origin_status": {"enum": ["known", "uncertain", "unknown"]}, "source_language": {"type": "string", "description": "BCP 47 language tag"}, "source_word": {"type": "string"}, "source_pronunciation_ipa": {"type": "string"}, "explanation": {"$ref": "#/$defs/translations"}, "source_reference": {"type": "string", "format": "uri"}}, "additionalProperties": true}, "examples": {"type": "array", "items": {"$ref": "#/$defs/translatedText"}}, "related": {"type": "array", "items": {"type": "string"}}, "audio_url": {"type": "string", "format": "uri"}}, "additionalProperties": true},
+    "grammar": {"type": "object", "required": ["id", "pattern", "explanation", "formation", "examples"], "properties": {"id": {"type": "string", "minLength": 1}, "pattern": {"type": "string", "minLength": 1}, "explanation": {"$ref": "#/$defs/translations"}, "formation": {"$ref": "#/$defs/translations"}, "examples": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/translatedText"}}, "jlpt": {"type": "string", "enum": ["N5", "N4", "N3", "N2", "N1"]}}, "additionalProperties": true}
+  },
+  "additionalProperties": true
+}
