@@ -1,0 +1,924 @@
+{
+  "schema_version": "1.0.0",
+  "id": "a-detour-to-the-library",
+  "date": "2026-12-16",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "図書館",
+        "reading": "としょかん"
+      },
+      {
+        "text": "までの"
+      },
+      {
+        "text": "回",
+        "reading": "まわ"
+      },
+      {
+        "text": "り"
+      },
+      {
+        "text": "道",
+        "reading": "みち"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "去图书馆的绕行路",
+      "en": "A Detour to the Library"
+    }
+  },
+  "summary": {
+    "zh-Hans": "去图书馆的电车停运后，一段意外的绕路带来了不同的风景。",
+    "en": "On the way to the library, a train suspension turns a detour into a chance to see something new."
+  },
+  "level": "N3",
+  "topics": [
+    "交通",
+    "待ち合わせ",
+    "日常生活"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1-1",
+          "segments": [
+            {
+              "text": "土曜日",
+              "reading": "どようび"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "図書館",
+              "reading": "としょかん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "入口",
+              "reading": "いりぐち"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "友人",
+              "reading": "ゆうじん"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "待ち合わせ",
+              "reading": "まちあわせ",
+              "vocabulary_ids": [
+                "mat"
+              ]
+            },
+            {
+              "text": "ることにしていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "周六早上，我和朋友约好在图书馆门口见面。",
+            "en": "On Saturday morning, I was supposed to meet a friend at the library entrance."
+          }
+        },
+        {
+          "id": "s1-2",
+          "segments": [
+            {
+              "text": "ところが"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "くと、"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "るはずの"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "運転",
+              "reading": "うんてん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見合わせ",
+              "reading": "みあわせ",
+              "vocabulary_ids": [
+                "miai"
+              ]
+            },
+            {
+              "text": "ていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "可到了车站，原本要坐的电车却停运了。",
+            "en": "But when I got to the station, the train I was supposed to take had been suspended."
+          }
+        },
+        {
+          "id": "s1-3",
+          "segments": [
+            {
+              "text": "友人",
+              "reading": "ゆうじん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "してみたが、"
+            },
+            {
+              "text": "つながらない",
+              "vocabulary_ids": [
+                "tsunag"
+              ]
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我试着给朋友打电话，却没接通。",
+            "en": "I tried calling my friend but couldn't get through."
+          },
+          "grammar_ids": [
+            "te-miru"
+          ]
+        },
+        {
+          "id": "s1-4",
+          "segments": [
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "いでいる"
+            },
+            {
+              "text": "時",
+              "reading": "とき"
+            },
+            {
+              "text": "ほど、どの"
+            },
+            {
+              "text": "道",
+              "reading": "みち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "いのか"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "からなくなる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "越是着急，越想不清楚哪条路近。",
+            "en": "The more I hurry, the harder it is to tell which route is shorter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s2-1",
+          "segments": [
+            {
+              "text": "駅前",
+              "reading": "えきまえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "バス",
+              "vocabulary_ids": [
+                "bus"
+              ]
+            },
+            {
+              "text": "停",
+              "reading": "てい"
+            },
+            {
+              "text": "には、"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "たことのない"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "並",
+              "reading": "なら"
+            },
+            {
+              "text": "んでいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "车站前的公交站牌上列着好几个没见过的目的地。",
+            "en": "The bus stop outside the station listed destinations I had never seen before."
+          }
+        },
+        {
+          "id": "s2-2",
+          "segments": [
+            {
+              "text": "地図",
+              "reading": "ちず"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "えるからといって、"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "けるとは"
+            },
+            {
+              "text": "限",
+              "reading": "かぎ"
+            },
+            {
+              "text": "らない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "地图上看起来近，也不一定能早点到。",
+            "en": "Just because it looks close on the map doesn't mean I'll get there quickly."
+          },
+          "grammar_ids": [
+            "kara-to-itte"
+          ]
+        },
+        {
+          "id": "s2-3",
+          "segments": [
+            {
+              "text": "ゆっくり"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "ご"
+            },
+            {
+              "text": "飯",
+              "reading": "はん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "食",
+              "reading": "た"
+            },
+            {
+              "text": "べるどころではなくなり、"
+            },
+            {
+              "text": "窓口",
+              "reading": "まどぐち",
+              "vocabulary_ids": [
+                "madoguchi"
+              ]
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "別",
+              "reading": "べつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "方",
+              "reading": "かた"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "いてみた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我已经顾不上慢慢吃早饭了，就去窗口问了问有没有别的走法。",
+            "en": "A leisurely breakfast was out of the question, so I asked at the counter about another way to get there."
+          },
+          "grammar_ids": [
+            "dokoro",
+            "te-miru"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s3-1",
+          "segments": [
+            {
+              "text": "教",
+              "reading": "おし"
+            },
+            {
+              "text": "えてもらった"
+            },
+            {
+              "text": "バス",
+              "vocabulary_ids": [
+                "bus"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "ると、"
+            },
+            {
+              "text": "友人",
+              "reading": "ゆうじん"
+            },
+            {
+              "text": "から「"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "いたから、"
+            },
+            {
+              "text": "受付",
+              "reading": "うけつけ",
+              "vocabulary_ids": [
+                "uketsuke"
+              ]
+            },
+            {
+              "text": "のそばで"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "ってるね」と"
+            },
+            {
+              "text": "連絡",
+              "reading": "れんらく"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "た。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "刚坐上工作人员指点的那班公交，就收到朋友的消息：「我先到了，在服务台旁等你。」",
+            "en": "Once I boarded the bus I'd been directed to, my friend messaged me: “I got here first, so I'll wait by the front desk.”"
+          }
+        },
+        {
+          "id": "s3-2",
+          "segments": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "には、いつもの"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "からは"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "えない"
+            },
+            {
+              "text": "川",
+              "reading": "かわ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "広",
+              "reading": "ひろ"
+            },
+            {
+              "text": "がっていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "车窗外是一片从平常坐的电车上看不到的河面。",
+            "en": "Beyond the window stretched a river I never saw from my usual train."
+          }
+        },
+        {
+          "id": "s3-view",
+          "segments": [
+            {
+              "text": "水面",
+              "reading": "みなも"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "光",
+              "reading": "ひかり"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "受",
+              "reading": "う"
+            },
+            {
+              "text": "けて、きらきらしていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "水面映着晨光，闪闪发亮。",
+            "en": "The surface of the river sparkled in the morning light."
+          }
+        },
+        {
+          "id": "s3-3",
+          "segments": [
+            {
+              "text": "到着",
+              "reading": "とうちゃく"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "遅",
+              "reading": "おく"
+            },
+            {
+              "text": "れたが、"
+            },
+            {
+              "text": "今度",
+              "reading": "こんど"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "がない"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "に、この"
+            },
+            {
+              "text": "川沿い",
+              "reading": "かわぞい",
+              "vocabulary_ids": [
+                "kawazoi"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "いてみたい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然到得晚了一点，但下次不赶时间的时候，我想沿着这条河走走。",
+            "en": "I arrived a little late, but next time I'm not in a hurry, I'd like to take a walk along this river."
+          },
+          "grammar_ids": [
+            "te-miru"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "周六早上，我和朋友约好在图书馆门口见面。可到了车站，原本要坐的电车却停运了。我试着给朋友打电话，却没接通。越是着急，越想不清楚哪条路近。\n\n车站前的公交站牌上列着好几个没见过的目的地。地图上看起来近，也不一定能早点到。我已经顾不上慢慢吃早饭了，就去窗口问了问有没有别的走法。\n\n刚坐上工作人员指点的那班公交，就收到朋友的消息：「我先到了，在服务台旁等你。」车窗外是一片从平常坐的电车上看不到的河面。水面映着晨光，闪闪发亮。虽然到得晚了一点，但下次不赶时间的时候，我想沿着这条河走走。",
+    "en": "On Saturday morning, I was supposed to meet a friend at the library entrance. But when I got to the station, the train I was supposed to take had been suspended. I tried calling my friend but couldn't get through. The more I hurry, the harder it is to tell which route is shorter.\n\nThe bus stop outside the station listed destinations I had never seen before. Just because it looks close on the map doesn't mean I'll get there quickly. A leisurely breakfast was out of the question, so I asked at the counter about another way to get there.\n\nOnce I boarded the bus I'd been directed to, my friend messaged me: “I got here first, so I'll wait by the front desk.” Beyond the window stretched a river I never saw from my usual train. The surface of the river sparkled in the morning light. I arrived a little late, but next time I'm not in a hurry, I'd like to take a walk along this river."
+  },
+  "vocabulary": [
+    {
+      "id": "mat",
+      "expression": "待ち合わせる",
+      "reading": "まちあわせる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "约好在某处见面",
+        "en": "to arrange to meet up"
+      }
+    },
+    {
+      "id": "miai",
+      "expression": "見合わせる",
+      "reading": "みあわせる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "暂停（运行）；暂缓",
+        "en": "to suspend; to hold off"
+      }
+    },
+    {
+      "id": "tsunag",
+      "expression": "つながる",
+      "reading": "つながる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "接通；连上",
+        "en": "to connect; to get through"
+      }
+    },
+    {
+      "id": "uketsuke",
+      "expression": "受付",
+      "reading": "うけつけ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "受理、接待处",
+        "en": "reception; front desk"
+      }
+    },
+    {
+      "id": "madoguchi",
+      "expression": "窓口",
+      "reading": "まどぐち",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "窗口、柜台",
+        "en": "service counter"
+      }
+    },
+    {
+      "id": "kawazoi",
+      "expression": "川沿い",
+      "reading": "かわぞい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "河边、沿河地带",
+        "en": "along the river; riverside"
+      }
+    },
+    {
+      "id": "bus",
+      "expression": "バス",
+      "reading": "バス",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "公共汽车",
+        "en": "bus"
+      },
+      "loanword": {
+        "japanese_reading": "バス",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "bus",
+        "source_pronunciation_ipa": "/bʌs/",
+        "explanation": {
+          "zh-Hans": "来自英语 bus，在这里指公共汽车。",
+          "en": "From English bus, referring here to a public bus."
+        }
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-miru",
+      "pattern": "～てみる",
+      "explanation": {
+        "zh-Hans": "表示试着做某事，看看结果。",
+        "en": "Indicates doing something to see what happens."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋みる。",
+        "en": "Verb in the te-form + みる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "ほかの"
+            },
+            {
+              "text": "道",
+              "reading": "みち"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "調",
+              "reading": "しら"
+            },
+            {
+              "text": "べてみます。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我也试着查查别的路线。",
+            "en": "I’ll check another route too."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kara-to-itte",
+      "pattern": "～からといって、～とは限らない",
+      "explanation": {
+        "zh-Hans": "不能单凭前面的理由就断定后面的结论。",
+        "en": "The stated reason alone does not guarantee the conclusion."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋からといって、普通形＋とは限らない。",
+        "en": "Plain form + からといって, plain form + とは限らない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "いからといって、"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "混",
+              "reading": "こ"
+            },
+            {
+              "text": "むとは"
+            },
+            {
+              "text": "限",
+              "reading": "かぎ"
+            },
+            {
+              "text": "らない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "店离车站近，也不一定就会很挤。",
+            "en": "Being near the station doesn't necessarily mean a shop gets crowded."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dokoro",
+      "pattern": "～どころではない",
+      "explanation": {
+        "zh-Hans": "眼下有更紧要的事，根本顾不上做某事。",
+        "en": "Something more pressing leaves no room for the activity mentioned."
+      },
+      "formation": {
+        "zh-Hans": "名词或动词辞书形＋どころではない。",
+        "en": "Noun or dictionary-form verb + どころではない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "試験",
+              "reading": "しけん"
+            },
+            {
+              "text": "だから、"
+            },
+            {
+              "text": "映画",
+              "reading": "えいが"
+            },
+            {
+              "text": "どころではない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明天有考试，根本顾不上看电影。",
+            "en": "I have an exam tomorrow, so a movie is out of the question."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "user_questions"
+  }
+}
