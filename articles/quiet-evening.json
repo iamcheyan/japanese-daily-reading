@@ -24,10 +24,10 @@
     }
   },
   "summary": {
-    "zh-Hans": "描写安静夜晚中的小小快乐。",
-    "en": "Small pleasures on a quiet evening."
+    "zh-Hans": "在安静的夜晚思考休息的意义。",
+    "en": "A quiet evening offers a chance to reflect on rest."
   },
-  "level": "N5",
+  "level": "N3",
   "topics": [
     "essay"
   ],
@@ -39,23 +39,58 @@
           "id": "s1",
           "segments": [
             {
-              "text": "夜",
-              "reading": "よる"
+              "text": "夕食",
+              "reading": "ゆうしょく"
             },
             {
-              "text": "は"
+              "text": "の"
             },
             {
-              "text": "静",
-              "reading": "しず"
+              "text": "片付",
+              "reading": "かたづ"
             },
             {
-              "text": "かです。"
+              "text": "けを"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "えると、"
+            },
+            {
+              "text": "部屋",
+              "reading": "へや"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "時計",
+              "reading": "とけい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "だけが"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "った。"
             }
           ],
           "translations": {
-            "zh-Hans": "夜晚很安静。",
-            "en": "The night is quiet."
+            "zh-Hans": "收拾完晚饭后，房间里只剩下钟表的声音。",
+            "en": "After I cleared away dinner, only the sound of the clock remained in the room."
           }
         },
         {
@@ -73,26 +108,47 @@
               "reading": "そと"
             },
             {
-              "text": "に"
+              "text": "には"
+            },
+            {
+              "text": "薄",
+              "reading": "うす"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "雲",
+              "reading": "くも"
+            },
+            {
+              "text": "がかかり、その"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "こうに"
             },
             {
               "text": "月",
               "reading": "つき"
             },
             {
-              "text": "が"
+              "text": "がぼんやりと"
             },
             {
               "text": "見",
               "reading": "み"
             },
             {
-              "text": "えます。"
+              "text": "えた。"
             }
           ],
           "translations": {
-            "zh-Hans": "窗外看得见月亮。",
-            "en": "The moon is visible outside the window."
+            "zh-Hans": "窗外笼罩着薄云，月亮在云后隐约可见。",
+            "en": "Thin clouds covered the sky outside, and the moon was faintly visible beyond them."
           }
         }
       ]
@@ -104,194 +160,677 @@
           "id": "s3",
           "segments": [
             {
-              "text": "わたしはお"
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "こそ"
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "もうと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "っていたのに、"
+            },
+            {
+              "text": "机",
+              "reading": "つくえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "座",
+              "reading": "すわ"
+            },
+            {
+              "text": "ると、"
+            },
+            {
+              "text": "昼間",
+              "reading": "ひるま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "がまた"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "になり"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "めた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明明想着今天一定要读书，坐到桌前却又开始惦记白天的工作。",
+            "en": "Although I had meant to read today, once I sat down I began worrying about work again."
+          },
+          "grammar_ids": [
+            "g1"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "まだ"
+            },
+            {
+              "text": "返事",
+              "reading": "へんじ"
+            },
+            {
+              "text": "をしていないメールもあるが、"
+            },
+            {
+              "text": "今",
+              "reading": "いま"
+            },
+            {
+              "text": "すぐに"
+            },
+            {
+              "text": "答",
+              "reading": "こた"
+            },
+            {
+              "text": "えを"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "せることばかりではない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然还有邮件没有回复，但也不是所有事情都能立刻给出答案。",
+            "en": "There are still emails I have not answered, but not everything can be resolved immediately."
+          },
+          "grammar_ids": [
+            "g2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "お"
             },
             {
               "text": "茶",
               "reading": "ちゃ"
             },
             {
-              "text": "を"
+              "text": "をいれ、"
             },
             {
-              "text": "飲",
-              "reading": "の"
+              "text": "湯気",
+              "reading": "ゆげ"
             },
             {
-              "text": "みます。"
+              "text": "が"
+            },
+            {
+              "text": "消",
+              "reading": "き"
+            },
+            {
+              "text": "えていくのを"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ながら、"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "やるべきことを"
+            },
+            {
+              "text": "紙",
+              "reading": "かみ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "した。"
             }
           ],
           "translations": {
-            "zh-Hans": "我喝茶。",
-            "en": "I drink tea."
+            "zh-Hans": "我泡了茶，一边看着热气渐渐消散，一边把明天该做的事写在纸上。",
+            "en": "I made tea and, watching the steam fade, wrote down what I needed to do tomorrow."
           }
         },
         {
-          "id": "s4",
+          "id": "s6",
           "segments": [
             {
-              "text": "静",
-              "reading": "しず"
+              "text": "それだけで"
             },
             {
-              "text": "かな"
+              "text": "頭",
+              "reading": "あたま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "整理",
+              "reading": "せいり"
+            },
+            {
+              "text": "され、"
+            },
+            {
+              "text": "肩",
+              "reading": "かた"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "力",
+              "reading": "ちから"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "抜",
+              "reading": "ぬ"
+            },
+            {
+              "text": "けた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "仅仅这样，思绪就稍微清晰了一些，紧绷的肩膀也放松了。",
+            "en": "That alone cleared my head a little and eased the tension in my shoulders."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "けると、"
+            },
+            {
+              "text": "涼",
+              "reading": "すず"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "ってきて、"
+            },
+            {
+              "text": "遠",
+              "reading": "とお"
+            },
+            {
+              "text": "くで"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "こえた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把窗户打开一点，凉风吹了进来，远处传来电车的声音。",
+            "en": "I opened the window a little, letting in a cool breeze and the distant sound of a train."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "何",
+              "reading": "なに"
+            },
+            {
+              "text": "もしない"
             },
             {
               "text": "時間",
               "reading": "じかん"
             },
             {
-              "text": "が"
+              "text": "は、"
             },
             {
-              "text": "好",
-              "reading": "す"
+              "text": "無駄",
+              "reading": "むだ"
             },
             {
-              "text": "きです。"
+              "text": "ではなく、"
+            },
+            {
+              "text": "次",
+              "reading": "つぎ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "一日",
+              "reading": "いちにち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "迎",
+              "reading": "むか"
+            },
+            {
+              "text": "えるための"
+            },
+            {
+              "text": "準備",
+              "reading": "じゅんび"
+            },
+            {
+              "text": "なのだろう。"
             }
           ],
           "translations": {
-            "zh-Hans": "我喜欢安静的时光。",
-            "en": "I like quiet moments."
-          },
-          "grammar_ids": [
-            "g1"
-          ]
+            "zh-Hans": "什么也不做的时间并非浪费，或许是迎接新一天的准备。",
+            "en": "Time spent doing nothing is not wasted; perhaps it is preparation for the next day."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "開",
+              "reading": "ひら"
+            },
+            {
+              "text": "くのは、もう"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "しこの"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "けさを"
+            },
+            {
+              "text": "味",
+              "reading": "あじ"
+            },
+            {
+              "text": "わってからにしよう。"
+            },
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "ぐ"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "はないのだから。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "等再享受一会儿这份宁静之后，再打开书吧。毕竟没有必要着急。",
+            "en": "I will open my book after enjoying this quiet a little longer. There is no need to rush."
+          }
         }
       ]
     }
   ],
   "translations": {
-    "zh-Hans": "夜晚很安静。\n窗外看得见月亮。\n我喝茶。\n我喜欢安静的时光。",
-    "en": "The night is quiet.\nThe moon is visible outside the window.\nI drink tea.\nI like quiet moments."
+    "zh-Hans": "收拾完晚饭后，房间里只剩下钟表的声音。\n窗外笼罩着薄云，月亮在云后隐约可见。\n明明想着今天一定要读书，坐到桌前却又开始惦记白天的工作。\n虽然还有邮件没有回复，但也不是所有事情都能立刻给出答案。\n我泡了茶，一边看着热气渐渐消散，一边把明天该做的事写在纸上。\n仅仅这样，思绪就稍微清晰了一些，紧绷的肩膀也放松了。\n把窗户打开一点，凉风吹了进来，远处传来电车的声音。\n什么也不做的时间并非浪费，或许是迎接新一天的准备。\n等再享受一会儿这份宁静之后，再打开书吧。毕竟没有必要着急。",
+    "en": "After I cleared away dinner, only the sound of the clock remained in the room.\nThin clouds covered the sky outside, and the moon was faintly visible beyond them.\nAlthough I had meant to read today, once I sat down I began worrying about work again.\nThere are still emails I have not answered, but not everything can be resolved immediately.\nI made tea and, watching the steam fade, wrote down what I needed to do tomorrow.\nThat alone cleared my head a little and eased the tension in my shoulders.\nI opened the window a little, letting in a cool breeze and the distant sound of a train.\nTime spent doing nothing is not wasted; perhaps it is preparation for the next day.\nI will open my book after enjoying this quiet a little longer. There is no need to rush."
   },
   "vocabulary": [
     {
       "id": "v1",
-      "expression": "静か",
-      "reading": "しずか",
+      "expression": "片付け",
+      "reading": "かたづけ",
       "part_of_speech": [
-        "na-adjective"
+        "noun"
       ],
       "meanings": {
-        "zh-Hans": "安静",
-        "en": "quiet"
+        "zh-Hans": "收拾；整理",
+        "en": "tidying up"
       }
     },
     {
       "id": "v2",
-      "expression": "夜",
-      "reading": "よる",
+      "expression": "気になる",
+      "reading": "きになる",
       "part_of_speech": [
-        "noun"
+        "expression"
       ],
       "meanings": {
-        "zh-Hans": "夜晚",
-        "en": "night"
+        "zh-Hans": "在意；惦记",
+        "en": "be on one’s mind"
       }
     },
     {
       "id": "v3",
-      "expression": "窓",
-      "reading": "まど",
+      "expression": "書き出す",
+      "reading": "かきだす",
       "part_of_speech": [
-        "noun"
+        "verb"
       ],
       "meanings": {
-        "zh-Hans": "窗户",
-        "en": "window"
+        "zh-Hans": "写下来；列出",
+        "en": "write down; list"
       }
     },
     {
       "id": "v4",
-      "expression": "外",
-      "reading": "そと",
+      "expression": "肩の力が抜ける",
+      "reading": "かたのちからがぬける",
       "part_of_speech": [
-        "noun"
+        "expression"
       ],
       "meanings": {
-        "zh-Hans": "外面",
-        "en": "outside"
+        "zh-Hans": "放松下来",
+        "en": "relax; release tension"
       }
     },
     {
       "id": "v5",
-      "expression": "月",
-      "reading": "つき",
+      "expression": "味わう",
+      "reading": "あじわう",
       "part_of_speech": [
-        "noun"
+        "verb"
       ],
       "meanings": {
-        "zh-Hans": "月亮",
-        "en": "moon"
-      }
-    },
-    {
-      "id": "v6",
-      "expression": "お茶",
-      "reading": "おちゃ",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "茶",
-        "en": "tea"
-      }
-    },
-    {
-      "id": "v7",
-      "expression": "好き",
-      "reading": "すき",
-      "part_of_speech": [
-        "na-adjective"
-      ],
-      "meanings": {
-        "zh-Hans": "喜欢",
-        "en": "liked"
+        "zh-Hans": "品味；享受",
+        "en": "savor; appreciate"
       }
     }
   ],
   "grammar": [
     {
       "id": "g1",
-      "pattern": "〜が好きです",
+      "pattern": "〜のに",
       "explanation": {
-        "zh-Hans": "表示喜欢某事物。",
-        "en": "Expresses liking something."
+        "zh-Hans": "表示与预期相反的结果。",
+        "en": "Contrasts a result with an expectation."
       },
       "formation": {
-        "zh-Hans": "喜欢的对象后接が好きです。",
-        "en": "Attach が好きです to the thing liked."
+        "zh-Hans": "普通形＋のに；名词和な形容词用なのに。",
+        "en": "Plain form + のに; use なのに after nouns and な-adjectives."
       },
       "examples": [
         {
           "segments": [
             {
-              "text": "静",
-              "reading": "しず"
+              "text": "今日",
+              "reading": "きょう"
             },
             {
-              "text": "かな"
+              "text": "こそ"
             },
             {
-              "text": "時間",
-              "reading": "じかん"
+              "text": "本",
+              "reading": "ほん"
             },
             {
-              "text": "が"
+              "text": "を"
             },
             {
-              "text": "好",
-              "reading": "す"
+              "text": "読",
+              "reading": "よ"
             },
             {
-              "text": "きです。"
+              "text": "もうと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "っていたのに、"
+            },
+            {
+              "text": "机",
+              "reading": "つくえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "座",
+              "reading": "すわ"
+            },
+            {
+              "text": "ると、"
+            },
+            {
+              "text": "昼間",
+              "reading": "ひるま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "がまた"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "になり"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "めた。"
             }
           ],
           "translations": {
-            "zh-Hans": "我喜欢安静的时光。",
-            "en": "I like quiet moments."
+            "zh-Hans": "明明想着今天一定要读书，坐到桌前却又开始惦记白天的工作。",
+            "en": "Although I had meant to read today, once I sat down I began worrying about work again."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ばかりではない",
+      "explanation": {
+        "zh-Hans": "表示并非全部如此，属于部分否定。",
+        "en": "A partial negation meaning not all cases are so."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋ばかりではない。",
+        "en": "Plain form + ばかりではない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "まだ"
+            },
+            {
+              "text": "返事",
+              "reading": "へんじ"
+            },
+            {
+              "text": "をしていないメールもあるが、"
+            },
+            {
+              "text": "今",
+              "reading": "いま"
+            },
+            {
+              "text": "すぐに"
+            },
+            {
+              "text": "答",
+              "reading": "こた"
+            },
+            {
+              "text": "えを"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "せることばかりではない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然还有邮件没有回复，但也不是所有事情都能立刻给出答案。",
+            "en": "There are still emails I have not answered, but not everything can be resolved immediately."
           }
         }
       ]

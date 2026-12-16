@@ -11,6 +11,6 @@
 - 词汇条目注明写法、读音、词性、中文和英文释义；适合时提供例句、近义词和使用说明。外来语注明片假名读音和来源语言；如果确知原词，给出原词及其原语言读音（如 IPA），不确定时将来源标为未知，绝不猜测。英文单词如有日语片假名读音，填在 `loanword.japanese_reading`，不把它误当英文发音。
 - 解释文章中的重要语法，包括形式、中文和英文解释、接续及例句；例句也应使用带读音的结构化片段。
 - 所有引用的 vocabulary ID 和 grammar ID 必须存在；不要重复 ID；禁止空洞解释和虚构词源。`extensions` 供未来扩展，键建议采用命名空间；消费者应忽略不认识的可选字段。
-- 分类使用 `diary`、`science`、`fiction`、`story`、`essay`、`fairy-tale` 或 `conversation`，轮换不同题材。用户水平未明确时从 N5–N4 入手。
+- 分类使用 `diary`、`science`、`fiction`、`story`、`essay`、`fairy-tale` 或 `conversation`，轮换不同题材。文章日语正文每篇约 300～400 个日文字符（不含假名标注、翻译和元数据），水平以 N3～N2 为主，语气自然、内容成熟充实，避免幼稚或模板化写作。
 - 运行 `python3 scripts/build_index.py` 更新索引，让网站能够发现新文章。完整投稿说明见 `docs/CONTRIBUTING.md`。
 - 发布前运行 `python3 scripts/validate.py` 和 `python3 scripts/privacy_check.py`，确认格式、索引、跨引用、日期、读音与隐私检查通过，再提交并推送。推送前确认仓库和公开内容正确。自动检查只能辅助，作者必须逐项审查公开内容；检查器报错时禁止绕过。

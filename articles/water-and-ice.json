@@ -24,10 +24,10 @@
     }
   },
   "summary": {
-    "zh-Hans": "介绍水冷却后变成冰的现象。",
-    "en": "Water turns into ice when cooled."
+    "zh-Hans": "水结冰的原理与浮冰对生物的意义。",
+    "en": "How water freezes and why floating ice matters."
   },
-  "level": "N5",
+  "level": "N3",
   "topics": [
     "science"
   ],
@@ -43,49 +43,429 @@
               "reading": "みず"
             },
             {
-              "text": "は"
+              "text": "を"
             },
             {
-              "text": "冷",
-              "reading": "つめ"
+              "text": "冷凍庫",
+              "reading": "れいとうこ"
             },
             {
-              "text": "たいです。"
-            }
-          ],
-          "translations": {
-            "zh-Hans": "水很凉。",
-            "en": "The water is cold."
-          }
-        },
-        {
-          "id": "s2",
-          "segments": [
-            {
-              "text": "水",
-              "reading": "みず"
+              "text": "に"
             },
             {
-              "text": "をとても"
+              "text": "入",
+              "reading": "い"
             },
             {
-              "text": "冷",
-              "reading": "つめ"
+              "text": "れてしばらく"
             },
             {
-              "text": "たくすると、"
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "くと"
+            },
+            {
+              "text": "、やがて"
+            },
+            {
+              "text": "固",
+              "reading": "かた"
+            },
+            {
+              "text": "い"
             },
             {
               "text": "氷",
               "reading": "こおり"
             },
             {
-              "text": "になります。"
+              "text": "になる"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "把水冷得很厉害，就会变成冰。",
-            "en": "When water is made very cold, it turns into ice."
+            "zh-Hans": "把水放进冷冻室一段时间，它最终会变成坚硬的冰。",
+            "en": "Leave water in a freezer for a while, and it eventually becomes solid ice."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "身近",
+              "reading": "みぢか"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "変化",
+              "reading": "へんか"
+            },
+            {
+              "text": "だが"
+            },
+            {
+              "text": "、その"
+            },
+            {
+              "text": "仕組",
+              "reading": "しく"
+            },
+            {
+              "text": "みを"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えると"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "意外",
+              "reading": "いがい"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "性質",
+              "reading": "せいしつ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "えてくる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这是常见的变化，但思考其原理，就能发现水出人意料的性质。",
+            "en": "It is a familiar change, but thinking about how it works reveals a surprising property of water."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "普通",
+              "reading": "ふつう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "気圧",
+              "reading": "きあつ"
+            },
+            {
+              "text": "では"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "純粋",
+              "reading": "じゅんすい"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "はおよそ"
+            },
+            {
+              "text": "零度",
+              "reading": "れいど"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "凍",
+              "reading": "こお"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "氷",
+              "reading": "こおり"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "温度",
+              "reading": "おんど"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "溶",
+              "reading": "と"
+            },
+            {
+              "text": "ける"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在普通气压下，纯水大约在零摄氏度结冰，冰则在同一温度融化。",
+            "en": "At normal atmospheric pressure, pure water freezes at about zero degrees Celsius, and ice melts at the same temperature."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "ただし、"
+            },
+            {
+              "text": "塩",
+              "reading": "しお"
+            },
+            {
+              "text": "などが"
+            },
+            {
+              "text": "混",
+              "reading": "ま"
+            },
+            {
+              "text": "ざっている"
+            },
+            {
+              "text": "場合",
+              "reading": "ばあい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "凍",
+              "reading": "こお"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "温度",
+              "reading": "おんど"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "下",
+              "reading": "さ"
+            },
+            {
+              "text": "がる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不过，如果混有盐等物质，开始结冰的温度就会降低。",
+            "en": "However, when substances such as salt are mixed in, the temperature at which freezing begins falls."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "くの"
+            },
+            {
+              "text": "物質",
+              "reading": "ぶっしつ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "固体",
+              "reading": "こたい"
+            },
+            {
+              "text": "になると"
+            },
+            {
+              "text": "縮",
+              "reading": "ちぢ"
+            },
+            {
+              "text": "むが"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "凍",
+              "reading": "こお"
+            },
+            {
+              "text": "るときに"
+            },
+            {
+              "text": "体積",
+              "reading": "たいせき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "増",
+              "reading": "ふ"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "许多物质变成固体时会收缩，水结冰时体积却会增大。",
+            "en": "Many substances contract when they become solid, but water expands as it freezes."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "氷",
+              "reading": "こおり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "では"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "分子",
+              "reading": "ぶんし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "隙間",
+              "reading": "すきま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "並",
+              "reading": "なら"
+            },
+            {
+              "text": "び"
+            },
+            {
+              "text": "方",
+              "reading": "かた"
+            },
+            {
+              "text": "をするためだ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这是因为在冰中，水分子以间隙较多的方式排列。",
+            "en": "That is because water molecules in ice arrange themselves with relatively large spaces between them."
           },
           "grammar_ids": [
             "g1"
@@ -94,41 +474,45 @@
       ]
     },
     {
-      "id": "p2",
+      "id": "p3",
       "sentences": [
         {
-          "id": "s3",
+          "id": "s7",
           "segments": [
             {
-              "text": "小",
-              "reading": "ちい"
+              "text": "その"
             },
             {
-              "text": "さい"
+              "text": "結果",
+              "reading": "けっか"
             },
             {
-              "text": "氷",
-              "reading": "こおり"
+              "text": "、"
             },
             {
-              "text": "を"
+              "text": "同",
+              "reading": "おな"
             },
             {
-              "text": "手",
-              "reading": "て"
+              "text": "じ"
             },
             {
-              "text": "にのせます。"
-            }
-          ],
-          "translations": {
-            "zh-Hans": "把一小块冰放在手上。",
-            "en": "Put a small piece of ice on your hand."
-          }
-        },
-        {
-          "id": "s4",
-          "segments": [
+              "text": "体積",
+              "reading": "たいせき"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "比",
+              "reading": "くら"
+            },
+            {
+              "text": "べると"
+            },
+            {
+              "text": "、"
+            },
             {
               "text": "氷",
               "reading": "こおり"
@@ -141,123 +525,537 @@
               "reading": "みず"
             },
             {
-              "text": "になります。"
+              "text": "より"
+            },
+            {
+              "text": "軽",
+              "reading": "かる"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "水面",
+              "reading": "すいめん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "浮",
+              "reading": "う"
+            },
+            {
+              "text": "かぶ"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "冰变成水。",
-            "en": "The ice turns into water."
+            "zh-Hans": "因此，比较相同体积时，冰比水轻，会浮在水面上。",
+            "en": "As a result, for the same volume, ice is lighter than water and floats on the surface."
           }
-        }
-      ]
-    }
-  ],
-  "translations": {
-    "zh-Hans": "水很凉。\n把水冷得很厉害，就会变成冰。\n把一小块冰放在手上。\n冰变成水。",
-    "en": "The water is cold.\nWhen water is made very cold, it turns into ice.\nPut a small piece of ice on your hand.\nThe ice turns into water."
-  },
-  "vocabulary": [
-    {
-      "id": "v1",
-      "expression": "水",
-      "reading": "みず",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "水",
-        "en": "water"
-      }
-    },
-    {
-      "id": "v2",
-      "expression": "氷",
-      "reading": "こおり",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "冰",
-        "en": "ice"
-      }
-    },
-    {
-      "id": "v3",
-      "expression": "冷たい",
-      "reading": "つめたい",
-      "part_of_speech": [
-        "adjective"
-      ],
-      "meanings": {
-        "zh-Hans": "冷的",
-        "en": "cold"
-      }
-    },
-    {
-      "id": "v4",
-      "expression": "小さい",
-      "reading": "ちいさい",
-      "part_of_speech": [
-        "adjective"
-      ],
-      "meanings": {
-        "zh-Hans": "小的",
-        "en": "small"
-      }
-    },
-    {
-      "id": "v5",
-      "expression": "手",
-      "reading": "て",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "手",
-        "en": "hand"
-      }
-    }
-  ],
-  "grammar": [
-    {
-      "id": "g1",
-      "pattern": "〜になる",
-      "explanation": {
-        "zh-Hans": "表示变化后的状态。",
-        "en": "Expresses a resulting state."
-      },
-      "formation": {
-        "zh-Hans": "名词后接になります。",
-        "en": "Attach になります to a noun."
-      },
-      "examples": [
+        },
         {
+          "id": "s8",
           "segments": [
             {
-              "text": "水",
-              "reading": "みず"
+              "text": "湖",
+              "reading": "みずうみ"
             },
             {
-              "text": "をとても"
+              "text": "が"
             },
             {
               "text": "冷",
-              "reading": "つめ"
+              "reading": "ひ"
             },
             {
-              "text": "たくすると、"
+              "text": "えると"
+            },
+            {
+              "text": "、まず"
+            },
+            {
+              "text": "表面",
+              "reading": "ひょうめん"
+            },
+            {
+              "text": "に"
             },
             {
               "text": "氷",
               "reading": "こおり"
             },
             {
-              "text": "になります。"
+              "text": "ができ"
+            },
+            {
+              "text": "、その"
+            },
+            {
+              "text": "下",
+              "reading": "した"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "液体",
+              "reading": "えきたい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "ることがある"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "把水冷得很厉害，就会变成冰。",
-            "en": "When water is made very cold, it turns into ice."
+            "zh-Hans": "湖水冷却时，冰首先在表面形成，其下方有时还会留有液态水。",
+            "en": "When a lake cools, ice forms on the surface first, and liquid water can remain beneath it."
+          },
+          "grammar_ids": [
+            "g2"
+          ]
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "表面",
+              "reading": "ひょうめん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "氷",
+              "reading": "こおり"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "水中",
+              "reading": "すいちゅう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "熱",
+              "reading": "ねつ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "逃",
+              "reading": "に"
+            },
+            {
+              "text": "げるのを"
+            },
+            {
+              "text": "遅",
+              "reading": "おそ"
+            },
+            {
+              "text": "くするので"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "生",
+              "reading": "い"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "冬",
+              "reading": "ふゆ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "越",
+              "reading": "こ"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "助",
+              "reading": "たす"
+            },
+            {
+              "text": "けにもなる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "表面的冰会减慢水中热量的散失，因此也有助于生物度过冬天。",
+            "en": "Surface ice slows the loss of heat from the water, which can also help living things survive the winter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "普段",
+              "reading": "ふだん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "何気",
+              "reading": "なにげ"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "っている"
+            },
+            {
+              "text": "氷",
+              "reading": "こおり"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "自然",
+              "reading": "しぜん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "生",
+              "reading": "い"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "支",
+              "reading": "ささ"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "役割",
+              "reading": "やくわり"
+            },
+            {
+              "text": "があるのだ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "平时不经意间使用的冰，在自然界中也有支撑生命的作用。",
+            "en": "Even the ice we use without a second thought plays a part in supporting life in nature."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "把水放进冷冻室一段时间，它最终会变成坚硬的冰。这是常见的变化，但思考其原理，就能发现水出人意料的性质。在普通气压下，纯水大约在零摄氏度结冰，冰则在同一温度融化。\n不过，如果混有盐等物质，开始结冰的温度就会降低。许多物质变成固体时会收缩，水结冰时体积却会增大。这是因为在冰中，水分子以间隙较多的方式排列。\n因此，比较相同体积时，冰比水轻，会浮在水面上。湖水冷却时，冰首先在表面形成，其下方有时还会留有液态水。表面的冰会减慢水中热量的散失，因此也有助于生物度过冬天。\n平时不经意间使用的冰，在自然界中也有支撑生命的作用。",
+    "en": "Leave water in a freezer for a while, and it eventually becomes solid ice. It is a familiar change, but thinking about how it works reveals a surprising property of water. At normal atmospheric pressure, pure water freezes at about zero degrees Celsius, and ice melts at the same temperature.\nHowever, when substances such as salt are mixed in, the temperature at which freezing begins falls. Many substances contract when they become solid, but water expands as it freezes. That is because water molecules in ice arrange themselves with relatively large spaces between them.\nAs a result, for the same volume, ice is lighter than water and floats on the surface. When a lake cools, ice forms on the surface first, and liquid water can remain beneath it. Surface ice slows the loss of heat from the water, which can also help living things survive the winter.\nEven the ice we use without a second thought plays a part in supporting life in nature."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "気圧",
+      "reading": "きあつ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "气压",
+        "en": "atmospheric pressure"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "純粋",
+      "reading": "じゅんすい",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "meanings": {
+        "zh-Hans": "纯净的",
+        "en": "pure"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "体積",
+      "reading": "たいせき",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "体积",
+        "en": "volume"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "分子",
+      "reading": "ぶんし",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "分子",
+        "en": "molecule"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "浮かぶ",
+      "reading": "うかぶ",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "浮起",
+        "en": "to float"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ためだ",
+      "explanation": {
+        "zh-Hans": "说明前述现象的原因。",
+        "en": "Explains the reason for the preceding situation."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋ためだ；名词用の。",
+        "en": "Plain form + ためだ; use の after nouns."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "氷",
+              "reading": "こおり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "では"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "分子",
+              "reading": "ぶんし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "隙間",
+              "reading": "すきま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "並",
+              "reading": "なら"
+            },
+            {
+              "text": "び"
+            },
+            {
+              "text": "方",
+              "reading": "かた"
+            },
+            {
+              "text": "をするためだ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这是因为在冰中，水分子以间隙较多的方式排列。",
+            "en": "That is because water molecules in ice arrange themselves with relatively large spaces between them."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ことがある",
+      "explanation": {
+        "zh-Hans": "表示某种情况有时发生。",
+        "en": "Indicates that something sometimes happens."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋ことがある。",
+        "en": "Verb dictionary form + ことがある."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "湖",
+              "reading": "みずうみ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "冷",
+              "reading": "ひ"
+            },
+            {
+              "text": "えると"
+            },
+            {
+              "text": "、まず"
+            },
+            {
+              "text": "表面",
+              "reading": "ひょうめん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "氷",
+              "reading": "こおり"
+            },
+            {
+              "text": "ができ"
+            },
+            {
+              "text": "、その"
+            },
+            {
+              "text": "下",
+              "reading": "した"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "液体",
+              "reading": "えきたい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "ることがある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "湖水冷却时，冰首先在表面形成，其下方有时还会留有液态水。",
+            "en": "When a lake cools, ice forms on the surface first, and liquid water can remain beneath it."
           }
         }
       ]

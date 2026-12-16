@@ -24,10 +24,10 @@
     }
   },
   "summary": {
-    "zh-Hans": "一个人在晴朗的早晨散步。",
-    "en": "A person walks on a clear morning."
+    "zh-Hans": "通过晨间散步发现生活中的细微变化。",
+    "en": "A morning walk reveals small changes in daily life."
   },
-  "level": "N5",
+  "level": "N3",
   "topics": [
     "diary"
   ],
@@ -39,60 +39,216 @@
           "id": "s1",
           "segments": [
             {
-              "text": "今日",
-              "reading": "きょう"
+              "text": "仕事",
+              "reading": "しごと"
             },
             {
-              "text": "の"
+              "text": "が"
+            },
+            {
+              "text": "忙",
+              "reading": "いそが"
+            },
+            {
+              "text": "しくなると"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "朝",
               "reading": "あさ"
             },
             {
-              "text": "はいい"
+              "text": "は"
             },
             {
-              "text": "天気",
-              "reading": "てんき"
+              "text": "時間",
+              "reading": "じかん"
             },
             {
-              "text": "でした。"
+              "text": "に"
+            },
+            {
+              "text": "追",
+              "reading": "お"
+            },
+            {
+              "text": "われるように"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "ていた"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "今天早晨天气很好。",
-            "en": "The weather was nice this morning."
+            "zh-Hans": "工作一忙起来，早上总像被时间追赶着似的出门。",
+            "en": "When work got busy, I would leave home in the morning as if chased by the clock."
           }
         },
         {
           "id": "s2",
           "segments": [
             {
-              "text": "わたしは"
+              "text": "そこで"
             },
             {
-              "text": "公園",
-              "reading": "こうえん"
+              "text": "先月",
+              "reading": "せんげつ"
             },
             {
-              "text": "へ"
+              "text": "から"
             },
             {
-              "text": "行",
-              "reading": "い"
+              "text": "、"
             },
             {
-              "text": "きました。"
+              "text": "週",
+              "reading": "しゅう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "二回",
+              "reading": "にかい"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "起",
+              "reading": "お"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "近所",
+              "reading": "きんじょ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "くことにした"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "我去了公园。",
-            "en": "I went to the park."
+            "zh-Hans": "于是从上个月起，我决定每周早起两次在附近走走。",
+            "en": "So last month I decided to get up early and walk around the neighborhood twice a week."
           },
           "grammar_ids": [
             "g1"
           ]
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "最初",
+              "reading": "さいしょ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "眠",
+              "reading": "ねむ"
+            },
+            {
+              "text": "くて"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "けられるか"
+            },
+            {
+              "text": "心配",
+              "reading": "しんぱい"
+            },
+            {
+              "text": "だったが"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "ると"
+            },
+            {
+              "text": "冷",
+              "reading": "つめ"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ちよかった"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "起初困得担心能否坚持，但走到外面时，清凉的空气让人很舒服。",
+            "en": "At first I was sleepy and worried whether I could keep it up, but the cool air felt good once I stepped outside."
+          }
         }
       ]
     },
@@ -100,164 +256,718 @@
       "id": "p2",
       "sentences": [
         {
-          "id": "s3",
+          "id": "s4",
           "segments": [
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "ぐ"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "たちを"
+            },
+            {
+              "text": "見送",
+              "reading": "みおく"
+            },
+            {
+              "text": "りながら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "はいつもと"
+            },
+            {
+              "text": "違",
+              "reading": "ちが"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "道",
+              "reading": "みち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "選",
+              "reading": "えら"
+            },
+            {
+              "text": "んだ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我目送着赶往车站的人们，选择了一条和平时不同的路。",
+            "en": "Watching people hurry toward the station, I chose a different route from usual."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
             {
               "text": "公園",
               "reading": "こうえん"
             },
             {
-              "text": "で"
+              "text": "では"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づかなかった"
+            },
+            {
+              "text": "白",
+              "reading": "しろ"
+            },
+            {
+              "text": "い"
             },
             {
               "text": "花",
               "reading": "はな"
             },
             {
+              "text": "が"
+            },
+            {
+              "text": "木",
+              "reading": "き"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "下",
+              "reading": "した"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "咲",
+              "reading": "さ"
+            },
+            {
+              "text": "いていた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在小公园里，树下开着白花，直到昨天我都没有注意到。",
+            "en": "In a small park, white flowers were blooming beneath a tree; I had not noticed them until yesterday."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "犬",
+              "reading": "いぬ"
+            },
+            {
               "text": "を"
+            },
+            {
+              "text": "連",
+              "reading": "つ"
+            },
+            {
+              "text": "れた"
+            },
+            {
+              "text": "近所",
+              "reading": "きんじょ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "とあいさつを"
+            },
+            {
+              "text": "交",
+              "reading": "か"
+            },
+            {
+              "text": "わし"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "天気",
+              "reading": "てんき"
+            },
+            {
+              "text": "について"
+            },
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "交",
+              "reading": "か"
+            },
+            {
+              "text": "わす"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我和一位遛狗的邻居互相问候，简单聊了几句天气。",
+            "en": "I exchange greetings with a neighbor walking a dog, and we briefly talk about the weather."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "それだけのことなのに、"
+            },
+            {
+              "text": "一日",
+              "reading": "いちにち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "まりが"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "穏",
+              "reading": "おだ"
+            },
+            {
+              "text": "やかになる"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "がする"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然只是这么一点小事，却觉得一天的开始变得平静了些。",
+            "en": "Although that is all, I feel the beginning of my day becomes a little calmer."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "いている"
+            },
+            {
+              "text": "間",
+              "reading": "あいだ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "問題",
+              "reading": "もんだい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "無理",
+              "reading": "むり"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れようとしなくてもいい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "散步时，不必勉强自己忘掉工作上的问题。",
+            "en": "While walking, I do not have to force myself to forget my problems at work."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "景色",
+              "reading": "けしき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "眺",
+              "reading": "なが"
+            },
+            {
+              "text": "めているうちに"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えが"
+            },
+            {
+              "text": "自然",
+              "reading": "しぜん"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "整理",
+              "reading": "せいり"
+            },
+            {
+              "text": "され"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "頃",
+              "reading": "ころ"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "次",
+              "reading": "つぎ"
+            },
+            {
+              "text": "にすることが"
             },
             {
               "text": "見",
               "reading": "み"
             },
             {
-              "text": "ました。"
+              "text": "えてくる"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "我在公园看了花。",
-            "en": "I saw flowers in the park."
-          }
-        },
+            "zh-Hans": "望着周围的景色，思绪自然而然地理清了，等回家时，接下来该做什么也渐渐明朗起来。",
+            "en": "As I take in the scenery, my thoughts naturally fall into place, and by the time I head home I can see what to do next."
+          },
+          "grammar_ids": [
+            "g2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
         {
-          "id": "s4",
+          "id": "s10",
           "segments": [
             {
-              "text": "とてもきれいでした。"
+              "text": "これからも"
+            },
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "ではなく"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "生活",
+              "reading": "せいかつ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "速",
+              "reading": "はや"
+            },
+            {
+              "text": "さで"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "けていきたい"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "花非常美丽。",
-            "en": "They were very beautiful."
+            "zh-Hans": "今后我也想不必每天都走，而是以适合自己生活的节奏坚持下去。",
+            "en": "I hope to keep walking at a pace that suits my life, rather than doing it every day."
           }
         }
       ]
     }
   ],
   "translations": {
-    "zh-Hans": "今天早晨天气很好。\n我去了公园。\n我在公园看了花。\n花非常美丽。",
-    "en": "The weather was nice this morning.\nI went to the park.\nI saw flowers in the park.\nThey were very beautiful."
+    "zh-Hans": "工作一忙起来，早上总像被时间追赶着似的出门。于是从上个月起，我决定每周早起两次在附近走走。起初困得担心能否坚持，但走到外面时，清凉的空气让人很舒服。\n我目送着赶往车站的人们，选择了一条和平时不同的路。在小公园里，树下开着白花，直到昨天我都没有注意到。我和一位遛狗的邻居互相问候，简单聊了几句天气。\n虽然只是这么一点小事，却觉得一天的开始变得平静了些。散步时，不必勉强自己忘掉工作上的问题。望着周围的景色，思绪自然而然地理清了，等回家时，接下来该做什么也渐渐明朗起来。\n今后我也想不必每天都走，而是以适合自己生活的节奏坚持下去。",
+    "en": "When work got busy, I would leave home in the morning as if chased by the clock. So last month I decided to get up early and walk around the neighborhood twice a week. At first I was sleepy and worried whether I could keep it up, but the cool air felt good once I stepped outside.\nWatching people hurry toward the station, I chose a different route from usual. In a small park, white flowers were blooming beneath a tree; I had not noticed them until yesterday. I exchange greetings with a neighbor walking a dog, and we briefly talk about the weather.\nAlthough that is all, I feel the beginning of my day becomes a little calmer. While walking, I do not have to force myself to forget my problems at work. As I take in the scenery, my thoughts naturally fall into place, and by the time I head home I can see what to do next.\nI hope to keep walking at a pace that suits my life, rather than doing it every day."
   },
   "vocabulary": [
     {
       "id": "v1",
-      "expression": "朝",
-      "reading": "あさ",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "早晨",
-        "en": "morning"
-      }
-    },
-    {
-      "id": "v2",
-      "expression": "散歩",
-      "reading": "さんぽ",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "散步",
-        "en": "walk"
-      }
-    },
-    {
-      "id": "v3",
-      "expression": "天気",
-      "reading": "てんき",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "天气",
-        "en": "weather"
-      }
-    },
-    {
-      "id": "v4",
-      "expression": "公園",
-      "reading": "こうえん",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "公园",
-        "en": "park"
-      }
-    },
-    {
-      "id": "v5",
-      "expression": "花",
-      "reading": "はな",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "花",
-        "en": "flower"
-      }
-    },
-    {
-      "id": "v6",
-      "expression": "見る",
-      "reading": "みる",
+      "expression": "見送る",
+      "reading": "みおくる",
       "part_of_speech": [
         "verb"
       ],
       "meanings": {
-        "zh-Hans": "看",
-        "en": "see"
+        "zh-Hans": "目送",
+        "en": "to see someone off"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "穏やか",
+      "reading": "おだやか",
+      "part_of_speech": [
+        "adjective"
+      ],
+      "meanings": {
+        "zh-Hans": "平静的",
+        "en": "calm"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "整理",
+      "reading": "せいり",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "整理；理清",
+        "en": "organizing; sorting out"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "無理",
+      "reading": "むり",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "勉强",
+        "en": "forcing oneself"
       }
     }
   ],
   "grammar": [
     {
       "id": "g1",
-      "pattern": "〜ました",
+      "pattern": "〜ことにする",
       "explanation": {
-        "zh-Hans": "表示过去发生的动作。",
-        "en": "Expresses a past action."
+        "zh-Hans": "表示经过自己的判断决定做某事。",
+        "en": "Expresses a decision made by the speaker."
       },
       "formation": {
-        "zh-Hans": "动词ます形将ます变为ました。",
-        "en": "Replace ます with ました in the polite verb form."
+        "zh-Hans": "动词辞书形或ない形＋ことにする。",
+        "en": "Verb dictionary or ない form + ことにする."
       },
       "examples": [
         {
           "segments": [
             {
-              "text": "わたしは"
+              "text": "そこで"
             },
             {
-              "text": "公園",
-              "reading": "こうえん"
+              "text": "先月",
+              "reading": "せんげつ"
             },
             {
-              "text": "へ"
+              "text": "から"
             },
             {
-              "text": "行",
-              "reading": "い"
+              "text": "、"
             },
             {
-              "text": "きました。"
+              "text": "週",
+              "reading": "しゅう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "二回",
+              "reading": "にかい"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "起",
+              "reading": "お"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "近所",
+              "reading": "きんじょ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "くことにした"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "我去了公园。",
-            "en": "I went to the park."
+            "zh-Hans": "于是从上个月起，我决定每周早起两次在附近走走。",
+            "en": "So last month I decided to get up early and walk around the neighborhood twice a week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "〜うちに",
+      "explanation": {
+        "zh-Hans": "表示在某种状态持续期间，不知不觉发生变化。",
+        "en": "A change occurs while a state or action continues."
+      },
+      "formation": {
+        "zh-Hans": "动词ている形等＋うちに。",
+        "en": "Verb ている form and other forms + うちに."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "景色",
+              "reading": "けしき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "眺",
+              "reading": "なが"
+            },
+            {
+              "text": "めているうちに"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えが"
+            },
+            {
+              "text": "自然",
+              "reading": "しぜん"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "整理",
+              "reading": "せいり"
+            },
+            {
+              "text": "され"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "頃",
+              "reading": "ころ"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "次",
+              "reading": "つぎ"
+            },
+            {
+              "text": "にすることが"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "えてくる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "望着周围的景色，思绪自然而然地理清了，等回家时，接下来该做什么也渐渐明朗起来。",
+            "en": "As I take in the scenery, my thoughts naturally fall into place, and by the time I head home I can see what to do next."
           }
         }
       ]

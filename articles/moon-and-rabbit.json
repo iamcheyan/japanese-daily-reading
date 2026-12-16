@@ -20,10 +20,10 @@
     }
   },
   "summary": {
-    "zh-Hans": "一只兔子和月亮分享胡萝卜。",
-    "en": "A rabbit shares a carrot with the moon."
+    "zh-Hans": "月亮与兔子分享食物，谈论孤独。",
+    "en": "The moon and a rabbit share food and talk about loneliness."
   },
-  "level": "N5",
+  "level": "N3",
   "topics": [
     "fairy-tale"
   ],
@@ -42,7 +42,35 @@
               "reading": "やま"
             },
             {
-              "text": "にうさぎが"
+              "text": "の"
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "になると"
+            },
+            {
+              "text": "月",
+              "reading": "つき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "しかけるうさぎが"
             },
             {
               "text": "住",
@@ -53,12 +81,9 @@
             }
           ],
           "translations": {
-            "zh-Hans": "从前，山里住着一只兔子。",
-            "en": "Once upon a time, a rabbit lived in the mountains."
-          },
-          "grammar_ids": [
-            "g1"
-          ]
+            "zh-Hans": "从前，山上住着一只兔子，每到夜晚便会对月亮说话。",
+            "en": "Long ago, a rabbit lived on a mountain and spoke to the moon every night."
+          }
         },
         {
           "id": "s2",
@@ -67,8 +92,8 @@
               "text": "ある"
             },
             {
-              "text": "夜",
-              "reading": "よる"
+              "text": "晩",
+              "reading": "ばん"
             },
             {
               "text": "、"
@@ -78,7 +103,35 @@
               "reading": "つき"
             },
             {
-              "text": "が「おなかがすきました」と"
+              "text": "はいつもより"
+            },
+            {
+              "text": "元気",
+              "reading": "げんき"
+            },
+            {
+              "text": "がなく、「"
+            },
+            {
+              "text": "今夜",
+              "reading": "こんや"
+            },
+            {
+              "text": "はおなかも"
+            },
+            {
+              "text": "心",
+              "reading": "こころ"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "空",
+              "reading": "から"
+            },
+            {
+              "text": "っぽです」と"
             },
             {
               "text": "言",
@@ -89,8 +142,8 @@
             }
           ],
           "translations": {
-            "zh-Hans": "一天晚上，月亮说：“我饿了。”",
-            "en": "One night, the moon said, “I am hungry.”"
+            "zh-Hans": "一天晚上，月亮比平时没精神，说：“今晚我的肚子和心里都空空的。”",
+            "en": "One evening, the moon seemed less cheerful than usual and said, “Tonight both my stomach and my heart are empty.”"
           }
         }
       ]
@@ -102,173 +155,553 @@
           "id": "s3",
           "segments": [
             {
-              "text": "うさぎはにんじんを"
+              "text": "うさぎは"
+            },
+            {
+              "text": "驚",
+              "reading": "おどろ"
+            },
+            {
+              "text": "きましたが、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "のために"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "っておいたにんじんを"
             },
             {
               "text": "半分",
               "reading": "はんぶん"
             },
             {
-              "text": "あげました。"
+              "text": "に"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "けました。"
             }
           ],
           "translations": {
-            "zh-Hans": "兔子给了月亮半根胡萝卜。",
-            "en": "The rabbit gave the moon half a carrot."
-          }
+            "zh-Hans": "兔子很惊讶，但还是把留给自己的胡萝卜分成了两半。",
+            "en": "The rabbit was surprised, but divided the carrot it had saved for itself in two."
+          },
+          "grammar_ids": [
+            "g1"
+          ]
         },
         {
           "id": "s4",
           "segments": [
             {
-              "text": "二人",
-              "reading": "ふたり"
+              "text": "「"
             },
             {
-              "text": "はいっしょに"
+              "text": "遠",
+              "reading": "とお"
+            },
+            {
+              "text": "くにいても、"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じものを"
             },
             {
               "text": "食",
               "reading": "た"
             },
             {
-              "text": "べました。"
+              "text": "べれば、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "しは"
+            },
+            {
+              "text": "一緒",
+              "reading": "いっしょ"
+            },
+            {
+              "text": "にいる"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ちになれるでしょう」"
             }
           ],
           "translations": {
-            "zh-Hans": "他们一起吃了。",
-            "en": "They ate together."
+            "zh-Hans": "“即使相隔遥远，只要吃着同样的东西，多少也会有在一起的感觉吧。”",
+            "en": "“Even when we are far apart, eating the same thing might make us feel a little closer.”"
           }
         }
       ]
-    }
-  ],
-  "translations": {
-    "zh-Hans": "从前，山里住着一只兔子。\n一天晚上，月亮说：“我饿了。”\n兔子给了月亮半根胡萝卜。\n他们一起吃了。",
-    "en": "Once upon a time, a rabbit lived in the mountains.\nOne night, the moon said, “I am hungry.”\nThe rabbit gave the moon half a carrot.\nThey ate together."
-  },
-  "vocabulary": [
-    {
-      "id": "v1",
-      "expression": "月",
-      "reading": "つき",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "月亮",
-        "en": "moon"
-      }
     },
     {
-      "id": "v2",
-      "expression": "山",
-      "reading": "やま",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "山",
-        "en": "mountain"
-      }
-    },
-    {
-      "id": "v3",
-      "expression": "住む",
-      "reading": "すむ",
-      "part_of_speech": [
-        "verb"
-      ],
-      "meanings": {
-        "zh-Hans": "居住",
-        "en": "live"
-      }
-    },
-    {
-      "id": "v4",
-      "expression": "食べる",
-      "reading": "たべる",
-      "part_of_speech": [
-        "verb"
-      ],
-      "meanings": {
-        "zh-Hans": "吃",
-        "en": "eat"
-      }
-    },
-    {
-      "id": "v5",
-      "expression": "半分",
-      "reading": "はんぶん",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "一半",
-        "en": "half"
-      }
-    },
-    {
-      "id": "v6",
-      "expression": "うさぎ",
-      "reading": "うさぎ",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "兔子",
-        "en": "rabbit"
-      }
-    },
-    {
-      "id": "v7",
-      "expression": "にんじん",
-      "reading": "にんじん",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "胡萝卜",
-        "en": "carrot"
-      }
-    }
-  ],
-  "grammar": [
-    {
-      "id": "g1",
-      "pattern": "〜ていました",
-      "explanation": {
-        "zh-Hans": "表示过去持续的状态。",
-        "en": "Expresses a state that continued in the past."
-      },
-      "formation": {
-        "zh-Hans": "动词て形后接いました。",
-        "en": "Attach いました to the verb’s て form."
-      },
-      "examples": [
+      "id": "p3",
+      "sentences": [
         {
+          "id": "s5",
           "segments": [
             {
-              "text": "むかし、"
+              "text": "うさぎが"
+            },
+            {
+              "text": "空",
+              "reading": "そら"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "かって"
+            },
+            {
+              "text": "差",
+              "reading": "さ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "すと、"
+            },
+            {
+              "text": "月",
+              "reading": "つき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "光",
+              "reading": "ひかり"
+            },
+            {
+              "text": "がにんじんを"
+            },
+            {
+              "text": "包",
+              "reading": "つつ"
+            },
+            {
+              "text": "み、"
+            },
+            {
+              "text": "半分",
+              "reading": "はんぶん"
+            },
+            {
+              "text": "がふわりと"
+            },
+            {
+              "text": "消",
+              "reading": "き"
+            },
+            {
+              "text": "えました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "兔子向天空递出胡萝卜，月光将它包围，其中一半轻轻消失了。",
+            "en": "When the rabbit held it up to the sky, moonlight wrapped around it, and half gently disappeared."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "はゆっくり"
+            },
+            {
+              "text": "食",
+              "reading": "た"
+            },
+            {
+              "text": "べながら、"
             },
             {
               "text": "山",
               "reading": "やま"
             },
             {
-              "text": "にうさぎが"
+              "text": "の"
             },
             {
-              "text": "住",
-              "reading": "す"
+              "text": "風",
+              "reading": "かぜ"
             },
             {
-              "text": "んでいました。"
+              "text": "や"
+            },
+            {
+              "text": "雲",
+              "reading": "くも"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "形",
+              "reading": "かたち"
+            },
+            {
+              "text": "について"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "しました。"
             }
           ],
           "translations": {
-            "zh-Hans": "从前，山里住着一只兔子。",
-            "en": "Once upon a time, a rabbit lived in the mountains."
+            "zh-Hans": "他们一边慢慢吃，一边聊着山风和云的形状。",
+            "en": "As they ate slowly, the two talked about the mountain wind and the shapes of the clouds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "やがて"
+            },
+            {
+              "text": "月",
+              "reading": "つき"
+            },
+            {
+              "text": "は「おなかより、"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "いてくれる"
+            },
+            {
+              "text": "相手",
+              "reading": "あいて"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "欲",
+              "reading": "ほ"
+            },
+            {
+              "text": "しかったのかもしれません」と"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "いました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不久，月亮笑着说：“比起填饱肚子，我或许更想要一个听我说话的伙伴。”",
+            "en": "Before long the moon smiled and said, “More than food, perhaps I wanted someone to listen to me.”"
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "それから、"
+            },
+            {
+              "text": "月",
+              "reading": "つき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "細",
+              "reading": "ほそ"
+            },
+            {
+              "text": "くなる"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "も、うさぎは"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わらず"
+            },
+            {
+              "text": "空",
+              "reading": "そら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見上",
+              "reading": "みあ"
+            },
+            {
+              "text": "げるようになりました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "从那以后，即使在月亮变细的夜晚，兔子也一如既往地仰望天空。",
+            "en": "From then on, even on nights when the moon grew thin, the rabbit continued to look up at the sky."
+          },
+          "grammar_ids": [
+            "g2"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "从前，山上住着一只兔子，每到夜晚便会对月亮说话。\n一天晚上，月亮比平时没精神，说：“今晚我的肚子和心里都空空的。”\n兔子很惊讶，但还是把留给自己的胡萝卜分成了两半。\n“即使相隔遥远，只要吃着同样的东西，多少也会有在一起的感觉吧。”\n兔子向天空递出胡萝卜，月光将它包围，其中一半轻轻消失了。\n他们一边慢慢吃，一边聊着山风和云的形状。\n不久，月亮笑着说：“比起填饱肚子，我或许更想要一个听我说话的伙伴。”\n从那以后，即使在月亮变细的夜晚，兔子也一如既往地仰望天空。",
+    "en": "Long ago, a rabbit lived on a mountain and spoke to the moon every night.\nOne evening, the moon seemed less cheerful than usual and said, “Tonight both my stomach and my heart are empty.”\nThe rabbit was surprised, but divided the carrot it had saved for itself in two.\n“Even when we are far apart, eating the same thing might make us feel a little closer.”\nWhen the rabbit held it up to the sky, moonlight wrapped around it, and half gently disappeared.\nAs they ate slowly, the two talked about the mountain wind and the shapes of the clouds.\nBefore long the moon smiled and said, “More than food, perhaps I wanted someone to listen to me.”\nFrom then on, even on nights when the moon grew thin, the rabbit continued to look up at the sky."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "話しかける",
+      "reading": "はなしかける",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "搭话；对……说话",
+        "en": "speak to; address"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "取っておく",
+      "reading": "とっておく",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "留着备用",
+        "en": "save for later"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "差し出す",
+      "reading": "さしだす",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "伸出；递出",
+        "en": "hold out; offer"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "包む",
+      "reading": "つつむ",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "包围；包裹",
+        "en": "wrap; envelop"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "見上げる",
+      "reading": "みあげる",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "仰望",
+        "en": "look up at"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ておく",
+      "explanation": {
+        "zh-Hans": "表示为以后留存或事先做好某事。",
+        "en": "Expresses doing something in advance or keeping something for later."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おく。",
+        "en": "Verb て-form + おく."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "うさぎは"
+            },
+            {
+              "text": "驚",
+              "reading": "おどろ"
+            },
+            {
+              "text": "きましたが、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "のために"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "っておいたにんじんを"
+            },
+            {
+              "text": "半分",
+              "reading": "はんぶん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "けました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "兔子很惊讶，但还是把留给自己的胡萝卜分成了两半。",
+            "en": "The rabbit was surprised, but divided the carrot it had saved for itself in two."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ようになる",
+      "explanation": {
+        "zh-Hans": "表示行为或状态发生变化。",
+        "en": "Expresses a change in behavior or state."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形或ない形＋ようになる。",
+        "en": "Verb dictionary form or ない-form + ようになる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "それから、"
+            },
+            {
+              "text": "月",
+              "reading": "つき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "細",
+              "reading": "ほそ"
+            },
+            {
+              "text": "くなる"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "も、うさぎは"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わらず"
+            },
+            {
+              "text": "空",
+              "reading": "そら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見上",
+              "reading": "みあ"
+            },
+            {
+              "text": "げるようになりました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "从那以后，即使在月亮变细的夜晚，兔子也一如既往地仰望天空。",
+            "en": "From then on, even on nights when the moon grew thin, the rabbit continued to look up at the sky."
           }
         }
       ]

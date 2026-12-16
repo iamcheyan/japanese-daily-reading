@@ -4,28 +4,590 @@
   "category": "conversation",
   "date": "2026-12-16",
   "language": "ja",
-  "title": {"segments": [{"text": "仕事", "reading": "しごと"}, {"text": "の"}, {"text": "後", "reading": "あと"}, {"text": "のコーヒー"}], "translations": {"zh-Hans": "下班后的咖啡", "en": "Coffee after work"}},
-  "summary": {"zh-Hans": "同事在工作结束后相约喝咖啡。", "en": "Colleagues arrange to have coffee after work."},
-  "level": "N5",
-  "topics": ["work", "daily-life", "invitations"],
-  "paragraphs": [
-    {"id": "p1", "sentences": [
-      {"id": "s1", "segments": [{"text": "今日", "reading": "きょう"}, {"text": "の"}, {"text": "仕事", "reading": "しごと", "vocabulary_ids": ["v-work"]}, {"text": "はもう"}, {"text": "終", "reading": "お"}, {"text": "わりましたか。"}], "translations": {"zh-Hans": "今天的工作已经结束了吗？", "en": "Have you finished work for today?"}},
-      {"id": "s2", "segments": [{"text": "はい、"}, {"text": "先", "reading": "さき"}, {"text": "ほど"}, {"text": "終", "reading": "お"}, {"text": "わりました。"}], "translations": {"zh-Hans": "是的，刚才结束了。", "en": "Yes, I finished a little while ago."}},
-      {"id": "s3", "segments": [{"text": "一緒", "reading": "いっしょ", "vocabulary_ids": ["v-together"]}, {"text": "にコーヒー", "vocabulary_ids": ["v-coffee"]}, {"text": "を"}, {"text": "飲", "reading": "の"}, {"text": "みに"}, {"text": "行", "reading": "い"}, {"text": "きませんか。"}], "grammar_ids": ["g-invitation", "g-purpose"], "translations": {"zh-Hans": "要不要一起去喝咖啡？", "en": "Would you like to go for a coffee together?"}},
-      {"id": "s4", "segments": [{"text": "いいですね。"}, {"text": "駅", "reading": "えき"}, {"text": "の"}, {"text": "近", "reading": "ちか"}, {"text": "くに"}, {"text": "新", "reading": "あたら"}, {"text": "しいカフェ", "vocabulary_ids": ["v-cafe"]}, {"text": "がありますよ。"}], "translations": {"zh-Hans": "好啊。车站附近有一家新咖啡馆哦。", "en": "Sounds good. There is a new café near the station."}}
-    ]}
+  "title": {
+    "segments": [
+      {
+        "text": "仕事",
+        "reading": "しごと"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "後",
+        "reading": "あと"
+      },
+      {
+        "text": "のコーヒー"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "下班后的咖啡",
+      "en": "Coffee after work"
+    }
+  },
+  "summary": {
+    "zh-Hans": "同事下班后相约，商量不勉强彼此的安排。",
+    "en": "Colleagues make a considerate plan to meet after work."
+  },
+  "level": "N3",
+  "topics": [
+    "work",
+    "daily-life",
+    "invitations"
   ],
-  "translations": {"zh-Hans": "今天的工作已经结束了吗？\n是的，刚才结束了。\n要不要一起去喝咖啡？\n好啊。车站附近有一家新咖啡馆哦。", "en": "Have you finished work for today?\nYes, I finished a little while ago.\nWould you like to go for a coffee together?\nSounds good. There is a new café near the station."},
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "資料",
+              "reading": "しりょう"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "してくださってありがとうございました。おかげで"
+            },
+            {
+              "text": "予定",
+              "reading": "よてい"
+            },
+            {
+              "text": "どおりに"
+            },
+            {
+              "text": "提出",
+              "reading": "ていしゅつ"
+            },
+            {
+              "text": "できました」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“谢谢您帮我确认今天的资料。多亏了您，我才能按计划提交。”",
+            "en": "“Thank you for checking today’s documents. Thanks to you, I submitted them on schedule.”"
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "「いえ、こちらこそ。"
+            },
+            {
+              "text": "細",
+              "reading": "こま"
+            },
+            {
+              "text": "かいところまで"
+            },
+            {
+              "text": "準備",
+              "reading": "じゅんび"
+            },
+            {
+              "text": "していただいたので、"
+            },
+            {
+              "text": "助",
+              "reading": "たす"
+            },
+            {
+              "text": "かりました」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“哪里，我才要谢谢您。您准备得很细致，帮了我大忙。”",
+            "en": "“Not at all; thank you. Your careful preparation was a great help.”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "「もしこの"
+            },
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "お"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "があれば、"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "くでコーヒーでも"
+            },
+            {
+              "text": "飲",
+              "reading": "の"
+            },
+            {
+              "text": "みませんか」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“如果您之后有时间，要不要在车站附近喝杯咖啡什么的？”",
+            "en": "“If you have time after this, would you like to have a coffee near the station?”"
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "「いいですね。ただ、"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "らないといけないので、"
+            },
+            {
+              "text": "三十分",
+              "reading": "さんじゅっぷん"
+            },
+            {
+              "text": "くらいでもいいですか」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“好啊。不过今天我得早点回家，待三十分钟左右可以吗？”",
+            "en": "“That sounds nice. But I need to get home early today; would about thirty minutes be all right?”"
+          },
+          "grammar_ids": [
+            "g1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "「もちろんです。"
+            },
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "でも、"
+            },
+            {
+              "text": "一息",
+              "reading": "ひといき"
+            },
+            {
+              "text": "つけたらうれしいです」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“当然可以。即使时间短，能歇口气我也很高兴。”",
+            "en": "“Of course. Even a short break would be nice.”"
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "「それなら、"
+            },
+            {
+              "text": "改札",
+              "reading": "かいさつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "かいにある"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "はどうでしょう。"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "かなので、"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "もしやすいですよ」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“那检票口对面的店怎么样？那里很安静，也方便聊天。”",
+            "en": "“Then how about the place opposite the ticket gates? It’s quiet, so it’s easy to talk.”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "「よさそうですね。"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "打",
+              "reading": "う"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わせについても、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "相談",
+              "reading": "そうだん"
+            },
+            {
+              "text": "させてください」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“听起来不错。也请让我顺便和您商量一下明天的会议。”",
+            "en": "“That sounds good. Please let me discuss tomorrow’s meeting with you briefly as well.”"
+          },
+          "grammar_ids": [
+            "g2"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "「わかりました。でも、せっかくですから、"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "はほどほどにしましょう。おいしいコーヒーも"
+            },
+            {
+              "text": "楽",
+              "reading": "たの"
+            },
+            {
+              "text": "しみですね」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“好的。不过难得有这个机会，工作的话题就适可而止吧。也很期待好喝的咖啡呢。”",
+            "en": "“All right. But since we have the chance to relax, let’s not talk too much about work. I’m looking forward to a good coffee, too.”"
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "“谢谢您帮我确认今天的资料。多亏了您，我才能按计划提交。”\n“哪里，我才要谢谢您。您准备得很细致，帮了我大忙。”\n“如果您之后有时间，要不要在车站附近喝杯咖啡什么的？”\n“好啊。不过今天我得早点回家，待三十分钟左右可以吗？”\n“当然可以。即使时间短，能歇口气我也很高兴。”\n“那检票口对面的店怎么样？那里很安静，也方便聊天。”\n“听起来不错。也请让我顺便和您商量一下明天的会议。”\n“好的。不过难得有这个机会，工作的话题就适可而止吧。也很期待好喝的咖啡呢。”",
+    "en": "“Thank you for checking today’s documents. Thanks to you, I submitted them on schedule.”\n“Not at all; thank you. Your careful preparation was a great help.”\n“If you have time after this, would you like to have a coffee near the station?”\n“That sounds nice. But I need to get home early today; would about thirty minutes be all right?”\n“Of course. Even a short break would be nice.”\n“Then how about the place opposite the ticket gates? It’s quiet, so it’s easy to talk.”\n“That sounds good. Please let me discuss tomorrow’s meeting with you briefly as well.”\n“All right. But since we have the chance to relax, let’s not talk too much about work. I’m looking forward to a good coffee, too.”"
+  },
   "vocabulary": [
-    {"id": "v-work", "expression": "仕事", "reading": "しごと", "part_of_speech": ["noun"], "meanings": {"zh-Hans": "工作", "en": "work; job"}},
-    {"id": "v-together", "expression": "一緒に", "reading": "いっしょに", "part_of_speech": ["adverb"], "meanings": {"zh-Hans": "一起", "en": "together"}},
-    {"id": "v-coffee", "expression": "コーヒー", "reading": "コーヒー", "part_of_speech": ["noun"], "meanings": {"zh-Hans": "咖啡", "en": "coffee"}, "loanword": {"japanese_reading": "コーヒー", "origin_status": "known", "source_language": "nl", "source_word": "koffie", "explanation": {"zh-Hans": "日语中的咖啡一词借自荷兰语 koffie。", "en": "The Japanese word for coffee was borrowed from Dutch koffie."}}},
-    {"id": "v-cafe", "expression": "カフェ", "reading": "カフェ", "part_of_speech": ["noun"], "meanings": {"zh-Hans": "咖啡馆", "en": "café"}, "loanword": {"japanese_reading": "カフェ", "origin_status": "known", "source_language": "fr", "source_word": "café", "source_pronunciation_ipa": "kafe", "explanation": {"zh-Hans": "源自法语 café，指咖啡或咖啡馆；日语中常指咖啡馆。", "en": "From French café, meaning coffee or café; in Japanese it often means a café."}}}
+    {
+      "id": "v1",
+      "expression": "予定どおり",
+      "reading": "よていどおり",
+      "part_of_speech": [
+        "adverb"
+      ],
+      "meanings": {
+        "zh-Hans": "按计划",
+        "en": "as planned"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "提出",
+      "reading": "ていしゅつ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "提交",
+        "en": "submission"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "一息つく",
+      "reading": "ひといきつく",
+      "part_of_speech": [
+        "expression"
+      ],
+      "meanings": {
+        "zh-Hans": "歇口气",
+        "en": "take a breather"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "改札",
+      "reading": "かいさつ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "检票口",
+        "en": "ticket gate"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "ほどほど",
+      "reading": "ほどほど",
+      "part_of_speech": [
+        "adverb"
+      ],
+      "meanings": {
+        "zh-Hans": "适度；适可而止",
+        "en": "in moderation"
+      }
+    }
   ],
   "grammar": [
-    {"id": "g-invitation", "pattern": "〜ませんか", "explanation": {"zh-Hans": "用礼貌的否定疑问形式邀请对方一起做某事。", "en": "A polite negative question used to invite someone to do something."}, "formation": {"zh-Hans": "动词ます形去掉ます，加ませんか。", "en": "Replace ます in the polite verb form with ませんか."}, "examples": [{"segments": [{"text": "一緒", "reading": "いっしょ"}, {"text": "に"}, {"text": "行", "reading": "い"}, {"text": "きませんか。"}], "translations": {"zh-Hans": "要不要一起去？", "en": "Would you like to go together?"}}]},
-    {"id": "g-purpose", "pattern": "〜に行く", "explanation": {"zh-Hans": "表示前往某处做某事。", "en": "Expresses going somewhere to do something."}, "formation": {"zh-Hans": "动词ます形去掉ます，加に行く。", "en": "Attach に行く to the verb's polite stem."}, "examples": [{"segments": [{"text": "飲", "reading": "の"}, {"text": "みに"}, {"text": "行", "reading": "い"}, {"text": "きます。"}], "translations": {"zh-Hans": "去喝东西。", "en": "I am going for a drink."}}]}
+    {
+      "id": "g1",
+      "pattern": "〜てもいいですか",
+      "explanation": {
+        "zh-Hans": "用于请求许可。",
+        "en": "Used to ask for permission."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋もいいですか。",
+        "en": "Verb て-form + もいいですか."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "「いいですね。ただ、"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "らないといけないので、"
+            },
+            {
+              "text": "三十分",
+              "reading": "さんじゅっぷん"
+            },
+            {
+              "text": "くらいでもいいですか」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“好啊。不过今天我得早点回家，待三十分钟左右可以吗？”",
+            "en": "“That sounds nice. But I need to get home early today; would about thirty minutes be all right?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "〜させてください",
+      "explanation": {
+        "zh-Hans": "礼貌地请求允许自己做某事。",
+        "en": "Politely asks to be allowed to do something."
+      },
+      "formation": {
+        "zh-Hans": "动词使役て形＋ください。",
+        "en": "Verb causative て-form + ください."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "「よさそうですね。"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "打",
+              "reading": "う"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わせについても、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "相談",
+              "reading": "そうだん"
+            },
+            {
+              "text": "させてください」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“听起来不错。也请让我顺便和您商量一下明天的会议。”",
+            "en": "“That sounds good. Please let me discuss tomorrow’s meeting with you briefly as well.”"
+          }
+        }
+      ]
+    }
   ],
-  "metadata": {"source_type": "original", "notes": "虚构的日常职场对话。"}
+  "metadata": {
+    "source_type": "original",
+    "notes": "虚构的日常职场对话。"
+  }
 }

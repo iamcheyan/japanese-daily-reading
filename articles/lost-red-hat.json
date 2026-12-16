@@ -20,10 +20,10 @@
     }
   },
   "summary": {
-    "zh-Hans": "孩子找到帽子并还给失主。",
-    "en": "A child finds a hat and returns it to its owner."
+    "zh-Hans": "通过一件失物，体会善意与体谅他人的意义。",
+    "en": "A lost item reveals the meaning of kindness and consideration."
   },
-  "level": "N5",
+  "level": "N3",
   "topics": [
     "story"
   ],
@@ -35,8 +35,36 @@
           "id": "s1",
           "segments": [
             {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "からの"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "り"
+            },
+            {
               "text": "道",
               "reading": "みち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "公園",
+              "reading": "こうえん"
+            },
+            {
+              "text": "のベンチの"
+            },
+            {
+              "text": "下",
+              "reading": "した"
             },
             {
               "text": "に"
@@ -46,36 +74,81 @@
               "reading": "あか"
             },
             {
-              "text": "いぼうしがありました。"
+              "text": "いぼうしが"
+            },
+            {
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "ちているのを"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "つけた。"
             }
           ],
           "translations": {
-            "zh-Hans": "路上有一顶红帽子。",
-            "en": "There was a red hat on the road."
+            "zh-Hans": "从车站回家的路上，我发现公园长椅下掉着一顶红帽子。",
+            "en": "On my way home from the station, I noticed a red hat under a park bench."
           }
         },
         {
           "id": "s2",
           "segments": [
             {
-              "text": "子",
-              "reading": "こ"
+              "text": "雨",
+              "reading": "あめ"
             },
             {
-              "text": "どもがぼうしを"
+              "text": "が"
+            },
+            {
+              "text": "降",
+              "reading": "ふ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "めていたので、このままではぬれてしまうと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い、そっと"
             },
             {
               "text": "拾",
               "reading": "ひろ"
             },
             {
-              "text": "いました。"
+              "text": "い"
+            },
+            {
+              "text": "上",
+              "reading": "あ"
+            },
+            {
+              "text": "げた。"
             }
           ],
           "translations": {
-            "zh-Hans": "一个孩子捡起了帽子。",
-            "en": "A child picked up the hat."
-          }
+            "zh-Hans": "因为开始下雨，我想这样下去帽子会淋湿，便轻轻捡了起来。",
+            "en": "As it had begun to rain, I gently picked it up, thinking it would otherwise get wet."
+          },
+          "grammar_ids": [
+            "g1"
+          ]
         }
       ]
     },
@@ -86,48 +159,72 @@
           "id": "s3",
           "segments": [
             {
-              "text": "女",
-              "reading": "おんな"
+              "text": "内側",
+              "reading": "うちがわ"
             },
             {
-              "text": "の"
+              "text": "には"
             },
             {
-              "text": "人",
-              "reading": "ひと"
+              "text": "名前",
+              "reading": "なまえ"
             },
             {
               "text": "が"
             },
             {
-              "text": "来",
-              "reading": "き"
+              "text": "書",
+              "reading": "か"
             },
             {
-              "text": "て、「ありがとう」と"
+              "text": "いてあったが、"
             },
             {
-              "text": "言",
-              "reading": "い"
+              "text": "連絡先",
+              "reading": "れんらくさき"
             },
             {
-              "text": "いました。"
+              "text": "は"
+            },
+            {
+              "text": "見当",
+              "reading": "みあ"
+            },
+            {
+              "text": "たらなかった。"
             }
           ],
           "translations": {
-            "zh-Hans": "一位女士走过来，说了声“谢谢”。",
-            "en": "A woman came and said, “Thank you.”"
+            "zh-Hans": "帽子内侧写着名字，却找不到联系方式。",
+            "en": "A name was written inside, but I could find no contact information."
           }
         },
         {
           "id": "s4",
           "segments": [
             {
-              "text": "子",
-              "reading": "こ"
+              "text": "どこに"
             },
             {
-              "text": "どもはぼうしを"
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "けようかと"
+            },
+            {
+              "text": "迷",
+              "reading": "まよ"
+            },
+            {
+              "text": "っていると、"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
             },
             {
               "text": "女",
@@ -137,142 +234,512 @@
               "text": "の"
             },
             {
-              "text": "人",
-              "reading": "ひと"
+              "text": "子",
+              "reading": "こ"
             },
             {
-              "text": "にあげました。"
+              "text": "を"
+            },
+            {
+              "text": "連",
+              "reading": "つ"
+            },
+            {
+              "text": "れた"
+            },
+            {
+              "text": "女性",
+              "reading": "じょせい"
+            },
+            {
+              "text": "が、"
+            },
+            {
+              "text": "辺",
+              "reading": "あた"
+            },
+            {
+              "text": "りを"
+            },
+            {
+              "text": "探",
+              "reading": "さが"
+            },
+            {
+              "text": "しながら"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "づいてきた。"
             }
           ],
           "translations": {
-            "zh-Hans": "孩子把帽子给了那位女士。",
-            "en": "The child gave the hat to the woman."
+            "zh-Hans": "我正犹豫该把它送到哪里，一位带着小女孩的女士一边四处寻找一边走了过来。",
+            "en": "As I wondered where to hand it in, a woman with a little girl approached, looking around."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "尋",
+              "reading": "たず"
+            },
+            {
+              "text": "ねてみると、そのぼうしは"
+            },
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "祖母",
+              "reading": "そぼ"
+            },
+            {
+              "text": "からもらった"
+            },
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "なものだという。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一问才知道，那顶帽子是女孩从祖母那里得到的珍贵礼物。",
+            "en": "When I asked, she said the hat was a precious gift the girl had received from her grandmother."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "安心",
+              "reading": "あんしん"
+            },
+            {
+              "text": "したように"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "い、"
+            },
+            {
+              "text": "何度",
+              "reading": "なんど"
+            },
+            {
+              "text": "もお"
+            },
+            {
+              "text": "礼",
+              "reading": "れい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "女孩如释重负地笑了，一再道谢。",
+            "en": "The girl smiled with apparent relief and thanked me again and again."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "女性",
+              "reading": "じょせい"
+            },
+            {
+              "text": "は、さっきまで"
+            },
+            {
+              "text": "一緒",
+              "reading": "いっしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "遊",
+              "reading": "あそ"
+            },
+            {
+              "text": "んでいたのに、いつなくしたのか"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づかなかったと"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "女士说，她们刚才还在一起玩，却没注意到帽子是什么时候丢的。",
+            "en": "The woman said they had been playing together, but she had not noticed when the hat was lost."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "にできたのは、たまたま"
+            },
+            {
+              "text": "足",
+              "reading": "あし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "止",
+              "reading": "と"
+            },
+            {
+              "text": "めただけだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我所做的，不过是碰巧停下了脚步。",
+            "en": "All I had done was happen to stop."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "それでも、"
+            },
+            {
+              "text": "誰",
+              "reading": "だれ"
+            },
+            {
+              "text": "かにとって"
+            },
+            {
+              "text": "大事",
+              "reading": "だいじ"
+            },
+            {
+              "text": "なものを"
+            },
+            {
+              "text": "想像",
+              "reading": "そうぞう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "が、"
+            },
+            {
+              "text": "忙",
+              "reading": "いそが"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "日々",
+              "reading": "ひび"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "なのかもしれない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "尽管如此，在忙碌的日子里，我们或许需要花点时间想想对别人来说重要的东西。",
+            "en": "Even so, in our busy days, perhaps we need time to imagine what matters to someone else."
           },
           "grammar_ids": [
-            "g1"
+            "g2"
           ]
         }
       ]
     }
   ],
   "translations": {
-    "zh-Hans": "路上有一顶红帽子。\n一个孩子捡起了帽子。\n一位女士走过来，说了声“谢谢”。\n孩子把帽子给了那位女士。",
-    "en": "There was a red hat on the road.\nA child picked up the hat.\nA woman came and said, “Thank you.”\nThe child gave the hat to the woman."
+    "zh-Hans": "从车站回家的路上，我发现公园长椅下掉着一顶红帽子。\n因为开始下雨，我想这样下去帽子会淋湿，便轻轻捡了起来。\n帽子内侧写着名字，却找不到联系方式。\n我正犹豫该把它送到哪里，一位带着小女孩的女士一边四处寻找一边走了过来。\n一问才知道，那顶帽子是女孩从祖母那里得到的珍贵礼物。\n女孩如释重负地笑了，一再道谢。\n女士说，她们刚才还在一起玩，却没注意到帽子是什么时候丢的。\n我所做的，不过是碰巧停下了脚步。\n尽管如此，在忙碌的日子里，我们或许需要花点时间想想对别人来说重要的东西。",
+    "en": "On my way home from the station, I noticed a red hat under a park bench.\nAs it had begun to rain, I gently picked it up, thinking it would otherwise get wet.\nA name was written inside, but I could find no contact information.\nAs I wondered where to hand it in, a woman with a little girl approached, looking around.\nWhen I asked, she said the hat was a precious gift the girl had received from her grandmother.\nThe girl smiled with apparent relief and thanked me again and again.\nThe woman said they had been playing together, but she had not noticed when the hat was lost.\nAll I had done was happen to stop.\nEven so, in our busy days, perhaps we need time to imagine what matters to someone else."
   },
   "vocabulary": [
     {
       "id": "v1",
-      "expression": "赤い",
-      "reading": "あかい",
-      "part_of_speech": [
-        "adjective"
-      ],
-      "meanings": {
-        "zh-Hans": "红色的",
-        "en": "red"
-      }
-    },
-    {
-      "id": "v2",
-      "expression": "道",
-      "reading": "みち",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "路",
-        "en": "road"
-      }
-    },
-    {
-      "id": "v3",
-      "expression": "子ども",
-      "reading": "こども",
-      "part_of_speech": [
-        "noun"
-      ],
-      "meanings": {
-        "zh-Hans": "孩子",
-        "en": "child"
-      }
-    },
-    {
-      "id": "v4",
-      "expression": "拾う",
-      "reading": "ひろう",
+      "expression": "拾い上げる",
+      "reading": "ひろいあげる",
       "part_of_speech": [
         "verb"
       ],
       "meanings": {
-        "zh-Hans": "捡起",
+        "zh-Hans": "捡起来",
         "en": "pick up"
       }
     },
     {
-      "id": "v5",
-      "expression": "女の人",
-      "reading": "おんなのひと",
+      "id": "v2",
+      "expression": "見当たる",
+      "reading": "みあたる",
       "part_of_speech": [
-        "noun"
+        "verb"
       ],
       "meanings": {
-        "zh-Hans": "女士",
-        "en": "woman"
+        "zh-Hans": "找到；看到",
+        "en": "be found; be in sight"
       }
     },
     {
-      "id": "v6",
-      "expression": "ぼうし",
-      "reading": "ぼうし",
+      "id": "v3",
+      "expression": "連絡先",
+      "reading": "れんらくさき",
       "part_of_speech": [
         "noun"
       ],
       "meanings": {
-        "zh-Hans": "帽子",
-        "en": "hat"
+        "zh-Hans": "联系方式",
+        "en": "contact information"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "安心",
+      "reading": "あんしん",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "安心；放心",
+        "en": "relief; peace of mind"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "足を止める",
+      "reading": "あしをとめる",
+      "part_of_speech": [
+        "expression"
+      ],
+      "meanings": {
+        "zh-Hans": "停下脚步",
+        "en": "stop walking"
       }
     }
   ],
   "grammar": [
     {
       "id": "g1",
-      "pattern": "〜にあげる",
+      "pattern": "〜てしまう",
       "explanation": {
-        "zh-Hans": "表示把东西给某人。",
-        "en": "Expresses giving something to someone."
+        "zh-Hans": "表示动作完成或不希望的结果。",
+        "en": "Expresses completion or an undesirable result."
       },
       "formation": {
-        "zh-Hans": "接受者に＋物を＋あげる。",
-        "en": "Recipient に + thing を + あげる."
+        "zh-Hans": "动词て形＋しまう。",
+        "en": "Verb て-form + しまう."
       },
       "examples": [
         {
           "segments": [
             {
-              "text": "子",
-              "reading": "こ"
+              "text": "雨",
+              "reading": "あめ"
             },
             {
-              "text": "どもはぼうしを"
+              "text": "が"
             },
             {
-              "text": "女",
-              "reading": "おんな"
+              "text": "降",
+              "reading": "ふ"
             },
             {
-              "text": "の"
+              "text": "り"
             },
             {
-              "text": "人",
-              "reading": "ひと"
+              "text": "始",
+              "reading": "はじ"
             },
             {
-              "text": "にあげました。"
+              "text": "めていたので、このままではぬれてしまうと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い、そっと"
+            },
+            {
+              "text": "拾",
+              "reading": "ひろ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "上",
+              "reading": "あ"
+            },
+            {
+              "text": "げた。"
             }
           ],
           "translations": {
-            "zh-Hans": "孩子把帽子给了那位女士。",
-            "en": "The child gave the hat to the woman."
+            "zh-Hans": "因为开始下雨，我想这样下去帽子会淋湿，便轻轻捡了起来。",
+            "en": "As it had begun to rain, I gently picked it up, thinking it would otherwise get wet."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "〜のかもしれない",
+      "explanation": {
+        "zh-Hans": "表示基于情况作出不确定的推测。",
+        "en": "Expresses a tentative inference."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋のかもしれない；名词和な形容词用なの。",
+        "en": "Plain form + のかもしれない; use なの after nouns and な-adjectives."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "それでも、"
+            },
+            {
+              "text": "誰",
+              "reading": "だれ"
+            },
+            {
+              "text": "かにとって"
+            },
+            {
+              "text": "大事",
+              "reading": "だいじ"
+            },
+            {
+              "text": "なものを"
+            },
+            {
+              "text": "想像",
+              "reading": "そうぞう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "が、"
+            },
+            {
+              "text": "忙",
+              "reading": "いそが"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "日々",
+              "reading": "ひび"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "なのかもしれない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "尽管如此，在忙碌的日子里，我们或许需要花点时间想想对别人来说重要的东西。",
+            "en": "Even so, in our busy days, perhaps we need time to imagine what matters to someone else."
           }
         }
       ]

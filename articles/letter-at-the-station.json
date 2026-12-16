@@ -24,10 +24,10 @@
     }
   },
   "summary": {
-    "zh-Hans": "一封信让两个人在车站见面。",
-    "en": "A letter brings two people together at a station."
+    "zh-Hans": "一封信促成久别朋友的重逢。",
+    "en": "A letter brings two long-separated friends together again."
   },
-  "level": "N5",
+  "level": "N3",
   "topics": [
     "fiction"
   ],
@@ -43,30 +43,163 @@
               "reading": "えき"
             },
             {
-              "text": "に"
+              "text": "の"
             },
             {
-              "text": "手紙",
-              "reading": "てがみ"
+              "text": "待合室",
+              "reading": "まちあいしつ"
             },
             {
-              "text": "がありました。"
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "美咲",
+              "reading": "みさき"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "封筒",
+              "reading": "ふうとう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "何度",
+              "reading": "なんど"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "開",
+              "reading": "ひら"
+            },
+            {
+              "text": "いていた"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "车站里有一封信。",
-            "en": "There was a letter at the station."
+            "zh-Hans": "在车站候车室里，美咲一遍遍打开那只旧信封。",
+            "en": "In the station waiting room, Misaki opened the old envelope again and again."
           }
         },
         {
           "id": "s2",
           "segments": [
             {
+              "text": "差出人",
+              "reading": "さしだしにん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十年",
+              "reading": "じゅうねん"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "越",
+              "reading": "こ"
+            },
+            {
+              "text": "してから"
+            },
+            {
+              "text": "連絡",
+              "reading": "れんらく"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "途絶",
+              "reading": "とだ"
+            },
+            {
+              "text": "えていた"
+            },
+            {
+              "text": "友人",
+              "reading": "ゆうじん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "直子",
+              "reading": "なおこ"
+            },
+            {
+              "text": "だった"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "寄信人是直子，一位十年前搬走后便失去联系的朋友。",
+            "en": "The sender was her friend Naoko, with whom she had lost touch after Naoko moved away ten years earlier."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
               "text": "手紙",
               "reading": "てがみ"
             },
             {
-              "text": "に「"
+              "text": "には"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "土曜日",
+              "reading": "どようび"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "午後",
+              "reading": "ごご"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "駅",
@@ -80,16 +213,26 @@
               "reading": "ま"
             },
             {
-              "text": "っています」とありました。"
+              "text": "っています"
+            },
+            {
+              "text": "」とだけ"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "かれていた"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "信上写着“我在车站等你”。",
-            "en": "The letter said, “I am waiting at the station.”"
-          },
-          "grammar_ids": [
-            "g1"
-          ]
+            "zh-Hans": "信上只写着：“星期六下午，我在车站等你。”",
+            "en": "The letter said only, “I will be waiting at the station on Saturday afternoon.”"
+          }
         }
       ]
     },
@@ -97,153 +240,728 @@
       "id": "p2",
       "sentences": [
         {
-          "id": "s3",
+          "id": "s4",
           "segments": [
             {
-              "text": "友達",
-              "reading": "ともだち"
+              "text": "突然",
+              "reading": "とつぜん"
             },
             {
-              "text": "が"
+              "text": "の"
             },
             {
-              "text": "来",
-              "reading": "き"
+              "text": "知",
+              "reading": "し"
             },
             {
-              "text": "ました。"
+              "text": "らせに"
+            },
+            {
+              "text": "驚",
+              "reading": "おどろ"
+            },
+            {
+              "text": "いたものの"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "美咲",
+              "reading": "みさき"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "会",
+              "reading": "あ"
+            },
+            {
+              "text": "いに"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "かずにはいられなかった"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "朋友来了。",
-            "en": "A friend came."
-          }
+            "zh-Hans": "尽管对这突如其来的消息感到惊讶，美咲还是忍不住前来见她。",
+            "en": "Though surprised by the sudden message, Misaki could not resist coming to see her."
+          },
+          "grammar_ids": [
+            "g1",
+            "g2"
+          ]
         },
         {
-          "id": "s4",
+          "id": "s5",
           "segments": [
             {
               "text": "二人",
               "reading": "ふたり"
             },
             {
-              "text": "はうれしかったです。"
+              "text": "は"
+            },
+            {
+              "text": "別",
+              "reading": "わか"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さなけんかをし"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "謝",
+              "reading": "あやま"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "機会",
+              "reading": "きかい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "逃",
+              "reading": "のが"
+            },
+            {
+              "text": "したままだった"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "两个人都很高兴。",
-            "en": "The two were happy."
+            "zh-Hans": "两人分别之前吵过一次小架，而后一直没找到道歉的机会。",
+            "en": "Before parting, the two had had a small argument and had let the chance to apologize slip away."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "時計",
+              "reading": "とけい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "針",
+              "reading": "はり"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "三時",
+              "reading": "さんじ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ぎても"
+            },
+            {
+              "text": "姿",
+              "reading": "すがた"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "えず"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "間違",
+              "reading": "まちが"
+            },
+            {
+              "text": "えたのかと"
+            },
+            {
+              "text": "不安",
+              "reading": "ふあん"
+            },
+            {
+              "text": "になる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "时钟过了三点，仍不见她的身影，美咲不安地想是不是弄错了日子。",
+            "en": "The clock passed three with no sign of Naoko, and Misaki worried that she might have mistaken the day."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "ろうとしたそのとき"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "改札口",
+              "reading": "かいさつぐち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "こうから"
+            },
+            {
+              "text": "懐",
+              "reading": "なつ"
+            },
+            {
+              "text": "かしい"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "こえた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "正打算回去时，检票口那边传来了熟悉而令人怀念的声音。",
+            "en": "Just as she was about to leave, a familiar voice called from beyond the ticket gates."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "直子",
+              "reading": "なおこ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "息",
+              "reading": "いき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "らしながら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "遅",
+              "reading": "おく"
+            },
+            {
+              "text": "れたことを"
+            },
+            {
+              "text": "何度",
+              "reading": "なんど"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "詫",
+              "reading": "わ"
+            },
+            {
+              "text": "びた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "直子气喘吁吁地一再为电车晚点道歉。",
+            "en": "Out of breath, Naoko apologized repeatedly for the train being delayed."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "美咲",
+              "reading": "みさき"
+            },
+            {
+              "text": "もまた"
+            },
+            {
+              "text": "、あの"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "えなかった"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "をようやく"
+            },
+            {
+              "text": "口",
+              "reading": "くち"
+            },
+            {
+              "text": "にした"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "美咲也终于说出了那天没能说出口的话。",
+            "en": "Misaki, too, finally spoke the words she had been unable to say that day."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "照",
+              "reading": "て"
+            },
+            {
+              "text": "れながら"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "駅前",
+              "reading": "えきまえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "喫茶店",
+              "reading": "きっさてん"
+            },
+            {
+              "text": "でゆっくり"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "すことにした"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "两人有些害羞地笑了，决定到车站前的咖啡馆慢慢聊。",
+            "en": "They smiled, a little embarrassed, and decided to take their time talking at a café in front of the station."
+          }
+        },
+        {
+          "id": "s11",
+          "segments": [
+            {
+              "text": "空白",
+              "reading": "くうはく"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "十年",
+              "reading": "じゅうねん"
+            },
+            {
+              "text": "をすぐに"
+            },
+            {
+              "text": "埋",
+              "reading": "う"
+            },
+            {
+              "text": "めることはできなくても"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "からまた"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "められると"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "えた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使无法立刻填补空白的十年，她们也觉得可以从今天重新开始。",
+            "en": "Even if they could not immediately fill the ten-year gap, they felt they could begin again today."
           }
         }
       ]
     }
   ],
   "translations": {
-    "zh-Hans": "车站里有一封信。\n信上写着“我在车站等你”。\n朋友来了。\n两个人都很高兴。",
-    "en": "There was a letter at the station.\nThe letter said, “I am waiting at the station.”\nA friend came.\nThe two were happy."
+    "zh-Hans": "在车站候车室里，美咲一遍遍打开那只旧信封。寄信人是直子，一位十年前搬走后便失去联系的朋友。信上只写着：“星期六下午，我在车站等你。”\n尽管对这突如其来的消息感到惊讶，美咲还是忍不住前来见她。两人分别之前吵过一次小架，而后一直没找到道歉的机会。时钟过了三点，仍不见她的身影，美咲不安地想是不是弄错了日子。\n正打算回去时，检票口那边传来了熟悉而令人怀念的声音。直子气喘吁吁地一再为电车晚点道歉。美咲也终于说出了那天没能说出口的话。\n两人有些害羞地笑了，决定到车站前的咖啡馆慢慢聊。即使无法立刻填补空白的十年，她们也觉得可以从今天重新开始。",
+    "en": "In the station waiting room, Misaki opened the old envelope again and again. The sender was her friend Naoko, with whom she had lost touch after Naoko moved away ten years earlier. The letter said only, “I will be waiting at the station on Saturday afternoon.”\nThough surprised by the sudden message, Misaki could not resist coming to see her. Before parting, the two had had a small argument and had let the chance to apologize slip away. The clock passed three with no sign of Naoko, and Misaki worried that she might have mistaken the day.\nJust as she was about to leave, a familiar voice called from beyond the ticket gates. Out of breath, Naoko apologized repeatedly for the train being delayed. Misaki, too, finally spoke the words she had been unable to say that day.\nThey smiled, a little embarrassed, and decided to take their time talking at a café in front of the station. Even if they could not immediately fill the ten-year gap, they felt they could begin again today."
   },
   "vocabulary": [
     {
       "id": "v1",
-      "expression": "駅",
-      "reading": "えき",
+      "expression": "封筒",
+      "reading": "ふうとう",
       "part_of_speech": [
         "noun"
       ],
       "meanings": {
-        "zh-Hans": "车站",
-        "en": "station"
+        "zh-Hans": "信封",
+        "en": "envelope"
       }
     },
     {
       "id": "v2",
-      "expression": "手紙",
-      "reading": "てがみ",
+      "expression": "差出人",
+      "reading": "さしだしにん",
       "part_of_speech": [
         "noun"
       ],
       "meanings": {
-        "zh-Hans": "信",
-        "en": "letter"
+        "zh-Hans": "寄信人",
+        "en": "sender"
       }
     },
     {
       "id": "v3",
-      "expression": "友達",
-      "reading": "ともだち",
+      "expression": "途絶える",
+      "reading": "とだえる",
       "part_of_speech": [
-        "noun"
+        "verb"
       ],
       "meanings": {
-        "zh-Hans": "朋友",
-        "en": "friend"
+        "zh-Hans": "中断；断绝",
+        "en": "to cease; to be interrupted"
       }
     },
     {
       "id": "v4",
-      "expression": "待つ",
-      "reading": "まつ",
+      "expression": "機会を逃す",
+      "reading": "きかいをのがす",
       "part_of_speech": [
-        "verb"
+        "expression"
       ],
       "meanings": {
-        "zh-Hans": "等待",
-        "en": "wait"
+        "zh-Hans": "错过机会",
+        "en": "to miss an opportunity"
       }
     },
     {
       "id": "v5",
-      "expression": "来る",
-      "reading": "くる",
+      "expression": "息を切らす",
+      "reading": "いきをきらす",
+      "part_of_speech": [
+        "expression"
+      ],
+      "meanings": {
+        "zh-Hans": "气喘吁吁",
+        "en": "to be out of breath"
+      }
+    },
+    {
+      "id": "v6",
+      "expression": "詫びる",
+      "reading": "わびる",
       "part_of_speech": [
         "verb"
       ],
       "meanings": {
-        "zh-Hans": "来",
-        "en": "come"
+        "zh-Hans": "道歉",
+        "en": "to apologize"
       }
     }
   ],
   "grammar": [
     {
       "id": "g1",
-      "pattern": "〜ています",
+      "pattern": "〜ものの",
       "explanation": {
-        "zh-Hans": "表示动作正在持续。",
-        "en": "Expresses an action in progress."
+        "zh-Hans": "表示承认前项事实，但后项与之有所转折。",
+        "en": "Acknowledges a fact before introducing a contrasting outcome."
       },
       "formation": {
-        "zh-Hans": "动词て形后接います。",
-        "en": "Attach います to the verb’s て form."
+        "zh-Hans": "动词或い形容词普通形＋ものの；な形容词词干＋な＋ものの。",
+        "en": "Verb or い-adjective plain form + ものの; な-adjective stem + な + ものの."
       },
       "examples": [
         {
           "segments": [
             {
-              "text": "手紙",
-              "reading": "てがみ"
+              "text": "突然",
+              "reading": "とつぜん"
             },
             {
-              "text": "に「"
+              "text": "の"
             },
             {
-              "text": "駅",
-              "reading": "えき"
+              "text": "知",
+              "reading": "し"
             },
             {
-              "text": "で"
+              "text": "らせに"
             },
             {
-              "text": "待",
-              "reading": "ま"
+              "text": "驚",
+              "reading": "おどろ"
             },
             {
-              "text": "っています」とありました。"
+              "text": "いたものの"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "美咲",
+              "reading": "みさき"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "会",
+              "reading": "あ"
+            },
+            {
+              "text": "いに"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "かずにはいられなかった"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
-            "zh-Hans": "信上写着“我在车站等你”。",
-            "en": "The letter said, “I am waiting at the station.”"
+            "zh-Hans": "尽管对这突如其来的消息感到惊讶，美咲还是忍不住前来见她。",
+            "en": "Though surprised by the sudden message, Misaki could not resist coming to see her."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ずにはいられない",
+      "explanation": {
+        "zh-Hans": "表示无法抑制做某事的冲动。",
+        "en": "Expresses being unable to resist doing something."
+      },
+      "formation": {
+        "zh-Hans": "动词ない形去ない＋ずにはいられない；する变为せず。",
+        "en": "Verb ない stem + ずにはいられない; する becomes せず."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "突然",
+              "reading": "とつぜん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "知",
+              "reading": "し"
+            },
+            {
+              "text": "らせに"
+            },
+            {
+              "text": "驚",
+              "reading": "おどろ"
+            },
+            {
+              "text": "いたものの"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "美咲",
+              "reading": "みさき"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "会",
+              "reading": "あ"
+            },
+            {
+              "text": "いに"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "かずにはいられなかった"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "尽管对这突如其来的消息感到惊讶，美咲还是忍不住前来见她。",
+            "en": "Though surprised by the sudden message, Misaki could not resist coming to see her."
           }
         }
       ]
