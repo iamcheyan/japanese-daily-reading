@@ -11,7 +11,7 @@
     "category": {"type": "string", "enum": ["diary", "science", "fiction", "story", "essay", "fairy-tale", "conversation"]},
     "language": {"const": "ja"},
     "title": {"$ref": "#/$defs/translatedText"},
-    "summary": {"$ref": "#/$defs/translations"},
+    "summary": {"allOf": [{"$ref": "#/$defs/translations"}, {"required": ["ja"]}]},
     "level": {"type": "string", "enum": ["N5", "N4", "N3", "N2", "N1", "mixed"]},
     "topics": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
     "paragraphs": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/paragraph"}},
