@@ -1,0 +1,759 @@
+{
+  "schema_version": "1.0.0",
+  "id": "cobol-and-python",
+  "date": "2026-12-17",
+  "category": "essay",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "COBOLとPythonで"
+      },
+      {
+        "text": "仕事",
+        "reading": "しごと"
+      },
+      {
+        "text": "を"
+      },
+      {
+        "text": "見直",
+        "reading": "みなお"
+      },
+      {
+        "text": "す"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "用 COBOL 和 Python 重新审视工作",
+      "en": "Rethinking Work with COBOL and Python"
+    }
+  },
+  "summary": {
+    "ja": "長く使われてきたCOBOLと、柔軟なPython。それぞれの得意分野を生かすことで、仕事の流れをよりよくできると考える。",
+    "zh-Hans": "思考如何发挥 COBOL 与 Python 各自的优势，让日常工作流程变得更好。",
+    "en": "A reflection on combining COBOL's reliability with Python's flexibility to improve everyday workflows."
+  },
+  "level": "N3",
+  "topics": [
+    "programming",
+    "work",
+    "technology"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "会社",
+              "reading": "かいしゃ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "業務",
+              "reading": "ぎょうむ"
+            },
+            {
+              "text": "システムには、"
+            },
+            {
+              "text": "長",
+              "reading": "なが"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "間",
+              "reading": "あいだ"
+            },
+            {
+              "text": "、COBOLが"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "われている。"
+            },
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "えるが、"
+            },
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "売上",
+              "reading": "うりあげ"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "在庫",
+              "reading": "ざいこ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "正確",
+              "reading": "せいかく"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "記録",
+              "reading": "きろく"
+            },
+            {
+              "text": "し、"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "められた"
+            },
+            {
+              "text": "手順",
+              "reading": "てじゅん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "守",
+              "reading": "まも"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "力",
+              "reading": "ちから"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "今",
+              "reading": "いま"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "頼",
+              "reading": "たよ"
+            },
+            {
+              "text": "りにされている。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "公司的旧业务系统长期使用 COBOL。界面看起来有些老旧，但它能准确记录每天的销售额和库存，也能可靠地遵循既定流程。",
+            "en": "The company's older business system has used COBOL for years. Its screens may look dated, but it reliably records daily sales and inventory and follows established procedures."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "一方",
+              "reading": "いっぽう"
+            },
+            {
+              "text": "で、"
+            },
+            {
+              "text": "担当者",
+              "reading": "たんとうしゃ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "月末",
+              "reading": "げつまつ"
+            },
+            {
+              "text": "になると、"
+            },
+            {
+              "text": "複数",
+              "reading": "ふくすう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "表",
+              "reading": "ひょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "開",
+              "reading": "ひら"
+            },
+            {
+              "text": "き、"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "数字",
+              "reading": "すうじ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "何度",
+              "reading": "なんど"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "入力",
+              "reading": "にゅうりょく"
+            },
+            {
+              "text": "している。"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "かかり、"
+            },
+            {
+              "text": "入力",
+              "reading": "にゅうりょく"
+            },
+            {
+              "text": "ミスを見",
+              "reading": "み"
+            },
+            {
+              "text": "つけるのも"
+            },
+            {
+              "text": "簡単",
+              "reading": "かんたん"
+            },
+            {
+              "text": "ではない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "另一方面，到了月底，工作人员要打开多张表格，一遍遍输入相同的数据。核对既费时间，也不容易发现输入错误。",
+            "en": "At month-end, staff have to open several spreadsheets and enter the same figures again and again. Checking takes time, and spotting input mistakes is not easy."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "そこで、"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "作業",
+              "reading": "さぎょう"
+            },
+            {
+              "text": "をPythonで"
+            },
+            {
+              "text": "自動化",
+              "reading": "じどうか"
+            },
+            {
+              "text": "してみた。CSVファイルから"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "項目",
+              "reading": "こうもく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "込",
+              "reading": "こ"
+            },
+            {
+              "text": "み、"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "められた"
+            },
+            {
+              "text": "条件",
+              "reading": "じょうけん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "行",
+              "reading": "ぎょう"
+            },
+            {
+              "text": "だけを"
+            },
+            {
+              "text": "別",
+              "reading": "べつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "一覧",
+              "reading": "いちらん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "出力",
+              "reading": "しゅつりょく"
+            },
+            {
+              "text": "する。"
+            },
+            {
+              "text": "最初",
+              "reading": "さいしょ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "しの"
+            },
+            {
+              "text": "修正",
+              "reading": "しゅうせい"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "戸惑",
+              "reading": "とまど"
+            },
+            {
+              "text": "ったが、毎回",
+              "reading": "まいかい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "くなった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "于是，我试着用 Python 自动处理一项小工作：从 CSV 文件读取必要字段，按既定条件筛选行，再输出成另一份清单。起初稍微修改脚本也让我有些不知所措，但每次核对所花的时间缩短了。",
+            "en": "So I tried automating a small task with Python: read the needed fields from a CSV file, select rows that meet set conditions, and write them to a separate list. I was initially unsure how to adjust the script, but checking each run took less time."
+          },
+          "grammar_ids": [
+            "te-miru"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "なのは、"
+            },
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "し",
+              "reading": "い"
+            },
+            {
+              "text": "言語",
+              "reading": "げんご"
+            },
+            {
+              "text": "に合わせて、長",
+              "reading": "なが"
+            },
+            {
+              "text": "く使",
+              "reading": "つか"
+            },
+            {
+              "text": "わ",
+              "reading": "れ"
+            },
+            {
+              "text": "仕組",
+              "reading": "しく"
+            },
+            {
+              "text": "みを"
+            },
+            {
+              "text": "急",
+              "reading": "きゅう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "えることではない。COBOLには"
+            },
+            {
+              "text": "安定",
+              "reading": "あんてい"
+            },
+            {
+              "text": "した"
+            },
+            {
+              "text": "記録",
+              "reading": "きろく"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "計算",
+              "reading": "けいさん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "任",
+              "reading": "まか"
+            },
+            {
+              "text": "せ、Pythonには"
+            },
+            {
+              "text": "繰り返す",
+              "reading": "くりかえす"
+            },
+            {
+              "text": "作業",
+              "reading": "さぎょう"
+            },
+            {
+              "text": "を任",
+              "reading": "まか"
+            },
+            {
+              "text": "せ",
+              "reading": "る"
+            },
+            {
+              "text": "得意",
+              "reading": "とくい"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "役割",
+              "reading": "やくわり"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "ければ、"
+            },
+            {
+              "text": "現場",
+              "reading": "げんば"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "負担",
+              "reading": "ふたん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "減",
+              "reading": "へ"
+            },
+            {
+              "text": "らしながら、"
+            },
+            {
+              "text": "安心",
+              "reading": "あんしん"
+            },
+            {
+              "text": "して"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "けられると"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "う。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "重要的不是为了新语言而贸然替换长期运行的系统。可以把稳定的记录和计算交给 COBOL，把重复操作交给 Python。让各自承担擅长的职责，就能减轻一线工作的负担，也让工作持续得更安心。",
+            "en": "The point is not to replace a long-running system just to adopt a new language. COBOL can handle reliable records and calculations, while Python takes care of repetitive tasks. Giving each its strength can ease the team's workload and help the work continue with confidence."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "公司的旧业务系统长期使用 COBOL。界面看起来有些老旧，但它能准确记录每天的销售额和库存，也能可靠地遵循既定流程。\n\n另一方面，到了月底，工作人员要打开多张表格，一遍遍输入相同的数据。核对既费时间，也不容易发现输入错误。\n\n于是，我试着用 Python 自动处理一项小工作：从 CSV 文件读取必要字段，按既定条件筛选行，再输出成另一份清单。起初稍微修改脚本也让我有些不知所措，但每次核对所花的时间缩短了。\n\n重要的不是为了新语言而贸然替换长期运行的系统。可以把稳定的记录和计算交给 COBOL，把重复操作交给 Python。让各自承担擅长的职责，就能减轻一线工作的负担，也让工作持续得更安心。",
+    "en": "The company's older business system has used COBOL for years. Its screens may look dated, but it reliably records daily sales and inventory and follows established procedures.\n\nAt month-end, staff have to open several spreadsheets and enter the same figures again and again. Checking takes time, and spotting input mistakes is not easy.\n\nSo I tried automating a small task with Python: read the needed fields from a CSV file, select rows that meet set conditions, and write them to a separate list. I was initially unsure how to adjust the script, but checking each run took less time.\n\nThe point is not to replace a long-running system just to adopt a new language. COBOL can handle reliable records and calculations, while Python takes care of repetitive tasks. Giving each its strength can ease the team's workload and help the work continue with confidence."
+  },
+  "vocabulary": [
+    {
+      "id": "gyomu",
+      "expression": "業務",
+      "reading": "ぎょうむ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "业务；工作事务",
+        "en": "business operations; work duties"
+      }
+    },
+    {
+      "id": "jidoka",
+      "expression": "自動化",
+      "reading": "じどうか",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "自动化",
+        "en": "automation"
+      }
+    },
+    {
+      "id": "futan",
+      "expression": "負担",
+      "reading": "ふたん",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "负担；责任",
+        "en": "burden; responsibility"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-miru",
+      "pattern": "～てみる",
+      "explanation": {
+        "zh-Hans": "表示尝试做某事，看看结果。",
+        "en": "Indicates trying something to see what happens."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋みる。",
+        "en": "Verb in te-form + みる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "作業",
+              "reading": "さぎょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "自動化",
+              "reading": "じどうか"
+            },
+            {
+              "text": "してみた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "试着把一项小工作自动化。",
+            "en": "I tried automating a small task."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}
