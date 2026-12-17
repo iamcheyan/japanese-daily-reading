@@ -1,0 +1,946 @@
+{
+  "schema_version": "1.0.0",
+  "id": "the-last-train-after-rehearsal",
+  "date": "2026-12-17",
+  "category": "conversation",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "稽古",
+        "reading": "けいこ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "後",
+        "reading": "あと"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "終電",
+        "reading": "しゅうでん"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "排练后的末班车",
+      "en": "The Last Train After Rehearsal"
+    }
+  },
+  "summary": {
+    "ja": "稽古の後、帰りの終電を調べると、いつもとは違う駅が終点だった。",
+    "zh-Hans": "排练结束后，两人发现末班车的终点站和平时不同。",
+    "en": "After rehearsal, two people discover that the last train terminates at a different station than usual."
+  },
+  "level": "N3",
+  "topics": [
+    "会話",
+    "交通",
+    "舞台"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1-1",
+          "segments": [
+            {
+              "text": "市民",
+              "reading": "しみん"
+            },
+            {
+              "text": "劇団",
+              "reading": "げきだん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "稽古",
+              "reading": "けいこ",
+              "vocabulary_ids": [
+                "keiko"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "わり、"
+            },
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "舞台",
+              "reading": "ぶたい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "片付",
+              "reading": "かたづ"
+            },
+            {
+              "text": "けをしている。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "市民剧团的排练结束了，两个人正在收拾舞台。",
+            "en": "The community theater rehearsal is over, and two people are tidying up the stage."
+          }
+        },
+        {
+          "id": "extra-0",
+          "segments": [
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "では"
+            },
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "がやんだばかりで、"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "けておいた"
+            },
+            {
+              "text": "裏口",
+              "reading": "うらぐち"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "冷",
+              "reading": "つめ"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "ってくる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "外面的雨刚停，凉风从开着的后门吹进来。",
+            "en": "The rain has just stopped, and cool air is coming in through the back door they left open."
+          }
+        },
+        {
+          "id": "s1-2",
+          "segments": [
+            {
+              "text": "あれ、"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "までの"
+            },
+            {
+              "text": "案内",
+              "reading": "あんない"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "掲示板",
+              "reading": "けいじばん"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "消",
+              "reading": "け"
+            },
+            {
+              "text": "されてるね。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "咦，去车站的指路信息被从公告板上删掉了。",
+            "en": "Huh, the directions to the station have been removed from the noticeboard."
+          },
+          "grammar_ids": [
+            "passive-state"
+          ],
+          "speaker": "A"
+        },
+        {
+          "id": "s1-3",
+          "segments": [
+            {
+              "text": "あれは"
+            },
+            {
+              "text": "工事中",
+              "reading": "こうじちゅう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "案内",
+              "reading": "あんない"
+            },
+            {
+              "text": "だったから、"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "くなら、もう"
+            },
+            {
+              "text": "大通",
+              "reading": "おおどお"
+            },
+            {
+              "text": "りを"
+            },
+            {
+              "text": "通",
+              "reading": "とお"
+            },
+            {
+              "text": "れるよ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那是施工期间的指引。现在去车站，已经可以走大路了。",
+            "en": "Those directions were for when the road was under construction. You can take the main road to the station now."
+          },
+          "grammar_ids": [
+            "nara"
+          ],
+          "speaker": "B"
+        },
+        {
+          "id": "s1-4",
+          "segments": [
+            {
+              "text": "よかった。"
+            },
+            {
+              "text": "遅",
+              "reading": "おそ"
+            },
+            {
+              "text": "くなったけど、まだ"
+            },
+            {
+              "text": "終電",
+              "reading": "しゅうでん",
+              "vocabulary_ids": [
+                "shuden"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "間に合",
+              "reading": "まにあ",
+              "vocabulary_ids": [
+                "maniau"
+              ]
+            },
+            {
+              "text": "うかな。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "太好了。虽然已经晚了，不知道还赶不赶得上末班车。",
+            "en": "That's a relief. It's getting late, though. Do you think I can still catch the last train?"
+          },
+          "speaker": "A"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s2-1",
+          "segments": [
+            {
+              "text": "終電",
+              "reading": "しゅうでん",
+              "vocabulary_ids": [
+                "shuden"
+              ]
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "間に合",
+              "reading": "まにあ",
+              "vocabulary_ids": [
+                "maniau"
+              ]
+            },
+            {
+              "text": "いそうだけど、その"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "終点",
+              "reading": "しゅうてん",
+              "vocabulary_ids": [
+                "shuten"
+              ]
+            },
+            {
+              "text": "がいつもと"
+            },
+            {
+              "text": "違",
+              "reading": "ちが"
+            },
+            {
+              "text": "うよ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "看起来赶得上末班车，不过那趟车的终点站和平时不一样。",
+            "en": "It looks like you can catch the last train, but that one terminates at a different station than usual."
+          },
+          "speaker": "B"
+        },
+        {
+          "id": "s2-2",
+          "segments": [
+            {
+              "text": "あ、"
+            },
+            {
+              "text": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "text": "だ。"
+            },
+            {
+              "text": "途中",
+              "reading": "とちゅう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "止",
+              "reading": "と"
+            },
+            {
+              "text": "まるなら、"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "までは"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "いて"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "距離",
+              "reading": "きょり"
+            },
+            {
+              "text": "だね。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "啊，还真是。如果到中途那一站就停，离家倒是走得回去。",
+            "en": "Oh, you're right. If it stops at that station along the way, it's close enough for me to walk home."
+          },
+          "grammar_ids": [
+            "nara"
+          ],
+          "speaker": "A"
+        },
+        {
+          "id": "extra-1",
+          "segments": [
+            {
+              "text": "時刻表",
+              "reading": "じこくひょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "下",
+              "reading": "した"
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "平日",
+              "reading": "へいじつ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "土日",
+              "reading": "どにち"
+            },
+            {
+              "text": "では"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "異",
+              "reading": "こと"
+            },
+            {
+              "text": "なりますって"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "いてある。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "时刻表下方写着，工作日和周末的终点不同。",
+            "en": "It says under the timetable that the destination is different on weekdays and weekends."
+          },
+          "speaker": "B"
+        },
+        {
+          "id": "s2-3",
+          "segments": [
+            {
+              "text": "じゃあ"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "ていいよ。"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "りの"
+            },
+            {
+              "text": "椅子",
+              "reading": "いす"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "片付",
+              "reading": "かたづ"
+            },
+            {
+              "text": "けるから。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那你先走吧，剩下的椅子我来收。",
+            "en": "Then go on ahead. I'll put away the rest of the chairs."
+          },
+          "speaker": "B"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s3-1",
+          "segments": [
+            {
+              "text": "ありがとう。"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "て、"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "小道具",
+              "reading": "こどうぐ",
+              "vocabulary_ids": [
+                "kodo"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "棚",
+              "reading": "たな"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "しておくね。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "谢谢。明天我早点来，把今天用的道具放回架子上。",
+            "en": "Thanks. I'll come a little early tomorrow and put today's props back on the shelf."
+          },
+          "grammar_ids": [
+            "te-oku"
+          ],
+          "speaker": "A"
+        },
+        {
+          "id": "s3-2",
+          "segments": [
+            {
+              "text": "玄関",
+              "reading": "げんかん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "振",
+              "reading": "ふ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "返",
+              "reading": "かえ"
+            },
+            {
+              "text": "ると、"
+            },
+            {
+              "text": "舞台",
+              "reading": "ぶたい"
+            },
+            {
+              "text": "には、"
+            },
+            {
+              "text": "最後",
+              "reading": "さいご"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "照明",
+              "reading": "しょうめい"
+            },
+            {
+              "text": "がまだ"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つだけ"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "っていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "走出门前回头一看，舞台上还留着最后一盏灯。",
+            "en": "Looking back before stepping outside, I saw one last light still on over the stage."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "市民剧团的排练结束了，两个人正在收拾舞台。\n外面的雨刚停，凉风从开着的后门吹进来。\nA：咦，去车站的指路信息被从公告板上删掉了。\nB：那是施工期间的指引。现在去车站，已经可以走大路了。\nA：太好了。虽然已经晚了，不知道还赶不赶得上末班车。\n\nB：看起来赶得上末班车，不过那趟车的终点站和平时不一样。\nA：啊，还真是。如果到中途那一站就停，离家倒是走得回去。\nB：时刻表下方写着，工作日和周末的终点不同。\nB：那你先走吧，剩下的椅子我来收。\n\nA：谢谢。明天我早点来，把今天用的道具放回架子上。\n走出门前回头一看，舞台上还留着最后一盏灯。",
+    "en": "The community theater rehearsal is over, and two people are tidying up the stage.\nThe rain has just stopped, and cool air is coming in through the back door they left open.\nA: Huh, the directions to the station have been removed from the noticeboard.\nB: Those directions were for when the road was under construction. You can take the main road to the station now.\nA: That's a relief. It's getting late, though. Do you think I can still catch the last train?\n\nB: It looks like you can catch the last train, but that one terminates at a different station than usual.\nA: Oh, you're right. If it stops at that station along the way, it's close enough for me to walk home.\nB: It says under the timetable that the destination is different on weekdays and weekends.\nB: Then go on ahead. I'll put away the rest of the chairs.\n\nA: Thanks. I'll come a little early tomorrow and put today's props back on the shelf.\nLooking back before stepping outside, I saw one last light still on over the stage."
+  },
+  "vocabulary": [
+    {
+      "id": "keiko",
+      "expression": "稽古",
+      "reading": "けいこ",
+      "part_of_speech": [
+        "名詞・サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "练习；排练",
+        "en": "practice; rehearsal"
+      }
+    },
+    {
+      "id": "shuden",
+      "expression": "終電",
+      "reading": "しゅうでん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "一天里最后一班电车",
+        "en": "the last train of the day"
+      }
+    },
+    {
+      "id": "shuten",
+      "expression": "終点",
+      "reading": "しゅうてん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "路线的终点；终点站",
+        "en": "end of a route; terminus"
+      }
+    },
+    {
+      "id": "maniau",
+      "expression": "間に合う",
+      "reading": "まにあう",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "赶得上；来得及",
+        "en": "to make it in time"
+      }
+    },
+    {
+      "id": "kodo",
+      "expression": "小道具",
+      "reading": "こどうぐ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "小道具；舞台道具",
+        "en": "a prop"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "passive-state",
+      "pattern": "～されてる",
+      "explanation": {
+        "zh-Hans": "「～されている」的口语形式。这里表示指路信息被删掉后的状态，不指明是谁删的。",
+        "en": "The conversational form of ～されている. Here it describes the resulting state without specifying who removed the notice."
+      },
+      "formation": {
+        "zh-Hans": "动词被动形的て形＋いる，口语可省略「い」。",
+        "en": "Passive verb in the te-form + いる. The い is often dropped in speech."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "案内",
+              "reading": "あんない"
+            },
+            {
+              "text": "はもう"
+            },
+            {
+              "text": "消",
+              "reading": "け"
+            },
+            {
+              "text": "されてる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "旧通知已经被删掉了。",
+            "en": "The old notice has already been taken down."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nara",
+      "pattern": "～なら",
+      "explanation": {
+        "zh-Hans": "把前面提到的情况当作前提，再给出判断或建议。",
+        "en": "Takes the stated situation as a premise for a judgment or suggestion."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋なら；名词可直接接なら。",
+        "en": "Plain form + なら; nouns can take なら directly."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "くなら、この"
+            },
+            {
+              "text": "道",
+              "reading": "みち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "いよ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果要走到车站，这条路近。",
+            "en": "If you're walking to the station, this route is shorter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-oku",
+      "pattern": "～ておく",
+      "explanation": {
+        "zh-Hans": "提前做某件事，为之后做好准备。",
+        "en": "Do something in advance in preparation for later."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おく。",
+        "en": "Verb in the te-form + おく."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "次",
+              "reading": "つぎ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "稽古",
+              "reading": "けいこ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "衣装",
+              "reading": "いしょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "しておく。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "下次排练前先把服装拿出来。",
+            "en": "I'll lay out the costumes before the next rehearsal."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "user_questions",
+    "notes": "架空の場面。"
+  }
+}
