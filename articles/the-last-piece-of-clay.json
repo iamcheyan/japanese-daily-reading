@@ -1,0 +1,829 @@
+{
+  "schema_version": "1.0.0",
+  "id": "the-last-piece-of-clay",
+  "date": "2026-12-18",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "残",
+        "reading": "のこ"
+      },
+      {
+        "text": "りの"
+      },
+      {
+        "text": "粘土",
+        "reading": "ねんど"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "剩下的黏土",
+      "en": "The Remaining Clay"
+    }
+  },
+  "summary": {
+    "ja": "陶芸教室で残りの粘土を分け合ったことが、初めて言葉を交わすきっかけになる。",
+    "zh-Hans": "陶艺课上，两个人因为分剩下的黏土而第一次聊了起来。",
+    "en": "Sharing what remains of the clay in a pottery class starts a first conversation."
+  },
+  "level": "N3",
+  "topics": [
+    "陶芸",
+    "会話",
+    "日常生活"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1-1",
+          "segments": [
+            {
+              "text": "陶芸",
+              "reading": "とうげい",
+              "vocabulary_ids": [
+                "pottery"
+              ]
+            },
+            {
+              "text": "教室",
+              "reading": "きょうしつ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "通",
+              "reading": "かよ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "めて"
+            },
+            {
+              "text": "三",
+              "reading": "みっ"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "月",
+              "reading": "げつ"
+            },
+            {
+              "text": "になるが、"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "来",
+              "reading": "く"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "のことは、"
+            },
+            {
+              "text": "顔",
+              "reading": "かお"
+            },
+            {
+              "text": "しか"
+            },
+            {
+              "text": "知",
+              "reading": "し"
+            },
+            {
+              "text": "らなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我上陶艺课快三个月了，却只认得同一时段来上课的人的脸。",
+            "en": "I'd been taking pottery classes for nearly three months, but I knew the other people in my time slot only by sight."
+          }
+        },
+        {
+          "id": "s1-2",
+          "segments": [
+            {
+              "text": "ある"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "棚",
+              "reading": "たな"
+            },
+            {
+              "text": "にあった"
+            },
+            {
+              "text": "粘土",
+              "reading": "ねんど",
+              "vocabulary_ids": [
+                "clay"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "少",
+              "reading": "すく"
+            },
+            {
+              "text": "なくなり、"
+            },
+            {
+              "text": "隣",
+              "reading": "となり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "席",
+              "reading": "せき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "が「あとどれくらい"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "ってますか」と"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "しかけてくれた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "有一天，架子上的黏土不多了，邻座的人主动跟我搭话：「还剩多少呀？」",
+            "en": "One day the clay on the shelf was running low, and the person next to me struck up a conversation: “How much is left?”"
+          },
+          "grammar_ids": [
+            "te-kureru"
+          ]
+        },
+        {
+          "id": "s1-3",
+          "segments": [
+            {
+              "text": "量",
+              "reading": "りょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "確",
+              "reading": "たし"
+            },
+            {
+              "text": "かめると、"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "皿",
+              "reading": "さら"
+            },
+            {
+              "text": "なら"
+            },
+            {
+              "text": "二枚",
+              "reading": "にまい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "作",
+              "reading": "つく"
+            },
+            {
+              "text": "れそうだった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我确认了一下，做小盘子的话，好像还能做两个。",
+            "en": "I checked, and there looked to be enough for two small plates."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s2-1",
+          "segments": [
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "から、その"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "作",
+              "reading": "つく"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "器",
+              "reading": "うつわ",
+              "vocabulary_ids": [
+                "vessel"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "縁",
+              "reading": "ふち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "形",
+              "reading": "かたち"
+            },
+            {
+              "text": "がきれいだと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "っていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我一直觉得那个人做的器皿边缘很好看。",
+            "en": "I had always thought the rims on their pieces looked lovely."
+          }
+        },
+        {
+          "id": "s2-2",
+          "segments": [
+            {
+              "text": "それを"
+            },
+            {
+              "text": "伝",
+              "reading": "つた"
+            },
+            {
+              "text": "えようかどうか"
+            },
+            {
+              "text": "迷",
+              "reading": "まよ"
+            },
+            {
+              "text": "ったが、せっかく"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "すきっかけができたのだからと、"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "って"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "ってみた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我犹豫要不要告诉对方，但难得有了聊天的机会，就鼓起勇气说了。",
+            "en": "I wasn't sure whether to say so, but since we finally had a reason to talk, I took the plunge."
+          },
+          "grammar_ids": [
+            "ka-douka"
+          ]
+        },
+        {
+          "id": "s2-3",
+          "segments": [
+            {
+              "text": "すると"
+            },
+            {
+              "text": "相手",
+              "reading": "あいて"
+            },
+            {
+              "text": "は「"
+            },
+            {
+              "text": "実",
+              "reading": "じつ"
+            },
+            {
+              "text": "は、いつも"
+            },
+            {
+              "text": "縁",
+              "reading": "ふち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "薄",
+              "reading": "うす"
+            },
+            {
+              "text": "すぎないか"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "になってたんです」と"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "对方笑着说：「其实我一直担心边沿会不会太薄。」",
+            "en": "They laughed and said, “Actually, I always worry that the rims might be too thin.”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s3-1",
+          "segments": [
+            {
+              "text": "結局",
+              "reading": "けっきょく"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "りの"
+            },
+            {
+              "text": "粘土",
+              "reading": "ねんど",
+              "vocabulary_ids": [
+                "clay"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "半分",
+              "reading": "はんぶん"
+            },
+            {
+              "text": "ずつ"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "けて、それぞれ"
+            },
+            {
+              "text": "皿",
+              "reading": "さら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "作",
+              "reading": "つく"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "最后我们平分了剩下的黏土，各做了一个盘子。",
+            "en": "In the end we split the remaining clay and made a plate each."
+          }
+        },
+        {
+          "id": "s3-2",
+          "segments": [
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "際",
+              "reading": "ぎわ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "相手",
+              "reading": "あいて"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "皿",
+              "reading": "さら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "指",
+              "reading": "ゆび"
+            },
+            {
+              "text": "さして「"
+            },
+            {
+              "text": "焼",
+              "reading": "や"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "上",
+              "reading": "あ"
+            },
+            {
+              "text": "がったら、"
+            },
+            {
+              "text": "並",
+              "reading": "なら"
+            },
+            {
+              "text": "べて"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "てみませんか」と"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "临走时，对方指着自己的盘子说：「烧好以后，要不要摆在一起看看？」",
+            "en": "As we were leaving, they pointed to their plate and said, “When they're fired, shall we put them side by side and have a look?”"
+          },
+          "grammar_ids": [
+            "tara"
+          ]
+        },
+        {
+          "id": "s3-3",
+          "segments": [
+            {
+              "text": "来週",
+              "reading": "らいしゅう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "方",
+              "reading": "ほう"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "をかけようと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我想，下周就由我先开口吧。",
+            "en": "I decided I'd be the one to say hello next week."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "我上陶艺课快三个月了，却只认得同一时段来上课的人的脸。有一天，架子上的黏土不多了，邻座的人主动跟我搭话：「还剩多少呀？」我确认了一下，做小盘子的话，好像还能做两个。\n\n我一直觉得那个人做的器皿边缘很好看。我犹豫要不要告诉对方，但难得有了聊天的机会，就鼓起勇气说了。对方笑着说：「其实我一直担心边沿会不会太薄。」\n\n最后我们平分了剩下的黏土，各做了一个盘子。临走时，对方指着自己的盘子说：「烧好以后，要不要摆在一起看看？」我想，下周就由我先开口吧。",
+    "en": "I'd been taking pottery classes for nearly three months, but I knew the other people in my time slot only by sight. One day the clay on the shelf was running low, and the person next to me struck up a conversation: “How much is left?” I checked, and there looked to be enough for two small plates.\n\nI had always thought the rims on their pieces looked lovely. I wasn't sure whether to say so, but since we finally had a reason to talk, I took the plunge. They laughed and said, “Actually, I always worry that the rims might be too thin.”\n\nIn the end we split the remaining clay and made a plate each. As we were leaving, they pointed to their plate and said, “When they're fired, shall we put them side by side and have a look?” I decided I'd be the one to say hello next week."
+  },
+  "vocabulary": [
+    {
+      "id": "pottery",
+      "expression": "陶芸",
+      "reading": "とうげい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "陶艺",
+        "en": "pottery"
+      }
+    },
+    {
+      "id": "clay",
+      "expression": "粘土",
+      "reading": "ねんど",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "黏土",
+        "en": "clay"
+      }
+    },
+    {
+      "id": "vessel",
+      "expression": "器",
+      "reading": "うつわ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "器皿、容器",
+        "en": "a vessel; a container"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-kureru",
+      "pattern": "～てくれる",
+      "explanation": {
+        "zh-Hans": "对方为我做了某事，常带有受益或感谢的语气。",
+        "en": "Someone does something for me, often with a sense of appreciation."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋くれる。",
+        "en": "Verb in the te-form + くれる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "作",
+              "reading": "つく"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "方",
+              "reading": "かた"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "教",
+              "reading": "おし"
+            },
+            {
+              "text": "えてくれた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "老师教了我怎么做。",
+            "en": "The teacher showed me how to make it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ka-douka",
+      "pattern": "～ようかどうか迷う",
+      "explanation": {
+        "zh-Hans": "表示正在犹豫要不要做某事。",
+        "en": "Expresses being unsure whether to do something."
+      },
+      "formation": {
+        "zh-Hans": "动词意向形＋かどうか迷う。",
+        "en": "Volitional form + かどうか迷う."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "もう"
+            },
+            {
+              "text": "一枚",
+              "reading": "いちまい"
+            },
+            {
+              "text": "作",
+              "reading": "つく"
+            },
+            {
+              "text": "ろうかどうか"
+            },
+            {
+              "text": "迷",
+              "reading": "まよ"
+            },
+            {
+              "text": "っている。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我在犹豫要不要再做一个。",
+            "en": "I'm unsure whether to make another one."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tara",
+      "pattern": "～たら",
+      "explanation": {
+        "zh-Hans": "表示等前面的动作完成，再做后面的事。",
+        "en": "Here it means doing something after the preceding action is complete."
+      },
+      "formation": {
+        "zh-Hans": "动词た形＋ら。",
+        "en": "Verb in the ta-form + ら."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "片付",
+              "reading": "かたづ"
+            },
+            {
+              "text": "けが"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "わったら、"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "ろう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "收拾完就回去吧。",
+            "en": "Let's go home once we've finished tidying up."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "user_questions",
+    "notes": "架空の場面。"
+  }
+}
