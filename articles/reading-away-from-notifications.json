@@ -1,0 +1,1786 @@
+{
+  "schema_version": "1.0.0",
+  "id": "reading-away-from-notifications",
+  "date": "2026-12-19",
+  "category": "essay",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "通知",
+        "reading": "つうち"
+      },
+      {
+        "text": "から"
+      },
+      {
+        "text": "離",
+        "reading": "はな"
+      },
+      {
+        "text": "れて"
+      },
+      {
+        "text": "読",
+        "reading": "よ"
+      },
+      {
+        "text": "む"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "离开通知去阅读",
+      "en": "Reading Away from Notifications"
+    }
+  },
+  "summary": {
+    "ja": "通勤や夜の短い時間に、通知の多いスマートフォンから離れて、小さな読書端末で文章を落ち着いて読む。",
+    "zh-Hans": "在通勤和夜里的短暂时光里，离开不断弹出通知的智能手机，用小型阅读器平静地读文章。",
+    "en": "During a commute or a short evening stretch, stepping away from a notification-heavy smartphone to read calmly on a small reading device."
+  },
+  "level": "N3",
+  "topics": [
+    "reading",
+    "commute",
+    "daily-life",
+    "attention"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "通勤",
+              "reading": "つうきん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "ると、ついスマートフォンを"
+            },
+            {
+              "text": "開",
+              "reading": "ひら"
+            },
+            {
+              "text": "いてしまう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一坐上通勤电车，就不由得打开智能手机。",
+            "en": "Once I board the commuter train, I find myself opening my smartphone."
+          },
+          "grammar_ids": [
+            "te-shimau"
+          ]
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "通知",
+              "reading": "つうち",
+              "vocabulary_ids": [
+                "tsuuchi"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "くたびに"
+            },
+            {
+              "text": "目",
+              "reading": "め"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "画面",
+              "reading": "がめん",
+              "vocabulary_ids": [
+                "gamen"
+              ]
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "り、"
+            },
+            {
+              "text": "次",
+              "reading": "つぎ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "までの"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "細切れ",
+              "reading": "こまぎれ",
+              "vocabulary_ids": [
+                "komagire"
+              ]
+            },
+            {
+              "text": "になる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "每来一条通知，目光就回到屏幕上，到下一站的时间被切得零零碎碎。",
+            "en": "Each time a notification arrives, my eyes return to the screen, and the time until the next station is broken into fragments."
+          },
+          "grammar_ids": [
+            "tabi-ni"
+          ]
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "知",
+              "reading": "し"
+            },
+            {
+              "text": "らせを"
+            },
+            {
+              "text": "追",
+              "reading": "お"
+            },
+            {
+              "text": "っているうちに、"
+            },
+            {
+              "text": "何",
+              "reading": "なに"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えていたのかさえ"
+            },
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れてしまうことがある。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "追着一条条短消息看的时候，有时连自己刚才在想什么都会忘掉。",
+            "en": "While chasing short notices, I sometimes even forget what I had been thinking about."
+          },
+          "grammar_ids": [
+            "uchi-ni"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "そこで"
+            },
+            {
+              "text": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "text": "は、ポケットに"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "読書端末",
+              "reading": "どくしょたんまつ",
+              "vocabulary_ids": [
+                "dokusho-tanmatsu"
+              ]
+            },
+            {
+              "text": "だけを"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "って"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "るようにしている。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "所以最近，我只带着一台能放进口袋的小型阅读器上车，并让这成为习惯。",
+            "en": "So lately I have made a habit of boarding with only a small reading device that fits in a pocket."
+          },
+          "grammar_ids": [
+            "you-ni-shiteiru"
+          ]
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "紙",
+              "reading": "かみ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "画面",
+              "reading": "がめん",
+              "vocabulary_ids": [
+                "gamen"
+              ]
+            },
+            {
+              "text": "なので、"
+            },
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "文章",
+              "reading": "ぶんしょう"
+            },
+            {
+              "text": "でも"
+            },
+            {
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "いて"
+            },
+            {
+              "text": "追",
+              "reading": "お"
+            },
+            {
+              "text": "いやすい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "屏幕接近纸张，所以即使是短文，也能平静地顺着读下去。",
+            "en": "Because the screen is close to paper, even a short piece is easy to follow calmly."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "通知",
+              "reading": "つうち",
+              "vocabulary_ids": [
+                "tsuuchi"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "来",
+              "reading": "こ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "分",
+              "reading": "ぶん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "数",
+              "reading": "すう"
+            },
+            {
+              "text": "ページ"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "むあいだは"
+            },
+            {
+              "text": "頭",
+              "reading": "あたま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "かになる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "正因为没有通知，读几页的这段时间里，脑子会稍微安静下来。",
+            "en": "Because no notifications arrive, my mind grows a little quieter while I read a few pages."
+          },
+          "grammar_ids": [
+            "bun"
+          ]
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "周",
+              "reading": "まわ"
+            },
+            {
+              "text": "りがざわついていても、"
+            },
+            {
+              "text": "文字",
+              "reading": "もじ"
+            },
+            {
+              "text": "だけを"
+            },
+            {
+              "text": "追",
+              "reading": "お"
+            },
+            {
+              "text": "えば"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "速",
+              "reading": "はや"
+            },
+            {
+              "text": "さを"
+            },
+            {
+              "text": "保",
+              "reading": "たも"
+            },
+            {
+              "text": "てる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使周围嘈杂，只要只跟着文字走，就能保持自己的速度。",
+            "en": "Even if the surroundings are noisy, I can keep my own pace as long as I follow only the text."
+          },
+          "grammar_ids": [
+            "ba"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "ってからも、"
+            },
+            {
+              "text": "寝",
+              "reading": "ね"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "十分",
+              "reading": "じゅっぷん"
+            },
+            {
+              "text": "だけは"
+            },
+            {
+              "text": "机",
+              "reading": "つくえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "端末",
+              "reading": "たんまつ",
+              "vocabulary_ids": [
+                "tanmatsu"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "き、"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "速",
+              "reading": "はや"
+            },
+            {
+              "text": "さで"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "進",
+              "reading": "すす"
+            },
+            {
+              "text": "める。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "回到家后，睡前也只拿出十分钟，把阅读器放在桌上，用同样的速度继续读。",
+            "en": "After I get home, I also set the device on the desk for just ten minutes before bed and continue reading at the same pace."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "量",
+              "reading": "りょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "増",
+              "reading": "ふ"
+            },
+            {
+              "text": "やす"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "はない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "没有必要增加阅读量。",
+            "en": "There is no need to increase the amount I read."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "一節",
+              "reading": "いっせつ",
+              "vocabulary_ids": [
+                "issetu"
+              ]
+            },
+            {
+              "text": "でも、"
+            },
+            {
+              "text": "最後",
+              "reading": "さいご"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "速",
+              "reading": "はや"
+            },
+            {
+              "text": "さで"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "めれば"
+            },
+            {
+              "text": "十分",
+              "reading": "じゅうぶん"
+            },
+            {
+              "text": "だ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使只是短短一节，只要能按自己的速度读到最后，就足够了。",
+            "en": "Even a short passage is enough if I can read it to the end at my own pace."
+          },
+          "grammar_ids": [
+            "ba"
+          ]
+        },
+        {
+          "id": "s11",
+          "segments": [
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "いで"
+            },
+            {
+              "text": "情報",
+              "reading": "じょうほう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "受",
+              "reading": "う"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "るより、"
+            },
+            {
+              "text": "一文",
+              "reading": "いちぶん",
+              "vocabulary_ids": [
+                "ichibun"
+              ]
+            },
+            {
+              "text": "ずつ"
+            },
+            {
+              "text": "確",
+              "reading": "たし"
+            },
+            {
+              "text": "かめる"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "のほうが、"
+            },
+            {
+              "text": "一日",
+              "reading": "いちにち"
+            },
+            {
+              "text": "をきちんと"
+            },
+            {
+              "text": "閉",
+              "reading": "と"
+            },
+            {
+              "text": "じるのに"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "いていると"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "う。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "比起匆忙接收信息，逐句确认的时间更适合为一天画上句号，我这样想。",
+            "en": "I think time spent checking each sentence, rather than rushing to take in information, is better suited to closing the day."
+          },
+          "grammar_ids": [
+            "yori-hou-ga"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "一坐上通勤电车，就不由得打开智能手机。每来一条通知，目光就回到屏幕上，到下一站的时间被切得零零碎碎。追着一条条短消息看的时候，有时连自己刚才在想什么都会忘掉。\n\n所以最近，我只带着一台能放进口袋的小型阅读器上车，并让这成为习惯。屏幕接近纸张，所以即使是短文，也能平静地顺着读下去。正因为没有通知，读几页的这段时间里，脑子会稍微安静下来。即使周围嘈杂，只要只跟着文字走，就能保持自己的速度。\n\n回到家后，睡前也只拿出十分钟，把阅读器放在桌上，用同样的速度继续读。没有必要增加阅读量。即使只是短短一节，只要能按自己的速度读到最后，就足够了。比起匆忙接收信息，逐句确认的时间更适合为一天画上句号，我这样想。",
+    "en": "Once I board the commuter train, I find myself opening my smartphone. Each time a notification arrives, my eyes return to the screen, and the time until the next station is broken into fragments. While chasing short notices, I sometimes even forget what I had been thinking about.\n\nSo lately I have made a habit of boarding with only a small reading device that fits in a pocket. Because the screen is close to paper, even a short piece is easy to follow calmly. Because no notifications arrive, my mind grows a little quieter while I read a few pages. Even if the surroundings are noisy, I can keep my own pace as long as I follow only the text.\n\nAfter I get home, I also set the device on the desk for just ten minutes before bed and continue reading at the same pace. There is no need to increase the amount I read. Even a short passage is enough if I can read it to the end at my own pace. I think time spent checking each sentence, rather than rushing to take in information, is better suited to closing the day."
+  },
+  "vocabulary": [
+    {
+      "id": "tsuuchi",
+      "expression": "通知",
+      "reading": "つうち",
+      "part_of_speech": [
+        "noun",
+        "suru verb"
+      ],
+      "meanings": {
+        "zh-Hans": "通知；提醒",
+        "en": "notification; notice"
+      },
+      "jlpt": "N3",
+      "usage_notes": {
+        "zh-Hans": "既可指正式通知，也可指手机或电脑弹出的提醒。本文指后者。",
+        "en": "Can mean a formal notice or an alert on a phone or computer. Here it refers to the latter."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "通知",
+              "reading": "つうち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "ってから"
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "開",
+              "reading": "ひら"
+            },
+            {
+              "text": "いた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "关掉通知后才打开书。",
+            "en": "I opened the book after turning off notifications."
+          }
+        }
+      ]
+    },
+    {
+      "id": "gamen",
+      "expression": "画面",
+      "reading": "がめん",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "画面；屏幕",
+        "en": "screen; display"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "明",
+              "reading": "あか"
+            },
+            {
+              "text": "るすぎて、"
+            },
+            {
+              "text": "目",
+              "reading": "め"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "屏幕太亮，眼睛累了。",
+            "en": "The screen was too bright, and my eyes got tired."
+          }
+        }
+      ]
+    },
+    {
+      "id": "komagire",
+      "expression": "細切れ",
+      "reading": "こまぎれ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "碎片；零碎；被切成小段的状态",
+        "en": "fragments; something cut into small pieces"
+      },
+      "jlpt": "N2",
+      "usage_notes": {
+        "zh-Hans": "本义是切碎的东西。也可比喻时间或注意力被打断、变得不连续。",
+        "en": "Literally refers to something chopped up. It can also describe time or attention that has been broken into disconnected pieces."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "細切れ",
+              "reading": "こまぎれ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "では、"
+            },
+            {
+              "text": "長",
+              "reading": "なが"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "文章",
+              "reading": "ぶんしょう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "みにくい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "时间被切得零碎时，长文章很难读下去。",
+            "en": "When time is broken into fragments, long passages are hard to read."
+          }
+        }
+      ],
+      "related": [
+        "途切れる"
+      ]
+    },
+    {
+      "id": "dokusho-tanmatsu",
+      "expression": "読書端末",
+      "reading": "どくしょたんまつ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "阅读终端；电子阅读器",
+        "en": "reading device; e-reader"
+      },
+      "usage_notes": {
+        "zh-Hans": "本文用来泛指便于随身携带、主要用于阅读的小型设备，不指特定产品。",
+        "en": "Used here as a general term for a small portable device meant mainly for reading, not for any particular product."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "読書端末",
+              "reading": "どくしょたんまつ"
+            },
+            {
+              "text": "なら、"
+            },
+            {
+              "text": "移動中",
+              "reading": "いどうちゅう"
+            },
+            {
+              "text": "でも"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "しやすい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "小型阅读器即使在路上也容易拿出来。",
+            "en": "A small reading device is easy to take out even while traveling."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tanmatsu",
+      "expression": "端末",
+      "reading": "たんまつ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "终端；设备",
+        "en": "device; terminal"
+      },
+      "jlpt": "N2",
+      "usage_notes": {
+        "zh-Hans": "指电脑、手机等电子设备。本文中承接前面的「読書端末」。",
+        "en": "Refers to an electronic device such as a computer or phone. In this article it refers back to the reading device."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "端末",
+              "reading": "たんまつ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "机",
+              "reading": "つくえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "いて、"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "きを"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "んだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把设备放在桌上，继续往下读。",
+            "en": "I set the device on the desk and continued reading."
+          }
+        }
+      ]
+    },
+    {
+      "id": "issetu",
+      "expression": "一節",
+      "reading": "いっせつ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "一节；一段文字",
+        "en": "a passage; a section of text"
+      },
+      "jlpt": "N2",
+      "usage_notes": {
+        "zh-Hans": "指文章或作品中的一小节。比「一文」范围更大。",
+        "en": "A short section of a text or work. Broader in scope than 一文, a single sentence."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "一節",
+              "reading": "いっせつ"
+            },
+            {
+              "text": "を、"
+            },
+            {
+              "text": "何度",
+              "reading": "なんど"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "返",
+              "reading": "かえ"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把喜欢的一节反复读了好几遍。",
+            "en": "I reread a favorite passage several times."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ichibun",
+      "expression": "一文",
+      "reading": "いちぶん",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "一句；一句话",
+        "en": "one sentence"
+      },
+      "jlpt": "N2",
+      "usage_notes": {
+        "zh-Hans": "「一文ずつ」表示一句一句地，强调不跳读、仔细确认。",
+        "en": "一文ずつ means one sentence at a time, emphasizing careful reading without skipping."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "一文",
+              "reading": "いちぶん"
+            },
+            {
+              "text": "ずつ"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "して"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "むと、"
+            },
+            {
+              "text": "意味",
+              "reading": "いみ"
+            },
+            {
+              "text": "がつかみやすい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一句一句读出声，更容易抓住意思。",
+            "en": "Reading aloud one sentence at a time makes the meaning easier to grasp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "smartphone",
+      "expression": "スマートフォン",
+      "reading": "スマートフォン",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "智能手机",
+        "en": "smartphone"
+      },
+      "loanword": {
+        "japanese_reading": "スマートフォン",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "smartphone",
+        "source_pronunciation_ipa": "/ˈsmɑːrtfoʊn/",
+        "explanation": {
+          "zh-Hans": "来自英语 smartphone，指可通话也可上网、安装应用的手机。口语中也常说「スマホ」。",
+          "en": "From English smartphone, a mobile phone that can also browse the internet and run apps. In casual speech it is often shortened to スマホ."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "スマートフォンをかばんにしまうと、"
+            },
+            {
+              "text": "周囲",
+              "reading": "しゅうい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "がよく"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "こえた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把智能手机放进包里后，周围的声音听得更清楚了。",
+            "en": "After I put the smartphone in my bag, I could hear the surrounding sounds more clearly."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pocket",
+      "expression": "ポケット",
+      "reading": "ポケット",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "口袋；衣袋",
+        "en": "pocket"
+      },
+      "loanword": {
+        "japanese_reading": "ポケット",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "pocket",
+        "source_pronunciation_ipa": "/ˈpɑːkɪt/",
+        "explanation": {
+          "zh-Hans": "来自英语 pocket，指衣服或包上的口袋。",
+          "en": "From English pocket, a small bag-like part of clothing or a bag."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "ポケットに"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きさなら、"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "きやすい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果是能放进口袋的大小，就便于随身携带。",
+            "en": "If it is small enough to fit in a pocket, it is easy to carry around."
+          }
+        }
+      ]
+    },
+    {
+      "id": "page",
+      "expression": "ページ",
+      "reading": "ページ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "页；页面",
+        "en": "page"
+      },
+      "loanword": {
+        "japanese_reading": "ページ",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "page",
+        "source_pronunciation_ipa": "/peɪdʒ/",
+        "explanation": {
+          "zh-Hans": "来自英语 page，指书或电子文本中的一页。",
+          "en": "From English page, one side of a leaf in a book or a screen of electronic text."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "あと"
+            },
+            {
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "ページ"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "んだら、"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "はここまでにしよう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "再读两页，今天就到这里吧。",
+            "en": "After two more pages, let’s stop here for today."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-shimau",
+      "pattern": "〜てしまう",
+      "explanation": {
+        "zh-Hans": "表示动作完成，或表示不由自主、带有遗憾的结果。本文是后一种用法。",
+        "en": "Marks completion, or an action that happens despite oneself, often with regret. This article uses the latter sense."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋しまう。口语中也可说ちゃう／じゃう。",
+        "en": "Verb て-form + しまう. In casual speech it may become ちゃう or じゃう."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "ると、ついスマートフォンを"
+            },
+            {
+              "text": "開",
+              "reading": "ひら"
+            },
+            {
+              "text": "いてしまう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一坐上电车，就不由得打开智能手机。",
+            "en": "Once I board the train, I find myself opening my smartphone."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tabi-ni",
+      "pattern": "〜たびに",
+      "explanation": {
+        "zh-Hans": "表示每当发生前项，后项就会出现。",
+        "en": "Indicates that the second event occurs every time the first one happens."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋たびに。名词＋のたびに。",
+        "en": "Dictionary form of a verb + たびに. Noun + のたびに."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "通知",
+              "reading": "つうち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "くたびに、"
+            },
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "てしまう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "每次通知到来，都会不由得去看屏幕。",
+            "en": "Every time a notification arrives, I end up looking at the screen."
+          }
+        }
+      ]
+    },
+    {
+      "id": "uchi-ni",
+      "pattern": "〜うちに",
+      "explanation": {
+        "zh-Hans": "表示在某个状态持续期间发生了另一件事。本文指追着短消息看的过程中，不知不觉忘了原先的想法。",
+        "en": "Indicates that something happens while a state continues. Here, while chasing short notices, the original thought is forgotten without noticing."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形、ている形，或名词＋の／な形容词＋な，再加うちに。",
+        "en": "Dictionary form or ている form of a verb, noun + の, or な-adjective + な, followed by うちに."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "知",
+              "reading": "し"
+            },
+            {
+              "text": "らせを"
+            },
+            {
+              "text": "追",
+              "reading": "お"
+            },
+            {
+              "text": "っているうちに、"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ぎてしまった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "追着消息看的时候，不知不觉坐过了站。",
+            "en": "While chasing notices, I missed my station without realizing it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "you-ni-shiteiru",
+      "pattern": "〜ようにしている",
+      "explanation": {
+        "zh-Hans": "表示为了养成习惯或达到某个目标，平时有意识地那样做。",
+        "en": "Indicates making a conscious effort to do something regularly, often to form a habit."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形或ない形＋ようにしている。",
+        "en": "Dictionary form or ない form of a verb + ようにしている."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "通勤",
+              "reading": "つうきん"
+            },
+            {
+              "text": "のときは、"
+            },
+            {
+              "text": "読書端末",
+              "reading": "どくしょたんまつ"
+            },
+            {
+              "text": "だけを"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "って"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "るようにしている。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "通勤时，我有意识地只带阅读器上车。",
+            "en": "When commuting, I make a point of boarding with only a reading device."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bun",
+      "pattern": "〜分",
+      "explanation": {
+        "zh-Hans": "接在动词或形容词后，表示与该状态相应的程度或差额。本文的「来ない分」指正因为通知不会来，所以能多出一段安静的时间。",
+        "en": "After a verb or adjective, it marks a degree or difference corresponding to that state. Here 来ない分 means that, because notifications do not arrive, there is extra quiet time."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形、い形容词普通形，或な形容词＋な／名词＋の，再加分。",
+        "en": "Plain verb or い-adjective, な-adjective + な, or noun + の, followed by 分."
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "通知",
+              "reading": "つうち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "来",
+              "reading": "こ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "分",
+              "reading": "ぶん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "文章",
+              "reading": "ぶんしょう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "集中",
+              "reading": "しゅうちゅう"
+            },
+            {
+              "text": "できる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "正因为没有通知，才能集中精力读文章。",
+            "en": "Because notifications do not arrive, I can concentrate on the text."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ba",
+      "pattern": "〜ば",
+      "explanation": {
+        "zh-Hans": "表示假定条件。满足前项时，后项就能成立。",
+        "en": "Marks a hypothetical condition. If the first clause holds, the second can follow."
+      },
+      "formation": {
+        "zh-Hans": "动词假定形＋ば。例如追う→追えば、読む→読めば。",
+        "en": "Verb conditional stem + ば. For example, 追う → 追えば and 読む → 読めば."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "文字",
+              "reading": "もじ"
+            },
+            {
+              "text": "だけを"
+            },
+            {
+              "text": "追",
+              "reading": "お"
+            },
+            {
+              "text": "えば、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "速",
+              "reading": "はや"
+            },
+            {
+              "text": "さを"
+            },
+            {
+              "text": "保",
+              "reading": "たも"
+            },
+            {
+              "text": "てる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "只要只跟着文字走，就能保持自己的速度。",
+            "en": "If I follow only the text, I can keep my own pace."
+          }
+        }
+      ]
+    },
+    {
+      "id": "yori-hou-ga",
+      "pattern": "〜より〜ほうが",
+      "explanation": {
+        "zh-Hans": "用于比较两项，指出后者更合适或程度更高。",
+        "en": "Compares two options and indicates that the second is more suitable or greater in degree."
+      },
+      "formation": {
+        "zh-Hans": "名词或动词辞书形＋より、另一项＋ほうが。",
+        "en": "Noun or dictionary-form verb + より, then the other item + ほうが."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "いで"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "むより、"
+            },
+            {
+              "text": "一文",
+              "reading": "いちぶん"
+            },
+            {
+              "text": "ずつ"
+            },
+            {
+              "text": "確",
+              "reading": "たし"
+            },
+            {
+              "text": "かめるほうがいい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "比起匆忙去读，一句一句确认更好。",
+            "en": "Checking one sentence at a time is better than reading in a hurry."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "架空の日常を題材にした創作。特定の製品名や実在の人物は扱わない。"
+  }
+}
