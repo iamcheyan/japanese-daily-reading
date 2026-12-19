@@ -1,0 +1,1147 @@
+{
+  "schema_version": "1.0.0",
+  "id": "bakery-before-dawn",
+  "date": "2026-12-20",
+  "category": "fiction",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "夜明け前",
+        "reading": "よあけまえ"
+      },
+      {
+        "text": "のパン"
+      },
+      {
+        "text": "屋",
+        "reading": "や"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "黎明前的面包店",
+      "en": "The Bakery Before Dawn"
+    }
+  },
+  "summary": {
+    "ja": "冬至前の暗い朝、小さなパン屋で働き始めた店員は、毎朝来る無口な客と少しずつ言葉を交わす。客が来なかった翌日、その理由と温かな別れを知る。",
+    "zh-Hans": "冬至前的昏暗早晨，刚开始在小面包店工作的店员渐渐与每天到来的沉默客人交谈。客人缺席后的第二天，店员得知了原因，也迎来一个温暖的告别。",
+    "en": "On the dark mornings before the winter solstice, a new bakery clerk gradually exchanges words with a quiet regular. After the customer misses a day, the clerk learns why and shares a gentle farewell."
+  },
+  "level": "N3",
+  "topics": [
+    "winter",
+    "bakery",
+    "fiction",
+    "daily-life"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "冬至",
+              "reading": "とうじ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "近づく",
+              "reading": "ちかづく"
+            },
+            {
+              "text": "ころ、"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "五時",
+              "reading": "ごじ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "駅前",
+              "reading": "えきまえ"
+            },
+            {
+              "text": "は、まだ"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "底",
+              "reading": "そこ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "沈",
+              "reading": "しず"
+            },
+            {
+              "text": "んでいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "冬至临近时，早晨五点的车站前仍沉在夜色深处。",
+            "en": "As the winter solstice approached, the area in front of the station at five in the morning was still sunk in the depths of night."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "働き始めて",
+              "reading": "はたらきはじめて"
+            },
+            {
+              "text": "一週間",
+              "reading": "いっしゅうかん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "小さな",
+              "reading": "ちいさな"
+            },
+            {
+              "text": "パン"
+            },
+            {
+              "text": "屋",
+              "reading": "や"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "焼",
+              "reading": "や"
+            },
+            {
+              "text": "きたての"
+            },
+            {
+              "text": "パン"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "並",
+              "reading": "なら"
+            },
+            {
+              "text": "べながら、"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "た。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "刚工作一周的她，一边在小面包店摆放刚出炉的面包，一边望向窗外。",
+            "en": "A week into her new job, she arranged freshly baked bread in the little bakery and looked out the window."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "客",
+              "reading": "きゃく"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "毎朝",
+              "reading": "まいあさ"
+            },
+            {
+              "text": "同じ",
+              "reading": "おなじ"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "て、"
+            },
+            {
+              "text": "温かい",
+              "reading": "あたたかい"
+            },
+            {
+              "text": "牛乳",
+              "reading": "ぎゅうにゅう"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "丸い",
+              "reading": "まるい"
+            },
+            {
+              "text": "パン"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "一つ",
+              "reading": "ひとつ"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那位客人每天早上同一时间来，买一杯热牛奶和一个圆面包。",
+            "en": "The customer came at the same time every morning and bought warm milk and a round roll."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "会話",
+              "reading": "かいわ"
+            },
+            {
+              "text": "をしたい"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "ではないらしく、"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "はいつも"
+            },
+            {
+              "text": "短く",
+              "reading": "みじかく"
+            },
+            {
+              "text": "会釈",
+              "reading": "えしゃく"
+            },
+            {
+              "text": "するだけだった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他似乎并不是想聊天，每次只是简短地点头致意。",
+            "en": "He did not seem to want a conversation; he only gave a brief nod."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "それでも"
+            },
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "客",
+              "reading": "きゃく"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "来",
+              "reading": "く"
+            },
+            {
+              "text": "るたびに「"
+            },
+            {
+              "text": "今朝",
+              "reading": "けさ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "冷",
+              "reading": "ひ"
+            },
+            {
+              "text": "えますね」と"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "をかけた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即便如此，每当客人来，她还是会搭话说：“今天早上真冷啊。”",
+            "en": "Still, whenever the customer came in, she said, “It’s cold this morning, isn’t it?”"
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "返事",
+              "reading": "へんじ"
+            },
+            {
+              "text": "は「そうですね」だけだったが、"
+            },
+            {
+              "text": "少し",
+              "reading": "すこし"
+            },
+            {
+              "text": "ずつ、"
+            },
+            {
+              "text": "パン"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "名前",
+              "reading": "なまえ"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "天気",
+              "reading": "てんき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "交",
+              "reading": "か"
+            },
+            {
+              "text": "わすようになった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他的回答只有“是啊”，但两人渐渐开始聊起面包的名字和天气。",
+            "en": "His only reply was “Yes, it is,” but little by little they began talking about bread and the weather."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "ある"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "、いつもの"
+            },
+            {
+              "text": "時刻",
+              "reading": "じこく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ぎても"
+            },
+            {
+              "text": "客",
+              "reading": "きゃく"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "現",
+              "reading": "あらわ"
+            },
+            {
+              "text": "れず、"
+            },
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "何度",
+              "reading": "なんど"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "時計",
+              "reading": "とけい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "た。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "有一天早晨，过了平时的时间客人仍未出现，她一次次看表。",
+            "en": "One morning, the customer did not appear even after the usual time, and she checked the clock again and again."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "次の日",
+              "reading": "つぎのひ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少し",
+              "reading": "すこし"
+            },
+            {
+              "text": "遅",
+              "reading": "おそ"
+            },
+            {
+              "text": "れて"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "た。"
+            },
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "引っ越し",
+              "reading": "ひっこし"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "荷造り",
+              "reading": "にづくり"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "来",
+              "reading": "こ"
+            },
+            {
+              "text": "られなかったのだという。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "第二天，他稍晚一些来了。他说昨天忙着收拾搬家的行李，所以没能来。",
+            "en": "The next day he came a little late. He said he had been packing for his move the day before and could not come."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "遠く",
+              "reading": "とおく"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "移",
+              "reading": "うつ"
+            },
+            {
+              "text": "るんです」と"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "言い",
+              "reading": "いい"
+            },
+            {
+              "text": "、いつもより"
+            },
+            {
+              "text": "長く",
+              "reading": "ながく"
+            },
+            {
+              "text": "頭",
+              "reading": "あたま"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "下",
+              "reading": "さ"
+            },
+            {
+              "text": "げた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“我要搬到很远的地方了。”他说着，比平时更久地低下了头。",
+            "en": "“I’m moving far away,” he said, bowing his head for longer than usual."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "紙袋",
+              "reading": "かみぶくろ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "小さな",
+              "reading": "ちいさな"
+            },
+            {
+              "text": "丸い",
+              "reading": "まるい"
+            },
+            {
+              "text": "パン"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "一つ",
+              "reading": "ひとつ"
+            },
+            {
+              "text": "入れ",
+              "reading": "いれ"
+            },
+            {
+              "text": "、「"
+            },
+            {
+              "text": "新しい",
+              "reading": "あたらしい"
+            },
+            {
+              "text": "町",
+              "reading": "まち"
+            },
+            {
+              "text": "でも、"
+            },
+            {
+              "text": "朝ごはん",
+              "reading": "あさごはん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れないでください」と"
+            },
+            {
+              "text": "渡",
+              "reading": "わた"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "她在纸袋里放进一个小圆面包，递给他说：“到了新城市，也别忘了吃早饭。”",
+            "en": "She put a small roll in a paper bag and handed it to him. “Don’t forget breakfast in your new town,” she said."
+          }
+        },
+        {
+          "id": "s11",
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "って、"
+            },
+            {
+              "text": "今度",
+              "reading": "こんど"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "名前",
+              "reading": "なまえ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "尋",
+              "reading": "たず"
+            },
+            {
+              "text": "ねた。"
+            },
+            {
+              "text": "扉",
+              "reading": "とびら"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "閉",
+              "reading": "し"
+            },
+            {
+              "text": "まった"
+            },
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "も、"
+            },
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "焼",
+              "reading": "や"
+            },
+            {
+              "text": "きたての"
+            },
+            {
+              "text": "香",
+              "reading": "かお"
+            },
+            {
+              "text": "りを"
+            },
+            {
+              "text": "胸",
+              "reading": "むね"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "抱",
+              "reading": "だ"
+            },
+            {
+              "text": "かずにはいられなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他笑了，并第一次问了她的名字。门关上后，她仍忍不住把刚出炉面包的香气珍藏在心里。",
+            "en": "He smiled and asked her name for the first time. Even after the door closed, she could not help holding the scent of fresh bread close to her heart."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "冬至临近时，早晨五点的车站前仍沉在夜色深处。刚工作一周的她，一边在小面包店摆放刚出炉的面包，一边望向窗外。那位客人每天早上同一时间来，买一杯热牛奶和一个圆面包。他似乎并不是想聊天，每次只是简短地点头致意。即便如此，每当客人来，她还是会搭话说：“今天早上真冷啊。”他的回答只有“是啊”，但两人渐渐开始聊起面包的名字和天气。有一天早晨，过了平时的时间客人仍未出现，她一次次看表。第二天，他稍晚一些来了。他说昨天忙着收拾搬家的行李，所以没能来。“我要搬到很远的地方了。”他说着，比平时更久地低下了头。她在纸袋里放进一个小圆面包，递给他说：“到了新城市，也别忘了吃早饭。”他笑了，并第一次问了她的名字。门关上后，她仍忍不住把刚出炉面包的香气珍藏在心里。",
+    "en": "As the winter solstice approached, the area in front of the station at five in the morning was still sunk in the depths of night. A week into her new job, she arranged freshly baked bread in the little bakery and looked out the window. The customer came at the same time every morning and bought warm milk and a round roll. He did not seem to want a conversation; he only gave a brief nod. Still, whenever the customer came in, she said, “It’s cold this morning, isn’t it?” His only reply was “Yes, it is,” but little by little they began talking about bread and the weather. One morning, the customer did not appear even after the usual time, and she checked the clock again and again. The next day he came a little late. He said he had been packing for his move the day before and could not come. “I’m moving far away,” he said, bowing his head for longer than usual. She put a small roll in a paper bag and handed it to him. “Don’t forget breakfast in your new town,” she said. He smiled and asked her name for the first time. Even after the door closed, she could not help holding the scent of fresh bread close to her heart."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "冬至",
+      "reading": "とうじ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "冬至",
+        "en": "winter solstice"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "会釈",
+      "reading": "えしゃく",
+      "part_of_speech": [
+        "noun",
+        "する-verb"
+      ],
+      "meanings": {
+        "zh-Hans": "点头致意",
+        "en": "a nod of greeting"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "交わす",
+      "reading": "かわす",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "交谈；交换",
+        "en": "exchange; trade"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "荷造り",
+      "reading": "にづくり",
+      "part_of_speech": [
+        "noun",
+        "する-verb"
+      ],
+      "meanings": {
+        "zh-Hans": "打包行李",
+        "en": "packing (luggage)"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "ずにはいられない",
+      "reading": "ずにはいられない",
+      "part_of_speech": [
+        "expression"
+      ],
+      "meanings": {
+        "zh-Hans": "忍不住；不得不",
+        "en": "cannot help doing"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜わけではない",
+      "explanation": {
+        "zh-Hans": "表示并非如此、并不一定如此，常用于部分否定。",
+        "en": "Indicates that something is not necessarily or entirely the case."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形＋わけではない；い形容词普通形＋わけではない；な形容词／名词＋なわけではない。",
+        "en": "Plain verb or い-adjective + わけではない; な-adjective or noun + なわけではない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "会話",
+              "reading": "かいわ"
+            },
+            {
+              "text": "をしたい"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "ではないらしく、"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "はいつも"
+            },
+            {
+              "text": "短く",
+              "reading": "みじかく"
+            },
+            {
+              "text": "会釈",
+              "reading": "えしゃく"
+            },
+            {
+              "text": "するだけだった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他似乎并不是想聊天，每次只是简短地点头致意。",
+            "en": "He did not seem to want a conversation; he only gave a brief nod."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "〜たびに",
+      "explanation": {
+        "zh-Hans": "表示每当某事发生，就会伴随另一件事。",
+        "en": "Means whenever one event occurs, another event accompanies it."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋たびに；名词＋のたびに。",
+        "en": "Verb dictionary form + たびに; noun + のたびに."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "それでも"
+            },
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "客",
+              "reading": "きゃく"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "来",
+              "reading": "く"
+            },
+            {
+              "text": "るたびに「"
+            },
+            {
+              "text": "今朝",
+              "reading": "けさ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "冷",
+              "reading": "ひ"
+            },
+            {
+              "text": "えますね」と"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "をかけた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即便如此，每当客人来，她还是会搭话说：“今天早上真冷啊。”",
+            "en": "Still, whenever the customer came in, she said, “It’s cold this morning, isn’t it?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "pattern": "〜ようになる",
+      "explanation": {
+        "zh-Hans": "表示能力、习惯或状态逐渐发生变化。",
+        "en": "Describes a gradual change in ability, habit, or state."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形／ない形＋ようになる。",
+        "en": "Verb dictionary form or negative form + ようになる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "少し",
+              "reading": "すこし"
+            },
+            {
+              "text": "ずつ、"
+            },
+            {
+              "text": "パン"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "名前",
+              "reading": "なまえ"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "天気",
+              "reading": "てんき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "交",
+              "reading": "か"
+            },
+            {
+              "text": "わすようになった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "两人渐渐开始聊起面包的名字和天气。",
+            "en": "Little by little they began talking about bread and the weather."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4",
+      "pattern": "〜ずにはいられない",
+      "explanation": {
+        "zh-Hans": "表示感情或情形使人无法抑制某个动作，相当于“忍不住……”。",
+        "en": "Expresses being unable to resist doing something due to one's feelings or circumstances."
+      },
+      "formation": {
+        "zh-Hans": "动词ない形去掉ない＋ずにはいられない；する变为せずにはいられない。",
+        "en": "Negative verb stem without ない + ずにはいられない; する becomes せずにはいられない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "扉",
+              "reading": "とびら"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "閉",
+              "reading": "し"
+            },
+            {
+              "text": "まった"
+            },
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "も、"
+            },
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "焼",
+              "reading": "や"
+            },
+            {
+              "text": "きたての"
+            },
+            {
+              "text": "香",
+              "reading": "かお"
+            },
+            {
+              "text": "りを"
+            },
+            {
+              "text": "胸",
+              "reading": "むね"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "抱",
+              "reading": "だ"
+            },
+            {
+              "text": "かずにはいられなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "门关上后，她仍忍不住把刚出炉面包的香气珍藏在心里。",
+            "en": "Even after the door closed, she could not help holding the scent of fresh bread close to her heart."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "冬至前の朝を舞台にした純創作の短編。"
+  }
+}
