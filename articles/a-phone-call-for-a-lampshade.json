@@ -1,0 +1,679 @@
+{
+  "schema_version": "1.0.0",
+  "id": "a-phone-call-for-a-lampshade",
+  "date": "2026-12-19",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "ランプのかさを"
+      },
+      {
+        "text": "一",
+        "reading": "ひと"
+      },
+      {
+        "text": "つ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "一个台灯灯罩",
+      "en": "One Lampshade"
+    }
+  },
+  "summary": {
+    "ja": "割れたランプのかさだけを買いたくて、店に電話で注文できるか尋ねる。",
+    "zh-Hans": "台灯灯罩裂了，打电话问店里能不能单独订一个。",
+    "en": "When a lampshade cracks, a caller asks the shop whether they can order a replacement by phone."
+  },
+  "level": "N3",
+  "topics": [
+    "買い物",
+    "電話",
+    "日常生活"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1-1",
+          "segments": [
+            {
+              "text": "机",
+              "reading": "つくえ"
+            },
+            {
+              "text": "のランプのかさが"
+            },
+            {
+              "text": "割",
+              "reading": "わ"
+            },
+            {
+              "text": "れた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "书桌台灯的灯罩裂了。",
+            "en": "The shade on my desk lamp cracked."
+          }
+        },
+        {
+          "id": "s1-2",
+          "segments": [
+            {
+              "text": "捨",
+              "reading": "す"
+            },
+            {
+              "text": "てるには"
+            },
+            {
+              "text": "惜",
+              "reading": "お"
+            },
+            {
+              "text": "しくて、"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "のサイトを"
+            },
+            {
+              "text": "開",
+              "reading": "ひら"
+            },
+            {
+              "text": "いたが、かさだけは"
+            },
+            {
+              "text": "載",
+              "reading": "の"
+            },
+            {
+              "text": "っていなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "扔掉又舍不得，我就打开了买这盏灯的店的网站，可上面没有单卖灯罩。",
+            "en": "It seemed a shame to throw it out, so I opened the shop's website, but the shade wasn't listed separately."
+          }
+        },
+        {
+          "id": "s1-3",
+          "segments": [
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "くとなると"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "二回",
+              "reading": "にかい"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "換",
+              "reading": "か"
+            },
+            {
+              "text": "えるので、まず"
+            },
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "いてみることにした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "要去店里得换乘两次电车，我决定先打电话问问。",
+            "en": "Getting to the shop meant changing trains twice, so I decided to call first."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s2-1",
+          "segments": [
+            {
+              "text": "「お"
+            },
+            {
+              "text": "忙",
+              "reading": "いそが"
+            },
+            {
+              "text": "しいところすみません。ランプのかさだけ"
+            },
+            {
+              "text": "購入",
+              "reading": "こうにゅう",
+              "vocabulary_ids": [
+                "purchase"
+              ]
+            },
+            {
+              "text": "したいのですが、"
+            },
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "注文",
+              "reading": "ちゅうもん",
+              "vocabulary_ids": [
+                "order"
+              ]
+            },
+            {
+              "text": "できますか」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“不好意思打扰您了。我想单买台灯的灯罩，可以电话下单吗？”",
+            "en": "“Sorry to bother you. I'd like to buy just the lampshade. Can I order it over the phone?”"
+          }
+        },
+        {
+          "id": "s2-2",
+          "segments": [
+            {
+              "text": "店員",
+              "reading": "てんいん"
+            },
+            {
+              "text": "さんは"
+            },
+            {
+              "text": "型番",
+              "reading": "かたばん",
+              "vocabulary_ids": [
+                "model-number"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "くと、「お"
+            },
+            {
+              "text": "調",
+              "reading": "しら"
+            },
+            {
+              "text": "べしますので、"
+            },
+            {
+              "text": "少々",
+              "reading": "しょうしょう"
+            },
+            {
+              "text": "お"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "ちください」と"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "店员问了型号后说：“我帮您查一下，请稍等。”",
+            "en": "The clerk asked for the model number and said, “I'll check for you. One moment, please.”"
+          }
+        },
+        {
+          "id": "s2-3",
+          "segments": [
+            {
+              "text": "しばらくして、「"
+            },
+            {
+              "text": "倉庫",
+              "reading": "そうこ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つだけ"
+            },
+            {
+              "text": "在庫",
+              "reading": "ざいこ",
+              "vocabulary_ids": [
+                "stock"
+              ]
+            },
+            {
+              "text": "がございます。"
+            },
+            {
+              "text": "送料",
+              "reading": "そうりょう",
+              "vocabulary_ids": [
+                "shipping"
+              ]
+            },
+            {
+              "text": "はかかりますが、ご"
+            },
+            {
+              "text": "自宅",
+              "reading": "じたく"
+            },
+            {
+              "text": "にお"
+            },
+            {
+              "text": "送",
+              "reading": "おく"
+            },
+            {
+              "text": "りできますよ」と"
+            },
+            {
+              "text": "教",
+              "reading": "おし"
+            },
+            {
+              "text": "えてくれた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "过了一会儿，店员告诉我：“仓库里还剩一个。需要付运费，不过可以寄到您家。”",
+            "en": "A moment later the clerk told me, “We have one left in the warehouse. There's a shipping charge, but we can send it to your home.”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s3-1",
+          "segments": [
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "くまで"
+            },
+            {
+              "text": "数日",
+              "reading": "すうじつ"
+            },
+            {
+              "text": "かかるとのことだったが、すぐに"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "なわけではなかったので、そのまま"
+            },
+            {
+              "text": "注文",
+              "reading": "ちゅうもん",
+              "vocabulary_ids": [
+                "order"
+              ]
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "据说要几天才能送到，但我并不急着用，就直接下单了。",
+            "en": "They said it would take a few days to arrive. I wasn't in a rush, so I went ahead and ordered it."
+          }
+        },
+        {
+          "id": "s3-2",
+          "segments": [
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "いた"
+            },
+            {
+              "text": "晩",
+              "reading": "ばん"
+            },
+            {
+              "text": "、かさを"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "替",
+              "reading": "か"
+            },
+            {
+              "text": "えて"
+            },
+            {
+              "text": "明",
+              "reading": "あ"
+            },
+            {
+              "text": "かりをつけた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "包裹送到的那天晚上，我换上灯罩，打开了灯。",
+            "en": "On the evening the box arrived, I replaced the shade and switched on the lamp."
+          }
+        },
+        {
+          "id": "s3-3",
+          "segments": [
+            {
+              "text": "机",
+              "reading": "つくえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "丸",
+              "reading": "まる"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "光",
+              "reading": "ひかり"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "ってきた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "书桌上又有了和以前一样那一圈圆圆的灯光。",
+            "en": "The same circle of light as before returned to my desk."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "书桌台灯的灯罩裂了。扔掉又舍不得，我就打开了买这盏灯的店的网站，可上面没有单卖灯罩。要去店里得换乘两次电车，我决定先打电话问问。\n\n“不好意思打扰您了。我想单买台灯的灯罩，可以电话下单吗？”店员问了型号后说：“我帮您查一下，请稍等。”过了一会儿，店员告诉我：“仓库里还剩一个。需要付运费，不过可以寄到您家。”\n\n据说要几天才能送到，但我并不急着用，就直接下单了。包裹送到的那天晚上，我换上灯罩，打开了灯。书桌上又有了和以前一样那一圈圆圆的灯光。",
+    "en": "The shade on my desk lamp cracked. It seemed a shame to throw it out, so I opened the shop's website, but the shade wasn't listed separately. Getting to the shop meant changing trains twice, so I decided to call first.\n\n“Sorry to bother you. I'd like to buy just the lampshade. Can I order it over the phone?” The clerk asked for the model number and said, “I'll check for you. One moment, please.” A moment later the clerk told me, “We have one left in the warehouse. There's a shipping charge, but we can send it to your home.”\n\nThey said it would take a few days to arrive. I wasn't in a rush, so I went ahead and ordered it. On the evening the box arrived, I replaced the shade and switched on the lamp. The same circle of light as before returned to my desk."
+  },
+  "vocabulary": [
+    {
+      "id": "purchase",
+      "expression": "購入",
+      "reading": "こうにゅう",
+      "part_of_speech": [
+        "名詞",
+        "サ変"
+      ],
+      "meanings": {
+        "zh-Hans": "购买；比「買う」稍正式",
+        "en": "purchase; a slightly more formal term than 買う"
+      }
+    },
+    {
+      "id": "order",
+      "expression": "注文",
+      "reading": "ちゅうもん",
+      "part_of_speech": [
+        "名詞",
+        "サ変"
+      ],
+      "meanings": {
+        "zh-Hans": "订购、下单",
+        "en": "order; place an order"
+      }
+    },
+    {
+      "id": "model-number",
+      "expression": "型番",
+      "reading": "かたばん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "产品型号",
+        "en": "product model number"
+      }
+    },
+    {
+      "id": "stock",
+      "expression": "在庫",
+      "reading": "ざいこ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "库存、现货",
+        "en": "stock; inventory"
+      }
+    },
+    {
+      "id": "shipping",
+      "expression": "送料",
+      "reading": "そうりょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "运费",
+        "en": "shipping charge"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "tai-no-desu-ga",
+      "pattern": "～たいのですが、…",
+      "explanation": {
+        "zh-Hans": "先说明自己想做什么，再委婉地提出问题或请求。",
+        "en": "State what you would like to do before asking a question or making a polite request."
+      },
+      "formation": {
+        "zh-Hans": "动词ます形去掉ます＋たいのですが。",
+        "en": "Verb stem + たいのですが."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "予約",
+              "reading": "よやく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "変更",
+              "reading": "へんこう"
+            },
+            {
+              "text": "したいのですが、"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "空",
+              "reading": "あ"
+            },
+            {
+              "text": "いていますか。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我想改一下预约，请问明天有空位吗？",
+            "en": "I'd like to change my reservation. Is there any availability tomorrow?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "to-naru-to",
+      "pattern": "～となると",
+      "explanation": {
+        "zh-Hans": "把某种情况当作前提，再说随之而来的结果或麻烦。",
+        "en": "Present a situation as a premise, then describe its consequence or complication."
+      },
+      "formation": {
+        "zh-Hans": "普通形或名词＋となると。",
+        "en": "Plain clause or noun + となると."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "止",
+              "reading": "と"
+            },
+            {
+              "text": "まったとなると、バスで"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "るしかない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果电车停运了，就只能坐公交回家。",
+            "en": "If the trains have stopped running, taking the bus is the only way home."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "user_questions",
+    "notes": "架空の場面。"
+  }
+}
