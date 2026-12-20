@@ -468,14 +468,14 @@
   "grammar": [
     {
       "id": "g1",
-      "pattern": "〜てもいいですか",
+      "pattern": "〜でもいいですか",
       "explanation": {
-        "zh-Hans": "用于请求许可。",
-        "en": "Used to ask for permission."
+        "zh-Hans": "用于询问某个选择或条件是否可以。",
+        "en": "Used to ask whether an option or condition is acceptable."
       },
       "formation": {
-        "zh-Hans": "动词て形＋もいいですか。",
-        "en": "Verb て-form + もいいですか."
+        "zh-Hans": "名词＋でもいいですか。",
+        "en": "Noun + でもいいですか."
       },
       "examples": [
         {
