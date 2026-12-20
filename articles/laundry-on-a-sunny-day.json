@@ -1,0 +1,908 @@
+{
+  "schema_version": "1.0.0",
+  "id": "laundry-on-a-sunny-day",
+  "date": "2026-12-21",
+  "category": "diary",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "晴れた",
+        "reading": "はれた"
+      },
+      {
+        "text": "日",
+        "reading": "ひ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "洗濯",
+        "reading": "せんたく"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "晴天洗衣",
+      "en": "Laundry on a Sunny Day"
+    }
+  },
+  "summary": {
+    "ja": "よく晴れた朝に洗濯を始め、夕方に乾いた衣類を取り込むまでの一日を記す。",
+    "zh-Hans": "记录一个晴朗的早晨开始洗衣，到傍晚收回晒干衣物的一天。",
+    "en": "A small account of a sunny day, from starting the laundry in the morning to bringing in the dry clothes at dusk."
+  },
+  "level": "N3",
+  "topics": [
+    "daily-life",
+    "laundry",
+    "weather"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "開ける",
+              "reading": "あける"
+            },
+            {
+              "text": "と、"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "光",
+              "reading": "ひかり"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "床",
+              "reading": "ゆか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "伸びていた",
+              "reading": "のびていた"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "までの"
+            },
+            {
+              "text": "曇り空",
+              "reading": "くもりぞら",
+              "vocabulary_ids": [
+                "kumorizora"
+              ]
+            },
+            {
+              "text": "がうそのように、"
+            },
+            {
+              "text": "空",
+              "reading": "そら"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "澄みきっている",
+              "reading": "すみきっている",
+              "vocabulary_ids": [
+                "sumikiru"
+              ]
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "打开窗户，晨光铺在地板上。天空清澈，仿佛直到昨天的阴天不曾有过。",
+            "en": "When I opened the window, morning light stretched across the floor. The sky was clear, as if the cloudy weather that lasted until yesterday had never been."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "洗濯物",
+              "reading": "せんたくもの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "籠",
+              "reading": "かご"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "出し",
+              "reading": "だし"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "色",
+              "reading": "いろ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "濃い",
+              "reading": "こい"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "白い",
+              "reading": "しろい"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "分けた",
+              "reading": "わけた"
+            },
+            {
+              "text": "。シャツの"
+            },
+            {
+              "text": "袖",
+              "reading": "そで"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "直し",
+              "reading": "なおし"
+            },
+            {
+              "text": "、ポケットにレシートが"
+            },
+            {
+              "text": "残っていない",
+              "reading": "のこっていない"
+            },
+            {
+              "text": "か、"
+            },
+            {
+              "text": "一つずつ",
+              "reading": "ひとつずつ"
+            },
+            {
+              "text": "確かめる",
+              "reading": "たしかめる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我把衣物从洗衣篮里拿出来，分成颜色深的和白色的。理好衬衫袖子，又逐件确认口袋里没有落下收据。",
+            "en": "I took the clothes from the basket and separated the dark colors from the whites. I straightened the shirt sleeves and checked each pocket for forgotten receipts."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "ベランダにでると、"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "強すぎず",
+              "reading": "つよすぎず"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "洗濯物",
+              "reading": "せんたくもの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "干す",
+              "reading": "ほす",
+              "vocabulary_ids": [
+                "hosu"
+              ]
+            },
+            {
+              "text": "にはよい"
+            },
+            {
+              "text": "具合",
+              "reading": "ぐあい"
+            },
+            {
+              "text": "だった。シャツのしわをのばしてハンガーにかけ、タオルは"
+            },
+            {
+              "text": "広げて",
+              "reading": "ひろげて"
+            },
+            {
+              "text": "並べた",
+              "reading": "ならべた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "走到阳台，风不大不小，正适合晾衣服。我抚平衬衫的褶皱挂上衣架，把毛巾展开排好。",
+            "en": "On the balcony, the breeze was just right for hanging clothes. I smoothed the shirts onto hangers and spread the towels out in a row."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "干す",
+              "reading": "ほす",
+              "vocabulary_ids": [
+                "hosu"
+              ]
+            },
+            {
+              "text": "順番",
+              "reading": "じゅんばん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "変える",
+              "reading": "かえる"
+            },
+            {
+              "text": "だけで、"
+            },
+            {
+              "text": "乾き方",
+              "reading": "かわきかた",
+              "vocabulary_ids": [
+                "kawakikata"
+              ]
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "違う",
+              "reading": "ちがう"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "間",
+              "reading": "あいだ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "少し",
+              "reading": "すこし"
+            },
+            {
+              "text": "開け",
+              "reading": "あけ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "光",
+              "reading": "ひかり"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "通る",
+              "reading": "とおる"
+            },
+            {
+              "text": "ようにした。あとは"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "任せて",
+              "reading": "まかせて"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "部屋",
+              "reading": "へや"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "掃除",
+              "reading": "そうじ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "済ませた",
+              "reading": "すませた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "只要改变晾晒的顺序，干燥的情况也会不同。我在衣物间留出空隙，让阳光和空气能够通过。之后交给天气，先把房间打扫完。",
+            "en": "Even changing the order of the clothes affects how they dry. I left some space between them for sunlight and air, then left them outside and finished cleaning the room."
+          },
+          "grammar_ids": [
+            "dake",
+            "youni"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "夕方",
+              "reading": "ゆうがた"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "光",
+              "reading": "ひかり"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "柔らかく",
+              "reading": "やわらかく"
+            },
+            {
+              "text": "なったころ、ベランダへ"
+            },
+            {
+              "text": "出た",
+              "reading": "でた"
+            },
+            {
+              "text": "。シャツもタオルもよく"
+            },
+            {
+              "text": "乾き",
+              "reading": "かわき"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "太陽",
+              "reading": "たいよう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "匂い",
+              "reading": "におい"
+            },
+            {
+              "text": "がするように"
+            },
+            {
+              "text": "思えた",
+              "reading": "おもえた"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "取り込む",
+              "reading": "とりこむ",
+              "vocabulary_ids": [
+                "tatorikomu"
+              ]
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に、しばらく"
+            },
+            {
+              "text": "夕暮れ",
+              "reading": "ゆうぐれ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "揺れる",
+              "reading": "ゆれる"
+            },
+            {
+              "text": "洗濯物",
+              "reading": "せんたくもの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "眺めた",
+              "reading": "ながめた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "傍晚，阳光变柔和时，我走到阳台。衬衫和毛巾都干透了，仿佛带着太阳的气味。收进来之前，我看了一会儿衣物在暮风中摇曳。",
+            "en": "In the evening, when the light had softened, I went out to the balcony. The shirts and towels were thoroughly dry and seemed to carry the scent of sunshine. Before bringing them in, I watched the laundry sway in the evening breeze for a while."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "取り込んだ",
+              "reading": "とりこんだ",
+              "vocabulary_ids": [
+                "tatorikomu"
+              ]
+            },
+            {
+              "text": "服",
+              "reading": "ふく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "椅子",
+              "reading": "いす"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "重ね",
+              "reading": "かさね"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "一つずつ",
+              "reading": "ひとつずつ"
+            },
+            {
+              "text": "畳んだ",
+              "reading": "たたんだ",
+              "vocabulary_ids": [
+                "tatamu"
+              ]
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "袖",
+              "reading": "そで"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "襟",
+              "reading": "えり"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "揃える",
+              "reading": "そろえる",
+              "vocabulary_ids": [
+                "soroeru"
+              ]
+            },
+            {
+              "text": "と、"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "一手間",
+              "reading": "ひとてま",
+              "vocabulary_ids": [
+                "hitotema"
+              ]
+            },
+            {
+              "text": "がきれいな"
+            },
+            {
+              "text": "形",
+              "reading": "かたち"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "返ってくる",
+              "reading": "かえってくる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我把收回来的衣服叠在椅子上，逐件折好。袖子和衣领整理齐整后，早晨花的那点工夫便以整洁的样子回到了眼前。",
+            "en": "I stacked the clothes on a chair and folded them one by one. Once the sleeves and collars were aligned, the small effort from the morning returned in a neat form."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "特別",
+              "reading": "とくべつ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "出来事",
+              "reading": "できごと"
+            },
+            {
+              "text": "はなかった。それでも、"
+            },
+            {
+              "text": "一日",
+              "reading": "いちにち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "丁寧",
+              "reading": "ていねい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "使った",
+              "reading": "つかった"
+            },
+            {
+              "text": "という"
+            },
+            {
+              "text": "気持ち",
+              "reading": "きもち"
+            },
+            {
+              "text": "になった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这一天没有特别的事情。即便如此，我还是觉得自己认真地度过了一天。",
+            "en": "Nothing out of the ordinary happened. Even so, I felt that I had spent the day with care."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "打开窗户，晨光铺在地板上。天空清澈，仿佛直到昨天的阴天不曾有过。我把衣物从洗衣篮里拿出来，分成颜色深的和白色的。理好衬衫袖子，又逐件确认口袋里没有落下收据。走到阳台，风不大不小，正适合晾衣服。我抚平衬衫的褶皱挂上衣架，把毛巾展开排好。只要改变晾晒的顺序，干燥的情况也会不同。我在衣物间留出空隙，让阳光和空气能够通过。之后交给天气，先把房间打扫完。傍晚，阳光变柔和时，我走到阳台。衬衫和毛巾都干透了，仿佛带着太阳的气味。收进来之前，我看了一会儿衣物在暮风中摇曳。我把收回来的衣服叠在椅子上，逐件折好。袖子和衣领整理齐整后，早晨花的那点工夫便以整洁的样子回到了眼前。这一天没有特别的事情。即便如此，我还是觉得自己认真地度过了一天。",
+    "en": "When I opened the window, morning light stretched across the floor. The sky was clear, as if the cloudy weather that lasted until yesterday had never been. I took the clothes from the basket and separated the dark colors from the whites. I straightened the shirt sleeves and checked each pocket for forgotten receipts. On the balcony, the breeze was just right for hanging clothes. I smoothed the shirts onto hangers and spread the towels out in a row. Even changing the order of the clothes affects how they dry. I left some space between them for sunlight and air, then left them outside and finished cleaning the room. In the evening, when the light had softened, I went out to the balcony. The shirts and towels were thoroughly dry and seemed to carry the scent of sunshine. Before bringing them in, I watched the laundry sway in the evening breeze for a while. I stacked the clothes on a chair and folded them one by one. Once the sleeves and collars were aligned, the small effort from the morning returned in a neat form. Nothing out of the ordinary happened. Even so, I felt that I had spent the day with care."
+  },
+  "vocabulary": [
+    {"id": "shatsu", "expression": "シャツ", "reading": "シャツ", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "衬衫", "en": "shirt"}, "loanword": {"japanese_reading": "シャツ", "origin_status": "known", "source_language": "en", "source_word": "shirt", "source_pronunciation_ipa": "/ʃɜːrt/", "explanation": {"zh-Hans": "来自英语 shirt。", "en": "From English shirt."}}},
+    {"id": "poketto", "expression": "ポケット", "reading": "ポケット", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "口袋", "en": "pocket"}, "loanword": {"japanese_reading": "ポケット", "origin_status": "known", "source_language": "en", "source_word": "pocket", "source_pronunciation_ipa": "/ˈpɑːkɪt/", "explanation": {"zh-Hans": "来自英语 pocket。", "en": "From English pocket."}}},
+    {"id": "reshiito", "expression": "レシート", "reading": "レシート", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "收据", "en": "receipt"}, "loanword": {"japanese_reading": "レシート", "origin_status": "known", "source_language": "en", "source_word": "receipt", "source_pronunciation_ipa": "/rɪˈsiːt/", "explanation": {"zh-Hans": "来自英语 receipt。", "en": "From English receipt."}}},
+    {"id": "beranda", "expression": "ベランダ", "reading": "ベランダ", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "阳台", "en": "balcony; veranda"}, "loanword": {"japanese_reading": "ベランダ", "origin_status": "unknown", "explanation": {"zh-Hans": "来源暂不确定。", "en": "The immediate source is uncertain."}}},
+    {"id": "hangaa", "expression": "ハンガー", "reading": "ハンガー", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "衣架", "en": "clothes hanger"}, "loanword": {"japanese_reading": "ハンガー", "origin_status": "known", "source_language": "en", "source_word": "hanger", "source_pronunciation_ipa": "/ˈhæŋər/", "explanation": {"zh-Hans": "来自英语 hanger。", "en": "From English hanger."}}},
+    {"id": "taoru", "expression": "タオル", "reading": "タオル", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "毛巾", "en": "towel"}, "loanword": {"japanese_reading": "タオル", "origin_status": "known", "source_language": "en", "source_word": "towel", "source_pronunciation_ipa": "/ˈtaʊəl/", "explanation": {"zh-Hans": "来自英语 towel。", "en": "From English towel."}}},
+    {
+      "id": "kumorizora",
+      "expression": "曇り空",
+      "reading": "くもりぞら",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "阴天的天空",
+        "en": "cloudy sky"
+      }
+    },
+    {
+      "id": "sumikiru",
+      "expression": "澄みきる",
+      "reading": "すみきる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "清澈无比",
+        "en": "be perfectly clear"
+      }
+    },
+    {
+      "id": "hosu",
+      "expression": "干す",
+      "reading": "ほす",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "晾晒",
+        "en": "hang out to dry"
+      }
+    },
+    {
+      "id": "kawakikata",
+      "expression": "乾き方",
+      "reading": "かわきかた",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "干燥的方式或程度",
+        "en": "way or degree of drying"
+      }
+    },
+    {
+      "id": "tatorikomu",
+      "expression": "取り込む",
+      "reading": "とりこむ",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "收回（晾晒的衣物）",
+        "en": "bring in (laundry)"
+      }
+    },
+    {
+      "id": "tatamu",
+      "expression": "畳む",
+      "reading": "たたむ",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "折叠",
+        "en": "fold"
+      }
+    },
+    {
+      "id": "hitotema",
+      "expression": "一手間",
+      "reading": "ひとてま",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "一点额外的工夫",
+        "en": "a little extra effort"
+      }
+    },
+    {
+      "id": "soroeru",
+      "expression": "揃える",
+      "reading": "そろえる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "整理整齐",
+        "en": "put in order; align"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "youni",
+      "pattern": "～ようにする",
+      "explanation": {
+        "zh-Hans": "表示有意识地采取措施，使某种状态得以实现。",
+        "en": "Expresses taking deliberate action to bring about a state."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形或ない形＋ようにする",
+        "en": "Verb dictionary form or negative form + ようにする"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "開けて",
+              "reading": "あけて"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "通る",
+              "reading": "とおる"
+            },
+            {
+              "text": "ようにした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我打开窗户，让风能够通过。",
+            "en": "I opened the window to let the breeze through."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dake",
+      "pattern": "～だけで",
+      "explanation": {
+        "zh-Hans": "表示仅凭某个行为或条件就产生结果。",
+        "en": "Indicates that an action or condition alone produces a result."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形＋だけで",
+        "en": "Verb plain form + だけで"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "並べ方",
+              "reading": "ならべかた"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "変える",
+              "reading": "かえる"
+            },
+            {
+              "text": "だけで、"
+            },
+            {
+              "text": "見た目",
+              "reading": "みため"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "変わる",
+              "reading": "かわる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "只要改变排列方式，外观就会改变。",
+            "en": "Just changing the arrangement changes how it looks."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}

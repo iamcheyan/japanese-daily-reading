@@ -1,0 +1,849 @@
+{
+  "schema_version": "1.0.0",
+  "id": "the-night-bus-to-the-coast",
+  "date": "2026-12-21",
+  "category": "fiction",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "海辺",
+        "reading": "うみべ"
+      },
+      {
+        "text": "へ"
+      },
+      {
+        "text": "向",
+        "reading": "む"
+      },
+      {
+        "text": "かう"
+      },
+      {
+        "text": "夜行",
+        "reading": "やこう"
+      },
+      {
+        "text": "バス"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "开往海边的夜班巴士",
+      "en": "The Night Bus to the Coast"
+    }
+  },
+  "summary": {
+    "ja": "海辺へ向かう夜行バスで出会った二人。短い会話の後、夜明け前の水平線が見えてくる。",
+    "zh-Hans": "两人在开往海边的夜班巴士上相遇。短暂交谈后，黎明前的海平线映入眼帘。",
+    "en": "Two passengers meet on a night bus to the coast. After a brief conversation, the horizon comes into view before dawn."
+  },
+  "level": "N3",
+  "topics": [
+    "fiction",
+    "daily-life"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "真夜中",
+              "reading": "まよなか"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "バス"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "町",
+              "reading": "まち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "灯",
+              "reading": "あか"
+            },
+            {
+              "text": "りを"
+            },
+            {
+              "text": "後",
+              "reading": "あと",
+              "vocabulary_ids": ["ato-ni-suru"]
+            },
+            {
+              "text": "にして、"
+            },
+            {
+              "text": "海辺",
+              "reading": "うみべ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "町",
+              "reading": "まち"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "かった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "深夜的巴士将城镇的灯火抛在身后，驶向海边的小镇。",
+            "en": "The midnight bus left the town lights behind and headed for a coastal town."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "窓側",
+              "reading": "まどがわ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "席",
+              "reading": "せき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "座",
+              "reading": "すわ"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "若",
+              "reading": "わか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "女性",
+              "reading": "じょせい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "膝",
+              "reading": "ひざ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "地図",
+              "reading": "ちず"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "何度",
+              "reading": "なんど"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "開",
+              "reading": "ひら"
+            },
+            {
+              "text": "き、"
+            },
+            {
+              "text": "閉",
+              "reading": "と"
+            },
+            {
+              "text": "じた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "坐在靠窗座位上的年轻女子，反复打开又合上膝上的地图。",
+            "en": "A young woman in a window seat opened and closed the map on her lap again and again."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "隣",
+              "reading": "となり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "男性",
+              "reading": "だんせい"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "初",
+              "reading": "はじ"
+            },
+            {
+              "text": "めて"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "くんですか」と"
+            },
+            {
+              "text": "尋",
+              "reading": "たず"
+            },
+            {
+              "text": "ねると"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "はい。"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "海",
+              "reading": "うみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "たくて」と"
+            },
+            {
+              "text": "答",
+              "reading": "こた"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "身旁的男子问她：“你是第一次去吗？”她回答：“是的，想看看清晨的大海。”",
+            "en": "The man beside her asked, “Is this your first time going there?” “Yes. I wanted to see the sea in the morning,” she replied."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "バス"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "休憩所",
+              "reading": "きゅうけいじょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "くと"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "自動販売機",
+              "reading": "じどうはんばいき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "立",
+              "reading": "た"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "止",
+              "reading": "ど"
+            },
+            {
+              "text": "まった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "巴士抵达休息站时，两人在同一台自动售货机前停下了脚步。",
+            "en": "When the bus reached a rest stop, they both stopped in front of the same vending machine."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "温",
+              "reading": "あたた"
+            },
+            {
+              "text": "かい"
+            },
+            {
+              "text": "お茶",
+              "reading": "おちゃ"
+            },
+            {
+              "text": "にしますか」と"
+            },
+            {
+              "text": "男性",
+              "reading": "だんせい"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "いた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“要喝热茶吗？”男子问道。",
+            "en": "“Would you like some hot tea?” the man asked."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "うなずくと"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "二",
+              "reading": "ふた"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "片方",
+              "reading": "かたほう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "渡",
+              "reading": "わた"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "她点点头，他便买了两份，把其中一份递给了她。",
+            "en": "When she nodded, he bought two and handed one to her."
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "この"
+            },
+            {
+              "text": "道",
+              "reading": "みち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "何度",
+              "reading": "なんど"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "通",
+              "reading": "とお"
+            },
+            {
+              "text": "りました。"
+            },
+            {
+              "text": "眠",
+              "reading": "ねむ"
+            },
+            {
+              "text": "れない"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "海",
+              "reading": "うみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "くんです」と"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“这条路，我走过很多次。睡不着的夜晚，我就去看海。”他笑着说。",
+            "en": "“I’ve traveled this road many times. On nights when I can’t sleep, I go to see the sea,” he said with a smile."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "再",
+              "reading": "ふたた"
+            },
+            {
+              "text": "び"
+            },
+            {
+              "text": "走",
+              "reading": "はし"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "すと"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "会話",
+              "reading": "かいわ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "途切",
+              "reading": "とぎ"
+            },
+            {
+              "text": "れたが"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "車内",
+              "reading": "しゃない"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "暗",
+              "reading": "くら"
+            },
+            {
+              "text": "さは"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "和",
+              "reading": "やわ"
+            },
+            {
+              "text": "らいだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "巴士再次开动后，交谈中断了，车厢里的黑暗却似乎柔和了一些。",
+            "en": "Once the bus started moving again, their conversation stopped, but the darkness inside felt a little softer."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "夜明",
+              "reading": "よあ"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "こうに"
+            },
+            {
+              "text": "水平線",
+              "reading": "すいへいせん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "薄",
+              "reading": "うす"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "青",
+              "reading": "あお"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "めた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "黎明前，窗外的海平线开始泛起淡淡的蓝色。",
+            "en": "Before dawn, the horizon beyond the window began to turn faintly blue."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "地図",
+              "reading": "ちず"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "たたみ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "今度",
+              "reading": "こんど"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "だけを"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "她收起地图，这一次只望着窗外。",
+            "en": "She folded the map and this time looked only out the window."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "深夜的巴士将城镇的灯火抛在身后，驶向海边的小镇。\n坐在靠窗座位上的年轻女子，反复打开又合上膝上的地图。\n身旁的男子问她：“你是第一次去吗？”她回答：“是的，想看看清晨的大海。”\n巴士抵达休息站时，两人在同一台自动售货机前停下了脚步。\n“要喝热茶吗？”男子问道。\n她点点头，他便买了两份，把其中一份递给了她。\n“这条路，我走过很多次。睡不着的夜晚，我就去看海。”他笑着说。\n巴士再次开动后，交谈中断了，车厢里的黑暗却似乎柔和了一些。\n黎明前，窗外的海平线开始泛起淡淡的蓝色。\n她收起地图，这一次只望着窗外。",
+    "en": "The midnight bus left the town lights behind and headed for a coastal town.\nA young woman in a window seat opened and closed the map on her lap again and again.\nThe man beside her asked, “Is this your first time going there?” “Yes. I wanted to see the sea in the morning,” she replied.\nWhen the bus reached a rest stop, they both stopped in front of the same vending machine.\n“Would you like some hot tea?” the man asked.\nWhen she nodded, he bought two and handed one to her.\n“I’ve traveled this road many times. On nights when I can’t sleep, I go to see the sea,” he said with a smile.\nOnce the bus started moving again, their conversation stopped, but the darkness inside felt a little softer.\nBefore dawn, the horizon beyond the window began to turn faintly blue.\nShe folded the map and this time looked only out the window."
+  },
+  "vocabulary": [
+    {
+      "id": "yakou",
+      "expression": "夜行",
+      "reading": "やこう",
+      "part_of_speech": ["noun"],
+      "meanings": {"zh-Hans": "夜间行驶；夜行", "en": "traveling overnight; overnight service"}
+    },
+    {
+      "id": "ato-ni-suru",
+      "expression": "後にする",
+      "reading": "あとにする",
+      "part_of_speech": ["expression"],
+      "meanings": {"zh-Hans": "留在身后；抛在后面", "en": "leave behind"}
+    },
+    {
+      "id": "madogawa",
+      "expression": "窓側",
+      "reading": "まどがわ",
+      "part_of_speech": ["noun"],
+      "meanings": {"zh-Hans": "靠窗的一侧", "en": "window side"}
+    },
+    {
+      "id": "tachidomaru",
+      "expression": "立ち止まる",
+      "reading": "たちどまる",
+      "part_of_speech": ["verb"],
+      "meanings": {"zh-Hans": "停下脚步", "en": "stop walking"}
+    },
+    {
+      "id": "katahou",
+      "expression": "片方",
+      "reading": "かたほう",
+      "part_of_speech": ["noun"],
+      "meanings": {"zh-Hans": "一方；其中一个", "en": "one of a pair; one side"}
+    },
+    {
+      "id": "togireru",
+      "expression": "途切れる",
+      "reading": "とぎれる",
+      "part_of_speech": ["verb"],
+      "meanings": {"zh-Hans": "中断；断断续续", "en": "be interrupted; break off"}
+    },
+    {
+      "id": "yawaragu",
+      "expression": "和らぐ",
+      "reading": "やわらぐ",
+      "part_of_speech": ["verb"],
+      "meanings": {"zh-Hans": "缓和；变柔和", "en": "soften; ease"}
+    },
+    {
+      "id": "suiheisen",
+      "expression": "水平線",
+      "reading": "すいへいせん",
+      "part_of_speech": ["noun"],
+      "meanings": {"zh-Hans": "海平线", "en": "horizon at sea"}
+    }
+  ],
+  "grammar": [
+    {
+      "id": "to-sequence",
+      "pattern": "〜と",
+      "explanation": {"zh-Hans": "表示前项发生后，随即出现后项；也可用于叙述发现的情况。", "en": "Marks an event followed immediately by another event or a discovery."},
+      "formation": {"zh-Hans": "动词普通形非过去式＋と。", "en": "Non-past plain verb + と."},
+      "examples": [{"segments": [{"text": "バスが"}, {"text": "着", "reading": "つ"}, {"text": "くと、"}, {"text": "二人", "reading": "ふたり"}, {"text": "は"}, {"text": "降", "reading": "お"}, {"text": "りた。"}], "translations": {"zh-Hans": "巴士一到，两人就下了车。", "en": "When the bus arrived, they got off."}}]
+    },
+    {
+      "id": "ni-suru",
+      "pattern": "〜にする",
+      "explanation": {"zh-Hans": "表示从可选项中作出选择；疑问形式可以询问对方的选择。", "en": "Expresses choosing an option; the question form can ask someone what they would like."},
+      "formation": {"zh-Hans": "名词＋にする。", "en": "Noun + にする."},
+      "examples": [{"segments": [{"text": "お"}, {"text": "茶", "reading": "ちゃ"}, {"text": "にします。"}], "translations": {"zh-Hans": "我选茶。", "en": "I'll have tea."}}]
+    },
+    {
+      "id": "verb-ni-iku",
+      "pattern": "〜に行く",
+      "explanation": {"zh-Hans": "表示为了做某事而去某处。", "en": "Expresses going somewhere in order to do something."},
+      "formation": {"zh-Hans": "动词ます形去掉ます＋に行く。", "en": "Verb ます-stem + に行く."},
+      "examples": [{"segments": [{"text": "海", "reading": "うみ"}, {"text": "を"}, {"text": "見", "reading": "み"}, {"text": "に"}, {"text": "行", "reading": "い"}, {"text": "きます。"}], "translations": {"zh-Hans": "去看海。", "en": "I'll go to see the sea."}}]
+    },
+    {
+      "id": "hajimeru",
+      "pattern": "〜始める",
+      "explanation": {"zh-Hans": "表示某个动作或变化开始。", "en": "Indicates that an action or change begins."},
+      "formation": {"zh-Hans": "动词ます形去掉ます＋始める。", "en": "Verb ます-stem + 始める."},
+      "examples": [{"segments": [{"text": "空", "reading": "そら"}, {"text": "が"}, {"text": "明", "reading": "あか"}, {"text": "るくなり"}, {"text": "始", "reading": "はじ"}, {"text": "めた。"}], "translations": {"zh-Hans": "天空开始亮起来。", "en": "The sky began to brighten."}}]
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}

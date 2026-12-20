@@ -1,0 +1,849 @@
+{
+  "schema_version": "1.0.0",
+  "id": "grandmas-sewing-box",
+  "date": "2026-12-21",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "祖母の裁縫箱",
+        "reading": "そぼのさいほうばこ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "祖母的针线盒",
+      "en": "Grandma’s Sewing Box"
+    }
+  },
+  "summary": {
+    "ja": "引っ越しの片づけで見つけた祖母の裁縫箱から、服を直してもらった日の記憶がよみがえる。",
+    "zh-Hans": "搬家收拾时发现祖母的针线盒，让我想起她为我缝补衣服的日子。",
+    "en": "A sewing box found while packing brings back memories of Grandma mending clothes for me."
+  },
+  "level": "N3",
+  "topics": [
+    "story",
+    "daily-life"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "越",
+              "reading": "こ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "片",
+              "reading": "かた"
+            },
+            {
+              "text": "づけていると"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "棚",
+              "reading": "たな"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "奥",
+              "reading": "おく"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "木",
+              "reading": "き"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "てきた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "收拾搬家行李时，我在架子深处发现了一个木盒。",
+            "en": "While sorting through things for the move, I found a wooden box at the back of a shelf."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "祖母",
+              "reading": "そぼ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "裁縫箱",
+              "reading": "さいほうばこ"
+            },
+            {
+              "text": "だった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那是祖母的针线盒。",
+            "en": "It was Grandma’s sewing box."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "ふたを"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "けると"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "赤",
+              "reading": "あか"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "紺",
+              "reading": "こん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "糸",
+              "reading": "いと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "糸巻",
+              "reading": "いとま"
+            },
+            {
+              "text": "きに"
+            },
+            {
+              "text": "巻",
+              "reading": "ま"
+            },
+            {
+              "text": "かれて"
+            },
+            {
+              "text": "並",
+              "reading": "なら"
+            },
+            {
+              "text": "び、"
+            },
+            {
+              "text": "底",
+              "reading": "そこ"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "色",
+              "reading": "いろ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "違",
+              "reading": "ちが"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "ボタン"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "いくつも"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "っていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "打开盖子，只见红色、藏青色等丝线缠在小线轴上，排列在盒里，盒底还留着好几颗不同颜色的纽扣。",
+            "en": "When I opened the lid, red, navy and other colored threads lay wound on small spools, and several buttons of different colors remained at the bottom."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "子供",
+              "reading": "こども"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ころ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "祖母",
+              "reading": "そぼ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "れた"
+            },
+            {
+              "text": "ボタン"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "すぐ"
+            },
+            {
+              "text": "捨",
+              "reading": "す"
+            },
+            {
+              "text": "てず"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "似",
+              "reading": "に"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "ものを"
+            },
+            {
+              "text": "探",
+              "reading": "さが"
+            },
+            {
+              "text": "して"
+            },
+            {
+              "text": "くれた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "小时候，祖母不会马上扔掉掉下来的纽扣，还会从盒子里为我找出相似的纽扣。",
+            "en": "When I was a child, Grandma wouldn’t immediately throw away buttons that had come off; she would also find similar ones for me in the box."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "服",
+              "reading": "ふく"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "長",
+              "reading": "なが"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "着",
+              "reading": "き"
+            },
+            {
+              "text": "られるように"
+            },
+            {
+              "text": "ね」と"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "いながら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "針",
+              "reading": "はり"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "糸",
+              "reading": "いと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "通",
+              "reading": "とお"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "迷",
+              "reading": "まよ"
+            },
+            {
+              "text": "わなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "她一边说着“这样衣服就能穿得久一点”，一边毫不迟疑地穿针引线。",
+            "en": "“So you can wear your clothes longer,” she would say, her hands threading the needle without hesitation."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "角",
+              "reading": "かど"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "傷",
+              "reading": "きず"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "あった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "盒子的一角有一道小划痕。",
+            "en": "There was a small scratch on one corner of the box."
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "いで"
+            },
+            {
+              "text": "針",
+              "reading": "はり"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "探",
+              "reading": "さが"
+            },
+            {
+              "text": "した"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "祖母",
+              "reading": "そぼ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "机",
+              "reading": "つくえ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "として"
+            },
+            {
+              "text": "しまった"
+            },
+            {
+              "text": "跡",
+              "reading": "あと"
+            },
+            {
+              "text": "だ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那是有一天我急着找针时，祖母不小心把盒子从桌上碰落留下的痕迹。",
+            "en": "It was the mark left when Grandma accidentally dropped the box off the table one day as I hurried to look for a needle."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "祖母",
+              "reading": "そぼ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "中身",
+              "reading": "なかみ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "無事",
+              "reading": "ぶじ"
+            },
+            {
+              "text": "なら"
+            },
+            {
+              "text": "いいの」と"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "救",
+              "reading": "すく"
+            },
+            {
+              "text": "われた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "祖母笑着说：“只要里面的东西没事就好。”这句话让我松了一口气。",
+            "en": "Grandma smiled and said, “As long as what’s inside is all right, that’s what matters,” and her words comforted me."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "越",
+              "reading": "こ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "って"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "選",
+              "reading": "えら"
+            },
+            {
+              "text": "ぶ"
+            },
+            {
+              "text": "時",
+              "reading": "とき"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "これを"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "挑选要带去新家的盒子时，比起新的，我留下了这个。",
+            "en": "When choosing which box to take to my new home, I kept this one rather than a newer one."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "糸",
+              "reading": "いと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "色",
+              "reading": "いろ"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ボタン"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "形",
+              "reading": "かたち"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "揃",
+              "reading": "そろ"
+            },
+            {
+              "text": "って"
+            },
+            {
+              "text": "いない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "线的颜色和纽扣的形状都不统一。",
+            "en": "The thread colors and button shapes don’t match."
+          }
+        },
+        {
+          "id": "s11",
+          "segments": [
+            {
+              "text": "それでも"
+            },
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "ける"
+            },
+            {
+              "text": "たび"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "祖母",
+              "reading": "そぼ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "服",
+              "reading": "ふく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "直",
+              "reading": "なお"
+            },
+            {
+              "text": "してくれた"
+            },
+            {
+              "text": "午後",
+              "reading": "ごご"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "けさまで"
+            },
+            {
+              "text": "一緒",
+              "reading": "いっしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "ってくる"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "がする。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即便如此，每次打开盒子，我都觉得连同祖母为我缝补衣服的那个下午的宁静也一起回来了。",
+            "en": "Even so, whenever I open the box, I feel as though even the quiet of the afternoon when Grandma mended my clothes comes back to me."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "收拾搬家行李时，我在架子深处发现了一个木盒。那是祖母的针线盒。打开盖子，只见红色、藏青色等丝线缠在小线轴上，排列在盒里，盒底还留着好几颗不同颜色的纽扣。小时候，祖母不会马上扔掉掉下来的纽扣，还会从盒子里为我找出相似的纽扣。她一边说着“这样衣服就能穿得久一点”，一边毫不迟疑地穿针引线。盒子的一角有一道小划痕。那是有一天我急着找针时，祖母不小心把盒子从桌上碰落留下的痕迹。祖母笑着说：“只要里面的东西没事就好。”这句话让我松了一口气。挑选要带去新家的盒子时，比起新的，我留下了这个。线的颜色和纽扣的形状都不统一。即便如此，每次打开盒子，我都觉得连同祖母为我缝补衣服的那个下午的宁静也一起回来了。",
+    "en": "While sorting through things for the move, I found a wooden box at the back of a shelf. It was Grandma’s sewing box. When I opened the lid, red, navy and other colored threads lay wound on small spools, and several buttons of different colors remained at the bottom. When I was a child, Grandma wouldn’t immediately throw away buttons that had come off; she would also find similar ones for me in the box. “So you can wear your clothes longer,” she would say, her hands threading the needle without hesitation. There was a small scratch on one corner of the box. It was the mark left when Grandma accidentally dropped the box off the table one day as I hurried to look for a needle. Grandma smiled and said, “As long as what’s inside is all right, that’s what matters,” and her words comforted me. When choosing which box to take to my new home, I kept this one rather than a newer one. The thread colors and button shapes don’t match. Even so, whenever I open the box, I feel as though even the quiet of the afternoon when Grandma mended my clothes comes back to me."
+  },
+  "vocabulary": [
+    {"id": "saihou-bako", "expression": "裁縫箱", "reading": "さいほうばこ", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "针线盒", "en": "sewing box"}},
+    {"id": "katadzukeru", "expression": "片づける", "reading": "かたづける", "part_of_speech": ["動詞"], "meanings": {"zh-Hans": "整理；收拾", "en": "to tidy up; to put in order"}},
+    {"id": "itomaki", "expression": "糸巻き", "reading": "いとまき", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "线轴", "en": "thread spool"}},
+    {"id": "hari-ni-ito", "expression": "針に糸を通す", "reading": "はりにいとをとおす", "part_of_speech": ["表現"], "meanings": {"zh-Hans": "穿针引线", "en": "to thread a needle"}},
+    {"id": "nakami", "expression": "中身", "reading": "なかみ", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "里面的东西；内容物", "en": "contents"}},
+    {"id": "buji", "expression": "無事", "reading": "ぶじ", "part_of_speech": ["名詞", "な形容詞"], "meanings": {"zh-Hans": "平安；完好无损", "en": "safe; undamaged"}},
+    {"id": "sorou", "expression": "揃う", "reading": "そろう", "part_of_speech": ["動詞"], "meanings": {"zh-Hans": "一致；齐全", "en": "to match; to be complete"}},
+    {"id": "shizukesa", "expression": "静けさ", "reading": "しずけさ", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "宁静", "en": "quiet; stillness"}},
+    {"id": "botan", "expression": "ボタン", "reading": "ボタン", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "纽扣", "en": "button"}, "loanword": {"japanese_reading": "ボタン", "origin_status": "known", "source_language": "pt", "source_word": "botão", "explanation": {"zh-Hans": "来自葡萄牙语 botão，指纽扣。", "en": "From Portuguese botão, meaning a button."}}}
+  ],
+  "grammar": [
+    {"id": "to-discovery", "pattern": "～ていると", "explanation": {"zh-Hans": "表示在持续做某事时，发生了后项的发现或变化。", "en": "While an action is in progress, a discovery or change occurs."}, "formation": {"zh-Hans": "动词て形＋いると。", "en": "Verb te-form + いると."}, "examples": [{"segments": [{"text": "本", "reading": "ほん"}, {"text": "を"}, {"text": "読", "reading": "よ"}, {"text": "んでいると、"}, {"text": "電話", "reading": "でんわ"}, {"text": "が"}, {"text": "鳴", "reading": "な"}, {"text": "った。"}], "translations": {"zh-Hans": "看书时，电话响了。", "en": "While I was reading, the phone rang."}}]},
+    {"id": "zu", "pattern": "～ず", "explanation": {"zh-Hans": "表示不做前项，常相当于～ないで；也可连接两个对照的行为。文中指祖母不马上扔掉纽扣，而是找相似的纽扣。", "en": "Negates the preceding action, often like ～ないで; it can also link contrasting actions. Here Grandma does not throw the button away immediately, but looks for a similar one."}, "formation": {"zh-Hans": "动词ない形去掉ない＋ず；する变为せず。", "en": "Replace ない in the verb’s negative form with ず; する becomes せず."}, "examples": [{"segments": [{"text": "朝", "reading": "あさ"}, {"text": "ごはんを"}, {"text": "食", "reading": "た"}, {"text": "べずに"}, {"text": "出", "reading": "で"}, {"text": "かけた。"}], "translations": {"zh-Hans": "没吃早饭就出门了。", "en": "I went out without eating breakfast."}}]},
+    {"id": "te-kureru", "pattern": "～てくれる", "explanation": {"zh-Hans": "表示别人为说话人或其一方做某事，常含感激之意。", "en": "Someone does something for the speaker or someone close to them, often with a sense of appreciation."}, "formation": {"zh-Hans": "动词て形＋くれる。", "en": "Verb te-form + くれる."}, "examples": [{"segments": [{"text": "友達", "reading": "ともだち"}, {"text": "が"}, {"text": "手伝", "reading": "てつだ"}, {"text": "ってくれた。"}], "translations": {"zh-Hans": "朋友帮了我。", "en": "My friend helped me."}}]},
+    {"id": "you-ni-purpose", "pattern": "～ように", "explanation": {"zh-Hans": "表示希望实现的目的或状态；文中指让衣服能够穿得更久。", "en": "Expresses a desired goal or state; here, being able to wear clothes longer."}, "formation": {"zh-Hans": "动词辞书形或ない形＋ように。", "en": "Verb dictionary or negative form + ように."}, "examples": [{"segments": [{"text": "忘", "reading": "わす"}, {"text": "れないように、メモする。"}], "translations": {"zh-Hans": "为了不忘记，记下来。", "en": "I make a note so I won’t forget."}}]},
+    {"id": "te-shimau", "pattern": "～てしまう", "explanation": {"zh-Hans": "此处表示无意间发生了令人遗憾的事。", "en": "Here it indicates an unintended or regrettable occurrence."}, "formation": {"zh-Hans": "动词て形＋しまう。", "en": "Verb te-form + しまう."}, "examples": [{"segments": [{"text": "皿", "reading": "さら"}, {"text": "を"}, {"text": "割", "reading": "わ"}, {"text": "ってしまった。"}], "translations": {"zh-Hans": "不小心打碎了盘子。", "en": "I accidentally broke a plate."}}]},
+    {"id": "tabi", "pattern": "～たび（に）", "explanation": {"zh-Hans": "表示每当发生前项时，后项也会发生。", "en": "Indicates that the following happens each time the preceding event occurs."}, "formation": {"zh-Hans": "动词辞书形＋たび（に）；名词＋の＋たび（に）。", "en": "Verb dictionary form + たび（に）, or noun + の + たび（に）."}, "examples": [{"segments": [{"text": "写真", "reading": "しゃしん"}, {"text": "を"}, {"text": "見", "reading": "み"}, {"text": "るたびに"}, {"text": "思", "reading": "おも"}, {"text": "い"}, {"text": "出", "reading": "だ"}, {"text": "す。"}], "translations": {"zh-Hans": "每次看照片都会想起来。", "en": "I remember it every time I see the photo."}}]}
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}

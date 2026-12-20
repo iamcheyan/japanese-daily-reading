@@ -1,0 +1,979 @@
+{
+  "schema_version": "1.0.0",
+  "id": "why-cats-purr",
+  "date": "2026-12-21",
+  "category": "science",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "猫",
+        "reading": "ねこ"
+      },
+      {
+        "text": "はなぜゴロゴロと"
+      },
+      {
+        "text": "喉",
+        "reading": "のど"
+      },
+      {
+        "text": "を"
+      },
+      {
+        "text": "鳴",
+        "reading": "な"
+      },
+      {
+        "text": "らすのか"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "猫为什么会发出呼噜声",
+      "en": "Why Cats Purr"
+    }
+  },
+  "summary": {
+    "ja": "猫が喉を鳴らす仕組みと、さまざまな状況での音の役割について、分かっていることと仮説を紹介する。",
+    "zh-Hans": "介绍猫发出呼噜声的机制，以及这种声音在不同情境中可能具有的作用，并区分已知事实和假说。",
+    "en": "What is known and hypothesized about how cats purr and what purring may mean in different situations."
+  },
+  "level": "N2",
+  "topics": [
+    "cats",
+    "biology",
+    "science"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "猫",
+              "reading": "ねこ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "喉",
+              "reading": "のど",
+              "vocabulary_ids": [
+                "v1"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "鳴",
+              "reading": "な"
+            },
+            {
+              "text": "らすゴロゴロという"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "は、どのように"
+            },
+            {
+              "text": "生",
+              "reading": "う"
+            },
+            {
+              "text": "まれるのだろう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "猫发出的呼噜声是怎样产生的呢？",
+            "en": "How does a cat produce the rumbling sound we call a purr?"
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "かつては、"
+            },
+            {
+              "text": "喉",
+              "reading": "のど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "奥",
+              "reading": "おく"
+            },
+            {
+              "text": "にある"
+            },
+            {
+              "text": "骨",
+              "reading": "ほね"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "震",
+              "reading": "ふる"
+            },
+            {
+              "text": "えるためだという"
+            },
+            {
+              "text": "説",
+              "reading": "せつ"
+            },
+            {
+              "text": "もあった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "过去也有一种说法认为，这是喉咙深处的骨头振动造成的。",
+            "en": "One older theory held that a bone deep in the throat vibrated."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "現在",
+              "reading": "げんざい"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "喉頭",
+              "reading": "こうとう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "声帯",
+              "reading": "せいたい",
+              "vocabulary_ids": [
+                "v2"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "含",
+              "reading": "ふく"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "組織",
+              "reading": "そしき"
+            },
+            {
+              "text": "が、"
+            },
+            {
+              "text": "呼吸",
+              "reading": "こきゅう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "によって"
+            },
+            {
+              "text": "振動",
+              "reading": "しんどう",
+              "vocabulary_ids": [
+                "v3"
+              ]
+            },
+            {
+              "text": "して"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "生",
+              "reading": "う"
+            },
+            {
+              "text": "まれると"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えられている。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "现在认为，气流使喉部包含声带在内的组织振动，从而产生声音。",
+            "en": "It is now thought that airflow makes tissues in the larynx, including the vocal folds, vibrate to produce the sound."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "筋肉",
+              "reading": "きんにく"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "働",
+              "reading": "はたら"
+            },
+            {
+              "text": "きも"
+            },
+            {
+              "text": "関係",
+              "reading": "かんけい"
+            },
+            {
+              "text": "すると"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えられるが、"
+            },
+            {
+              "text": "仕組",
+              "reading": "しく"
+            },
+            {
+              "text": "みの"
+            },
+            {
+              "text": "詳細",
+              "reading": "しょうさい"
+            },
+            {
+              "text": "にはまだ"
+            },
+            {
+              "text": "不明",
+              "reading": "ふめい"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "点",
+              "reading": "てん"
+            },
+            {
+              "text": "がある。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "肌肉活动也被认为与此有关，但这一机制的细节仍有不明之处。",
+            "en": "Muscle activity is also thought to play a role, but details of the mechanism remain unclear."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "ゴロゴロは"
+            },
+            {
+              "text": "息",
+              "reading": "いき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "吸",
+              "reading": "す"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "時",
+              "reading": "とき"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "吐",
+              "reading": "は"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "時",
+              "reading": "とき"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "こえるが、"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "だけで"
+            },
+            {
+              "text": "猫",
+              "reading": "ねこ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ちを"
+            },
+            {
+              "text": "決",
+              "reading": "き",
+              "vocabulary_ids": [
+                "v4"
+              ]
+            },
+            {
+              "text": "めつけることはできない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "吸气和呼气时都能听到呼噜声，但不能仅凭声音断定猫的心情。",
+            "en": "Purring can be heard during both inhalation and exhalation, but sound alone cannot tell us how a cat feels."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "安心",
+              "reading": "あんしん"
+            },
+            {
+              "text": "している"
+            },
+            {
+              "text": "時",
+              "reading": "とき"
+            },
+            {
+              "text": "によく"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "かれる"
+            },
+            {
+              "text": "一方",
+              "reading": "いっぽう"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "痛",
+              "reading": "いた"
+            },
+            {
+              "text": "みや"
+            },
+            {
+              "text": "不安",
+              "reading": "ふあん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じる"
+            },
+            {
+              "text": "時",
+              "reading": "とき"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "鳴",
+              "reading": "な"
+            },
+            {
+              "text": "らす"
+            },
+            {
+              "text": "場合",
+              "reading": "ばあい"
+            },
+            {
+              "text": "がある。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "猫安心时常会发出呼噜声，但疼痛或不安时也可能这样做。",
+            "en": "Cats often purr when relaxed, but may also do so when in pain or anxious."
+          },
+          "grammar_ids": [
+            "g1"
+          ]
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "子猫",
+              "reading": "こねこ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "母猫",
+              "reading": "ははねこ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "授乳",
+              "reading": "じゅにゅう",
+              "vocabulary_ids": [
+                "v5"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "際",
+              "reading": "さい"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "喉",
+              "reading": "のど"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "鳴",
+              "reading": "な"
+            },
+            {
+              "text": "らし、その"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "互",
+              "reading": "たが"
+            },
+            {
+              "text": "いのやり"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "りに"
+            },
+            {
+              "text": "役立",
+              "reading": "やくだ"
+            },
+            {
+              "text": "っている"
+            },
+            {
+              "text": "可能性",
+              "reading": "かのうせい"
+            },
+            {
+              "text": "がある。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "幼猫和母猫在哺乳时也会发出呼噜声，这可能有助于彼此交流。",
+            "en": "Kittens and their mothers also purr during nursing, which may help them communicate with each other."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "成猫",
+              "reading": "せいびょう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "やほかの"
+            },
+            {
+              "text": "猫",
+              "reading": "ねこ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "づく"
+            },
+            {
+              "text": "時",
+              "reading": "とき"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "かれるが、その"
+            },
+            {
+              "text": "意味",
+              "reading": "いみ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "状況",
+              "reading": "じょうきょう"
+            },
+            {
+              "text": "によって"
+            },
+            {
+              "text": "異",
+              "reading": "こと"
+            },
+            {
+              "text": "なるだろう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "成年猫接近人或其他猫时也可能发出呼噜声，但其含义可能因情境而异。",
+            "en": "Adult cats may also purr when approaching people or other cats, though its meaning likely varies with the situation."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "振動",
+              "reading": "しんどう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "骨",
+              "reading": "ほね"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "傷",
+              "reading": "きず"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "回復",
+              "reading": "かいふく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "助",
+              "reading": "たす"
+            },
+            {
+              "text": "けるという"
+            },
+            {
+              "text": "仮説",
+              "reading": "かせつ",
+              "vocabulary_ids": [
+                "v6"
+              ]
+            },
+            {
+              "text": "もあるが、"
+            },
+            {
+              "text": "猫",
+              "reading": "ねこ"
+            },
+            {
+              "text": "のゴロゴロにその"
+            },
+            {
+              "text": "効果",
+              "reading": "こうか"
+            },
+            {
+              "text": "があると"
+            },
+            {
+              "text": "証明",
+              "reading": "しょうめい"
+            },
+            {
+              "text": "されたわけではない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "也有假说认为振动有助于骨骼或伤口恢复，但猫的呼噜声具有这种效果尚未得到证实。",
+            "en": "One hypothesis suggests vibrations aid bone or wound healing, but that effect has not been demonstrated for cats’ purring."
+          },
+          "grammar_ids": [
+            "g2"
+          ]
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "食欲",
+              "reading": "しょくよく"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "呼吸",
+              "reading": "こきゅう"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "普段",
+              "reading": "ふだん"
+            },
+            {
+              "text": "との"
+            },
+            {
+              "text": "違",
+              "reading": "ちが"
+            },
+            {
+              "text": "いも"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わせて"
+            },
+            {
+              "text": "観察",
+              "reading": "かんさつ"
+            },
+            {
+              "text": "し、"
+            },
+            {
+              "text": "異変",
+              "reading": "いへん",
+              "vocabulary_ids": [
+                "v7"
+              ]
+            },
+            {
+              "text": "があれば"
+            },
+            {
+              "text": "獣医師",
+              "reading": "じゅういし"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "相談",
+              "reading": "そうだん"
+            },
+            {
+              "text": "したい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "还应结合观察食欲、呼吸和平时有何不同，如有异常，应咨询兽医。",
+            "en": "Observe appetite, breathing, and changes from normal as well, and consult a veterinarian if something seems wrong."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "猫发出的呼噜声是怎样产生的呢？过去也有一种说法认为，这是喉咙深处的骨头振动造成的。现在认为，气流使喉部包含声带在内的组织振动，从而产生声音。肌肉活动也被认为与此有关，但这一机制的细节仍有不明之处。吸气和呼气时都能听到呼噜声，但不能仅凭声音断定猫的心情。猫安心时常会发出呼噜声，但疼痛或不安时也可能这样做。幼猫和母猫在哺乳时也会发出呼噜声，这可能有助于彼此交流。成年猫接近人或其他猫时也可能发出呼噜声，但其含义可能因情境而异。也有假说认为振动有助于骨骼或伤口恢复，但猫的呼噜声具有这种效果尚未得到证实。还应结合观察食欲、呼吸和平时有何不同，如有异常，应咨询兽医。",
+    "en": "How does a cat produce the rumbling sound we call a purr? One older theory held that a bone deep in the throat vibrated. It is now thought that airflow makes tissues in the larynx, including the vocal folds, vibrate to produce the sound. Muscle activity is also thought to play a role, but details of the mechanism remain unclear. Purring can be heard during both inhalation and exhalation, but sound alone cannot tell us how a cat feels. Cats often purr when relaxed, but may also do so when in pain or anxious. Kittens and their mothers also purr during nursing, which may help them communicate with each other. Adult cats may also purr when approaching people or other cats, though its meaning likely varies with the situation. One hypothesis suggests vibrations aid bone or wound healing, but that effect has not been demonstrated for cats’ purring. Observe appetite, breathing, and changes from normal as well, and consult a veterinarian if something seems wrong."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "喉を鳴らす",
+      "reading": "のどをならす",
+      "part_of_speech": [
+        "词组"
+      ],
+      "meanings": {
+        "zh-Hans": "发出呼噜声",
+        "en": "to purr"
+      }
+    },
+    {
+      "id": "v2",
+      "expression": "声帯",
+      "reading": "せいたい",
+      "part_of_speech": [
+        "名词"
+      ],
+      "meanings": {
+        "zh-Hans": "声带",
+        "en": "vocal folds"
+      }
+    },
+    {
+      "id": "v3",
+      "expression": "振動",
+      "reading": "しんどう",
+      "part_of_speech": [
+        "名词・サ变动词"
+      ],
+      "meanings": {
+        "zh-Hans": "振动",
+        "en": "vibration; to vibrate"
+      }
+    },
+    {
+      "id": "v4",
+      "expression": "決めつける",
+      "reading": "きめつける",
+      "part_of_speech": [
+        "动词"
+      ],
+      "meanings": {
+        "zh-Hans": "主观断定",
+        "en": "to jump to a conclusion"
+      }
+    },
+    {
+      "id": "v5",
+      "expression": "授乳",
+      "reading": "じゅにゅう",
+      "part_of_speech": [
+        "名词・サ变动词"
+      ],
+      "meanings": {
+        "zh-Hans": "哺乳",
+        "en": "nursing; suckling"
+      }
+    },
+    {
+      "id": "v6",
+      "expression": "仮説",
+      "reading": "かせつ",
+      "part_of_speech": [
+        "名词"
+      ],
+      "meanings": {
+        "zh-Hans": "假说",
+        "en": "hypothesis"
+      }
+    },
+    {
+      "id": "v7",
+      "expression": "異変",
+      "reading": "いへん",
+      "part_of_speech": [
+        "名词"
+      ],
+      "meanings": {
+        "zh-Hans": "异常变化",
+        "en": "abnormal change"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜一方（で）",
+      "explanation": {
+        "zh-Hans": "表示对比：一方面如此，另一方面又有不同情况。",
+        "en": "Contrasts one situation with another: while or whereas."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形／い形容词普通形／な形容词な／名词の＋一方（で）。",
+        "en": "Plain verb or i-adjective, na-adjective + な, or noun + の, followed by 一方（で）."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "便利",
+              "reading": "べんり"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "一方",
+              "reading": "いっぽう"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "費用",
+              "reading": "ひよう"
+            },
+            {
+              "text": "がかかる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然方便，但也需要花费。",
+            "en": "While convenient, it is also costly."
+          }
+        }
+      ],
+      "jlpt": "N2"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜わけではない",
+      "explanation": {
+        "zh-Hans": "表示并非完全如此，或不能据此断定；不一定是否定全部情况。",
+        "en": "Indicates that something is not necessarily or entirely the case, rather than always denying every instance."
+      },
+      "formation": {
+        "zh-Hans": "动词或い形容词普通形／な形容词な／名词な＋わけではない。",
+        "en": "Plain verb or i-adjective, na-adjective + な, or noun + な, followed by わけではない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "高",
+              "reading": "たか"
+            },
+            {
+              "text": "ければ、"
+            },
+            {
+              "text": "必",
+              "reading": "かなら"
+            },
+            {
+              "text": "ず"
+            },
+            {
+              "text": "良",
+              "reading": "よ"
+            },
+            {
+              "text": "いわけではない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "价格高并不一定就好。",
+            "en": "Being expensive does not necessarily mean something is good."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}

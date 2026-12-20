@@ -1,0 +1,814 @@
+{
+  "schema_version": "1.0.0",
+  "id": "the-value-of-a-detour-free-routine",
+  "date": "2026-12-21",
+  "category": "essay",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "同じ道を歩くということ",
+        "reading": "おなじみちをあるくということ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "走同一条路的意义",
+      "en": "The Value of a Steady Routine"
+    }
+  },
+  "summary": {
+    "ja": "同じ道を歩くということをめぐる短い文章。",
+    "zh-Hans": "走同一条路的意义。",
+    "en": "The Value of a Steady Routine."
+  },
+  "level": "N2",
+  "topics": [
+    "essay",
+    "daily-life"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "毎朝",
+              "reading": "まいあさ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "道",
+              "reading": "みち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "き、"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "順番",
+              "reading": "じゅんばん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "支度",
+              "reading": "したく",
+              "vocabulary_ids": ["shitaku"]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "習慣",
+              "reading": "しゅうかん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "一見",
+              "reading": "いっけん",
+              "vocabulary_ids": ["ikken"]
+            },
+            {
+              "text": "退屈",
+              "reading": "たいくつ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "每天早晨走同一条路、按同样的顺序做准备的习惯，乍看之下似乎很无聊。",
+            "en": "The habit of walking the same route and getting ready in the same order every morning may seem boring at first glance."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "けれど"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "選",
+              "reading": "えら"
+            },
+            {
+              "text": "ぶ"
+            },
+            {
+              "text": "ことが"
+            },
+            {
+              "text": "少",
+              "reading": "すく"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ほかのことに"
+            },
+            {
+              "text": "心",
+              "reading": "こころ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "ける"
+            },
+            {
+              "text": "余裕",
+              "reading": "よゆう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "生",
+              "reading": "う"
+            },
+            {
+              "text": "まれる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "但在需要做的选择较少的早晨，心思便能留给其他事情。",
+            "en": "But on mornings with fewer choices to make, there is room to direct one's attention elsewhere."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "鍵",
+              "reading": "かぎ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "場所",
+              "reading": "ばしょ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "め、"
+            },
+            {
+              "text": "湯",
+              "reading": "ゆ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "沸",
+              "reading": "わ"
+            },
+            {
+              "text": "かす"
+            },
+            {
+              "text": "間",
+              "reading": "あいだ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "揃",
+              "reading": "そろ"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "确定放钥匙的位置，趁烧水的时候把要带的东西备齐。",
+            "en": "Choose a place for the keys, and get your belongings together while the water boils."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "手順",
+              "reading": "てじゅん",
+              "vocabulary_ids": ["tejun"]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "まっていると"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "かける"
+            },
+            {
+              "text": "直前",
+              "reading": "ちょくぜん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "探",
+              "reading": "さが"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "減",
+              "reading": "へ"
+            },
+            {
+              "text": "る。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这些小步骤一旦固定下来，出门前临时找东西的时间就少了。",
+            "en": "When these small steps are established, less time is spent looking for things just before going out."
+          },
+          "grammar_ids": ["to-condition"]
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "節約",
+              "reading": "せつやく"
+            },
+            {
+              "text": "された"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "げさな"
+            },
+            {
+              "text": "成果",
+              "reading": "せいか"
+            },
+            {
+              "text": "ではない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "节省下来的时间并不是什么惊人的成果。",
+            "en": "The time saved is no grand achievement."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "出発",
+              "reading": "しゅっぱつ"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "予定",
+              "reading": "よてい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "いて"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "したり"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "天気",
+              "reading": "てんき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づいたり"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "余白",
+              "reading": "よはく",
+              "vocabulary_ids": ["yohaku"]
+            },
+            {
+              "text": "になる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "它成了一点余裕，让人出发前可以从容地想起今天的安排，或留意窗外的天气。",
+            "en": "It becomes breathing room to calmly recall the day's plans before leaving, or notice the weather outside the window."
+          },
+          "grammar_ids": ["tari-suru"]
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "習慣",
+              "reading": "しゅうかん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "一日",
+              "reading": "いちにち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "自動",
+              "reading": "じどう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "動",
+              "reading": "うご"
+            },
+            {
+              "text": "かす"
+            },
+            {
+              "text": "仕組",
+              "reading": "しく"
+            },
+            {
+              "text": "みではない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "习惯并不是让一天自动运转的机制。",
+            "en": "A habit is not a mechanism for putting the day on autopilot."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れた"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "手順",
+              "reading": "てじゅん",
+              "vocabulary_ids": ["tejun"]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "飛",
+              "reading": "と"
+            },
+            {
+              "text": "ばしても"
+            },
+            {
+              "text": "よいし"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "都合",
+              "reading": "つごう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わせて"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "ことも"
+            },
+            {
+              "text": "できる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "疲惫的日子里，跳过一个步骤也可以，也可以根据情况调整。",
+            "en": "On a tiring day, you can skip a step or change the routine to suit your circumstances."
+          },
+          "grammar_ids": ["temo-yoi"]
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "なのは"
+            },
+            {
+              "text": "厳",
+              "reading": "きび"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "規則",
+              "reading": "きそく"
+            },
+            {
+              "text": "ではなく"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "迷",
+              "reading": "まよ"
+            },
+            {
+              "text": "いを"
+            },
+            {
+              "text": "減",
+              "reading": "へ"
+            },
+            {
+              "text": "らす"
+            },
+            {
+              "text": "支",
+              "reading": "ささ"
+            },
+            {
+              "text": "えとして"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "ことだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "重要的不是把习惯当成严格的规则，而是把它用作减少犹豫的支撑。",
+            "en": "What matters is not treating it as a strict rule, but using it as a support that reduces indecision."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "角",
+              "reading": "かど"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "曲",
+              "reading": "ま"
+            },
+            {
+              "text": "がり、"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "まると"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "心",
+              "reading": "こころ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "安定",
+              "reading": "あんてい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "足場",
+              "reading": "あしば",
+              "vocabulary_ids": ["ashiba"]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "変化",
+              "reading": "へんか"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "迎",
+              "reading": "むか"
+            },
+            {
+              "text": "えられる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "转过同一个街角，在同样的声音中开始早晨，心便能以这份安定为立足点，迎接今天的变化。",
+            "en": "Turning the same corner and starting the morning to the same sounds, we can use that stability as a foothold to meet the day's changes."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "每天早晨走同一条路、按同样的顺序做准备的习惯，乍看之下似乎很无聊。但在需要做的选择较少的早晨，心思便能留给其他事情。确定放钥匙的位置，趁烧水的时候把要带的东西备齐。这些小步骤一旦固定下来，出门前临时找东西的时间就少了。节省下来的时间并不是什么惊人的成果。它成了一点余裕，让人出发前可以从容地想起今天的安排，或留意窗外的天气。习惯并不是让一天自动运转的机制。疲惫的日子里，跳过一个步骤也可以，也可以根据情况调整。重要的不是把习惯当成严格的规则，而是把它用作减少犹豫的支撑。转过同一个街角，在同样的声音中开始早晨，心便能以这份安定为立足点，迎接今天的变化。",
+    "en": "The habit of walking the same route and getting ready in the same order every morning may seem boring at first glance. But on mornings with fewer choices to make, there is room to direct one's attention elsewhere. Choose a place for the keys, and get your belongings together while the water boils. When these small steps are established, less time is spent looking for things just before going out. The time saved is no grand achievement. It becomes breathing room to calmly recall the day's plans before leaving, or notice the weather outside the window. A habit is not a mechanism for putting the day on autopilot. On a tiring day, you can skip a step or change the routine to suit your circumstances. What matters is not treating it as a strict rule, but using it as a support that reduces indecision. Turning the same corner and starting the morning to the same sounds, we can use that stability as a foothold to meet the day's changes."
+  },
+  "vocabulary": [
+    {"id": "shitaku", "expression": "支度", "reading": "したく", "part_of_speech": ["名詞", "サ変動詞"], "meanings": {"zh-Hans": "准备；预备", "en": "preparation; getting ready"}},
+    {"id": "ikken", "expression": "一見", "reading": "いっけん", "part_of_speech": ["副詞"], "meanings": {"zh-Hans": "乍看之下", "en": "at first glance"}},
+    {"id": "tejun", "expression": "手順", "reading": "てじゅん", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "步骤；程序", "en": "steps; procedure"}},
+    {"id": "yohaku", "expression": "余白", "reading": "よはく", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "空白；余裕", "en": "blank space; breathing room"}},
+    {"id": "ashiba", "expression": "足場", "reading": "あしば", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "立足点", "en": "foothold; foundation"}}
+  ],
+  "grammar": [
+    {"id": "to-condition", "pattern": "～と", "explanation": {"zh-Hans": "表示某种条件成立时自然出现的结果。", "en": "Expresses a natural result that follows when a condition is met."}, "formation": {"zh-Hans": "动词普通形非过去式＋と。", "en": "Non-past plain verb + と."}, "examples": [{"segments": [{"text": "手順", "reading": "てじゅん"}, {"text": "が"}, {"text": "決", "reading": "き"}, {"text": "まっていると、"}, {"text": "時間", "reading": "じかん"}, {"text": "が"}, {"text": "減", "reading": "へ"}, {"text": "る。"}], "translations": {"zh-Hans": "步骤固定下来，花费的时间就会减少。", "en": "When the steps are established, the time spent decreases."}}]},
+    {"id": "tari-suru", "pattern": "～たり～たりする", "explanation": {"zh-Hans": "列举几个有代表性的动作。", "en": "Lists representative actions without implying an exhaustive list."}, "formation": {"zh-Hans": "动词た形＋り，重复后接する。", "en": "Verb in the ta-form + り, repeated and followed by する."}, "examples": [{"segments": [{"text": "予定", "reading": "よてい"}, {"text": "を"}, {"text": "思", "reading": "おも"}, {"text": "い"}, {"text": "出", "reading": "だ"}, {"text": "したり、"}, {"text": "天気", "reading": "てんき"}, {"text": "に"}, {"text": "気", "reading": "き"}, {"text": "づいたりする。"}], "translations": {"zh-Hans": "想起安排，或留意天气。", "en": "Recall one's plans or notice the weather, among other things."}}]},
+    {"id": "temo-yoi", "pattern": "～てもよい", "explanation": {"zh-Hans": "表示许可或某事也可以。", "en": "Expresses permission or that an action is acceptable."}, "formation": {"zh-Hans": "动词て形＋もよい。", "en": "Verb in the te-form + もよい."}, "examples": [{"segments": [{"text": "一", "reading": "ひと"}, {"text": "つ"}, {"text": "飛", "reading": "と"}, {"text": "ばしてもよい。"}], "translations": {"zh-Hans": "跳过一个也可以。", "en": "It is fine to skip one."}}]}
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}
