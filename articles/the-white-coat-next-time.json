@@ -1,0 +1,788 @@
+{
+  "schema_version": "1.0.0",
+  "id": "the-white-coat-next-time",
+  "date": "2026-12-20",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "白",
+        "reading": "しろ"
+      },
+      {
+        "text": "いコートはまた"
+      },
+      {
+        "text": "今度",
+        "reading": "こんど"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "白色外套下次再买",
+      "en": "The White Coat Next Time"
+    }
+  },
+  "summary": {
+    "ja": "試着したコートがよく似合っても、価格と誕生日割引を考えて、買うのは次回にする。",
+    "zh-Hans": "试穿的外套很适合自己，但考虑到价格和生日折扣，决定下次再买。",
+    "en": "A coat suits the narrator, but they decide to wait and use a birthday discount."
+  },
+  "level": "N3",
+  "topics": [
+    "购物",
+    "服装",
+    "朋友"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1-1",
+          "segments": [
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "白",
+              "reading": "しろ"
+            },
+            {
+              "text": "いコートを"
+            },
+            {
+              "text": "試着",
+              "reading": "しちゃく",
+              "vocabulary_ids": [
+                "try-on"
+              ]
+            },
+            {
+              "text": "すると、"
+            },
+            {
+              "text": "鏡",
+              "reading": "かがみ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "わず"
+            },
+            {
+              "text": "笑顔",
+              "reading": "えがお"
+            },
+            {
+              "text": "になった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在店里试穿白色外套时，我不由得在镜子前笑了起来。",
+            "en": "When I tried on a white coat at the shop, I smiled at myself in the mirror."
+          }
+        },
+        {
+          "id": "s1-2",
+          "segments": [
+            {
+              "text": "「すごく"
+            },
+            {
+              "text": "似合",
+              "reading": "にあ"
+            },
+            {
+              "text": "うね」と"
+            },
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "ってくれたが、"
+            },
+            {
+              "text": "値段",
+              "reading": "ねだん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ると、ちょっと"
+            },
+            {
+              "text": "高",
+              "reading": "たか"
+            },
+            {
+              "text": "かった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "朋友说“很适合你”，但看到价格后，觉得有点贵。",
+            "en": "My friend said it suited me, but it seemed a little expensive when I saw the price."
+          }
+        },
+        {
+          "id": "s1-3",
+          "segments": [
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "いで"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "わなくても、また"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えればいい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不用急着买，之后再考虑也可以。",
+            "en": "I didn't have to buy it right away. I could think it over."
+          }
+        },
+        {
+          "id": "s1-4",
+          "segments": [
+            {
+              "text": "白",
+              "reading": "しろ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "服",
+              "reading": "ふく"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "春",
+              "reading": "はる"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "着",
+              "reading": "き"
+            },
+            {
+              "text": "られそうで、"
+            },
+            {
+              "text": "長",
+              "reading": "なが"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "がした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我觉得白色衣服春天也能穿，可以用很久。",
+            "en": "The white clothes seemed wearable in spring too, so they felt like a lasting choice."
+          }
+        },
+        {
+          "id": "s1-5",
+          "segments": [
+            {
+              "text": "でも、"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "ったものを"
+            },
+            {
+              "text": "長",
+              "reading": "なが"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "着",
+              "reading": "き"
+            },
+            {
+              "text": "るなら、それも"
+            },
+            {
+              "text": "悪",
+              "reading": "わる"
+            },
+            {
+              "text": "くない"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "だと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不过，如果是喜欢的东西，能长久珍惜着穿，也不算是糟糕的购物。",
+            "en": "Still, I thought buying something I loved and wearing it carefully for a long time would not be a bad purchase."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s2-1",
+          "segments": [
+            {
+              "text": "店員",
+              "reading": "てんいん"
+            },
+            {
+              "text": "さんに「"
+            },
+            {
+              "text": "誕生日",
+              "reading": "たんじょうび"
+            },
+            {
+              "text": "割引",
+              "reading": "わりびき",
+              "vocabulary_ids": [
+                "discount"
+              ]
+            },
+            {
+              "text": "はありますか」と"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "くと、"
+            },
+            {
+              "text": "来月",
+              "reading": "らいげつ"
+            },
+            {
+              "text": "なら"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "えると"
+            },
+            {
+              "text": "教",
+              "reading": "おし"
+            },
+            {
+              "text": "えてくれた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我问店员“有生日折扣吗？”，店员告诉我下个月可以使用。",
+            "en": "I asked whether there was a birthday discount, and the clerk said I could use it next month."
+          }
+        },
+        {
+          "id": "s2-2",
+          "segments": [
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "は「それなら、"
+            },
+            {
+              "text": "今度",
+              "reading": "こんど"
+            },
+            {
+              "text": "また"
+            },
+            {
+              "text": "一緒",
+              "reading": "いっしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "来",
+              "reading": "こ"
+            },
+            {
+              "text": "よう」と"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "朋友笑着说：“那下次我们再一起来吧。”",
+            "en": "My friend smiled and said, “Then let's come together again next time.”"
+          }
+        },
+        {
+          "id": "s2-3",
+          "segments": [
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "たあとも、"
+            },
+            {
+              "text": "鏡",
+              "reading": "かがみ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "映",
+              "reading": "うつ"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "白",
+              "reading": "しろ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "袖",
+              "reading": "そで"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "頭",
+              "reading": "あたま"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "離",
+              "reading": "はな"
+            },
+            {
+              "text": "れなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "离开店后，镜子里映出的白色袖子仍一直留在我的脑海里。",
+            "en": "Even after leaving the shop, I couldn't stop thinking about the white sleeves in the mirror."
+          }
+        },
+        {
+          "id": "s2-4",
+          "segments": [
+            {
+              "text": "次",
+              "reading": "つぎ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "来",
+              "reading": "く"
+            },
+            {
+              "text": "るまでに、"
+            },
+            {
+              "text": "似",
+              "reading": "に"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "形",
+              "reading": "かたち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "服",
+              "reading": "ふく"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "探",
+              "reading": "さが"
+            },
+            {
+              "text": "してみよう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "下次来之前，我也试着找找类似款式的衣服吧。",
+            "en": "Before coming next time, I would look for clothes with a similar shape."
+          }
+        },
+        {
+          "id": "s2-5",
+          "segments": [
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "しながら"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "かうと、"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "わなかったのに"
+            },
+            {
+              "text": "気分",
+              "reading": "きぶん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "明",
+              "reading": "あか"
+            },
+            {
+              "text": "るくなっていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "和朋友聊天走向车站时，虽然没买东西，心情却变得明亮了一些。",
+            "en": "As I walked to the station talking with my friend, I felt a little brighter even though I had not bought anything."
+          }
+        },
+        {
+          "id": "s2-6",
+          "segments": [
+            {
+              "text": "次",
+              "reading": "つぎ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "割引",
+              "reading": "わりびき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "来",
+              "reading": "こ"
+            },
+            {
+              "text": "よう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "下次在打折的日子来吧。",
+            "en": "Let's come on a discount day next time."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "在店里试穿白色外套时，我不由得在镜子前笑了起来。朋友说“很适合你”，但看到价格后，觉得有点贵。不用急着买，之后再考虑也可以。我觉得白色衣服春天也能穿，可以用很久。不过，如果是喜欢的东西，能长久珍惜着穿，也不算是糟糕的购物。\n\n我问店员“有生日折扣吗？”，店员告诉我下个月可以使用。朋友笑着说：“那下次我们再一起来吧。”离开店后，镜子里映出的白色袖子仍一直留在我的脑海里。下次来之前，我也试着找找类似款式的衣服吧。和朋友聊天走向车站时，虽然没买东西，心情却变得明亮了一些。下次在打折的日子来吧。",
+    "en": "When I tried on a white coat at the shop, I smiled at myself in the mirror. My friend said it suited me, but it seemed a little expensive when I saw the price. I didn't have to buy it right away. I could think it over. The white clothes seemed wearable in spring too, so they felt like a lasting choice. Still, I thought buying something I loved and wearing it carefully for a long time would not be a bad purchase.\n\nI asked whether there was a birthday discount, and the clerk said I could use it next month. My friend smiled and said, “Then let's come together again next time.” Even after leaving the shop, I couldn't stop thinking about the white sleeves in the mirror. Before coming next time, I would look for clothes with a similar shape. As I walked to the station talking with my friend, I felt a little brighter even though I had not bought anything. Let's come on a discount day next time."
+  },
+  "vocabulary": [
+    {
+      "id": "try-on",
+      "expression": "試着",
+      "reading": "しちゃく",
+      "part_of_speech": [
+        "名詞",
+        "サ変"
+      ],
+      "meanings": {
+        "zh-Hans": "试穿",
+        "en": "try on; fitting"
+      }
+    },
+    {
+      "id": "discount",
+      "expression": "割引",
+      "reading": "わりびき",
+      "part_of_speech": [
+        "名詞",
+        "サ変"
+      ],
+      "meanings": {
+        "zh-Hans": "折扣",
+        "en": "discount"
+      }
+    },
+    {
+      "id": "似合う",
+      "expression": "似合う",
+      "reading": "にあう",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "适合（某人的外表或风格）",
+        "en": "suit; look good on someone"
+      }
+    },
+    {
+      "id": "高い",
+      "expression": "高い",
+      "reading": "たかい",
+      "part_of_speech": [
+        "形容詞"
+      ],
+      "meanings": {
+        "zh-Hans": "贵；高",
+        "en": "expensive; high"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "temo",
+      "pattern": "～ても",
+      "explanation": {
+        "zh-Hans": "即使……也……，表示让步。",
+        "en": "even if; although, expressing concession."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋も；形容词词干＋くても。",
+        "en": "verb て-form + も; adjective stem + くても."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "似合",
+              "reading": "にあ"
+            },
+            {
+              "text": "っていても、"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "わない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使很适合，今天也不买。",
+            "en": "Even if it suits me, I won't buy it today."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nakutemo-ii",
+      "pattern": "～なくてもいい",
+      "explanation": {
+        "zh-Hans": "不必……也可以。",
+        "en": "it is okay not to; do not have to."
+      },
+      "formation": {
+        "zh-Hans": "动词ない形去掉ない＋なくてもいい。",
+        "en": "verb negative stem + なくてもいい."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "いで"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "めなくてもいい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不用急着决定。",
+            "en": "You don't have to decide quickly."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "user_questions",
+    "notes": "架空の場面。"
+  }
+}
