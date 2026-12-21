@@ -1,0 +1,890 @@
+{
+  "schema_version": "1.0.0",
+  "id": "ten-nights-first-dream-retold",
+  "date": "2026-12-21",
+  "category": "fiction",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "夢十夜",
+        "reading": "ゆめじゅうや"
+      },
+      {
+        "text": "・"
+      },
+      {
+        "text": "第一夜",
+        "reading": "だいいちや"
+      },
+      {
+        "text": "（"
+      },
+      {
+        "text": "翻案",
+        "reading": "ほんあん"
+      },
+      {
+        "text": "）"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "梦十夜·第一夜（改写）",
+      "en": "Ten Nights of Dreams: The First Night (Retelling)"
+    }
+  },
+  "summary": {
+    "ja": "夏目漱石「夢十夜」第一夜の学習用翻案。百年の約束を待つ夢を描く。",
+    "zh-Hans": "夏目漱石《梦十夜》第一夜的学习用改写，描绘了一场等待百年之约的梦。",
+    "en": "A learner-oriented retelling of the first night of Natsume Sōseki’s Ten Nights of Dreams, depicting a dream of waiting for a hundred-year promise."
+  },
+  "level": "N3",
+  "topics": [
+    "日本文学",
+    "夢",
+    "約束"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "ある"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "夢",
+              "reading": "ゆめ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "た。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一天夜里，我做了一个梦。",
+            "en": "One night, I had a dream."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "かに"
+            },
+            {
+              "text": "横",
+              "reading": "よこ"
+            },
+            {
+              "text": "たわる"
+            },
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "が、もう"
+            },
+            {
+              "text": "死",
+              "reading": "し"
+            },
+            {
+              "text": "ぬと"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "う。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "静静躺着的女人说，她快死了。",
+            "en": "A woman lying quietly said she was about to die."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "顔",
+              "reading": "かお"
+            },
+            {
+              "text": "をのぞくと、"
+            },
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きな"
+            },
+            {
+              "text": "目",
+              "reading": "め"
+            },
+            {
+              "text": "でこちらを"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "て、"
+            },
+            {
+              "text": "百年",
+              "reading": "ひゃくねん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "墓",
+              "reading": "はか"
+            },
+            {
+              "text": "のそばで"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "ってほしいと"
+            },
+            {
+              "text": "頼",
+              "reading": "たの"
+            },
+            {
+              "text": "んだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我俯身看她，她用大眼睛望着我，请我在坟边等一百年。",
+            "en": "When I looked at her face, she looked back with wide eyes and asked me to wait by her grave for a hundred years."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "きっとまた"
+            },
+            {
+              "text": "会",
+              "reading": "あ"
+            },
+            {
+              "text": "いに"
+            },
+            {
+              "text": "来",
+              "reading": "く"
+            },
+            {
+              "text": "ると"
+            },
+            {
+              "text": "約束",
+              "reading": "やくそく"
+            },
+            {
+              "text": "して、"
+            },
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "息",
+              "reading": "いき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "她答应一定会再来见我，便咽了气。",
+            "en": "Promising that she would surely come to see me again, she breathed her last."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "貝殻",
+              "reading": "かいがら"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "土",
+              "reading": "つち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "掘",
+              "reading": "ほ"
+            },
+            {
+              "text": "り、"
+            },
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "埋",
+              "reading": "う"
+            },
+            {
+              "text": "め、"
+            },
+            {
+              "text": "星",
+              "reading": "ほし"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "ちてきた"
+            },
+            {
+              "text": "石",
+              "reading": "いし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "墓",
+              "reading": "はか"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "印",
+              "reading": "しるし"
+            },
+            {
+              "text": "にした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我用贝壳挖土埋葬了她，又用从星星上落下的石头作墓碑。",
+            "en": "I dug with a shell, buried her, and marked the grave with a stone that had fallen from a star."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "石",
+              "reading": "いし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "つめながら、"
+            },
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "信",
+              "reading": "しん"
+            },
+            {
+              "text": "じて"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "つことにした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我凝视着那块石头，决定相信她的话，继续等待。",
+            "en": "Gazing at the stone, I decided to believe her words and wait."
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "太陽",
+              "reading": "たいよう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "東",
+              "reading": "ひがし"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "昇",
+              "reading": "のぼ"
+            },
+            {
+              "text": "っては"
+            },
+            {
+              "text": "西",
+              "reading": "にし"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "沈",
+              "reading": "しず"
+            },
+            {
+              "text": "み、いくつもの"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ぎていった。"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "赤",
+              "reading": "あか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "数",
+              "reading": "かぞ"
+            },
+            {
+              "text": "えたが、やがて"
+            },
+            {
+              "text": "数",
+              "reading": "かぞ"
+            },
+            {
+              "text": "えきれなくなった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "太阳东升西落，无数日子过去了。我数着红日，但渐渐数不清了。",
+            "en": "The sun rose in the east and set in the west, and many days went by. I counted the red suns, but eventually lost count."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "いつしか"
+            },
+            {
+              "text": "墓石",
+              "reading": "はかいし"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "苔",
+              "reading": "こけ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "生",
+              "reading": "は"
+            },
+            {
+              "text": "え、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "約束",
+              "reading": "やくそく"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "text": "だったのかと"
+            },
+            {
+              "text": "疑",
+              "reading": "うたが"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "めた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不知不觉，墓石上长出了苔藓，我开始怀疑那个约定是否是真的。",
+            "en": "Before I knew it, moss had grown on the grave marker, and I began to doubt whether her promise was true."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "そのとき、"
+            },
+            {
+              "text": "石",
+              "reading": "いし"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "下",
+              "reading": "した"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "緑",
+              "reading": "みどり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "芽",
+              "reading": "め"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "伸",
+              "reading": "の"
+            },
+            {
+              "text": "び、"
+            },
+            {
+              "text": "白",
+              "reading": "しろ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "百合",
+              "reading": "ゆり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "花",
+              "reading": "はな"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "咲",
+              "reading": "さ"
+            },
+            {
+              "text": "いた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这时，石头下伸出绿色的嫩芽，开出了一朵白百合。",
+            "en": "Then a green shoot grew from beneath the stone, and a white lily bloomed."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "花",
+              "reading": "はな"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "甘",
+              "reading": "あま"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "香",
+              "reading": "かお"
+            },
+            {
+              "text": "りを"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "けたとき、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "百年",
+              "reading": "ひゃくねん"
+            },
+            {
+              "text": "がもう"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ぎていたのだと"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "当花朵的甜香飘来时，我意识到一百年已经过去了。",
+            "en": "When the flower sent its sweet fragrance toward me, I realized that a hundred years had already passed."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "一天夜里，我做了一个梦。 静静躺着的女人说，她快死了。 我俯身看她，她用大眼睛望着我，请我在坟边等一百年。 她答应一定会再来见我，便咽了气。\n\n我用贝壳挖土埋葬了她，又用从星星上落下的石头作墓碑。 我凝视着那块石头，决定相信她的话，继续等待。 太阳东升西落，无数日子过去了。我数着红日，但渐渐数不清了。\n\n不知不觉，墓石上长出了苔藓，我开始怀疑那个约定是否是真的。 这时，石头下伸出绿色的嫩芽，开出了一朵白百合。 当花朵的甜香飘来时，我意识到一百年已经过去了。",
+    "en": "One night, I had a dream. A woman lying quietly said she was about to die. When I looked at her face, she looked back with wide eyes and asked me to wait by her grave for a hundred years. Promising that she would surely come to see me again, she breathed her last.\n\nI dug with a shell, buried her, and marked the grave with a stone that had fallen from a star. Gazing at the stone, I decided to believe her words and wait. The sun rose in the east and set in the west, and many days went by. I counted the red suns, but eventually lost count.\n\nBefore I knew it, moss had grown on the grave marker, and I began to doubt whether her promise was true. Then a green shoot grew from beneath the stone, and a white lily bloomed. When the flower sent its sweet fragrance toward me, I realized that a hundred years had already passed."
+  },
+  "vocabulary": [
+    {
+      "id": "haka",
+      "expression": "墓",
+      "reading": "はか",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "坟墓",
+        "en": "grave"
+      }
+    },
+    {
+      "id": "kaigara",
+      "expression": "貝殻",
+      "reading": "かいがら",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "贝壳",
+        "en": "shell"
+      }
+    },
+    {
+      "id": "koke",
+      "expression": "苔",
+      "reading": "こけ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "苔藓",
+        "en": "moss"
+      }
+    },
+    {
+      "id": "utagau",
+      "expression": "疑う",
+      "reading": "うたがう",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "怀疑",
+        "en": "to doubt"
+      }
+    },
+    {
+      "id": "yuri",
+      "expression": "百合",
+      "reading": "ゆり",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "百合",
+        "en": "lily"
+      }
+    },
+    {
+      "id": "kizuku",
+      "expression": "気づく",
+      "reading": "きづく",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "意识到",
+        "en": "to realize"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "tewa",
+      "pattern": "～ては～",
+      "explanation": {
+        "zh-Hans": "表示反复发生的动作。",
+        "en": "Describes a repeated sequence of actions."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋は。",
+        "en": "Verb te-form + は."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "波",
+              "reading": "なみ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "寄",
+              "reading": "よ"
+            },
+            {
+              "text": "せては"
+            },
+            {
+              "text": "返",
+              "reading": "かえ"
+            },
+            {
+              "text": "す。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "波浪不断涌来又退去。",
+            "en": "The waves roll in and recede again and again."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "koto",
+      "pattern": "～ことにする",
+      "explanation": {
+        "zh-Hans": "表示自己做出决定。",
+        "en": "Expresses a decision one makes."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋ことにする。",
+        "en": "Dictionary-form verb + ことにする."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "ここで"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "つことにした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我决定在这里等。",
+            "en": "I decided to wait here."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "夏目漱石「夢十夜」第一夜（1908年発表）を原作とする学習用の独自の濃縮翻案。青空文庫図書カード：https://www.aozora.gr.jp/cards/000148/card799.html　原文：https://www.aozora.gr.jp/cards/000148/files/799_14972.html"
+  }
+}

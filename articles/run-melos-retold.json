@@ -1,0 +1,983 @@
+{
+  "schema_version": "1.0.0",
+  "id": "run-melos-retold",
+  "date": "2026-12-21",
+  "category": "fiction",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "走",
+        "reading": "はし"
+      },
+      {
+        "text": "れメロス――"
+      },
+      {
+        "text": "友",
+        "reading": "とも"
+      },
+      {
+        "text": "との"
+      },
+      {
+        "text": "約束",
+        "reading": "やくそく"
+      },
+      {
+        "text": "（"
+      },
+      {
+        "text": "学習用",
+        "reading": "がくしゅうよう"
+      },
+      {
+        "text": "翻案",
+        "reading": "ほんあん"
+      },
+      {
+        "text": "）"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "奔跑吧，梅洛斯：与朋友的约定（学习用改写）",
+      "en": "Run, Melos: A Promise to a Friend (Learner’s Retelling)"
+    }
+  },
+  "summary": {
+    "ja": "太宰治「走れメロス」の学習用翻案。友を人質に預けたメロスが、約束を守るため走る。",
+    "zh-Hans": "太宰治《奔跑吧，梅洛斯》的学习用改写：梅洛斯把朋友留作人质，为履行约定而奔跑。",
+    "en": "A learner’s retelling of Osamu Dazai’s Run, Melos!: leaving his friend as a hostage, Melos runs to keep his promise."
+  },
+  "level": "N2",
+  "topics": [
+    "日本文学",
+    "友情",
+    "約束"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "羊飼",
+              "reading": "ひつじか"
+            },
+            {
+              "text": "いのメロスは、"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "信",
+              "reading": "しん"
+            },
+            {
+              "text": "じずに"
+            },
+            {
+              "text": "処刑",
+              "reading": "しょけい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "重",
+              "reading": "かさ"
+            },
+            {
+              "text": "ねる"
+            },
+            {
+              "text": "王",
+              "reading": "おう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "き、"
+            },
+            {
+              "text": "怒",
+              "reading": "いか"
+            },
+            {
+              "text": "りのあまり"
+            },
+            {
+              "text": "城",
+              "reading": "しろ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "って"
+            },
+            {
+              "text": "捕",
+              "reading": "と"
+            },
+            {
+              "text": "らえられた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "牧羊人梅洛斯听说国王不信任人、屡次处决他人，愤怒之下闯入王宫，被抓住了。",
+            "en": "Melos, a shepherd, heard that the king trusted no one and kept executing people. In anger he entered the palace and was arrested."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "死",
+              "reading": "し"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "命",
+              "reading": "めい"
+            },
+            {
+              "text": "じられた"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "妹",
+              "reading": "いもうと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "結婚式",
+              "reading": "けっこんしき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "済",
+              "reading": "す"
+            },
+            {
+              "text": "ませるため、"
+            },
+            {
+              "text": "三日",
+              "reading": "みっか"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "猶予",
+              "reading": "ゆうよ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "願",
+              "reading": "ねが"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "た。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "被判处死刑的他，为了办完妹妹的婚礼，请求宽限三天。",
+            "en": "Sentenced to death, he asked for three days to see his sister married."
+          },
+          "grammar_ids": [
+            "tame"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "代",
+              "reading": "か"
+            },
+            {
+              "text": "わりに"
+            },
+            {
+              "text": "親友",
+              "reading": "しんゆう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "人質",
+              "reading": "ひとじち"
+            },
+            {
+              "text": "となり、"
+            },
+            {
+              "text": "期限",
+              "reading": "きげん"
+            },
+            {
+              "text": "までに"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "らなければ"
+            },
+            {
+              "text": "友",
+              "reading": "とも"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "死",
+              "reading": "し"
+            },
+            {
+              "text": "ぬという"
+            },
+            {
+              "text": "約束",
+              "reading": "やくそく"
+            },
+            {
+              "text": "だった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "作为交换，挚友成为人质；约定是如果梅洛斯不在期限前回来，朋友就会死。",
+            "en": "His close friend became a hostage in his place, on the understanding that the friend would die if Melos did not return by the deadline."
+          },
+          "grammar_ids": [
+            "nakereba"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "式",
+              "reading": "しき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "えて"
+            },
+            {
+              "text": "村",
+              "reading": "むら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "たメロスは、"
+            },
+            {
+              "text": "増水",
+              "reading": "ぞうすい"
+            },
+            {
+              "text": "した"
+            },
+            {
+              "text": "川",
+              "reading": "かわ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "泳",
+              "reading": "およ"
+            },
+            {
+              "text": "ぎ"
+            },
+            {
+              "text": "渡",
+              "reading": "わた"
+            },
+            {
+              "text": "り、"
+            },
+            {
+              "text": "山賊",
+              "reading": "さんぞく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "振",
+              "reading": "ふ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "払",
+              "reading": "はら"
+            },
+            {
+              "text": "いながら、"
+            },
+            {
+              "text": "町",
+              "reading": "まち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "目指",
+              "reading": "めざ"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "婚礼结束后，梅洛斯离开村庄，游过涨水的河流，摆脱山贼，向城里赶去。",
+            "en": "After the wedding, Melos left the village, swam across a swollen river, and headed for the city while fending off bandits."
+          },
+          "grammar_ids": [
+            "nagara"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "果",
+              "reading": "は"
+            },
+            {
+              "text": "てた"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "一度",
+              "reading": "いちど"
+            },
+            {
+              "text": "走",
+              "reading": "はし"
+            },
+            {
+              "text": "るのをやめ、"
+            },
+            {
+              "text": "友",
+              "reading": "とも"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見捨",
+              "reading": "みす"
+            },
+            {
+              "text": "ててしまおうかと"
+            },
+            {
+              "text": "弱気",
+              "reading": "よわき"
+            },
+            {
+              "text": "になった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "精疲力尽的他一度停止奔跑，心生怯意，想着是否干脆抛下朋友。",
+            "en": "Exhausted, he stopped running for a time and, losing heart, wondered whether to abandon his friend."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "それでも"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "飲",
+              "reading": "の"
+            },
+            {
+              "text": "んで"
+            },
+            {
+              "text": "力",
+              "reading": "ちから"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "すと、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "信",
+              "reading": "しん"
+            },
+            {
+              "text": "じる"
+            },
+            {
+              "text": "友",
+              "reading": "とも"
+            },
+            {
+              "text": "のために、もう"
+            },
+            {
+              "text": "一度",
+              "reading": "いちど"
+            },
+            {
+              "text": "走",
+              "reading": "はし"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即便如此，喝水恢复力气之后，他为了信任自己的朋友，再次跑了起来。",
+            "en": "Even so, after drinking water and regaining his strength, he set off running again for the friend who trusted him."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "沈",
+              "reading": "しず"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "刑場",
+              "reading": "けいじょう"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "くと、メロスは"
+            },
+            {
+              "text": "一度",
+              "reading": "いちど"
+            },
+            {
+              "text": "諦",
+              "reading": "あきら"
+            },
+            {
+              "text": "めかけたことを、"
+            },
+            {
+              "text": "友",
+              "reading": "とも"
+            },
+            {
+              "text": "はメロスを"
+            },
+            {
+              "text": "疑",
+              "reading": "うたが"
+            },
+            {
+              "text": "ったことを"
+            },
+            {
+              "text": "打",
+              "reading": "う"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "明",
+              "reading": "あ"
+            },
+            {
+              "text": "け、"
+            },
+            {
+              "text": "互",
+              "reading": "たが"
+            },
+            {
+              "text": "いを"
+            },
+            {
+              "text": "殴",
+              "reading": "なぐ"
+            },
+            {
+              "text": "ってから"
+            },
+            {
+              "text": "抱",
+              "reading": "だ"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他在日落前赶到刑场，梅洛斯坦白自己一度差点放弃，朋友则坦白曾怀疑梅洛斯；两人互相打了一拳后拥抱在一起。",
+            "en": "He reached the execution ground before sunset. Melos admitted that he had nearly given up, and his friend admitted that he had doubted Melos; they struck each other before embracing."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "姿",
+              "reading": "すがた"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "王",
+              "reading": "おう"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "仲間",
+              "reading": "なかま"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "加",
+              "reading": "くわ"
+            },
+            {
+              "text": "えてほしいと"
+            },
+            {
+              "text": "願",
+              "reading": "ねが"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "国王看到这一幕，请求加入他们，成为他们的朋友。",
+            "en": "Seeing this, the king asked to be included in their friendship."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "牧羊人梅洛斯听说国王不信任人、屡次处决他人，愤怒之下闯入王宫，被抓住了。被判处死刑的他，为了办完妹妹的婚礼，请求宽限三天。\n\n作为交换，挚友成为人质；约定是如果梅洛斯不在期限前回来，朋友就会死。婚礼结束后，梅洛斯离开村庄，游过涨水的河流，摆脱山贼，向城里赶去。\n\n精疲力尽的他一度停止奔跑，心生怯意，想着是否干脆抛下朋友。即便如此，喝水恢复力气之后，他为了信任自己的朋友，再次跑了起来。\n\n他在日落前赶到刑场，梅洛斯坦白自己一度差点放弃，朋友则坦白曾怀疑梅洛斯；两人互相打了一拳后拥抱在一起。国王看到这一幕，请求加入他们，成为他们的朋友。",
+    "en": "Melos, a shepherd, heard that the king trusted no one and kept executing people. In anger he entered the palace and was arrested. Sentenced to death, he asked for three days to see his sister married.\n\nHis close friend became a hostage in his place, on the understanding that the friend would die if Melos did not return by the deadline. After the wedding, Melos left the village, swam across a swollen river, and headed for the city while fending off bandits.\n\nExhausted, he stopped running for a time and, losing heart, wondered whether to abandon his friend. Even so, after drinking water and regaining his strength, he set off running again for the friend who trusted him.\n\nHe reached the execution ground before sunset. Melos admitted that he had nearly given up, and his friend admitted that he had doubted Melos; they struck each other before embracing. Seeing this, the king asked to be included in their friendship."
+  },
+  "vocabulary": [
+    {
+      "id": "shokei",
+      "expression": "処刑",
+      "reading": "しょけい",
+      "part_of_speech": [
+        "名詞・動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "处决",
+        "en": "execution; to execute"
+      }
+    },
+    {
+      "id": "yuyo",
+      "expression": "猶予",
+      "reading": "ゆうよ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "宽限；缓期",
+        "en": "grace period; postponement"
+      }
+    },
+    {
+      "id": "hitojichi",
+      "expression": "人質",
+      "reading": "ひとじち",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "人质",
+        "en": "hostage"
+      }
+    },
+    {
+      "id": "kigen",
+      "expression": "期限",
+      "reading": "きげん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "期限",
+        "en": "deadline"
+      }
+    },
+    {
+      "id": "zosui",
+      "expression": "増水",
+      "reading": "ぞうすい",
+      "part_of_speech": [
+        "名詞・動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "涨水",
+        "en": "rising water; to swell"
+      }
+    },
+    {
+      "id": "misuteru",
+      "expression": "見捨てる",
+      "reading": "みすてる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "抛弃；见死不救",
+        "en": "to abandon"
+      }
+    },
+    {
+      "id": "yowaki",
+      "expression": "弱気",
+      "reading": "よわき",
+      "part_of_speech": [
+        "名詞・形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "怯懦；缺乏信心",
+        "en": "timidity; loss of confidence"
+      }
+    },
+    {
+      "id": "uchiakeru",
+      "expression": "打ち明ける",
+      "reading": "うちあける",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "坦白；吐露",
+        "en": "to confide; reveal"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "tame",
+      "pattern": "〜ために",
+      "explanation": {
+        "zh-Hans": "表示行动的目的。",
+        "en": "Expresses the purpose of an action."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋ために。",
+        "en": "Dictionary-form verb + ために."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "約束",
+              "reading": "やくそく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "守",
+              "reading": "まも"
+            },
+            {
+              "text": "るために"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "为了遵守约定而回来了。",
+            "en": "He returned to keep his promise."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nakereba",
+      "pattern": "〜なければ",
+      "explanation": {
+        "zh-Hans": "表示假定条件：如果不……。",
+        "en": "Expresses a negative condition: if one does not … ."
+      },
+      "formation": {
+        "zh-Hans": "动词ない形去掉「ない」＋なければ。",
+        "en": "Verb negative stem + なければ."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "がなければ"
+            },
+            {
+              "text": "間",
+              "reading": "ま"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果不赶快，就来不及。",
+            "en": "If we do not hurry, we will be late."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nagara",
+      "pattern": "〜ながら",
+      "explanation": {
+        "zh-Hans": "表示同一主体同时进行两个动作；文中指一边摆脱山贼，一边向城里赶去。",
+        "en": "Expresses two simultaneous actions by the same subject; here, Melos heads for the city while fending off bandits."
+      },
+      "formation": {
+        "zh-Hans": "动词ます形去ます＋ながら。",
+        "en": "Verb stem (masu form without ます) + ながら."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "音楽",
+              "reading": "おんがく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "きながら"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "いた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一边听音乐一边走路。",
+            "en": "I walked while listening to music."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "太宰治（1909–1948）「走れメロス」を原作とする、日本語学習用のオリジナルの濃縮翻案。原文・書誌：青空文庫 https://www.aozora.gr.jp/cards/000035/card1567.html 、https://www.aozora.gr.jp/cards/000035/files/1567_14913.html 。現代語訳は使用していない。"
+  }
+}

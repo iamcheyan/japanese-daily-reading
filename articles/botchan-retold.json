@@ -1,0 +1,816 @@
+{
+  "schema_version": "1.0.0",
+  "id": "botchan-retold",
+  "date": "2026-12-21",
+  "category": "fiction",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "坊",
+        "reading": "ぼ"
+      },
+      {
+        "text": "っちゃん（"
+      },
+      {
+        "text": "翻案",
+        "reading": "ほんあん"
+      },
+      {
+        "text": "）"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "少爷（改写）",
+      "en": "Botchan (Retelling)"
+    }
+  },
+  "summary": {
+    "ja": "夏目漱石「坊っちゃん」の学習用翻案。若い教師が不正と向き合う。",
+    "zh-Hans": "夏目漱石《少爷》的学习用改写，讲述一位年轻教师面对不正之事。",
+    "en": "A learner-oriented retelling of Natsume Sōseki’s Botchan, in which a young teacher confronts wrongdoing."
+  },
+  "level": "N3",
+  "topics": [
+    "日本文学",
+    "学校",
+    "正義"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "育",
+              "reading": "そだ"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "子供",
+              "reading": "こども"
+            },
+            {
+              "text": "のころから"
+            },
+            {
+              "text": "無鉄砲",
+              "reading": "むてっぽう"
+            },
+            {
+              "text": "で、よく"
+            },
+            {
+              "text": "周",
+              "reading": "まわ"
+            },
+            {
+              "text": "りを"
+            },
+            {
+              "text": "困",
+              "reading": "こま"
+            },
+            {
+              "text": "らせた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在东京长大的我从小鲁莽，常常让周围的人为难。",
+            "en": "Raised in Tokyo, I had been reckless since childhood and often troubled those around me."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "けれども、"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "働",
+              "reading": "はたら"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "清",
+              "reading": "きよ"
+            },
+            {
+              "text": "だけは、そんな"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "を「"
+            },
+            {
+              "text": "坊",
+              "reading": "ぼ"
+            },
+            {
+              "text": "っちゃん」と"
+            },
+            {
+              "text": "呼",
+              "reading": "よ"
+            },
+            {
+              "text": "び、いつも"
+            },
+            {
+              "text": "味方",
+              "reading": "みかた"
+            },
+            {
+              "text": "でいてくれた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "然而，在家里工作的清叫我“少爷”，只有她始终站在我这一边。",
+            "en": "Yet Kiyo, who worked in our household, called me “Botchan” and was the only one who always stood by me."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "学校",
+              "reading": "がっこう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "四国",
+              "reading": "しこく"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中学校",
+              "reading": "ちゅうがっこう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "数学",
+              "reading": "すうがく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "教",
+              "reading": "おし"
+            },
+            {
+              "text": "えることになった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "毕业后，我到了四国的一所中学教数学。",
+            "en": "After finishing school, I ended up teaching mathematics at a middle school in Shikoku."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "土地",
+              "reading": "とち"
+            },
+            {
+              "text": "では"
+            },
+            {
+              "text": "生徒",
+              "reading": "せいと"
+            },
+            {
+              "text": "にいたずらをされ、"
+            },
+            {
+              "text": "同僚",
+              "reading": "どうりょう"
+            },
+            {
+              "text": "たちの"
+            },
+            {
+              "text": "本心",
+              "reading": "ほんしん"
+            },
+            {
+              "text": "もなかなか"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "からない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在陌生的地方，学生们捉弄我，同事们的真实想法也难以看透。",
+            "en": "In this new place, the pupils played tricks on me, and I struggled to understand my colleagues’ true intentions."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "教師",
+              "reading": "きょうし"
+            },
+            {
+              "text": "たちにあだ"
+            },
+            {
+              "text": "名",
+              "reading": "な"
+            },
+            {
+              "text": "をつけ、"
+            },
+            {
+              "text": "教頭",
+              "reading": "きょうとう"
+            },
+            {
+              "text": "を「"
+            },
+            {
+              "text": "赤",
+              "reading": "あか"
+            },
+            {
+              "text": "シャツ」、"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "強",
+              "reading": "つよ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "同僚",
+              "reading": "どうりょう"
+            },
+            {
+              "text": "を「"
+            },
+            {
+              "text": "山嵐",
+              "reading": "やまあらし"
+            },
+            {
+              "text": "」と"
+            },
+            {
+              "text": "呼",
+              "reading": "よ"
+            },
+            {
+              "text": "んだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我给老师们起了绰号，叫教头“红衬衫”，叫性格强硬的同事“山岚”。",
+            "en": "I gave the teachers nicknames, calling the vice-principal “Red Shirt” and a strong-willed colleague “Porcupine.”"
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "やがて、"
+            },
+            {
+              "text": "赤",
+              "reading": "あか"
+            },
+            {
+              "text": "シャツが"
+            },
+            {
+              "text": "裏",
+              "reading": "うら"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "動",
+              "reading": "うご"
+            },
+            {
+              "text": "かし、"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "らない"
+            },
+            {
+              "text": "教師",
+              "reading": "きょうし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "学校",
+              "reading": "がっこう"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "追",
+              "reading": "お"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "そうとしていると"
+            },
+            {
+              "text": "知",
+              "reading": "し"
+            },
+            {
+              "text": "る。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "后来，我得知红衬衫在暗中操纵他人，试图把自己看不顺眼的老师赶出学校。",
+            "en": "Eventually I learned that Red Shirt was manipulating people behind the scenes and trying to drive teachers he disliked out of the school."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "初",
+              "reading": "はじ"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "疑",
+              "reading": "うたが"
+            },
+            {
+              "text": "っていた"
+            },
+            {
+              "text": "山嵐",
+              "reading": "やまあらし"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "力",
+              "reading": "ちから"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わせ、"
+            },
+            {
+              "text": "赤",
+              "reading": "あか"
+            },
+            {
+              "text": "シャツたちの"
+            },
+            {
+              "text": "悪事",
+              "reading": "あくじ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "責",
+              "reading": "せ"
+            },
+            {
+              "text": "めて"
+            },
+            {
+              "text": "殴",
+              "reading": "なぐ"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我和起初怀疑过的山岚联手，斥责红衬衫等人的恶行，打了他们。",
+            "en": "I joined forces with Porcupine, whom I had initially distrusted, confronted Red Shirt and his companion about their wrongdoing, and hit them."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "そして"
+            },
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "とも"
+            },
+            {
+              "text": "学校",
+              "reading": "がっこう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "辞",
+              "reading": "や"
+            },
+            {
+              "text": "め、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "って"
+            },
+            {
+              "text": "清",
+              "reading": "きよ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "然后我们两人都辞了职，我回到东京和清一起生活。",
+            "en": "Then we both left the school, and I returned to Tokyo to live with Kiyo."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "正",
+              "reading": "ただ"
+            },
+            {
+              "text": "しいと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "うことを"
+            },
+            {
+              "text": "貫",
+              "reading": "つらぬ"
+            },
+            {
+              "text": "いたものの、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "のやり"
+            },
+            {
+              "text": "方",
+              "reading": "かた"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "乱暴",
+              "reading": "らんぼう"
+            },
+            {
+              "text": "でもあった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然我坚持了自己认为正确的事，我的做法却也很粗暴。",
+            "en": "Although I stood by what I believed was right, my way of doing so was also rough."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "在东京长大的我从小鲁莽，常常让周围的人为难。 然而，在家里工作的清叫我“少爷”，只有她始终站在我这一边。 毕业后，我到了四国的一所中学教数学。\n\n在陌生的地方，学生们捉弄我，同事们的真实想法也难以看透。 我给老师们起了绰号，叫教头“红衬衫”，叫性格强硬的同事“山岚”。 后来，我得知红衬衫在暗中操纵他人，试图把自己看不顺眼的老师赶出学校。\n\n我和起初怀疑过的山岚联手，斥责红衬衫等人的恶行，打了他们。 然后我们两人都辞了职，我回到东京和清一起生活。 虽然我坚持了自己认为正确的事，我的做法却也很粗暴。",
+    "en": "Raised in Tokyo, I had been reckless since childhood and often troubled those around me. Yet Kiyo, who worked in our household, called me “Botchan” and was the only one who always stood by me. After finishing school, I ended up teaching mathematics at a middle school in Shikoku.\n\nIn this new place, the pupils played tricks on me, and I struggled to understand my colleagues’ true intentions. I gave the teachers nicknames, calling the vice-principal “Red Shirt” and a strong-willed colleague “Porcupine.” Eventually I learned that Red Shirt was manipulating people behind the scenes and trying to drive teachers he disliked out of the school.\n\nI joined forces with Porcupine, whom I had initially distrusted, confronted Red Shirt and his companion about their wrongdoing, and hit them. Then we both left the school, and I returned to Tokyo to live with Kiyo. Although I stood by what I believed was right, my way of doing so was also rough."
+  },
+  "vocabulary": [
+    {
+      "id": "mTeppou",
+      "expression": "無鉄砲",
+      "reading": "むてっぽう",
+      "part_of_speech": [
+        "形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "鲁莽",
+        "en": "reckless"
+      }
+    },
+    {
+      "id": "mikata",
+      "expression": "味方",
+      "reading": "みかた",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "支持者；同伴",
+        "en": "ally; supporter"
+      }
+    },
+    {
+      "id": "douryou",
+      "expression": "同僚",
+      "reading": "どうりょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "同事",
+        "en": "colleague"
+      }
+    },
+    {
+      "id": "honshin",
+      "expression": "本心",
+      "reading": "ほんしん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "真心；真实想法",
+        "en": "true feelings"
+      }
+    },
+    {
+      "id": "akuji",
+      "expression": "悪事",
+      "reading": "あくじ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "恶行",
+        "en": "wrongdoing"
+      }
+    },
+    {
+      "id": "tsuranuku",
+      "expression": "貫く",
+      "reading": "つらぬく",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "贯彻；坚持",
+        "en": "to stand by; carry through"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "kotoninaru",
+      "pattern": "～ことになる",
+      "explanation": {
+        "zh-Hans": "表示由外部情况决定的结果。",
+        "en": "Expresses an outcome decided by circumstances rather than oneself."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋ことになる。",
+        "en": "Dictionary-form verb + ことになる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "来月",
+              "reading": "らいげつ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "働",
+              "reading": "はたら"
+            },
+            {
+              "text": "くことになった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "决定从下个月开始工作。",
+            "en": "It has been arranged that I will work from next month."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "monono",
+      "pattern": "～ものの",
+      "explanation": {
+        "zh-Hans": "表示让步，后项与预期不同。",
+        "en": "Concedes a fact while presenting a contrasting result."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形、い形容词普通形、な形容词词干＋な／だった、名词＋である／だった，后接ものの。",
+        "en": "Verb or い-adjective plain form + ものの; な-adjective stem + な／だった + ものの; noun + である／だった + ものの."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "ったものの、まだ"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "っていない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然买了，但还没用过。",
+            "en": "Although I bought it, I have not used it yet."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "夏目漱石「坊っちゃん」（初出：「ホトトギス」1906年4月）を原作とする学習用の独自の濃縮翻案。青空文庫図書カード：https://www.aozora.gr.jp/cards/000148/card752.html　原文：https://www.aozora.gr.jp/cards/000148/files/752_14964.html"
+  }
+}

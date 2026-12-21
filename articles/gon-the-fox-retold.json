@@ -1,0 +1,782 @@
+{
+  "schema_version": "1.0.0",
+  "id": "gon-the-fox-retold",
+  "date": "2026-12-21",
+  "category": "fairy-tale",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "ごん狐",
+        "reading": "ごんぎつね"
+      },
+      {
+        "text": "――"
+      },
+      {
+        "text": "新美南吉",
+        "reading": "にいみなんきち"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "作品",
+        "reading": "さくひん"
+      },
+      {
+        "text": "による"
+      },
+      {
+        "text": "再話",
+        "reading": "さいわ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "《小狐狸阿权》——根据新美南吉作品改写",
+      "en": "Gon the Fox — retold from Nankichi Niimi"
+    }
+  },
+  "summary": {
+    "ja": "いたずらを悔やむ狐のごんと、母を亡くした兵十のすれ違いを描く学習用再話。",
+    "zh-Hans": "学习用改写：讲述后悔恶作剧的小狐狸阿权与失去母亲的兵十之间的误会。",
+    "en": "A learning retelling about a remorseful fox and a man who has lost his mother."
+  },
+  "level": "N3",
+  "topics": [
+    "新美南吉",
+    "文学",
+    "童話"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "山",
+              "reading": "やま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "穴",
+              "reading": "あな"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "一人",
+              "reading": "ひとり"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らす"
+            },
+            {
+              "text": "狐",
+              "reading": "きつね"
+            },
+            {
+              "text": "のごんは、"
+            },
+            {
+              "text": "村",
+              "reading": "むら"
+            },
+            {
+              "text": "でいたずらをしてばかりいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "独自住在山洞里的小狐狸阿权，总在村里搞恶作剧。",
+            "en": "Gon, a fox living alone in a mountain den, was always playing tricks in the village."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "ある"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "川",
+              "reading": "かわ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "兵十",
+              "reading": "ひょうじゅう"
+            },
+            {
+              "text": "がとった"
+            },
+            {
+              "text": "魚",
+              "reading": "さかな"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "逃",
+              "reading": "に"
+            },
+            {
+              "text": "がし、うなぎも"
+            },
+            {
+              "text": "奪",
+              "reading": "うば"
+            },
+            {
+              "text": "ってしまった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一天，他放走了兵十在河里捕到的鱼，还夺走了鳗鱼。",
+            "en": "One day he released fish Hyōjū had caught in the river and took an eel as well."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "兵十",
+              "reading": "ひょうじゅう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "母",
+              "reading": "はは"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "葬式",
+              "reading": "そうしき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "たごんは、"
+            },
+            {
+              "text": "病気",
+              "reading": "びょうき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "母",
+              "reading": "はは"
+            },
+            {
+              "text": "にうなぎを"
+            },
+            {
+              "text": "食",
+              "reading": "た"
+            },
+            {
+              "text": "べさせたかったのだろうと"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "え、いたずらを"
+            },
+            {
+              "text": "後悔",
+              "reading": "こうかい"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "后来，阿权看到兵十母亲的葬礼，心想兵十或许是想让生病的母亲吃鳗鱼，便后悔起自己的恶作剧。",
+            "en": "Later, seeing the funeral of Hyōjū’s mother, Gon guessed that he had wanted to feed the eel to his sick mother and regretted his trick."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じように"
+            },
+            {
+              "text": "一人",
+              "reading": "ひとり"
+            },
+            {
+              "text": "になった"
+            },
+            {
+              "text": "兵十",
+              "reading": "ひょうじゅう"
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "何",
+              "reading": "なに"
+            },
+            {
+              "text": "かしてやりたかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他想为同自己一样孤身一人的兵十做点什么。",
+            "en": "He wanted to do something for Hyōjū, now alone like himself."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "ごんは"
+            },
+            {
+              "text": "初",
+              "reading": "はじ"
+            },
+            {
+              "text": "めに"
+            },
+            {
+              "text": "盗",
+              "reading": "ぬす"
+            },
+            {
+              "text": "んだいわしを"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "けたが、"
+            },
+            {
+              "text": "兵十",
+              "reading": "ひょうじゅう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "泥棒",
+              "reading": "どろぼう"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "疑",
+              "reading": "うたが"
+            },
+            {
+              "text": "われてしまう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "阿权起初送去了偷来的沙丁鱼，结果兵十却被怀疑是小偷。",
+            "en": "Gon first brought him stolen sardines, but Hyōjū was suspected of theft."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "それからは"
+            },
+            {
+              "text": "山",
+              "reading": "やま"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "拾",
+              "reading": "ひろ"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "栗",
+              "reading": "くり"
+            },
+            {
+              "text": "やまつたけを、"
+            },
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "こっそり"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "いていった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "此后，他每天偷偷放下从山里捡来的栗子和松茸。",
+            "en": "After that he secretly left chestnuts and matsutake mushrooms gathered in the mountains every day."
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "兵十",
+              "reading": "ひょうじゅう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "贈",
+              "reading": "おく"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "主",
+              "reading": "ぬし"
+            },
+            {
+              "text": "がわからず、"
+            },
+            {
+              "text": "友人",
+              "reading": "ゆうじん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "神様",
+              "reading": "かみさま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "仕業",
+              "reading": "しわざ"
+            },
+            {
+              "text": "だと"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "兵十不知道是谁送的，朋友说这是神做的。",
+            "en": "Hyōjū did not know who left them, and a friend said it was the work of a god."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "ある"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "兵十",
+              "reading": "ひょうじゅう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "るごんを"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "て、またいたずらに"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "たと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い、"
+            },
+            {
+              "text": "銃",
+              "reading": "じゅう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "撃",
+              "reading": "う"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一天，兵十见阿权进了家门，以为他又来恶作剧，便开枪打了他。",
+            "en": "One day Hyōjū saw Gon enter his house and, thinking he had come to make trouble again, shot him."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "床",
+              "reading": "ゆか"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "栗",
+              "reading": "くり"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づいて"
+            },
+            {
+              "text": "尋",
+              "reading": "たず"
+            },
+            {
+              "text": "ねると、ごんは"
+            },
+            {
+              "text": "目",
+              "reading": "め"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "閉",
+              "reading": "と"
+            },
+            {
+              "text": "じたままうなずいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他注意到地上的栗子后便问阿权，阿权闭着眼睛点了点头。",
+            "en": "When he noticed the chestnuts on the floor and asked Gon, the fox nodded with his eyes closed."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "兵十",
+              "reading": "ひょうじゅう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "銃",
+              "reading": "じゅう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "とし、ようやく"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ちに"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "兵十手中的枪掉落在地，终于明白了阿权的心意。",
+            "en": "Hyōjū dropped his gun, finally understanding Gon’s feelings."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "独自住在山洞里的小狐狸阿权，总在村里搞恶作剧。 一天，他放走了兵十在河里捕到的鱼，还夺走了鳗鱼。\n\n后来，阿权看到兵十母亲的葬礼，心想兵十或许是想让生病的母亲吃鳗鱼，便后悔起自己的恶作剧。 他想为同自己一样孤身一人的兵十做点什么。\n\n阿权起初送去了偷来的沙丁鱼，结果兵十却被怀疑是小偷。 此后，他每天偷偷放下从山里捡来的栗子和松茸。 兵十不知道是谁送的，朋友说这是神做的。\n\n一天，兵十见阿权进了家门，以为他又来恶作剧，便开枪打了他。 他注意到地上的栗子后便问阿权，阿权闭着眼睛点了点头。 兵十手中的枪掉落在地，终于明白了阿权的心意。",
+    "en": "Gon, a fox living alone in a mountain den, was always playing tricks in the village. One day he released fish Hyōjū had caught in the river and took an eel as well.\n\nLater, seeing the funeral of Hyōjū’s mother, Gon guessed that he had wanted to feed the eel to his sick mother and regretted his trick. He wanted to do something for Hyōjū, now alone like himself.\n\nGon first brought him stolen sardines, but Hyōjū was suspected of theft. After that he secretly left chestnuts and matsutake mushrooms gathered in the mountains every day. Hyōjū did not know who left them, and a friend said it was the work of a god.\n\nOne day Hyōjū saw Gon enter his house and, thinking he had come to make trouble again, shot him. When he noticed the chestnuts on the floor and asked Gon, the fox nodded with his eyes closed. Hyōjū dropped his gun, finally understanding Gon’s feelings."
+  },
+  "vocabulary": [
+    {
+      "id": "koukai",
+      "expression": "後悔",
+      "reading": "こうかい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "后悔",
+        "en": "regret"
+      }
+    },
+    {
+      "id": "soushiki",
+      "expression": "葬式",
+      "reading": "そうしき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "葬礼",
+        "en": "funeral"
+      }
+    },
+    {
+      "id": "utagau",
+      "expression": "疑う",
+      "reading": "うたがう",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "怀疑",
+        "en": "suspect"
+      }
+    },
+    {
+      "id": "kossori",
+      "expression": "こっそり",
+      "reading": "こっそり",
+      "part_of_speech": [
+        "副詞"
+      ],
+      "meanings": {
+        "zh-Hans": "偷偷地",
+        "en": "secretly"
+      }
+    },
+    {
+      "id": "shi",
+      "expression": "仕業",
+      "reading": "しわざ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "所作所为",
+        "en": "work; doing"
+      }
+    },
+    {
+      "id": "otosu",
+      "expression": "取り落とす",
+      "reading": "とりおとす",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "失手掉落",
+        "en": "drop from one’s hand"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "bakari",
+      "pattern": "〜てばかりいる",
+      "explanation": {
+        "zh-Hans": "总是反复做某事，常含不满或批评。",
+        "en": "Repeatedly doing something, often with disapproval."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋ばかりいる。",
+        "en": "Verb te-form + ばかりいる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "いたずらをしてばかりいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "总是在恶作剧。",
+            "en": "He was always playing tricks."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "pattern": "〜たまま",
+      "explanation": {
+        "zh-Hans": "保持某个动作完成后的状态。",
+        "en": "A state remains as it was after an action."
+      },
+      "formation": {
+        "zh-Hans": "动词た形＋まま。",
+        "en": "Verb ta-form + まま."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "目",
+              "reading": "め"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "閉",
+              "reading": "と"
+            },
+            {
+              "text": "じたままうなずいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "闭着眼睛点头。",
+            "en": "He nodded with his eyes closed."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "新美南吉（1913–1943）「ごん狐」を原作とする学習用の独自の再話。青空文庫図書カードによれば初出は「赤い鳥」1932年1月号。出典・原作確認：https://www.aozora.gr.jp/cards/000121/card628.html 、https://www.aozora.gr.jp/cards/000121/files/628_14895.html"
+  }
+}

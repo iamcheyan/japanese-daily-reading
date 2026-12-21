@@ -1,0 +1,1105 @@
+{
+  "schema_version": "1.0.0",
+  "id": "takasebune-retold",
+  "date": "2026-12-21",
+  "category": "fiction",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "高瀬舟",
+        "reading": "たかせぶね"
+      },
+      {
+        "text": "――"
+      },
+      {
+        "text": "川",
+        "reading": "かわ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "上",
+        "reading": "うえ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "問い",
+        "reading": "とい"
+      },
+      {
+        "text": "（"
+      },
+      {
+        "text": "翻案",
+        "reading": "ほんあん"
+      },
+      {
+        "text": "）"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "高濑舟：河上的疑问（改写）",
+      "en": "Takasebune: A Question on the River (Retelling)"
+    }
+  },
+  "summary": {
+    "ja": "森鴎外「高瀬舟」の学習用翻案。喜助の語る事情を聞き、庄兵衛は罪と救いについて考える。",
+    "zh-Hans": "森鸥外《高濑舟》的学习用改写：听了喜助的经历，庄兵卫思考罪与救赎。",
+    "en": "A learner-oriented retelling of Mori Ōgai’s Takasebune, in which Shōbei reflects on crime and mercy after hearing Kisuke’s story."
+  },
+  "level": "N2",
+  "topics": [
+    "日本文学",
+    "罪",
+    "生と死"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "江戸",
+              "reading": "えど"
+            },
+            {
+              "text": "時代",
+              "reading": "じだい"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "高瀬川",
+              "reading": "たかせがわ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "小舟",
+              "reading": "こぶね"
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "罪人",
+              "reading": "ざいにん",
+              "vocabulary_ids": [
+                "zainin"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "喜助",
+              "reading": "きすけ"
+            },
+            {
+              "text": "と、"
+            },
+            {
+              "text": "見張",
+              "reading": "みは"
+            },
+            {
+              "text": "りの"
+            },
+            {
+              "text": "同心",
+              "reading": "どうしん",
+              "vocabulary_ids": [
+                "doshin"
+              ]
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "庄兵衛",
+              "reading": "しょうべえ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "っていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "江户时代，在京都高濑川行驶的一艘小船上，坐着罪人喜助和负责看守的同心庄兵卫。",
+            "en": "In the Edo period, Kisuke, a prisoner, and Shōbei, the officer guarding him, rode a small boat along Kyoto’s Takase River."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "島",
+              "reading": "しま"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "送",
+              "reading": "おく"
+            },
+            {
+              "text": "られる"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "はたいてい"
+            },
+            {
+              "text": "悲",
+              "reading": "かな"
+            },
+            {
+              "text": "しむのに、"
+            },
+            {
+              "text": "喜助",
+              "reading": "きすけ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "かにほほえんでいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "被送往岛上的人通常很悲伤，喜助却安静地微笑着。",
+            "en": "People sent away to an island were usually sad, yet Kisuke smiled quietly."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "不思議",
+              "reading": "ふしぎ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "庄兵衛",
+              "reading": "しょうべえ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "尋",
+              "reading": "たず"
+            },
+            {
+              "text": "ねると、"
+            },
+            {
+              "text": "喜助",
+              "reading": "きすけ"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "牢",
+              "reading": "ろう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "食事",
+              "reading": "しょくじ"
+            },
+            {
+              "text": "をもらえたうえ、"
+            },
+            {
+              "text": "流罪",
+              "reading": "るざい"
+            },
+            {
+              "text": "になる"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "流刑地",
+              "reading": "るけいち"
+            },
+            {
+              "text": "での"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らしのためにもらう"
+            },
+            {
+              "text": "下",
+              "reading": "くだ"
+            },
+            {
+              "text": "され"
+            },
+            {
+              "text": "金",
+              "reading": "がね"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "ったと"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "庄兵卫觉得奇怪，便开口询问。喜助说，他不仅在牢里得到了饭食，还拿到了供流放者在流放地安顿生活的下赐金。",
+            "en": "Puzzled, Shōbei asked why. Kisuke said that he had not only been fed in prison but had also received an allowance given to exiles to support their life at the place of exile."
+          },
+          "grammar_ids": [
+            "ue"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "貧",
+              "reading": "まず"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らしを"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "けてきた"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "には、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "があるだけでもありがたかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "对一直过着贫困生活的他来说，光是能拥有属于自己的东西就值得感激了。",
+            "en": "For him, after a life of poverty, merely having something of his own was a blessing."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "喜助",
+              "reading": "きすけ"
+            },
+            {
+              "text": "はさらに、"
+            },
+            {
+              "text": "病気",
+              "reading": "びょうき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "弟",
+              "reading": "おとうと"
+            },
+            {
+              "text": "について"
+            },
+            {
+              "text": "語",
+              "reading": "かた"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "喜助又讲起了生病的弟弟。",
+            "en": "Kisuke went on to speak about his sick younger brother."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "働",
+              "reading": "はたら"
+            },
+            {
+              "text": "けなくなった"
+            },
+            {
+              "text": "弟",
+              "reading": "おとうと"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "責",
+              "reading": "せ"
+            },
+            {
+              "text": "め、ある"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "、かみそりで"
+            },
+            {
+              "text": "自",
+              "reading": "みずか"
+            },
+            {
+              "text": "らののどを"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不能工作的弟弟自责不已，一天用剃刀割了自己的喉咙。",
+            "en": "Unable to work, his brother blamed himself and one day cut his own throat with a razor."
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "帰宅",
+              "reading": "きたく"
+            },
+            {
+              "text": "した"
+            },
+            {
+              "text": "喜助",
+              "reading": "きすけ"
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "弟",
+              "reading": "おとうと"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "苦",
+              "reading": "くる"
+            },
+            {
+              "text": "しみを"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "わらせてほしいと"
+            },
+            {
+              "text": "頼",
+              "reading": "たの"
+            },
+            {
+              "text": "んだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "喜助回家后，弟弟请求他结束自己的痛苦。",
+            "en": "When Kisuke came home, his brother begged him to end his suffering."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "医者",
+              "reading": "いしゃ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "呼",
+              "reading": "よ"
+            },
+            {
+              "text": "びに"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "くと"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "っても、"
+            },
+            {
+              "text": "弟",
+              "reading": "おとうと"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "てないと"
+            },
+            {
+              "text": "訴",
+              "reading": "うった"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使喜助说要去叫医生，弟弟也表示自己等不了。",
+            "en": "Even when Kisuke offered to fetch a doctor, his brother insisted he could not wait."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "喜助",
+              "reading": "きすけ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "迷",
+              "reading": "まよ"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "末",
+              "reading": "すえ",
+              "vocabulary_ids": [
+                "sue"
+              ]
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "弟",
+              "reading": "おとうと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "願",
+              "reading": "ねが"
+            },
+            {
+              "text": "いどおりに、のどに"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "刃",
+              "reading": "は"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "抜",
+              "reading": "ぬ"
+            },
+            {
+              "text": "いた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "喜助犹豫再三，最终按照弟弟的愿望，拔出了留在他喉咙里的刀刃。",
+            "en": "After agonizing over it, Kisuke did as his brother wished and pulled the blade from his throat."
+          },
+          "grammar_ids": [
+            "sue"
+          ]
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "弟",
+              "reading": "おとうと"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "亡",
+              "reading": "な"
+            },
+            {
+              "text": "くなり、"
+            },
+            {
+              "text": "喜助",
+              "reading": "きすけ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "罪",
+              "reading": "つみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "問",
+              "reading": "と"
+            },
+            {
+              "text": "われた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "弟弟死去，喜助被追究罪责。",
+            "en": "His brother died, and Kisuke was charged with a crime."
+          }
+        },
+        {
+          "id": "s11",
+          "segments": [
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "いた"
+            },
+            {
+              "text": "庄兵衛",
+              "reading": "しょうべえ"
+            },
+            {
+              "text": "は、それを"
+            },
+            {
+              "text": "殺人",
+              "reading": "さつじん"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "呼",
+              "reading": "よ"
+            },
+            {
+              "text": "ぶべきか、"
+            },
+            {
+              "text": "苦",
+              "reading": "くる"
+            },
+            {
+              "text": "しみからの"
+            },
+            {
+              "text": "救",
+              "reading": "すく"
+            },
+            {
+              "text": "いと"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えるべきか、"
+            },
+            {
+              "text": "答",
+              "reading": "こた"
+            },
+            {
+              "text": "えを"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "せなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "听完这番话，庄兵卫无法判断该称之为杀人，还是应当将其视为从痛苦中的解脱。",
+            "en": "After hearing him, Shōbei could not decide whether to call it murder or see it as deliverance from suffering."
+          },
+          "grammar_ids": [
+            "beki"
+          ]
+        },
+        {
+          "id": "s12",
+          "segments": [
+            {
+              "text": "月明",
+              "reading": "つきあ"
+            },
+            {
+              "text": "かりの"
+            },
+            {
+              "text": "下",
+              "reading": "もと"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "舟",
+              "reading": "ふね"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "せたまま、"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "かに"
+            },
+            {
+              "text": "川",
+              "reading": "かわ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "進",
+              "reading": "すす"
+            },
+            {
+              "text": "んだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "月光下，船载着两人静静地沿河前行。",
+            "en": "Under the moonlight, the boat carried the two men quietly down the river."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "江户时代，在京都高濑川行驶的一艘小船上，坐着罪人喜助和负责看守的同心庄兵卫。被送往岛上的人通常很悲伤，喜助却安静地微笑着。庄兵卫觉得奇怪，便开口询问。喜助说，他不仅在牢里得到了饭食，还拿到了供流放者在流放地安顿生活的下赐金。对一直过着贫困生活的他来说，光是能拥有属于自己的东西就值得感激了。\n\n喜助又讲起了生病的弟弟。不能工作的弟弟自责不已，一天用剃刀割了自己的喉咙。喜助回家后，弟弟请求他结束自己的痛苦。即使喜助说要去叫医生，弟弟也表示自己等不了。\n\n喜助犹豫再三，最终按照弟弟的愿望，拔出了留在他喉咙里的刀刃。弟弟死去，喜助被追究罪责。听完这番话，庄兵卫无法判断该称之为杀人，还是应当将其视为从痛苦中的解脱。月光下，船载着两人静静地沿河前行。",
+    "en": "In the Edo period, Kisuke, a prisoner, and Shōbei, the officer guarding him, rode a small boat along Kyoto’s Takase River. People sent away to an island were usually sad, yet Kisuke smiled quietly. Puzzled, Shōbei asked why. Kisuke said that he had not only been fed in prison but had also received an allowance given to exiles to support their life at the place of exile. For him, after a life of poverty, merely having something of his own was a blessing.\n\nKisuke went on to speak about his sick younger brother. Unable to work, his brother blamed himself and one day cut his own throat with a razor. When Kisuke came home, his brother begged him to end his suffering. Even when Kisuke offered to fetch a doctor, his brother insisted he could not wait.\n\nAfter agonizing over it, Kisuke did as his brother wished and pulled the blade from his throat. His brother died, and Kisuke was charged with a crime. After hearing him, Shōbei could not decide whether to call it murder or see it as deliverance from suffering. Under the moonlight, the boat carried the two men quietly down the river."
+  },
+  "vocabulary": [
+    {
+      "id": "zainin",
+      "expression": "罪人",
+      "reading": "ざいにん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "罪人；犯人",
+        "en": "criminal; prisoner"
+      }
+    },
+    {
+      "id": "doshin",
+      "expression": "同心",
+      "reading": "どうしん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "江户时代负责治安等事务的低级官吏",
+        "en": "Edo-period officer responsible for duties including policing"
+      }
+    },
+    {
+      "id": "sue",
+      "expression": "末",
+      "reading": "すえ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "经过……之后（终于）",
+        "en": "after a process or period of deliberation"
+      }
+    },
+    {
+      "id": "tazuneru",
+      "expression": "尋ねる",
+      "reading": "たずねる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "询问",
+        "en": "to ask; inquire"
+      }
+    },
+    {
+      "id": "semeru",
+      "expression": "責める",
+      "reading": "せめる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "责备；责怪",
+        "en": "to blame"
+      }
+    },
+    {
+      "id": "uttaeru",
+      "expression": "訴える",
+      "reading": "うったえる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "诉说；申诉",
+        "en": "to appeal; to express urgently"
+      }
+    },
+    {
+      "id": "sukui",
+      "expression": "救い",
+      "reading": "すくい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "救助；解脱",
+        "en": "help; deliverance"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "ue",
+      "pattern": "〜うえ（に）",
+      "explanation": {
+        "zh-Hans": "在前项之外又加上后项。",
+        "en": "Adds another fact to the preceding one."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形＋うえ（に）。",
+        "en": "Plain verb form + うえ（に）."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "降",
+              "reading": "ふ"
+            },
+            {
+              "text": "ったうえに、"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "強",
+              "reading": "つよ"
+            },
+            {
+              "text": "かった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不但下了雨，风也很大。",
+            "en": "It rained, and the wind was strong too."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sue",
+      "pattern": "〜末（に）",
+      "explanation": {
+        "zh-Hans": "表示经过长时间思考或努力后得出结果。",
+        "en": "Indicates an outcome after prolonged thought or effort."
+      },
+      "formation": {
+        "zh-Hans": "动词た形＋末（に）；名词＋の末（に）。",
+        "en": "Verb past form + 末（に）; noun + の末（に）."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "相談",
+              "reading": "そうだん"
+            },
+            {
+              "text": "した"
+            },
+            {
+              "text": "末",
+              "reading": "すえ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "予定",
+              "reading": "よてい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "商量之后，最终改变了计划。",
+            "en": "After discussion, we changed our plans."
+          }
+        }
+      ]
+    },
+    {
+      "id": "beki",
+      "pattern": "〜べき",
+      "explanation": {
+        "zh-Hans": "表示应当做某事；疑问形式可表示是否应该。",
+        "en": "Expresses what should be done; in a question, whether one should do it."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋べき；するべき也可说すべき。",
+        "en": "Dictionary-form verb + べき; するべき can also be すべき."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "誰",
+              "reading": "だれ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "相談",
+              "reading": "そうだん"
+            },
+            {
+              "text": "するべきか"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "考虑应该向谁商量。",
+            "en": "I consider whom I should consult."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "森鴎外（1862–1922）「高瀬舟」（初出：『中央公論』1916年1月）を原作とする、学習用の新規要約翻案。書誌・原文確認：青空文庫 https://www.aozora.gr.jp/cards/000129/card691.html 、 https://www.aozora.gr.jp/cards/000129/files/691_15352.html"
+  }
+}

@@ -1,0 +1,908 @@
+{
+  "schema_version": "1.0.0",
+  "id": "buying-mittens-retold",
+  "date": "2026-12-21",
+  "category": "fairy-tale",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "手袋",
+        "reading": "てぶくろ"
+      },
+      {
+        "text": "を"
+      },
+      {
+        "text": "買",
+        "reading": "か"
+      },
+      {
+        "text": "いに――"
+      },
+      {
+        "text": "新美南吉",
+        "reading": "にいみなんきち"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "作品",
+        "reading": "さくひん"
+      },
+      {
+        "text": "による"
+      },
+      {
+        "text": "再話",
+        "reading": "さいわ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "《去买手套》——根据新美南吉作品改写",
+      "en": "Buying Mittens — retold from Nankichi Niimi"
+    }
+  },
+  "summary": {
+    "ja": "雪の日、子狐が一人で町へ手袋を買いに行く学習用再話。",
+    "zh-Hans": "学习用改写：下雪天，小狐狸独自去镇上买手套。",
+    "en": "A learning retelling about a young fox who goes to town alone to buy mittens."
+  },
+  "level": "N3",
+  "topics": [
+    "新美南吉",
+    "文学",
+    "童話"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "雪",
+              "reading": "ゆき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "遊",
+              "reading": "あそ"
+            },
+            {
+              "text": "んだ"
+            },
+            {
+              "text": "子狐",
+              "reading": "こぎつね"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "がすっかり"
+            },
+            {
+              "text": "冷",
+              "reading": "つめ"
+            },
+            {
+              "text": "たくなった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "小狐狸在雪中玩耍，手冻得冰凉。",
+            "en": "A young fox played in the snow, and his paws became very cold."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "母狐",
+              "reading": "ははぎつね"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "温",
+              "reading": "あたた"
+            },
+            {
+              "text": "め、しもやけにならないように"
+            },
+            {
+              "text": "毛糸",
+              "reading": "けいと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "手袋",
+              "reading": "てぶくろ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "おうと"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "めた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "狐狸妈妈暖了暖孩子的手，决定买毛线手套，以免他生冻疮。",
+            "en": "His mother warmed his paws and decided to buy woolen mittens to prevent chilblains."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二匹",
+              "reading": "にひき"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "町",
+              "reading": "まち"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "かったが、"
+            },
+            {
+              "text": "母狐",
+              "reading": "ははぎつね"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "以前",
+              "reading": "いぜん"
+            },
+            {
+              "text": "人間",
+              "reading": "にんげん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "追",
+              "reading": "お"
+            },
+            {
+              "text": "われたことを"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "し、"
+            },
+            {
+              "text": "足",
+              "reading": "あし"
+            },
+            {
+              "text": "がすくんだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "夜里，两只狐狸朝镇上走去，但妈妈想起曾被人追赶，吓得迈不开脚。",
+            "en": "That night they headed for town, but the mother remembered being chased by people before and froze with fear."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "そこで"
+            },
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "片手",
+              "reading": "かたて"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "人間",
+              "reading": "にんげん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "え、"
+            },
+            {
+              "text": "帽子屋",
+              "reading": "ぼうしや"
+            },
+            {
+              "text": "ではその"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "すようにと"
+            },
+            {
+              "text": "教",
+              "reading": "おし"
+            },
+            {
+              "text": "えて、"
+            },
+            {
+              "text": "一人",
+              "reading": "ひとり"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "かせた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "于是她把孩子的一只手变成人手，叮嘱他在帽子店伸出那只手，让他独自前往。",
+            "en": "So she changed one of his paws into a human hand, told him to show it at the hat shop, and sent him on alone."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "戸",
+              "reading": "と"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "くと、まぶしい"
+            },
+            {
+              "text": "光",
+              "reading": "ひかり"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "驚",
+              "reading": "おどろ"
+            },
+            {
+              "text": "いた"
+            },
+            {
+              "text": "子狐",
+              "reading": "こぎつね"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "間違",
+              "reading": "まちが"
+            },
+            {
+              "text": "えて"
+            },
+            {
+              "text": "狐",
+              "reading": "きつね"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "差",
+              "reading": "さ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "してしまった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "店门一开，耀眼的光让小狐狸吃了一惊，误把狐狸爪子伸了出去。",
+            "en": "When the shop door opened, the bright light startled him and he accidentally held out his fox paw."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "店主",
+              "reading": "てんしゅ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "狐",
+              "reading": "きつね"
+            },
+            {
+              "text": "だと"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づいたが、"
+            },
+            {
+              "text": "渡",
+              "reading": "わた"
+            },
+            {
+              "text": "された"
+            },
+            {
+              "text": "硬貨",
+              "reading": "こうか"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "本物",
+              "reading": "ほんもの"
+            },
+            {
+              "text": "だと"
+            },
+            {
+              "text": "確",
+              "reading": "たし"
+            },
+            {
+              "text": "かめ、"
+            },
+            {
+              "text": "手袋",
+              "reading": "てぶくろ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "売",
+              "reading": "う"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "店主发现他是狐狸，但确认收到的硬币是真的后，还是卖给了他手套。",
+            "en": "The shopkeeper recognized a fox, but after checking that the coins he was given were real, he sold him mittens."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "道",
+              "reading": "みち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "子狐",
+              "reading": "こぎつね"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "こえる"
+            },
+            {
+              "text": "人間",
+              "reading": "にんげん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "母親",
+              "reading": "ははおや"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "歌",
+              "reading": "うた"
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "母",
+              "reading": "はは"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "回家的路上，小狐狸听到人家传出母亲的歌声，想起了自己的妈妈。",
+            "en": "On the way back, a human mother’s song from a house reminded him of his own mother."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "っていた"
+            },
+            {
+              "text": "母狐",
+              "reading": "ははぎつね"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "手袋",
+              "reading": "てぶくろ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "せ、"
+            },
+            {
+              "text": "人間",
+              "reading": "にんげん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "怖",
+              "reading": "こわ"
+            },
+            {
+              "text": "くなかったと"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "す。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他把手套给等待着的妈妈看，说人并不可怕。",
+            "en": "He showed the mittens to his waiting mother and said that humans had not been frightening."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "母狐",
+              "reading": "ははぎつね"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "喜",
+              "reading": "よろこ"
+            },
+            {
+              "text": "びながらも、"
+            },
+            {
+              "text": "人間",
+              "reading": "にんげん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "text": "にいいものなのかと"
+            },
+            {
+              "text": "繰",
+              "reading": "く"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "返",
+              "reading": "かえ"
+            },
+            {
+              "text": "しつぶやいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "狐狸妈妈虽然高兴，却仍反复低声自问：人真的好吗？",
+            "en": "Though glad, the mother fox repeatedly wondered aloud whether humans were really good."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "小狐狸在雪中玩耍，手冻得冰凉。 狐狸妈妈暖了暖孩子的手，决定买毛线手套，以免他生冻疮。\n\n夜里，两只狐狸朝镇上走去，但妈妈想起曾被人追赶，吓得迈不开脚。 于是她把孩子的一只手变成人手，叮嘱他在帽子店伸出那只手，让他独自前往。\n\n店门一开，耀眼的光让小狐狸吃了一惊，误把狐狸爪子伸了出去。 店主发现他是狐狸，但确认收到的硬币是真的后，还是卖给了他手套。\n\n回家的路上，小狐狸听到人家传出母亲的歌声，想起了自己的妈妈。 他把手套给等待着的妈妈看，说人并不可怕。 狐狸妈妈虽然高兴，却仍反复低声自问：人真的好吗？",
+    "en": "A young fox played in the snow, and his paws became very cold. His mother warmed his paws and decided to buy woolen mittens to prevent chilblains.\n\nThat night they headed for town, but the mother remembered being chased by people before and froze with fear. So she changed one of his paws into a human hand, told him to show it at the hat shop, and sent him on alone.\n\nWhen the shop door opened, the bright light startled him and he accidentally held out his fox paw. The shopkeeper recognized a fox, but after checking that the coins he was given were real, he sold him mittens.\n\nOn the way back, a human mother’s song from a house reminded him of his own mother. He showed the mittens to his waiting mother and said that humans had not been frightening. Though glad, the mother fox repeatedly wondered aloud whether humans were really good."
+  },
+  "vocabulary": [
+    {
+      "id": "shimoyake",
+      "expression": "しもやけ",
+      "reading": "しもやけ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "冻疮",
+        "en": "chilblains"
+      }
+    },
+    {
+      "id": "keito",
+      "expression": "毛糸",
+      "reading": "けいと",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "毛线",
+        "en": "wool yarn"
+      }
+    },
+    {
+      "id": "sukumu",
+      "expression": "すくむ",
+      "reading": "すくむ",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "因害怕而僵住",
+        "en": "freeze with fear"
+      }
+    },
+    {
+      "id": "sashidasu",
+      "expression": "差し出す",
+      "reading": "さしだす",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "伸出；递出",
+        "en": "hold out; offer"
+      }
+    },
+    {
+      "id": "kouka",
+      "expression": "硬貨",
+      "reading": "こうか",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "硬币",
+        "en": "coin"
+      }
+    },
+    {
+      "id": "tsubuyaku",
+      "expression": "つぶやく",
+      "reading": "つぶやく",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "低声说",
+        "en": "murmur"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "youni",
+      "pattern": "〜ないように",
+      "explanation": {
+        "zh-Hans": "表示为了避免某种情况而采取行动。",
+        "en": "Expresses an action taken to prevent an outcome."
+      },
+      "formation": {
+        "zh-Hans": "动词ない形＋ように。",
+        "en": "Verb nai-form + ように."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "しもやけにならないように"
+            },
+            {
+              "text": "手袋",
+              "reading": "てぶくろ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "おうと"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "めた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "她决定买手套，以免生冻疮。",
+            "en": "She decided to buy mittens to prevent chilblains."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shimau",
+      "pattern": "〜てしまう",
+      "explanation": {
+        "zh-Hans": "表示动作完成，也可表示发生了令人遗憾或非本意的事；此处表示后者。",
+        "en": "Expresses completion of an action, or an unintended or regrettable event; here it expresses the latter."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋しまう。",
+        "en": "Verb te-form + しまう."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "間違",
+              "reading": "まちが"
+            },
+            {
+              "text": "えて"
+            },
+            {
+              "text": "狐",
+              "reading": "きつね"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "してしまった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不小心伸出了狐狸爪子。",
+            "en": "He accidentally held out his fox paw."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "新美南吉（1913–1943）「手袋を買いに」を原作とする学習用の独自の再話。青空文庫図書カードによれば童話集「牛をつないだ椿の木」に1943年収録（同カードに初出年の記載はない）。出典・原作確認：https://www.aozora.gr.jp/cards/000121/card637.html 、https://www.aozora.gr.jp/cards/000121/files/637_13341.html"
+  }
+}

@@ -1,0 +1,916 @@
+{
+  "schema_version": "1.0.0",
+  "id": "toshishun-retold",
+  "date": "2026-12-21",
+  "category": "fairy-tale",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "杜子春",
+        "reading": "とししゅん"
+      },
+      {
+        "text": "――"
+      },
+      {
+        "text": "人",
+        "reading": "ひと"
+      },
+      {
+        "text": "らしく"
+      },
+      {
+        "text": "生",
+        "reading": "い"
+      },
+      {
+        "text": "きる（"
+      },
+      {
+        "text": "翻案",
+        "reading": "ほんあん"
+      },
+      {
+        "text": "）"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "杜子春：像人一样生活（改写）",
+      "en": "Toshishun: Living Humanely (Retelling)"
+    }
+  },
+  "summary": {
+    "ja": "芥川龍之介「杜子春」を学習用に翻案。富と仙人の道を経て、人らしい生き方を選ぶ物語。",
+    "zh-Hans": "芥川龙之介《杜子春》的学习用改写：经历财富与求仙后，他选择了像人一样生活。",
+    "en": "A learner-oriented retelling of Ryūnosuke Akutagawa’s Toshishun, in which he chooses a humane life after seeking wealth and immortality."
+  },
+  "level": "N2",
+  "topics": [
+    "日本文学",
+    "人情",
+    "生き方"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "洛陽",
+              "reading": "らくよう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "貧",
+              "reading": "まず"
+            },
+            {
+              "text": "しく"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らす"
+            },
+            {
+              "text": "杜子春",
+              "reading": "とししゅん"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "老人",
+              "reading": "ろうじん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "黄金",
+              "reading": "おうごん",
+              "vocabulary_ids": [
+                "ougon"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "在",
+              "reading": "あ"
+            },
+            {
+              "text": "りかを"
+            },
+            {
+              "text": "教",
+              "reading": "おし"
+            },
+            {
+              "text": "えられ、"
+            },
+            {
+              "text": "大金持",
+              "reading": "おおがねも"
+            },
+            {
+              "text": "ちになった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在洛阳贫困度日的杜子春，经老人指点黄金的埋藏处，成了大富翁。",
+            "en": "In Luoyang, the impoverished Toshishun became wealthy after an old man showed him where gold was buried."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "がぜいたくをして"
+            },
+            {
+              "text": "金",
+              "reading": "かね"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "果",
+              "reading": "は"
+            },
+            {
+              "text": "たすと、"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "まっていた"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "たちも"
+            },
+            {
+              "text": "去",
+              "reading": "さ"
+            },
+            {
+              "text": "ってしまった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他奢侈挥霍，钱花光后，聚集在他身边的人也都离开了。",
+            "en": "He lived extravagantly, and when he spent all his money, the people who had gathered around him left."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "老人",
+              "reading": "ろうじん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "助",
+              "reading": "たす"
+            },
+            {
+              "text": "けで"
+            },
+            {
+              "text": "再",
+              "reading": "ふたた"
+            },
+            {
+              "text": "び"
+            },
+            {
+              "text": "富",
+              "reading": "とみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "得",
+              "reading": "え"
+            },
+            {
+              "text": "ても、"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "失敗",
+              "reading": "しっぱい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "繰",
+              "reading": "く"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "返",
+              "reading": "かえ"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使再次在老人的帮助下获得财富，他还是重复了同样的错误。",
+            "en": "Even after the old man helped him gain wealth again, he repeated the same mistake."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "三度目",
+              "reading": "さんどめ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "老人",
+              "reading": "ろうじん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "現",
+              "reading": "あらわ"
+            },
+            {
+              "text": "れると、"
+            },
+            {
+              "text": "杜子春",
+              "reading": "とししゅん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "薄情",
+              "reading": "はくじょう",
+              "vocabulary_ids": [
+                "hakujou"
+              ]
+            },
+            {
+              "text": "さに"
+            },
+            {
+              "text": "嫌気",
+              "reading": "いやけ"
+            },
+            {
+              "text": "がさしたと"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "い、"
+            },
+            {
+              "text": "金",
+              "reading": "かね"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "代",
+              "reading": "か"
+            },
+            {
+              "text": "わりに"
+            },
+            {
+              "text": "仙人",
+              "reading": "せんにん",
+              "vocabulary_ids": [
+                "sennin"
+              ]
+            },
+            {
+              "text": "になりたいと"
+            },
+            {
+              "text": "願",
+              "reading": "ねが"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "老人第三次出现时，杜子春说自己厌倦了人情淡薄，不再要钱，而是希望成为仙人。",
+            "en": "When the old man appeared a third time, Toshishun said he was sick of human coldness and wanted to become an immortal instead of receiving gold."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "仙人",
+              "reading": "せんにん",
+              "vocabulary_ids": [
+                "sennin"
+              ]
+            },
+            {
+              "text": "だった"
+            },
+            {
+              "text": "老人",
+              "reading": "ろうじん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "山",
+              "reading": "やま"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "連",
+              "reading": "つ"
+            },
+            {
+              "text": "れて"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "き、"
+            },
+            {
+              "text": "何",
+              "reading": "なに"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "起",
+              "reading": "お"
+            },
+            {
+              "text": "きても"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "してはならないと"
+            },
+            {
+              "text": "命",
+              "reading": "めい"
+            },
+            {
+              "text": "じた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "原来老人是仙人，他把杜子春带到山上，命令他无论发生什么都不能出声。",
+            "en": "The old man, who was an immortal, took him to a mountain and ordered him not to make a sound, no matter what happened."
+          },
+          "grammar_ids": [
+            "temo",
+            "tewanaranai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "恐",
+              "reading": "おそ"
+            },
+            {
+              "text": "ろしい"
+            },
+            {
+              "text": "獣",
+              "reading": "けもの"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "嵐",
+              "reading": "あらし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "現",
+              "reading": "あらわ"
+            },
+            {
+              "text": "れ、"
+            },
+            {
+              "text": "殺",
+              "reading": "ころ"
+            },
+            {
+              "text": "されて"
+            },
+            {
+              "text": "地獄",
+              "reading": "じごく",
+              "vocabulary_ids": [
+                "jigoku"
+              ]
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "苦",
+              "reading": "くる"
+            },
+            {
+              "text": "しめられても、"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "黙",
+              "reading": "だま"
+            },
+            {
+              "text": "っていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "可怕的野兽和暴风雨出现，他被杀后在地狱受苦，却仍然一言不发。",
+            "en": "Terrifying beasts and a storm appeared; even when he was killed and tormented in hell, he remained silent."
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "だが、"
+            },
+            {
+              "text": "馬",
+              "reading": "うま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "姿",
+              "reading": "すがた"
+            },
+            {
+              "text": "になった"
+            },
+            {
+              "text": "亡",
+              "reading": "な"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "両親",
+              "reading": "りょうしん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "責",
+              "reading": "せ"
+            },
+            {
+              "text": "められ、"
+            },
+            {
+              "text": "母",
+              "reading": "はは"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "息子",
+              "reading": "むすこ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "気遣",
+              "reading": "きづか"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "くと、とうとう「お"
+            },
+            {
+              "text": "母",
+              "reading": "かあ"
+            },
+            {
+              "text": "さん」と"
+            },
+            {
+              "text": "叫",
+              "reading": "さけ"
+            },
+            {
+              "text": "んだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "但看到亡故的双亲化作马受刑，又听到母亲关心儿子的声音，他终于喊出了“妈妈”。",
+            "en": "But when he saw his dead parents tormented in the form of horses and heard his mother’s concern for him, he finally cried, “Mother!”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づくと、"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "山",
+              "reading": "やま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "にいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "回过神来，他身在山上。",
+            "en": "When he came to himself, he was on the mountain."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "仙人",
+              "reading": "せんにん",
+              "vocabulary_ids": [
+                "sennin"
+              ]
+            },
+            {
+              "text": "にはなれなくても、"
+            },
+            {
+              "text": "人間",
+              "reading": "にんげん"
+            },
+            {
+              "text": "らしく"
+            },
+            {
+              "text": "正直",
+              "reading": "しょうじき",
+              "vocabulary_ids": [
+                "shoujiki"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "生",
+              "reading": "い"
+            },
+            {
+              "text": "きようと"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "老人",
+              "reading": "ろうじん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "畑",
+              "reading": "はたけ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "贈",
+              "reading": "おく"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然无法成为仙人，他还是决定像个人一样诚实地生活，老人便赠予他房屋和田地。",
+            "en": "Though he could not become an immortal, he resolved to live honestly and humanely, and the old man gave him a house and a field."
+          },
+          "grammar_ids": [
+            "temo"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "在洛阳贫困度日的杜子春，经老人指点黄金的埋藏处，成了大富翁。他奢侈挥霍，钱花光后，聚集在他身边的人也都离开了。即使再次在老人的帮助下获得财富，他还是重复了同样的错误。\n\n老人第三次出现时，杜子春说自己厌倦了人情淡薄，不再要钱，而是希望成为仙人。原来老人是仙人，他把杜子春带到山上，命令他无论发生什么都不能出声。\n\n可怕的野兽和暴风雨出现，他被杀后在地狱受苦，却仍然一言不发。但看到亡故的双亲化作马受刑，又听到母亲关心儿子的声音，他终于喊出了“妈妈”。\n\n回过神来，他身在山上。虽然无法成为仙人，他还是决定像个人一样诚实地生活，老人便赠予他房屋和田地。",
+    "en": "In Luoyang, the impoverished Toshishun became wealthy after an old man showed him where gold was buried. He lived extravagantly, and when he spent all his money, the people who had gathered around him left. Even after the old man helped him gain wealth again, he repeated the same mistake.\n\nWhen the old man appeared a third time, Toshishun said he was sick of human coldness and wanted to become an immortal instead of receiving gold. The old man, who was an immortal, took him to a mountain and ordered him not to make a sound, no matter what happened.\n\nTerrifying beasts and a storm appeared; even when he was killed and tormented in hell, he remained silent. But when he saw his dead parents tormented in the form of horses and heard his mother’s concern for him, he finally cried, “Mother!”\n\nWhen he came to himself, he was on the mountain. Though he could not become an immortal, he resolved to live honestly and humanely, and the old man gave him a house and a field."
+  },
+  "vocabulary": [
+    {
+      "id": "ougon",
+      "expression": "黄金",
+      "reading": "おうごん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "黄金",
+        "en": "gold"
+      }
+    },
+    {
+      "id": "hakujou",
+      "expression": "薄情",
+      "reading": "はくじょう",
+      "part_of_speech": [
+        "名詞・形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "薄情；冷漠",
+        "en": "cold-heartedness"
+      }
+    },
+    {
+      "id": "sennin",
+      "expression": "仙人",
+      "reading": "せんにん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "仙人",
+        "en": "immortal; sage"
+      }
+    },
+    {
+      "id": "jigoku",
+      "expression": "地獄",
+      "reading": "じごく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "地狱",
+        "en": "hell"
+      }
+    },
+    {
+      "id": "shoujiki",
+      "expression": "正直",
+      "reading": "しょうじき",
+      "part_of_speech": [
+        "名詞・形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "诚实",
+        "en": "honesty"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "temo",
+      "pattern": "〜ても",
+      "explanation": {
+        "zh-Hans": "表示即使出现前项，后项仍成立。",
+        "en": "Means “even if” or “even though”; the following statement still holds."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋も；い形容词去い＋くても；な形容词和名词＋でも。",
+        "en": "Verb て-form + も; い-adjective stem + くても; な-adjective or noun + でも."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "降",
+              "reading": "ふ"
+            },
+            {
+              "text": "っても、"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "かけます。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使下雨也要出门。",
+            "en": "I will go out even if it rains."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tewanaranai",
+      "pattern": "〜てはならない",
+      "explanation": {
+        "zh-Hans": "表示禁止，语气较正式或严厉。",
+        "en": "Expresses a prohibition, in a formal or stern tone."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋はならない。",
+        "en": "Verb て-form + はならない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "ここに"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "ってはならない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不得进入此处。",
+            "en": "You must not enter here."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "芥川龍之介（1892–1927）「杜子春」を原作とし、日本語学習用に独自に濃縮して翻案。初出「赤い鳥」1920年7月号。青空文庫の底本：筑摩書房「現代日本文学大系 43 芥川龍之介集」（1968年）。原文 https://www.aozora.gr.jp/cards/000879/files/170_15144.html 、図書カード https://www.aozora.gr.jp/cards/000879/card170.html 。"
+  }
+}

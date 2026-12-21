@@ -1,0 +1,903 @@
+{
+  "schema_version": "1.0.0",
+  "id": "kaze-no-matasaburo-retold",
+  "date": "2026-12-21",
+  "category": "fairy-tale",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "風",
+        "reading": "かぜ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "又三郎",
+        "reading": "またさぶろう"
+      },
+      {
+        "text": "――"
+      },
+      {
+        "text": "宮沢賢治",
+        "reading": "みやざわけんじ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "作品",
+        "reading": "さくひん"
+      },
+      {
+        "text": "による"
+      },
+      {
+        "text": "再話",
+        "reading": "さいわ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "《风之又三郎》——根据宫泽贤治作品改写",
+      "en": "Matasaburo of the Wind — retold from a story by Kenji Miyazawa"
+    }
+  },
+  "summary": {
+    "ja": "宮沢賢治「風の又三郎」の学習用再話。転校生と村の子どもたちの短い交流を描く。",
+    "zh-Hans": "宫泽贤治《风之又三郎》的学习用改写，讲述转学生与村里孩子们短暂的交往。",
+    "en": "A learning-oriented retelling of Kenji Miyazawa’s Matasaburo of the Wind, about a transfer student’s brief encounter with village children."
+  },
+  "level": "N3",
+  "topics": [
+    "宮沢賢治",
+    "文学",
+    "童話"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "九月",
+              "reading": "くがつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "強",
+              "reading": "つよ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "谷川",
+              "reading": "たにがわ"
+            },
+            {
+              "text": "のそばの"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "学校",
+              "reading": "がっこう"
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "高田三郎",
+              "reading": "たかださぶろう"
+            },
+            {
+              "text": "という"
+            },
+            {
+              "text": "転校生",
+              "reading": "てんこうせい"
+            },
+            {
+              "text": "がやって"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "た。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "九月一个风很大的早晨，一位名叫高田三郎的转学生来到溪流边的小学校。",
+            "en": "On a windy September morning, a transfer student named Saburo Takada came to a small school beside a mountain stream."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "赤",
+              "reading": "あか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "髪",
+              "reading": "かみ"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "見慣",
+              "reading": "みな"
+            },
+            {
+              "text": "れない"
+            },
+            {
+              "text": "服",
+              "reading": "ふく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "て、"
+            },
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "どもたちは、この"
+            },
+            {
+              "text": "少年",
+              "reading": "しょうねん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "又三郎",
+              "reading": "またさぶろう"
+            },
+            {
+              "text": "ではないかと"
+            },
+            {
+              "text": "噂",
+              "reading": "うわさ"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "看到他的红头发和不常见的衣服，孩子们传言这个少年或许就是风之又三郎。",
+            "en": "Seeing his red hair and unfamiliar clothes, the children wondered aloud whether he might be the spirit of the wind, Matasaburo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "三郎",
+              "reading": "さぶろう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "初",
+              "reading": "はじ"
+            },
+            {
+              "text": "め、"
+            },
+            {
+              "text": "土地",
+              "reading": "とち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "がよくわからず、みんなと"
+            },
+            {
+              "text": "距離",
+              "reading": "きょり"
+            },
+            {
+              "text": "があった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "起初三郎不太懂当地的话，与大家有些隔阂。",
+            "en": "At first Saburo did not understand the local speech well, and there was a distance between him and the others."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "それでも、"
+            },
+            {
+              "text": "一緒",
+              "reading": "いっしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "野原",
+              "reading": "のはら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "いたり、"
+            },
+            {
+              "text": "馬",
+              "reading": "うま"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "追",
+              "reading": "お"
+            },
+            {
+              "text": "いかけたりするうちに、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "しずつ"
+            },
+            {
+              "text": "仲",
+              "reading": "なか"
+            },
+            {
+              "text": "良",
+              "reading": "よ"
+            },
+            {
+              "text": "くなっていった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "尽管如此，在一起走过原野、追赶马匹的过程中，他们渐渐亲近起来。",
+            "en": "Even so, as they walked through the fields and chased horses together, they gradually grew closer."
+          },
+          "grammar_ids": [
+            "uchi"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "川",
+              "reading": "かわ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "遊",
+              "reading": "あそ"
+            },
+            {
+              "text": "んだ"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "には、"
+            },
+            {
+              "text": "三郎",
+              "reading": "さぶろう"
+            },
+            {
+              "text": "がみんなに"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "をかけ、"
+            },
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "どもたちも"
+            },
+            {
+              "text": "負",
+              "reading": "ま"
+            },
+            {
+              "text": "けずに"
+            },
+            {
+              "text": "騒",
+              "reading": "さわ"
+            },
+            {
+              "text": "いだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在河里玩耍的那天，三郎向大家泼水，孩子们也不甘示弱地闹了起来。",
+            "en": "On a day when they played in the river, Saburo splashed everyone, and the other children, not to be outdone, made a commotion too."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "けれども、"
+            },
+            {
+              "text": "深",
+              "reading": "ふか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "のそばでは"
+            },
+            {
+              "text": "三郎",
+              "reading": "さぶろう"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "怖",
+              "reading": "こわ"
+            },
+            {
+              "text": "がり、"
+            },
+            {
+              "text": "仲間",
+              "reading": "なかま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "方",
+              "reading": "ほう"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "走",
+              "reading": "はし"
+            },
+            {
+              "text": "ってきた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "然而，在深水边三郎也害怕了，跑向伙伴们。",
+            "en": "But near the deep water, Saburo too became frightened and ran toward the others."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "やがて、また"
+            },
+            {
+              "text": "激",
+              "reading": "はげ"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "村",
+              "reading": "むら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "通",
+              "reading": "とお"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ぎた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不久，狂风暴雨又经过了村庄。",
+            "en": "Before long, fierce wind and rain passed through the village again."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "休",
+              "reading": "やす"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "明",
+              "reading": "あ"
+            },
+            {
+              "text": "けに"
+            },
+            {
+              "text": "学校",
+              "reading": "がっこう"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "くと、"
+            },
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "三郎",
+              "reading": "さぶろう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "父親",
+              "reading": "ちちおや"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "別",
+              "reading": "べつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "土地",
+              "reading": "とち"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "移",
+              "reading": "うつ"
+            },
+            {
+              "text": "ったと"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "假日过后到了学校，老师说三郎已经和父亲搬去了别的地方。",
+            "en": "When the children returned to school after the holiday, their teacher said Saburo had moved elsewhere with his father."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "別",
+              "reading": "わか"
+            },
+            {
+              "text": "れの"
+            },
+            {
+              "text": "挨拶",
+              "reading": "あいさつ"
+            },
+            {
+              "text": "もなかったので、"
+            },
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "どもたちは"
+            },
+            {
+              "text": "驚",
+              "reading": "おどろ"
+            },
+            {
+              "text": "き、やはり"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "だったのかもしれないと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "因为连告别都没有，孩子们很吃惊，心想他或许果然就是风。",
+            "en": "There had not even been a goodbye, so the children were surprised and thought that perhaps he really had been the wind."
+          },
+          "grammar_ids": [
+            "kamoshirenai"
+          ]
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出会",
+              "reading": "であ"
+            },
+            {
+              "text": "いは、"
+            },
+            {
+              "text": "不思議",
+              "reading": "ふしぎ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "記憶",
+              "reading": "きおく"
+            },
+            {
+              "text": "として、みんなの"
+            },
+            {
+              "text": "心",
+              "reading": "こころ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这场短暂的相遇，作为一段不可思议的回忆留在了大家心中。",
+            "en": "That brief encounter remained in their hearts as a mysterious memory."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "九月一个风很大的早晨，一位名叫高田三郎的转学生来到溪流边的小学校。 看到他的红头发和不常见的衣服，孩子们传言这个少年或许就是风之又三郎。\n\n起初三郎不太懂当地的话，与大家有些隔阂。 尽管如此，在一起走过原野、追赶马匹的过程中，他们渐渐亲近起来。\n\n在河里玩耍的那天，三郎向大家泼水，孩子们也不甘示弱地闹了起来。 然而，在深水边三郎也害怕了，跑向伙伴们。\n\n不久，狂风暴雨又经过了村庄。 假日过后到了学校，老师说三郎已经和父亲搬去了别的地方。\n\n因为连告别都没有，孩子们很吃惊，心想他或许果然就是风。 这场短暂的相遇，作为一段不可思议的回忆留在了大家心中。",
+    "en": "On a windy September morning, a transfer student named Saburo Takada came to a small school beside a mountain stream. Seeing his red hair and unfamiliar clothes, the children wondered aloud whether he might be the spirit of the wind, Matasaburo.\n\nAt first Saburo did not understand the local speech well, and there was a distance between him and the others. Even so, as they walked through the fields and chased horses together, they gradually grew closer.\n\nOn a day when they played in the river, Saburo splashed everyone, and the other children, not to be outdone, made a commotion too. But near the deep water, Saburo too became frightened and ran toward the others.\n\nBefore long, fierce wind and rain passed through the village again. When the children returned to school after the holiday, their teacher said Saburo had moved elsewhere with his father.\n\nThere had not even been a goodbye, so the children were surprised and thought that perhaps he really had been the wind. That brief encounter remained in their hearts as a mysterious memory."
+  },
+  "vocabulary": [
+    {
+      "id": "tenkousei",
+      "expression": "転校生",
+      "reading": "てんこうせい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "转学生",
+        "en": "transfer student"
+      }
+    },
+    {
+      "id": "uwasa",
+      "expression": "噂",
+      "reading": "うわさ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "传闻",
+        "en": "rumor"
+      }
+    },
+    {
+      "id": "kyori",
+      "expression": "距離",
+      "reading": "きょり",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "距离；隔阂",
+        "en": "distance; emotional distance"
+      }
+    },
+    {
+      "id": "nakama",
+      "expression": "仲間",
+      "reading": "なかま",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "伙伴",
+        "en": "companion"
+      }
+    },
+    {
+      "id": "hageshii",
+      "expression": "激しい",
+      "reading": "はげしい",
+      "part_of_speech": [
+        "形容詞"
+      ],
+      "meanings": {
+        "zh-Hans": "猛烈的",
+        "en": "fierce"
+      }
+    },
+    {
+      "id": "deai",
+      "expression": "出会い",
+      "reading": "であい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "相遇",
+        "en": "encounter"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "uchi",
+      "pattern": "〜うちに",
+      "explanation": {
+        "zh-Hans": "表示在某个过程持续期间，逐渐发生变化。",
+        "en": "Indicates a gradual change during an ongoing process."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形或「〜ている」＋うちに。",
+        "en": "Verb dictionary form or 〜ている + うちに."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "しているうちに"
+            },
+            {
+              "text": "仲",
+              "reading": "なか"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "良",
+              "reading": "よ"
+            },
+            {
+              "text": "くなった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在交谈的过程中关系变好了。",
+            "en": "As they talked, they grew closer."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kamoshirenai",
+      "pattern": "〜かもしれない",
+      "explanation": {
+        "zh-Hans": "表示说话人认为某事有可能发生或成立。",
+        "en": "Expresses that something may be the case."
+      },
+      "formation": {
+        "zh-Hans": "动词、い形容词普通形，或な形容词词干、名词＋かもしれない；过去推测用过去形，如名词＋だったかもしれない。也可加解释性的「の」，如名词＋だったのかもしれない。",
+        "en": "Verb or i-adjective plain form, or na-adjective stem or noun + かもしれない. For past possibility, use the past form, e.g. noun + だったかもしれない; explanatory の may also be added, as in noun + だったのかもしれない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "強",
+              "reading": "つよ"
+            },
+            {
+              "text": "いかもしれない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明天风可能很大。",
+            "en": "It may be windy tomorrow."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "宮沢賢治「風の又三郎」を原作とする学習用の独自の濃縮再話。原作・書誌確認：青空文庫 図書カード https://www.aozora.gr.jp/cards/000081/card462.html 、本文 https://www.aozora.gr.jp/cards/000081/files/462_15405.html 。青空文庫の底本は岩波文庫『童話集 風の又三郎』、初版発行1951年（底本の刊行年であり原作発表年ではない）。"
+  }
+}

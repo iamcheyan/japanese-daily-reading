@@ -1,0 +1,882 @@
+{
+  "schema_version": "1.0.0",
+  "id": "night-on-galactic-railroad-retold",
+  "date": "2026-12-21",
+  "category": "fairy-tale",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "銀河鉄道",
+        "reading": "ぎんがてつどう"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "夜",
+        "reading": "よる"
+      },
+      {
+        "text": "――"
+      },
+      {
+        "text": "宮沢賢治",
+        "reading": "みやざわけんじ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "作品",
+        "reading": "さくひん"
+      },
+      {
+        "text": "による"
+      },
+      {
+        "text": "再話",
+        "reading": "さいわ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "《银河铁道之夜》——根据宫泽贤治作品改写",
+      "en": "Night on the Galactic Railroad — retold from Kenji Miyazawa"
+    }
+  },
+  "summary": {
+    "ja": "宮沢賢治「銀河鉄道の夜」を学習用に再話。ジョバンニとカムパネルラが銀河を旅し、本当の幸いを考える。",
+    "zh-Hans": "根据宫泽贤治《银河铁道之夜》改写：乔万尼与康帕内拉漫游银河，思考真正的幸福。",
+    "en": "A learning-oriented retelling of Kenji Miyazawa’s Night on the Galactic Railroad: Giovanni and Campanella journey through the stars and consider true happiness."
+  },
+  "level": "N3",
+  "topics": [
+    "宮沢賢治",
+    "文学",
+    "童話"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "病気",
+              "reading": "びょうき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "母",
+              "reading": "はは"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らすジョバンニは、"
+            },
+            {
+              "text": "学校",
+              "reading": "がっこう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "働",
+              "reading": "はたら"
+            },
+            {
+              "text": "き、"
+            },
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "遊",
+              "reading": "あそ"
+            },
+            {
+              "text": "ぶ"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "がなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "乔万尼与生病的母亲一起生活，放学后也要工作，没有时间和朋友玩。",
+            "en": "Giovanni lived with his sick mother and worked after school, leaving no time to play with friends."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "星祭",
+              "reading": "ほしまつ"
+            },
+            {
+              "text": "りの"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "母",
+              "reading": "はは"
+            },
+            {
+              "text": "のための"
+            },
+            {
+              "text": "牛乳",
+              "reading": "ぎゅうにゅう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "りに"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "ったが、まだ"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "いていなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "星祭之夜，他去取给母亲的牛奶，但牛奶还没送到。",
+            "en": "On the night of the star festival, he went to fetch milk for his mother, but it had not yet arrived."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "一人",
+              "reading": "ひとり"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "丘",
+              "reading": "おか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "登",
+              "reading": "のぼ"
+            },
+            {
+              "text": "って"
+            },
+            {
+              "text": "空",
+              "reading": "そら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見上",
+              "reading": "みあ"
+            },
+            {
+              "text": "げていると、いつのまにか"
+            },
+            {
+              "text": "銀河",
+              "reading": "ぎんが"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "走",
+              "reading": "はし"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "列車",
+              "reading": "れっしゃ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "っていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他独自登上山丘，仰望天空，不知不觉间已坐上行驶在银河中的列车。",
+            "en": "Alone on a hill, he was looking up at the sky when he found himself aboard a train traveling through the Milky Way."
+          },
+          "grammar_ids": [
+            "to"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "かいには、"
+            },
+            {
+              "text": "仲",
+              "reading": "なか"
+            },
+            {
+              "text": "のよいカムパネルラが"
+            },
+            {
+              "text": "座",
+              "reading": "すわ"
+            },
+            {
+              "text": "っていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "坐在对面的是他的好友康帕内拉。",
+            "en": "Across from him sat his good friend Campanella."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "光",
+              "reading": "ひか"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "川",
+              "reading": "かわ"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "星",
+              "reading": "ほし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "眺",
+              "reading": "なが"
+            },
+            {
+              "text": "め、"
+            },
+            {
+              "text": "不思議",
+              "reading": "ふしぎ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "景色",
+              "reading": "けしき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "旅",
+              "reading": "たび"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "两人从车窗眺望闪光的河流与星辰，在奇妙的景色中旅行。",
+            "en": "The two gazed through the window at a shining river and stars as they traveled through a wondrous landscape."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "途中",
+              "reading": "とちゅう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "出会",
+              "reading": "であ"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "たちの"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "きながら、ジョバンニは"
+            },
+            {
+              "text": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "幸",
+              "reading": "さいわ"
+            },
+            {
+              "text": "いとは"
+            },
+            {
+              "text": "何",
+              "reading": "なに"
+            },
+            {
+              "text": "かを"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "听着途中遇见的人们讲述故事，乔万尼思考着真正的幸福是什么。",
+            "en": "Listening to people they met along the way, Giovanni wondered what true happiness meant."
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "みんなの"
+            },
+            {
+              "text": "幸",
+              "reading": "しあわ"
+            },
+            {
+              "text": "せのためなら、どんな"
+            },
+            {
+              "text": "困難",
+              "reading": "こんなん"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "いたいと"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "う。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他想，只要是为了大家的幸福，他愿意面对任何困难。",
+            "en": "He felt willing to face any hardship for everyone’s happiness."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "やがてカムパネルラの"
+            },
+            {
+              "text": "姿",
+              "reading": "すがた"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "えなくなり、"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "がつくとジョバンニは"
+            },
+            {
+              "text": "丘",
+              "reading": "おか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "っていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "后来康帕内拉的身影消失了，乔万尼回过神来，发现自己回到了山丘上。",
+            "en": "Eventually Campanella vanished, and Giovanni came to himself back on the hill."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "町",
+              "reading": "まち"
+            },
+            {
+              "text": "では、"
+            },
+            {
+              "text": "川",
+              "reading": "かわ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "ちた"
+            },
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "助",
+              "reading": "たす"
+            },
+            {
+              "text": "けたカムパネルラが"
+            },
+            {
+              "text": "行方不明",
+              "reading": "ゆくえふめい"
+            },
+            {
+              "text": "だと"
+            },
+            {
+              "text": "知",
+              "reading": "し"
+            },
+            {
+              "text": "る。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他在镇上得知，康帕内拉救了落水的孩子，自己却下落不明。",
+            "en": "In town he learned that Campanella had gone missing after rescuing a child who had fallen into the river."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "悲",
+              "reading": "かな"
+            },
+            {
+              "text": "しみを"
+            },
+            {
+              "text": "抱",
+              "reading": "かか"
+            },
+            {
+              "text": "えながらも、ジョバンニは"
+            },
+            {
+              "text": "牛乳",
+              "reading": "ぎゅうにゅう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "りに"
+            },
+            {
+              "text": "牛乳屋",
+              "reading": "ぎゅうにゅうや"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "走",
+              "reading": "はし"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "乔万尼虽然心怀悲伤，还是跑向牛奶店去取牛奶。",
+            "en": "Though carrying his grief, Giovanni ran to the milk shop to fetch the milk."
+          },
+          "grammar_ids": [
+            "nagara-mo"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "乔万尼与生病的母亲一起生活，放学后也要工作，没有时间和朋友玩。 星祭之夜，他去取给母亲的牛奶，但牛奶还没送到。 他独自登上山丘，仰望天空，不知不觉间已坐上行驶在银河中的列车。\n\n坐在对面的是他的好友康帕内拉。 两人从车窗眺望闪光的河流与星辰，在奇妙的景色中旅行。 听着途中遇见的人们讲述故事，乔万尼思考着真正的幸福是什么。 他想，只要是为了大家的幸福，他愿意面对任何困难。\n\n后来康帕内拉的身影消失了，乔万尼回过神来，发现自己回到了山丘上。 他在镇上得知，康帕内拉救了落水的孩子，自己却下落不明。 乔万尼虽然心怀悲伤，还是跑向牛奶店去取牛奶。",
+    "en": "Giovanni lived with his sick mother and worked after school, leaving no time to play with friends. On the night of the star festival, he went to fetch milk for his mother, but it had not yet arrived. Alone on a hill, he was looking up at the sky when he found himself aboard a train traveling through the Milky Way.\n\nAcross from him sat his good friend Campanella. The two gazed through the window at a shining river and stars as they traveled through a wondrous landscape. Listening to people they met along the way, Giovanni wondered what true happiness meant. He felt willing to face any hardship for everyone’s happiness.\n\nEventually Campanella vanished, and Giovanni came to himself back on the hill. In town he learned that Campanella had gone missing after rescuing a child who had fallen into the river. Though carrying his grief, Giovanni ran to the milk shop to fetch the milk."
+  },
+  "vocabulary": [
+    {
+      "id": "hoshimatsuri",
+      "expression": "星祭り",
+      "reading": "ほしまつり",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "星祭",
+        "en": "star festival"
+      }
+    },
+    {
+      "id": "ginga",
+      "expression": "銀河",
+      "reading": "ぎんが",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "银河",
+        "en": "Milky Way; galaxy"
+      }
+    },
+    {
+      "id": "nagameru",
+      "expression": "眺める",
+      "reading": "ながめる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "眺望",
+        "en": "gaze at"
+      }
+    },
+    {
+      "id": "fushigi",
+      "expression": "不思議",
+      "reading": "ふしぎ",
+      "part_of_speech": [
+        "形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "不可思议",
+        "en": "mysterious; wondrous"
+      }
+    },
+    {
+      "id": "saiwai",
+      "expression": "幸い",
+      "reading": "さいわい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "幸福",
+        "en": "happiness; good fortune"
+      }
+    },
+    {
+      "id": "konnan",
+      "expression": "困難",
+      "reading": "こんなん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "困难",
+        "en": "difficulty; hardship"
+      }
+    },
+    {
+      "id": "mukiau",
+      "expression": "向き合う",
+      "reading": "むきあう",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "面对",
+        "en": "face; confront"
+      }
+    },
+    {
+      "id": "yukuefumei",
+      "expression": "行方不明",
+      "reading": "ゆくえふめい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "下落不明",
+        "en": "missing; whereabouts unknown"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "to",
+      "pattern": "〜ていると",
+      "explanation": {
+        "zh-Hans": "表示某动作持续时，出现了新的情况。",
+        "en": "While an action is in progress, a new event occurs."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋いると。",
+        "en": "Verb て-form + いると."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "空",
+              "reading": "そら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ていると、"
+            },
+            {
+              "text": "星",
+              "reading": "ほし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "流",
+              "reading": "なが"
+            },
+            {
+              "text": "れた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "正看着天空时，一颗流星划过。",
+            "en": "While I was looking at the sky, a star streaked across it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nagara-mo",
+      "pattern": "〜ながらも",
+      "explanation": {
+        "zh-Hans": "表示虽然存在前项的状态，后项仍然成立。",
+        "en": "Despite the state expressed in the first clause, the second still holds."
+      },
+      "formation": {
+        "zh-Hans": "动词ます形去ます＋ながらも。",
+        "en": "Verb stem (ます-form without ます) + ながらも."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "悲",
+              "reading": "かな"
+            },
+            {
+              "text": "しみを"
+            },
+            {
+              "text": "抱",
+              "reading": "かか"
+            },
+            {
+              "text": "えながらも、"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "進",
+              "reading": "すす"
+            },
+            {
+              "text": "んだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然心怀悲伤，仍向前走去。",
+            "en": "Though carrying grief, he moved forward."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "宮沢賢治（1896〜1933）「銀河鉄道の夜」を原作とする学習用の独自の濃縮再話。未定稿のまま死後発見され、1934年に初出。出典・原作確認：青空文庫 図書カード https://www.aozora.gr.jp/cards/000081/card456.html 、本文 https://www.aozora.gr.jp/cards/000081/files/456_15050.html"
+  }
+}

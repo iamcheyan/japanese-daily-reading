@@ -1,0 +1,888 @@
+{
+  "schema_version": "1.0.0",
+  "id": "spiders-thread-retold",
+  "date": "2026-12-21",
+  "category": "fiction",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "蜘蛛",
+        "reading": "くも"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "糸",
+        "reading": "いと"
+      },
+      {
+        "text": "――"
+      },
+      {
+        "text": "細",
+        "reading": "ほそ"
+      },
+      {
+        "text": "い"
+      },
+      {
+        "text": "救",
+        "reading": "すく"
+      },
+      {
+        "text": "い（"
+      },
+      {
+        "text": "翻案",
+        "reading": "ほんあん"
+      },
+      {
+        "text": "）"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "蜘蛛之丝：纤细的救赎（改写）",
+      "en": "The Spider’s Thread: A Slender Chance of Salvation (Retelling)"
+    }
+  },
+  "summary": {
+    "ja": "芥川龍之介「蜘蛛の糸」の学習用翻案。地獄の犍陀多に救いの糸が下ろされる。",
+    "zh-Hans": "芥川龙之介《蜘蛛之丝》的学习用改写：一根救赎之丝垂向地狱中的犍陀多。",
+    "en": "A learner-oriented retelling of Ryūnosuke Akutagawa’s The Spider’s Thread: a thread of rescue is lowered to Kandata in hell."
+  },
+  "level": "N3",
+  "topics": [
+    "日本文学",
+    "善悪",
+    "救い"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "極楽",
+              "reading": "ごくらく",
+              "vocabulary_ids": [
+                "gokuraku"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "池",
+              "reading": "いけ"
+            },
+            {
+              "text": "のそばで、お"
+            },
+            {
+              "text": "釈迦様",
+              "reading": "しゃかさま"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "下",
+              "reading": "した"
+            },
+            {
+              "text": "にある"
+            },
+            {
+              "text": "地獄",
+              "reading": "じごく",
+              "vocabulary_ids": [
+                "jigoku"
+              ]
+            },
+            {
+              "text": "をのぞきました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在极乐世界的池边，佛祖向下望见了水底的地狱。",
+            "en": "Beside a pond in paradise, the Buddha looked down into the hell beneath the water."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "そこには、"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "くの"
+            },
+            {
+              "text": "悪事",
+              "reading": "あくじ",
+              "vocabulary_ids": [
+                "akuji"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "重",
+              "reading": "かさ"
+            },
+            {
+              "text": "ねた"
+            },
+            {
+              "text": "泥棒",
+              "reading": "どろぼう"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "犍陀多",
+              "reading": "かんだた"
+            },
+            {
+              "text": "が、ほかの"
+            },
+            {
+              "text": "罪人",
+              "reading": "ざいにん",
+              "vocabulary_ids": [
+                "zainin"
+              ]
+            },
+            {
+              "text": "たちと"
+            },
+            {
+              "text": "苦",
+              "reading": "くる"
+            },
+            {
+              "text": "しんでいました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在那里，犯下许多恶行的盗贼犍陀多正和其他罪人一起受苦。",
+            "en": "There Kandata, a thief who had committed many evil deeds, was suffering alongside other sinners."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "けれども"
+            },
+            {
+              "text": "昔",
+              "reading": "むかし"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "犍陀多",
+              "reading": "かんだた"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "林",
+              "reading": "はやし"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "蜘蛛",
+              "reading": "くも",
+              "vocabulary_ids": [
+                "kumo"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "踏",
+              "reading": "ふ"
+            },
+            {
+              "text": "みそうになり、"
+            },
+            {
+              "text": "命",
+              "reading": "いのち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "奪",
+              "reading": "うば"
+            },
+            {
+              "text": "わずに"
+            },
+            {
+              "text": "通",
+              "reading": "とお"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ぎたことがありました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不过从前，犍陀多在树林里差点踩死一只小蜘蛛，却没有夺走它的生命，而是走了过去。",
+            "en": "Once, however, Kandata had nearly stepped on a small spider in a forest, but had passed by without killing it."
+          },
+          "grammar_ids": [
+            "sou"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "そのことを"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "したお"
+            },
+            {
+              "text": "釈迦様",
+              "reading": "しゃかさま"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "救",
+              "reading": "すく"
+            },
+            {
+              "text": "おうと、"
+            },
+            {
+              "text": "細",
+              "reading": "ほそ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "蜘蛛",
+              "reading": "くも"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "糸",
+              "reading": "いと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "地獄",
+              "reading": "じごく"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "下",
+              "reading": "お"
+            },
+            {
+              "text": "ろしました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "佛祖想起了这件事，想救他，便把一根细细的蜘蛛丝垂向地狱。",
+            "en": "Remembering this, the Buddha lowered a thin spider thread into hell, hoping to save him."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "犍陀多",
+              "reading": "かんだた"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "糸",
+              "reading": "いと"
+            },
+            {
+              "text": "をつかんで"
+            },
+            {
+              "text": "懸命",
+              "reading": "けんめい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "上",
+              "reading": "のぼ"
+            },
+            {
+              "text": "りましたが、"
+            },
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れて"
+            },
+            {
+              "text": "途中",
+              "reading": "とちゅう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "休",
+              "reading": "やす"
+            },
+            {
+              "text": "み、"
+            },
+            {
+              "text": "下",
+              "reading": "した"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "犍陀多抓住丝线拼命往上爬，爬累了就在半途歇息，向下看去。",
+            "en": "Kandata grasped the thread and climbed with all his might; tired, he paused partway up and looked down."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "すると、ほかの"
+            },
+            {
+              "text": "罪人",
+              "reading": "ざいにん"
+            },
+            {
+              "text": "たちも"
+            },
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "大勢",
+              "reading": "おおぜい"
+            },
+            {
+              "text": "のぼってくるのが"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "えました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这时，他看见许多其他罪人也在后面爬上来。",
+            "en": "Then he saw many other sinners climbing up behind him."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "糸",
+              "reading": "いと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "れるのではないかと"
+            },
+            {
+              "text": "怖",
+              "reading": "こわ"
+            },
+            {
+              "text": "くなった"
+            },
+            {
+              "text": "犍陀多",
+              "reading": "かんだた"
+            },
+            {
+              "text": "は、これは"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "糸",
+              "reading": "いと"
+            },
+            {
+              "text": "だと"
+            },
+            {
+              "text": "叫",
+              "reading": "さけ"
+            },
+            {
+              "text": "び、みんなに"
+            },
+            {
+              "text": "下",
+              "reading": "お"
+            },
+            {
+              "text": "りるよう"
+            },
+            {
+              "text": "命",
+              "reading": "めい"
+            },
+            {
+              "text": "じました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "犍陀多害怕丝线会断，大喊这是自己的丝线，命令大家下去。",
+            "en": "Afraid the thread might break, Kandata shouted that it was his and ordered everyone else down."
+          },
+          "grammar_ids": [
+            "nodewa"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "直後",
+              "reading": "ちょくご"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "糸",
+              "reading": "いと"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "犍陀多",
+              "reading": "かんだた"
+            },
+            {
+              "text": "のところで"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "れ、"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "再",
+              "reading": "ふたた"
+            },
+            {
+              "text": "び"
+            },
+            {
+              "text": "暗",
+              "reading": "くら"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "底",
+              "reading": "そこ"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "ちていきました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "紧接着，丝线在犍陀多所在的地方断了，他再次落向黑暗的深处。",
+            "en": "Immediately afterward, the thread snapped at Kandata’s position, and he fell back into the dark depths."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "一部始終",
+              "reading": "いちぶしじゅう",
+              "vocabulary_ids": [
+                "ichibushiju"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ていたお"
+            },
+            {
+              "text": "釈迦様",
+              "reading": "しゃかさま"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "悲",
+              "reading": "かな"
+            },
+            {
+              "text": "しそうに"
+            },
+            {
+              "text": "立",
+              "reading": "た"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "去",
+              "reading": "さ"
+            },
+            {
+              "text": "りましたが、"
+            },
+            {
+              "text": "池",
+              "reading": "いけ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "蓮",
+              "reading": "はす"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わらず"
+            },
+            {
+              "text": "白",
+              "reading": "しろ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "花",
+              "reading": "はな"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "咲",
+              "reading": "さ"
+            },
+            {
+              "text": "かせていました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "目睹了整个经过的佛祖神情悲伤地离开了，而池中的莲花依然开着白色的花。",
+            "en": "The Buddha, who had watched it all, walked away looking sad, while the lotuses in the pond continued to bloom white."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "在极乐世界的池边，佛祖向下望见了水底的地狱。在那里，犯下许多恶行的盗贼犍陀多正和其他罪人一起受苦。不过从前，犍陀多在树林里差点踩死一只小蜘蛛，却没有夺走它的生命，而是走了过去。\n\n佛祖想起了这件事，想救他，便把一根细细的蜘蛛丝垂向地狱。犍陀多抓住丝线拼命往上爬，爬累了就在半途歇息，向下看去。这时，他看见许多其他罪人也在后面爬上来。\n\n犍陀多害怕丝线会断，大喊这是自己的丝线，命令大家下去。紧接着，丝线在犍陀多所在的地方断了，他再次落向黑暗的深处。目睹了整个经过的佛祖神情悲伤地离开了，而池中的莲花依然开着白色的花。",
+    "en": "Beside a pond in paradise, the Buddha looked down into the hell beneath the water. There Kandata, a thief who had committed many evil deeds, was suffering alongside other sinners. Once, however, Kandata had nearly stepped on a small spider in a forest, but had passed by without killing it.\n\nRemembering this, the Buddha lowered a thin spider thread into hell, hoping to save him. Kandata grasped the thread and climbed with all his might; tired, he paused partway up and looked down. Then he saw many other sinners climbing up behind him.\n\nAfraid the thread might break, Kandata shouted that it was his and ordered everyone else down. Immediately afterward, the thread snapped at Kandata’s position, and he fell back into the dark depths. The Buddha, who had watched it all, walked away looking sad, while the lotuses in the pond continued to bloom white."
+  },
+  "vocabulary": [
+    {
+      "id": "gokuraku",
+      "expression": "極楽",
+      "reading": "ごくらく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "极乐世界",
+        "en": "paradise"
+      }
+    },
+    {
+      "id": "jigoku",
+      "expression": "地獄",
+      "reading": "じごく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "地狱",
+        "en": "hell"
+      }
+    },
+    {
+      "id": "akuji",
+      "expression": "悪事",
+      "reading": "あくじ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "恶行",
+        "en": "evil deed"
+      }
+    },
+    {
+      "id": "zainin",
+      "expression": "罪人",
+      "reading": "ざいにん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "罪人",
+        "en": "sinner"
+      }
+    },
+    {
+      "id": "kumo",
+      "expression": "蜘蛛",
+      "reading": "くも",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "蜘蛛",
+        "en": "spider"
+      }
+    },
+    {
+      "id": "ichibushiju",
+      "expression": "一部始終",
+      "reading": "いちぶしじゅう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "事情的整个经过",
+        "en": "the whole course of events"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "sou",
+      "pattern": "動詞ます形＋そうになる",
+      "explanation": {
+        "zh-Hans": "表示某事险些发生，最终不一定发生。",
+        "en": "Indicates that something nearly happens, without implying that it actually does."
+      },
+      "formation": {
+        "zh-Hans": "动词ます形去掉ます＋そうになる。",
+        "en": "Verb masu-stem + そうになる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "転",
+              "reading": "ころ"
+            },
+            {
+              "text": "びそうになりました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "差点摔倒。",
+            "en": "I almost fell."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "nodewa",
+      "pattern": "～のではないか",
+      "explanation": {
+        "zh-Hans": "表示疑虑或担心，相当于“会不会……”。",
+        "en": "Expresses a suspicion or worry: “might it be that…?”"
+      },
+      "formation": {
+        "zh-Hans": "动词普通形＋のではないか；此处接と引出担心的内容。",
+        "en": "Plain verb form + のではないか; と marks the content of the fear here."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "降",
+              "reading": "ふ"
+            },
+            {
+              "text": "るのではないかと"
+            },
+            {
+              "text": "心配",
+              "reading": "しんぱい"
+            },
+            {
+              "text": "です。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "担心会不会下雨。",
+            "en": "I worry that it might rain."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "芥川龍之介「蜘蛛の糸」（初出：「赤い鳥」1918年7月）を原作とする日本語学習用の独自の濃縮翻案。青空文庫図書カード：https://www.aozora.gr.jp/cards/000879/card92.html　原文：https://www.aozora.gr.jp/cards/000879/files/92_14545.html"
+  }
+}
