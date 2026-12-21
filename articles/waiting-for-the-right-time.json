@@ -1,0 +1,764 @@
+{
+  "schema_version": "1.0.0",
+  "id": "waiting-for-the-right-time",
+  "date": "2026-12-21",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "待",
+        "reading": "ま"
+      },
+      {
+        "text": "つ"
+      },
+      {
+        "text": "時間",
+        "reading": "じかん"
+      },
+      {
+        "text": "も"
+      },
+      {
+        "text": "楽",
+        "reading": "たの"
+      },
+      {
+        "text": "しみ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "等待的时间也是乐趣",
+      "en": "Enjoying the Wait"
+    }
+  },
+  "summary": {
+    "ja": "欲しい服を取り置きできるかもしれないと知り、急がずに来月まで待つことにする。",
+    "zh-Hans": "得知想要的衣服也许可以预留后，决定不着急，等到下个月。",
+    "en": "After learning the desired clothes might be held, the narrator decides to wait until next month without rushing."
+  },
+  "level": "N3",
+  "topics": [
+    "购物",
+    "朋友",
+    "等待"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1-1",
+          "segments": [
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "から「"
+            },
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "したら"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "きしてもらえるかも」と"
+            },
+            {
+              "text": "連絡",
+              "reading": "れんらく"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "た。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "早上朋友联系我说：“昨天那家店，打电话的话也许可以帮忙留货。”",
+            "en": "In the morning, a friend messaged, “If you call the shop from yesterday, they might hold it for you.”"
+          }
+        },
+        {
+          "id": "s1-2",
+          "segments": [
+            {
+              "text": "でも、"
+            },
+            {
+              "text": "来月",
+              "reading": "らいげつ"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "つのは"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "すぎる"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "がして、"
+            },
+            {
+              "text": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "っているか"
+            },
+            {
+              "text": "心配",
+              "reading": "しんぱい"
+            },
+            {
+              "text": "になった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不过，等到下个月感觉有点太久了，我开始担心到时候真的还会不会有。",
+            "en": "But waiting until next month felt too far away, and I began to worry whether it would still be there."
+          }
+        },
+        {
+          "id": "s1-3",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "大丈夫",
+              "reading": "だいじょうぶ"
+            },
+            {
+              "text": "だよ。そんなにすぐ"
+            },
+            {
+              "text": "売",
+              "reading": "う"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "れないって」と"
+            },
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "朋友笑着说：“没关系啦，不会那么快卖完的。”",
+            "en": "My friend laughed. “It won't sell out that quickly.”"
+          }
+        },
+        {
+          "id": "s1-4",
+          "segments": [
+            {
+              "text": "もし"
+            },
+            {
+              "text": "売",
+              "reading": "う"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "れていたら、"
+            },
+            {
+              "text": "残念",
+              "reading": "ざんねん"
+            },
+            {
+              "text": "だけど、また"
+            },
+            {
+              "text": "別",
+              "reading": "べつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "機会",
+              "reading": "きかい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "てばいい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果卖完了，虽然可惜，但再等下一个机会就好。",
+            "en": "If it sells out, it will be a shame, but I can wait for another chance."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s2-1",
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "いて、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "安心",
+              "reading": "あんしん"
+            },
+            {
+              "text": "した。"
+            },
+            {
+              "text": "欲",
+              "reading": "ほ"
+            },
+            {
+              "text": "しいものでも、"
+            },
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "いで"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "めると"
+            },
+            {
+              "text": "楽",
+              "reading": "たの"
+            },
+            {
+              "text": "しさが"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さくなる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "听到这句话后，我稍微安心了一些。即使是想要的东西，急着决定也会让快乐变小。",
+            "en": "Hearing that made me feel a little better. Even with something I wanted, rushing could make the fun smaller."
+          }
+        },
+        {
+          "id": "s2-2",
+          "segments": [
+            {
+              "text": "来月",
+              "reading": "らいげつ"
+            },
+            {
+              "text": "、まだ"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "にあったら、"
+            },
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "きを"
+            },
+            {
+              "text": "頼",
+              "reading": "たの"
+            },
+            {
+              "text": "んでみよう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "下个月如果店里还有，就试着打电话请他们帮我留货吧。",
+            "en": "If it is still in the shop next month, I will try asking them to hold it by phone."
+          }
+        },
+        {
+          "id": "s2-3",
+          "segments": [
+            {
+              "text": "それまでの"
+            },
+            {
+              "text": "間",
+              "reading": "あいだ"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ながら"
+            },
+            {
+              "text": "似合",
+              "reading": "にあ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "服",
+              "reading": "ふく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えることにした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在那之前，我决定一边看照片，一边想想适合搭配的衣服。",
+            "en": "Until then, I decided to look at the photos and think about clothes that would go well with it."
+          }
+        },
+        {
+          "id": "s2-4",
+          "segments": [
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "相談",
+              "reading": "そうだん"
+            },
+            {
+              "text": "しながら"
+            },
+            {
+              "text": "予定",
+              "reading": "よてい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "立",
+              "reading": "た"
+            },
+            {
+              "text": "てるだけでも、"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "十分",
+              "reading": "じゅうぶん"
+            },
+            {
+              "text": "楽",
+              "reading": "たの"
+            },
+            {
+              "text": "しい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "光是和朋友商量、安排计划，购物的时间就已经足够开心了。",
+            "en": "Even planning and discussing it with a friend makes the shopping time enjoyable enough."
+          }
+        },
+        {
+          "id": "s2-5",
+          "segments": [
+            {
+              "text": "焦",
+              "reading": "あせ"
+            },
+            {
+              "text": "らずに"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "つと、"
+            },
+            {
+              "text": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "かどうかも、ゆっくり"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えられる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不焦急地等待，也能慢慢想清楚自己是不是真的需要。",
+            "en": "By waiting without rushing, I can also calmly consider whether I truly need it."
+          }
+        },
+        {
+          "id": "s2-6",
+          "segments": [
+            {
+              "text": "来月",
+              "reading": "らいげつ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "遠",
+              "reading": "どお"
+            },
+            {
+              "text": "しい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "真期待下个月。",
+            "en": "I am looking forward to next month."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "早上朋友联系我说：“昨天那家店，打电话的话也许可以帮忙留货。”不过，等到下个月感觉有点太久了，我开始担心到时候真的还会不会有。朋友笑着说：“没关系啦，不会那么快卖完的。”如果卖完了，虽然可惜，但再等下一个机会就好。\n\n听到这句话后，我稍微安心了一些。即使是想要的东西，急着决定也会让快乐变小。下个月如果店里还有，就试着打电话请他们帮我留货吧。在那之前，我决定一边看照片，一边想想适合搭配的衣服。光是和朋友商量、安排计划，购物的时间就已经足够开心了。不焦急地等待，也能慢慢想清楚自己是不是真的需要。真期待下个月。",
+    "en": "In the morning, a friend messaged, “If you call the shop from yesterday, they might hold it for you.” But waiting until next month felt too far away, and I began to worry whether it would still be there. My friend laughed. “It won't sell out that quickly.” If it sells out, it will be a shame, but I can wait for another chance.\n\nHearing that made me feel a little better. Even with something I wanted, rushing could make the fun smaller. If it is still in the shop next month, I will try asking them to hold it by phone. Until then, I decided to look at the photos and think about clothes that would go well with it. Even planning and discussing it with a friend makes the shopping time enjoyable enough. By waiting without rushing, I can also calmly consider whether I truly need it. I am looking forward to next month."
+  },
+  "vocabulary": [
+    {
+      "id": "torióki",
+      "expression": "取り置き",
+      "reading": "とりおき",
+      "part_of_speech": [
+        "名詞",
+        "サ変"
+      ],
+      "meanings": {
+        "zh-Hans": "预留、留货",
+        "en": "hold an item; reserve"
+      }
+    },
+    {
+      "id": "sold-out",
+      "expression": "売り切れる",
+      "reading": "うりきれる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "售罄、卖完",
+        "en": "sell out"
+      }
+    },
+    {
+      "id": "contact",
+      "expression": "連絡",
+      "reading": "れんらく",
+      "part_of_speech": [
+        "名詞",
+        "サ変"
+      ],
+      "meanings": {
+        "zh-Hans": "联系、联络",
+        "en": "contact; get in touch"
+      }
+    },
+    {
+      "id": "enjoyment",
+      "expression": "楽しさ",
+      "reading": "たのしさ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "乐趣、快乐",
+        "en": "enjoyment; fun"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "kamo-shirenai",
+      "pattern": "～かもしれない",
+      "explanation": {
+        "zh-Hans": "表示可能性，语气比断定更保留。",
+        "en": "expresses possibility, less certain than a direct assertion."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋かもしれない。",
+        "en": "plain form + かもしれない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "来月",
+              "reading": "らいげつ"
+            },
+            {
+              "text": "なら、まだ"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "えるかもしれない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "下个月的话，也许还能买到。",
+            "en": "Next month, it might still be available."
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-morau",
+      "pattern": "～てもらう",
+      "explanation": {
+        "zh-Hans": "请对方为自己做某事。",
+        "en": "have someone do something for you."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋もらう。",
+        "en": "verb て-form + もらう."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "きしてもらう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "请对方通过电话帮忙留货。",
+            "en": "Ask them to hold it by phone."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "user_questions",
+    "notes": "架空の場面。"
+  }
+}
