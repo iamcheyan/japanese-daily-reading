@@ -1,0 +1,845 @@
+{
+  "schema_version": "1.0.0",
+  "id": "chumon-no-oi-ryoriten-retold",
+  "date": "2026-12-21",
+  "category": "fairy-tale",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "注文",
+        "reading": "ちゅうもん"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "多",
+        "reading": "おお"
+      },
+      {
+        "text": "い"
+      },
+      {
+        "text": "料理店",
+        "reading": "りょうりてん"
+      },
+      {
+        "text": "――"
+      },
+      {
+        "text": "宮沢賢治",
+        "reading": "みやざわけんじ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "作品",
+        "reading": "さくひん"
+      },
+      {
+        "text": "による"
+      },
+      {
+        "text": "再話",
+        "reading": "さいわ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "《要求很多的餐馆》——根据宫泽贤治作品改写",
+      "en": "The Restaurant of Many Orders — retold from a story by Kenji Miyazawa"
+    }
+  },
+  "summary": {
+    "ja": "宮沢賢治「注文の多い料理店」を学習用に再話。山で迷った二人の紳士が、奇妙な料理店に入る。",
+    "zh-Hans": "根据宫泽贤治的《要求很多的餐馆》改写：迷路的两名绅士进入一家奇怪的餐馆。",
+    "en": "A learning-oriented retelling of Kenji Miyazawa’s The Restaurant of Many Orders, in which two lost gentlemen enter a strange restaurant."
+  },
+  "level": "N3",
+  "topics": [
+    "宮沢賢治",
+    "文学",
+    "童話"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "若",
+              "reading": "わか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "紳士",
+              "reading": "しんし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "山奥",
+              "reading": "やまおく"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "狩",
+              "reading": "か"
+            },
+            {
+              "text": "りに"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "ったが、"
+            },
+            {
+              "text": "案内人",
+              "reading": "あんないにん"
+            },
+            {
+              "text": "とはぐれ、"
+            },
+            {
+              "text": "連",
+              "reading": "つ"
+            },
+            {
+              "text": "れてきた"
+            },
+            {
+              "text": "犬",
+              "reading": "いぬ"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "倒",
+              "reading": "たお"
+            },
+            {
+              "text": "れてしまった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "两位年轻绅士去深山打猎，却和向导走散，带来的狗也倒下了。",
+            "en": "Two young gentlemen went hunting deep in the mountains, but lost their guide, and the dogs they had brought collapsed."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "獲物",
+              "reading": "えもの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "得",
+              "reading": "え"
+            },
+            {
+              "text": "られず、"
+            },
+            {
+              "text": "寒",
+              "reading": "さむ"
+            },
+            {
+              "text": "さと"
+            },
+            {
+              "text": "空腹",
+              "reading": "くうふく"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "困",
+              "reading": "こま"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "森",
+              "reading": "もり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "西洋",
+              "reading": "せいよう"
+            },
+            {
+              "text": "料理店",
+              "reading": "りょうりてん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "つけ、"
+            },
+            {
+              "text": "喜",
+              "reading": "よろこ"
+            },
+            {
+              "text": "んで"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一无所获的两人又冷又饿，在森林里发现一家西餐馆，便高兴地走了进去。",
+            "en": "Having caught nothing and troubled by cold and hunger, they found a Western-style restaurant in the forest and entered gladly."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "ところが、"
+            },
+            {
+              "text": "次々",
+              "reading": "つぎつぎ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "現",
+              "reading": "あらわ"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "扉",
+              "reading": "とびら"
+            },
+            {
+              "text": "には、"
+            },
+            {
+              "text": "客",
+              "reading": "きゃく"
+            },
+            {
+              "text": "への"
+            },
+            {
+              "text": "奇妙",
+              "reading": "きみょう"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "指示",
+              "reading": "しじ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "かれていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "然而，接连出现的门上都写着给客人的奇怪指示。",
+            "en": "But the doors that appeared one after another bore strange instructions for guests."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "われるままに"
+            },
+            {
+              "text": "鉄砲",
+              "reading": "てっぽう"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "服",
+              "reading": "ふく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "き、"
+            },
+            {
+              "text": "体",
+              "reading": "からだ"
+            },
+            {
+              "text": "にクリームを"
+            },
+            {
+              "text": "塗",
+              "reading": "ぬ"
+            },
+            {
+              "text": "り、"
+            },
+            {
+              "text": "酢",
+              "reading": "す"
+            },
+            {
+              "text": "のような"
+            },
+            {
+              "text": "液",
+              "reading": "えき"
+            },
+            {
+              "text": "までかけた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "两人照着吩咐放下枪和衣服，在身上涂了护肤霜，甚至还浇了像醋一样的液体。",
+            "en": "They did as instructed: they left their guns and clothes, spread cream on their bodies, and even poured on a vinegar-like liquid."
+          },
+          "grammar_ids": [
+            "mama"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "さらに"
+            },
+            {
+              "text": "塩",
+              "reading": "しお"
+            },
+            {
+              "text": "をすり"
+            },
+            {
+              "text": "込",
+              "reading": "こ"
+            },
+            {
+              "text": "むよう"
+            },
+            {
+              "text": "求",
+              "reading": "もと"
+            },
+            {
+              "text": "められ、ようやく"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "たちが"
+            },
+            {
+              "text": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "text": "される"
+            },
+            {
+              "text": "側",
+              "reading": "がわ"
+            },
+            {
+              "text": "だと"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "接着被要求往身上揉盐，他们才终于意识到自己才是要被做成菜的那一方。",
+            "en": "When told to rub in salt as well, they finally realized that they themselves were to be cooked."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "逃",
+              "reading": "に"
+            },
+            {
+              "text": "げようにも"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "扉",
+              "reading": "とびら"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "開",
+              "reading": "ひら"
+            },
+            {
+              "text": "かず、"
+            },
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "恐",
+              "reading": "おそ"
+            },
+            {
+              "text": "ろしさのあまり"
+            },
+            {
+              "text": "泣",
+              "reading": "な"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他们想逃，回去的门却打不开，两人怕得哭了起来。",
+            "en": "They tried to flee, but the door back would not open, and they began to cry in terror."
+          },
+          "grammar_ids": [
+            "amari"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "そのとき、"
+            },
+            {
+              "text": "死",
+              "reading": "し"
+            },
+            {
+              "text": "んだと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "っていた"
+            },
+            {
+              "text": "犬",
+              "reading": "いぬ"
+            },
+            {
+              "text": "たちが"
+            },
+            {
+              "text": "駆",
+              "reading": "か"
+            },
+            {
+              "text": "けつけ、"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "消",
+              "reading": "き"
+            },
+            {
+              "text": "えて、"
+            },
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "草",
+              "reading": "くさ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "立",
+              "reading": "た"
+            },
+            {
+              "text": "っていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "就在这时，他们以为死了的狗赶来，餐馆消失，两人站在草丛中。",
+            "en": "Then the dogs they had thought dead came running, the restaurant disappeared, and the two found themselves standing in the grass."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "猟師",
+              "reading": "りょうし"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "助",
+              "reading": "たす"
+            },
+            {
+              "text": "けられて"
+            },
+            {
+              "text": "東京",
+              "reading": "とうきょう"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "ったが、"
+            },
+            {
+              "text": "恐怖",
+              "reading": "きょうふ"
+            },
+            {
+              "text": "でしわだらけになった"
+            },
+            {
+              "text": "顔",
+              "reading": "かお"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "元",
+              "reading": "もと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "らなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他们得到猎人帮助，回到了东京，但因恐惧而满是皱纹的脸再也没恢复原样。",
+            "en": "A hunter helped them return to Tokyo, but their faces, wrinkled with fear, never returned to normal."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "两位年轻绅士去深山打猎，却和向导走散，带来的狗也倒下了。 一无所获的两人又冷又饿，在森林里发现一家西餐馆，便高兴地走了进去。\n\n然而，接连出现的门上都写着给客人的奇怪指示。 两人照着吩咐放下枪和衣服，在身上涂了护肤霜，甚至还浇了像醋一样的液体。\n\n接着被要求往身上揉盐，他们才终于意识到自己才是要被做成菜的那一方。 他们想逃，回去的门却打不开，两人怕得哭了起来。\n\n就在这时，他们以为死了的狗赶来，餐馆消失，两人站在草丛中。 他们得到猎人帮助，回到了东京，但因恐惧而满是皱纹的脸再也没恢复原样。",
+    "en": "Two young gentlemen went hunting deep in the mountains, but lost their guide, and the dogs they had brought collapsed. Having caught nothing and troubled by cold and hunger, they found a Western-style restaurant in the forest and entered gladly.\n\nBut the doors that appeared one after another bore strange instructions for guests. They did as instructed: they left their guns and clothes, spread cream on their bodies, and even poured on a vinegar-like liquid.\n\nWhen told to rub in salt as well, they finally realized that they themselves were to be cooked. They tried to flee, but the door back would not open, and they began to cry in terror.\n\nThen the dogs they had thought dead came running, the restaurant disappeared, and the two found themselves standing in the grass. A hunter helped them return to Tokyo, but their faces, wrinkled with fear, never returned to normal."
+  },
+  "vocabulary": [
+    {
+      "id": "yama",
+      "expression": "山奥",
+      "reading": "やまおく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "深山",
+        "en": "deep in the mountains"
+      }
+    },
+    {
+      "id": "hagu",
+      "expression": "はぐれる",
+      "reading": "はぐれる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "走散",
+        "en": "become separated"
+      }
+    },
+    {
+      "id": "emono",
+      "expression": "獲物",
+      "reading": "えもの",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "猎物",
+        "en": "prey; game"
+      }
+    },
+    {
+      "id": "shiji",
+      "expression": "指示",
+      "reading": "しじ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "指示",
+        "en": "instruction"
+      }
+    },
+    {
+      "id": "surikomu",
+      "expression": "すり込む",
+      "reading": "すりこむ",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "揉入",
+        "en": "rub in"
+      }
+    },
+    {
+      "id": "kyofu",
+      "expression": "恐怖",
+      "reading": "きょうふ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "恐惧",
+        "en": "fear"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "mama",
+      "pattern": "〜ままに",
+      "explanation": {
+        "zh-Hans": "表示按照某种指示或状态行事。",
+        "en": "Indicates acting in accordance with an instruction or situation."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形（常为被动形）＋ままに。",
+        "en": "Verb plain form (often passive) + ままに."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "われるままに"
+            },
+            {
+              "text": "服",
+              "reading": "ふく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "いた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "照着吩咐放下了衣服。",
+            "en": "They left their clothes as instructed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "amari",
+      "pattern": "〜あまり",
+      "explanation": {
+        "zh-Hans": "表示因感情或程度过甚而产生某种结果。",
+        "en": "Expresses a consequence caused by an excessive feeling or degree."
+      },
+      "formation": {
+        "zh-Hans": "名词＋の＋あまり，或动词普通形＋あまり。",
+        "en": "Noun + の + あまり, or verb plain form + あまり."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "恐",
+              "reading": "おそ"
+            },
+            {
+              "text": "ろしさのあまり"
+            },
+            {
+              "text": "泣",
+              "reading": "な"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "怕得哭了起来。",
+            "en": "They began to cry from sheer fear."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "宮沢賢治「注文の多い料理店」を原作とする学習用の独自の濃縮再話。原作確認：青空文庫 https://www.aozora.gr.jp/cards/000081/files/43754_17659.html"
+  }
+}

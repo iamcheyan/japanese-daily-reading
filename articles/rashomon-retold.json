@@ -1,0 +1,1016 @@
+{
+  "schema_version": "1.0.0",
+  "id": "rashomon-retold",
+  "date": "2026-12-21",
+  "category": "fiction",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "羅生門",
+        "reading": "らしょうもん"
+      },
+      {
+        "text": "――"
+      },
+      {
+        "text": "生",
+        "reading": "い"
+      },
+      {
+        "text": "きるための"
+      },
+      {
+        "text": "言",
+        "reading": "い"
+      },
+      {
+        "text": "い"
+      },
+      {
+        "text": "訳",
+        "reading": "わけ"
+      },
+      {
+        "text": "（"
+      },
+      {
+        "text": "翻案",
+        "reading": "ほんあん"
+      },
+      {
+        "text": "）"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "罗生门：为了生存的借口（改写）",
+      "en": "Rashōmon: An Excuse for Survival (Retelling)"
+    }
+  },
+  "summary": {
+    "ja": "芥川龍之介の「羅生門」を学習用に翻案。下人は老婆の言い訳を聞き、自らの行動を正当化する。",
+    "zh-Hans": "芥川龙之介《罗生门》的学习用改写：下人听到老妇的借口后，为自己的行为寻找正当理由。",
+    "en": "A learner-oriented retelling of Ryūnosuke Akutagawa’s Rashōmon: a servant uses an old woman’s excuse to justify his own actions."
+  },
+  "level": "N2",
+  "topics": [
+    "日本文学",
+    "生存",
+    "善悪"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "災害",
+              "reading": "さいがい"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "き、"
+            },
+            {
+              "text": "荒",
+              "reading": "あ"
+            },
+            {
+              "text": "れた"
+            },
+            {
+              "text": "京都",
+              "reading": "きょうと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "羅生門",
+              "reading": "らしょうもん"
+            },
+            {
+              "text": "で、"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "失",
+              "reading": "うしな"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "下人",
+              "reading": "げにん",
+              "vocabulary_ids": [
+                "genin"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "避",
+              "reading": "さ"
+            },
+            {
+              "text": "けていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "灾祸接连发生，京都变得荒败。在罗生门下，失去工作的下人在避雨。",
+            "en": "After a series of disasters had devastated Kyoto, a dismissed servant sheltered from the rain at Rashōmon."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "もなく、"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "生",
+              "reading": "い"
+            },
+            {
+              "text": "きるには"
+            },
+            {
+              "text": "盗",
+              "reading": "ぬす"
+            },
+            {
+              "text": "むしかないと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "いながらも、"
+            },
+            {
+              "text": "決心",
+              "reading": "けっしん",
+              "vocabulary_ids": [
+                "kesshin"
+              ]
+            },
+            {
+              "text": "できずにいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他无家可归，虽然觉得要活到明天只能去偷，却迟迟下不了决心。",
+            "en": "With no home to return to, he thought stealing was his only way to survive until tomorrow, yet could not make up his mind."
+          },
+          "grammar_ids": [
+            "shikanai",
+            "nagara"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ごす"
+            },
+            {
+              "text": "場所",
+              "reading": "ばしょ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "探",
+              "reading": "さが"
+            },
+            {
+              "text": "して"
+            },
+            {
+              "text": "門",
+              "reading": "もん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "登",
+              "reading": "のぼ"
+            },
+            {
+              "text": "ると、"
+            },
+            {
+              "text": "捨",
+              "reading": "す"
+            },
+            {
+              "text": "てられた"
+            },
+            {
+              "text": "死体",
+              "reading": "したい",
+              "vocabulary_ids": [
+                "shigai"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "間",
+              "reading": "あいだ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "火",
+              "reading": "ひ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他为了找地方过夜爬上城门，看见被遗弃的尸体之间有火光。",
+            "en": "Climbing above the gate in search of a place to spend the night, he saw a light among abandoned bodies."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "そこでは"
+            },
+            {
+              "text": "老婆",
+              "reading": "ろうば",
+              "vocabulary_ids": [
+                "rouba"
+              ]
+            },
+            {
+              "text": "が、"
+            },
+            {
+              "text": "死",
+              "reading": "し"
+            },
+            {
+              "text": "んだ"
+            },
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "髪",
+              "reading": "かみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "抜",
+              "reading": "ぬ"
+            },
+            {
+              "text": "いていた。"
+            },
+            {
+              "text": "下人",
+              "reading": "げにん",
+              "vocabulary_ids": [
+                "genin"
+              ]
+            },
+            {
+              "text": "はその"
+            },
+            {
+              "text": "姿",
+              "reading": "すがた"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "怒",
+              "reading": "いか"
+            },
+            {
+              "text": "り、"
+            },
+            {
+              "text": "刀",
+              "reading": "かたな"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "せて"
+            },
+            {
+              "text": "理由",
+              "reading": "りゆう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "問",
+              "reading": "と"
+            },
+            {
+              "text": "いただした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一位老妇正在那里拔一具女尸的头发。下人见状很愤怒，亮出刀来追问缘由。",
+            "en": "An old woman was pulling hair from a dead woman’s head. Angry at the sight, the servant showed her his sword and demanded an explanation."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "老婆",
+              "reading": "ろうば",
+              "vocabulary_ids": [
+                "rouba"
+              ]
+            },
+            {
+              "text": "は、かつらを"
+            },
+            {
+              "text": "作",
+              "reading": "つく"
+            },
+            {
+              "text": "るためだと"
+            },
+            {
+              "text": "答",
+              "reading": "こた"
+            },
+            {
+              "text": "えた。さらに、その"
+            },
+            {
+              "text": "女",
+              "reading": "おんな"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "生前",
+              "reading": "せいぜん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "蛇",
+              "reading": "へび"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "魚",
+              "reading": "さかな"
+            },
+            {
+              "text": "だと"
+            },
+            {
+              "text": "偽",
+              "reading": "いつわ"
+            },
+            {
+              "text": "って"
+            },
+            {
+              "text": "売",
+              "reading": "う"
+            },
+            {
+              "text": "り、"
+            },
+            {
+              "text": "生",
+              "reading": "い"
+            },
+            {
+              "text": "きるために"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "をだましていたと"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "老妇回答说是为了制作假发。她还说，这个女人生前也曾把蛇冒充鱼出售，为了生存而欺骗人。",
+            "en": "The old woman replied that she meant to make a wig. She added that the dead woman had also deceived people to survive, selling snake as fish when she was alive."
+          },
+          "grammar_ids": [
+            "tame"
+          ]
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "生",
+              "reading": "い"
+            },
+            {
+              "text": "きるためなら"
+            },
+            {
+              "text": "仕方",
+              "reading": "しかた"
+            },
+            {
+              "text": "がないという"
+            },
+            {
+              "text": "老婆",
+              "reading": "ろうば",
+              "vocabulary_ids": [
+                "rouba"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "き、"
+            },
+            {
+              "text": "下人",
+              "reading": "げにん",
+              "vocabulary_ids": [
+                "genin"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "訳",
+              "reading": "わけ"
+            },
+            {
+              "text": "ができると"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "听了老妇说为了活命就没有办法的话，下人觉得自己也可以用同样的借口。",
+            "en": "Hearing the old woman argue that survival left her no choice, the servant realized he could use the same excuse."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "老婆",
+              "reading": "ろうば",
+              "vocabulary_ids": [
+                "rouba"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "着物",
+              "reading": "きもの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "奪",
+              "reading": "うば"
+            },
+            {
+              "text": "い、"
+            },
+            {
+              "text": "止",
+              "reading": "と"
+            },
+            {
+              "text": "めようとする"
+            },
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "倒",
+              "reading": "たお"
+            },
+            {
+              "text": "して、"
+            },
+            {
+              "text": "暗",
+              "reading": "くら"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "走",
+              "reading": "はし"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "去",
+              "reading": "さ"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他夺走老妇的衣服，把试图阻止他的老妇推倒，跑进了黑夜。",
+            "en": "He stripped the old woman of her clothes, knocked her down when she tried to stop him, and ran into the dark night."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "老婆",
+              "reading": "ろうば",
+              "vocabulary_ids": [
+                "rouba"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "門",
+              "reading": "もん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "下",
+              "reading": "した"
+            },
+            {
+              "text": "をのぞいても、"
+            },
+            {
+              "text": "男",
+              "reading": "おとこ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "行方",
+              "reading": "ゆくえ",
+              "vocabulary_ids": [
+                "yukue"
+              ]
+            },
+            {
+              "text": "はもう"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "からなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "留下的老妇向城门下张望，却已不知那个男人去了哪里。",
+            "en": "The old woman left behind peered down from the gate, but the man’s whereabouts were unknown."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "灾祸接连发生，京都变得荒败。在罗生门下，失去工作的下人在避雨。他无家可归，虽然觉得要活到明天只能去偷，却迟迟下不了决心。\n\n他为了找地方过夜爬上城门，看见被遗弃的尸体之间有火光。一位老妇正在那里拔一具女尸的头发。下人见状很愤怒，亮出刀来追问缘由。\n\n老妇回答说是为了制作假发。她还说，这个女人生前也曾把蛇冒充鱼出售，为了生存而欺骗人。听了老妇说为了活命就没有办法的话，下人觉得自己也可以用同样的借口。\n\n他夺走老妇的衣服，把试图阻止他的老妇推倒，跑进了黑夜。留下的老妇向城门下张望，却已不知那个男人去了哪里。",
+    "en": "After a series of disasters had devastated Kyoto, a dismissed servant sheltered from the rain at Rashōmon. With no home to return to, he thought stealing was his only way to survive until tomorrow, yet could not make up his mind.\n\nClimbing above the gate in search of a place to spend the night, he saw a light among abandoned bodies. An old woman was pulling hair from a dead woman’s head. Angry at the sight, the servant showed her his sword and demanded an explanation.\n\nThe old woman replied that she meant to make a wig. She added that the dead woman had also deceived people to survive, selling snake as fish when she was alive. Hearing the old woman argue that survival left her no choice, the servant realized he could use the same excuse.\n\nHe stripped the old woman of her clothes, knocked her down when she tried to stop him, and ran into the dark night. The old woman left behind peered down from the gate, but the man’s whereabouts were unknown."
+  },
+  "vocabulary": [
+    {
+      "id": "genin",
+      "expression": "下人",
+      "reading": "げにん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "身分较低的仆役",
+        "en": "servant of low status"
+      }
+    },
+    {
+      "id": "kesshin",
+      "expression": "決心",
+      "reading": "けっしん",
+      "part_of_speech": [
+        "名詞・動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "决心；下定决心",
+        "en": "determination; to make up one’s mind"
+      }
+    },
+    {
+      "id": "shigai",
+      "expression": "死体",
+      "reading": "したい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "尸体",
+        "en": "dead body"
+      }
+    },
+    {
+      "id": "rouba",
+      "expression": "老婆",
+      "reading": "ろうば",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "老妇",
+        "en": "old woman"
+      }
+    },
+    {
+      "id": "itsuwaru",
+      "expression": "偽る",
+      "reading": "いつわる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "假称；欺瞒",
+        "en": "to misrepresent; deceive"
+      }
+    },
+    {
+      "id": "iiwake",
+      "expression": "言い訳",
+      "reading": "いいわけ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "借口；辩解",
+        "en": "excuse; justification"
+      }
+    },
+    {
+      "id": "ubau",
+      "expression": "奪う",
+      "reading": "うばう",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "夺取",
+        "en": "to take by force"
+      }
+    },
+    {
+      "id": "yukue",
+      "expression": "行方",
+      "reading": "ゆくえ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "去向",
+        "en": "whereabouts"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "shikanai",
+      "pattern": "〜しかない",
+      "explanation": {
+        "zh-Hans": "表示除此之外别无选择，常含无奈。",
+        "en": "Expresses that there is no alternative, often with reluctance."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋しかない。",
+        "en": "Dictionary-form verb + しかない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "終電",
+              "reading": "しゅうでん"
+            },
+            {
+              "text": "がないので、"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "くしかない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "没有末班电车了，只能走路。",
+            "en": "The last train has gone, so I have no choice but to walk."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nagara",
+      "pattern": "〜ながらも",
+      "explanation": {
+        "zh-Hans": "表示虽然有前项的想法或状态，却出现与之相反的后项。",
+        "en": "Means “although,” contrasting a thought or state with what follows."
+      },
+      "formation": {
+        "zh-Hans": "动词ます形去ます＋ながらも。",
+        "en": "Verb stem (masu form without ます) + ながらも."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "心配",
+              "reading": "しんぱい"
+            },
+            {
+              "text": "しながらも、"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "判断",
+              "reading": "はんだん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "信",
+              "reading": "しん"
+            },
+            {
+              "text": "じた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然担心，我还是相信了他的判断。",
+            "en": "Although worried, I trusted his judgment."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tame",
+      "pattern": "〜ために",
+      "explanation": {
+        "zh-Hans": "表示做某事的目的；正文中的「ためだ」也是表示目的。",
+        "en": "Expresses purpose; ためだ in the story likewise states a purpose."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋ために；名词＋のために。",
+        "en": "Dictionary-form verb + ために; noun + のために."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "生活",
+              "reading": "せいかつ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "守",
+              "reading": "まも"
+            },
+            {
+              "text": "るために、"
+            },
+            {
+              "text": "働",
+              "reading": "はたら"
+            },
+            {
+              "text": "く。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "为了维持生活而工作。",
+            "en": "I work to support myself."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "芥川龍之介「羅生門」を原作とする日本語学習用に新たに要約した翻案。原作確認：青空文庫 https://www.aozora.gr.jp/cards/000879/files/127_15260.html"
+  }
+}
