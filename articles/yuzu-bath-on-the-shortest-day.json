@@ -1,0 +1,988 @@
+{
+  "schema_version": "1.0.0",
+  "id": "yuzu-bath-on-the-shortest-day",
+  "category": "essay",
+  "date": "2026-12-22",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "冬至",
+        "reading": "とうじ",
+        "vocabulary_ids": [
+          "toji"
+        ]
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "柚子湯",
+        "reading": "ゆずゆ",
+        "vocabulary_ids": [
+          "yuzuyu"
+        ]
+      }
+    ],
+    "translations": {
+      "zh-Hans": "冬至的柚子浴",
+      "en": "A yuzu bath on the winter solstice"
+    }
+  },
+  "summary": {
+    "ja": "冬至の夜、柚子湯と南瓜で体を温めながら、季節の小さな習慣のよさを見直す随筆。",
+    "zh-Hans": "冬至夜里泡柚子浴、吃南瓜，重新体会季节小习惯的美好。",
+    "en": "On the winter solstice, a yuzu bath and simmered pumpkin invite a quiet appreciation of seasonal customs."
+  },
+  "level": "N3",
+  "topics": [
+    "winter",
+    "seasonal-customs",
+    "daily-life",
+    "health"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "二十二日",
+              "reading": "にじゅうににち"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "冬至",
+              "reading": "とうじ",
+              "vocabulary_ids": [
+                "toji"
+              ]
+            },
+            {
+              "text": "で、"
+            },
+            {
+              "text": "一年",
+              "reading": "いちねん"
+            },
+            {
+              "text": "でいちばん"
+            },
+            {
+              "text": "昼",
+              "reading": "ひる"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "だと"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "われている。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "12月22日是冬至，据说是一年中白天最短的一天。",
+            "en": "December 22 is the winter solstice, said to be the day with the shortest daylight of the year."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "では"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "冷",
+              "reading": "つめ"
+            },
+            {
+              "text": "たく、"
+            },
+            {
+              "text": "帰宅",
+              "reading": "きたく"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "人々",
+              "reading": "ひとびと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "足音",
+              "reading": "あしおと"
+            },
+            {
+              "text": "もいつもより"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "がした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "窗外寒风凛冽，回家的人们的脚步声也似乎比平时更匆忙。",
+            "en": "Outside the window the wind was cold, and the footsteps of people heading home seemed quicker than usual."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "夕方",
+              "reading": "ゆうがた"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "物袋",
+              "reading": "ものぶくろ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "柚子",
+              "reading": "ゆず",
+              "vocabulary_ids": [
+                "yuzu"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "すと、"
+            },
+            {
+              "text": "部屋",
+              "reading": "へや"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "爽",
+              "reading": "さわ",
+              "vocabulary_ids": [
+                "sawayaka"
+              ]
+            },
+            {
+              "text": "やかな"
+            },
+            {
+              "text": "香",
+              "reading": "かお"
+            },
+            {
+              "text": "りが"
+            },
+            {
+              "text": "広",
+              "reading": "ひろ"
+            },
+            {
+              "text": "がった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "傍晚从购物袋里拿出柚子，房间里便弥漫开清新的香气。",
+            "en": "In the evening, when I took the yuzu out of the shopping bag, their fresh scent spread through the room."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "夕食",
+              "reading": "ゆうしょく"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "南瓜",
+              "reading": "かぼちゃ",
+              "vocabulary_ids": [
+                "kabocha"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "煮",
+              "reading": "に"
+            },
+            {
+              "text": "ておき、"
+            },
+            {
+              "text": "体",
+              "reading": "からだ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "温",
+              "reading": "あたた"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "準備",
+              "reading": "じゅんび"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "整",
+              "reading": "ととの"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "晚餐提前煮好了南瓜，做好了让身体暖和起来的准备。",
+            "en": "For dinner I had simmered some pumpkin in advance, getting everything ready to warm myself up."
+          },
+          "grammar_ids": [
+            "te-oku"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "湯船",
+              "reading": "ゆぶね",
+              "vocabulary_ids": [
+                "yubune"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "柚子",
+              "reading": "ゆず",
+              "vocabulary_ids": [
+                "yuzu"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "浮",
+              "reading": "う"
+            },
+            {
+              "text": "かべると、"
+            },
+            {
+              "text": "湯気",
+              "reading": "ゆげ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "立",
+              "reading": "た"
+            },
+            {
+              "text": "ち、"
+            },
+            {
+              "text": "指先",
+              "reading": "ゆびさき"
+            },
+            {
+              "text": "までじんわり"
+            },
+            {
+              "text": "温",
+              "reading": "あたた"
+            },
+            {
+              "text": "かくなった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把柚子浮在浴缸里，热气升腾起来，指尖也渐渐暖和了。",
+            "en": "When I floated the yuzu in the bathtub, steam rose and warmth slowly reached my fingertips."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "香",
+              "reading": "かお"
+            },
+            {
+              "text": "りを"
+            },
+            {
+              "text": "楽",
+              "reading": "たの"
+            },
+            {
+              "text": "しめば"
+            },
+            {
+              "text": "楽",
+              "reading": "たの"
+            },
+            {
+              "text": "しむほど、"
+            },
+            {
+              "text": "忙",
+              "reading": "いそが"
+            },
+            {
+              "text": "しかった"
+            },
+            {
+              "text": "一日",
+              "reading": "いちにち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れが"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "しずつほどけていくようだった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "越是沉浸在这香气里，忙碌一天的疲惫就越仿佛一点点松解开来。",
+            "en": "The more I savored the fragrance, the more the fatigue of a busy day seemed to melt away little by little."
+          },
+          "grammar_ids": [
+            "ba-hodo"
+          ]
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "若",
+              "reading": "わか"
+            },
+            {
+              "text": "いころは、"
+            },
+            {
+              "text": "季節",
+              "reading": "きせつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "行事",
+              "reading": "ぎょうじ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "面倒",
+              "reading": "めんどう"
+            },
+            {
+              "text": "だと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "っていたが、"
+            },
+            {
+              "text": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "text": "はこうした"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "習慣",
+              "reading": "しゅうかん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "にするようになった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "年轻时我觉得季节性的习俗很麻烦，最近却开始珍惜这些小小的习惯了。",
+            "en": "When I was younger I found seasonal customs a bother, but lately I have come to treasure these small habits."
+          },
+          "grammar_ids": [
+            "you-ni-naru"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "冬至",
+              "reading": "とうじ",
+              "vocabulary_ids": [
+                "toji"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ぎても"
+            },
+            {
+              "text": "寒",
+              "reading": "さむ"
+            },
+            {
+              "text": "さはまだ"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "くし、"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "相変",
+              "reading": "あいか"
+            },
+            {
+              "text": "わらず"
+            },
+            {
+              "text": "暗",
+              "reading": "くら"
+            },
+            {
+              "text": "い。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使过了冬至，寒冷还会持续，清晨也依然昏暗。",
+            "en": "Even after the solstice, the cold will continue and the mornings will still be dark."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "それでも、"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "しずつ"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "長",
+              "reading": "なが"
+            },
+            {
+              "text": "くなると"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "うと、"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ちに"
+            },
+            {
+              "text": "明",
+              "reading": "あ"
+            },
+            {
+              "text": "かりがともる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "尽管如此，一想到从今天起白天会一点点变长，心里就亮起了一盏灯。",
+            "en": "Even so, thinking that the days will gradually grow longer from today lights a small lamp in my heart."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "のためにタオルと"
+            },
+            {
+              "text": "着替",
+              "reading": "きが"
+            },
+            {
+              "text": "えを"
+            },
+            {
+              "text": "用意",
+              "reading": "ようい"
+            },
+            {
+              "text": "しておいて、"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "めに"
+            },
+            {
+              "text": "布団",
+              "reading": "ふとん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "ろう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "为明天提前准备好毛巾和换洗衣服，早点钻进被窝吧。",
+            "en": "I will lay out a towel and a change of clothes for tomorrow and get into bed early."
+          },
+          "grammar_ids": [
+            "te-oku"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "12月22日是冬至，据说是一年中白天最短的一天。窗外寒风凛冽，回家的人们的脚步声也似乎比平时更匆忙。傍晚从购物袋里拿出柚子，房间里便弥漫开清新的香气。晚餐提前煮好了南瓜，做好了让身体暖和起来的准备。把柚子浮在浴缸里，热气升腾起来，指尖也渐渐暖和了。越是沉浸在这香气里，忙碌一天的疲惫就越仿佛一点点松解开来。年轻时我觉得季节性的习俗很麻烦，最近却开始珍惜这些小小的习惯了。即使过了冬至，寒冷还会持续，清晨也依然昏暗。尽管如此，一想到从今天起白天会一点点变长，心里就亮起了一盏灯。为明天提前准备好毛巾和换洗衣服，早点钻进被窝吧。",
+    "en": "December 22 is the winter solstice, said to be the day with the shortest daylight of the year. Outside the window the wind was cold, and the footsteps of people heading home seemed quicker than usual. In the evening, when I took the yuzu out of the shopping bag, their fresh scent spread through the room. For dinner I had simmered some pumpkin in advance, getting everything ready to warm myself up. When I floated the yuzu in the bathtub, steam rose and warmth slowly reached my fingertips. The more I savored the fragrance, the more the fatigue of a busy day seemed to melt away little by little. When I was younger I found seasonal customs a bother, but lately I have come to treasure these small habits. Even after the solstice, the cold will continue and the mornings will still be dark. Even so, thinking that the days will gradually grow longer from today lights a small lamp in my heart. I will lay out a towel and a change of clothes for tomorrow and get into bed early."
+  },
+  "vocabulary": [
+    {
+      "id": "toji",
+      "expression": "冬至",
+      "reading": "とうじ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "冬至",
+        "en": "winter solstice"
+      },
+      "usage_notes": {
+        "zh-Hans": "日本有冬至泡柚子浴、吃南瓜的习俗。",
+        "en": "In Japan, people traditionally take a yuzu bath and eat pumpkin on this day."
+      },
+      "jlpt": "N2"
+    },
+    {
+      "id": "yuzu",
+      "expression": "柚子",
+      "reading": "ゆず",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "柚子（日本柚子）",
+        "en": "yuzu (Japanese citrus fruit)"
+      },
+      "jlpt": "N2"
+    },
+    {
+      "id": "yuzuyu",
+      "expression": "柚子湯",
+      "reading": "ゆずゆ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "柚子浴",
+        "en": "yuzu bath"
+      },
+      "usage_notes": {
+        "zh-Hans": "把柚子浮在热水里泡澡，据说能暖身、预防感冒。",
+        "en": "A bath with yuzu fruit floated in the water, said to warm the body and ward off colds."
+      },
+      "jlpt": "N2"
+    },
+    {
+      "id": "kabocha",
+      "expression": "南瓜",
+      "reading": "かぼちゃ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "南瓜",
+        "en": "pumpkin; squash"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "yubune",
+      "expression": "湯船",
+      "reading": "ゆぶね",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "浴缸",
+        "en": "bathtub"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "sawayaka",
+      "expression": "爽やか",
+      "reading": "さわやか",
+      "part_of_speech": [
+        "な形容詞"
+      ],
+      "meanings": {
+        "zh-Hans": "清爽的；爽朗的",
+        "en": "fresh; refreshing"
+      },
+      "jlpt": "N3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-oku",
+      "pattern": "〜ておく",
+      "explanation": {
+        "zh-Hans": "表示为将来的需要提前做好某事，或把某事做完后保持其状态。",
+        "en": "Indicates doing something in advance in preparation for later, or leaving something in a prepared state."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おく。口语中常缩略为〜とく。",
+        "en": "Verb te-form + おく. In casual speech it often contracts to 〜とく."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "のためにタオルと"
+            },
+            {
+              "text": "着替",
+              "reading": "きが"
+            },
+            {
+              "text": "えを"
+            },
+            {
+              "text": "用意",
+              "reading": "ようい"
+            },
+            {
+              "text": "しておいて、"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "めに"
+            },
+            {
+              "text": "布団",
+              "reading": "ふとん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "ろう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "为明天提前准备好毛巾和换洗衣服，早点钻进被窝吧。",
+            "en": "I will lay out a towel and a change of clothes for tomorrow and get into bed early."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "ba-hodo",
+      "pattern": "〜ば〜ほど",
+      "explanation": {
+        "zh-Hans": "表示随着前项程度加深，后项也随之变化，相当于“越……越……”。",
+        "en": "Expresses that as one thing increases, another changes accordingly: 'the more..., the more...'."
+      },
+      "formation": {
+        "zh-Hans": "动词ば形＋动词辞书形＋ほど；い形容词用「〜ければ〜いほど」，な形容词和名词用「〜であればあるほど」。",
+        "en": "Verb ba-form + dictionary form + ほど; for i-adjectives, 〜ければ〜いほど, and for na-adjectives and nouns, 〜であればあるほど."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "香",
+              "reading": "かお"
+            },
+            {
+              "text": "りを"
+            },
+            {
+              "text": "楽",
+              "reading": "たの"
+            },
+            {
+              "text": "しめば"
+            },
+            {
+              "text": "楽",
+              "reading": "たの"
+            },
+            {
+              "text": "しむほど、"
+            },
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れがほどけていくようだった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "越是沉浸在这香气里，疲惫就越仿佛松解开来。",
+            "en": "The more I savored the fragrance, the more my fatigue seemed to melt away."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "you-ni-naru",
+      "pattern": "〜ようになる",
+      "explanation": {
+        "zh-Hans": "表示状态或习惯逐渐发生变化，变得能够做某事或开始做某事。",
+        "en": "Indicates a gradual change of state or habit, coming to be able to do something or starting to do it."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形／ない形＋ようになる。",
+        "en": "Verb dictionary form or nai-form + ようになる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "習慣",
+              "reading": "しゅうかん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "にするようになった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "最近开始珍惜这些小小的习惯了。",
+            "en": "Lately I have come to treasure these small habits."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "虚构的生活随笔。"
+  }
+}
