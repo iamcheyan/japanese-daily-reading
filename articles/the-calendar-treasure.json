@@ -1,0 +1,1464 @@
+{
+  "schema_version": "1.0.0",
+  "id": "the-calendar-treasure",
+  "date": "2026-12-22",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "暦",
+        "reading": "こよみ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "宝物",
+        "reading": "たからもの"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "日历的宝物",
+      "en": "The Calendar Treasure"
+    }
+  },
+  "summary": {
+    "ja": "町の図書館で、ミナは一年分の日付と数え方を覚えながら、友だちと季節の宝物を集める。",
+    "zh-Hans": "在小镇图书馆里，米娜一边记住一整年的日期和数法，一边和朋友收集四季的宝物。",
+    "en": "At a small town library, Mina learns dates and counting words while collecting seasonal treasures with friends."
+  },
+  "level": "N3",
+  "topics": [
+    "calendar",
+    "numbers",
+    "seasons",
+    "story"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "町",
+              "reading": "まち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "図書館",
+              "reading": "としょかん"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "暦",
+              "reading": "こよみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "部屋",
+              "reading": "へや"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "あった"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "小镇图书馆里有一间收集旧日历的房间。",
+            "en": "The town library had a room for old calendars."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "司書",
+              "reading": "ししょ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ミナ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "一年",
+              "reading": "いちねん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "日付",
+              "reading": "ひづけ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "数量",
+              "reading": "すうりょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "言い方",
+              "reading": "いいかた"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "覚",
+              "reading": "おぼ"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "ことにした"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "图书管理员米娜决定记住一整年的日期和数量表达。",
+            "en": "Mina decided to learn the dates and counting expressions for a whole year."
+          },
+          "grammar_ids": [
+            "g1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "宝物",
+              "reading": "たからもの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "ひとつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ふたつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "みっつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "よっつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "いつつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "むっつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ななつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "やっつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ここのつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "とお"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "順番",
+              "reading": "じゅんばん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "她按顺序把一件到十件宝物放进箱子。",
+            "en": "She put one through ten treasures into a box."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "友だちは",
+              "reading": "ともだちは"
+            },
+            {
+              "text": "ひとり"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ふたり"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "三人",
+              "reading": "さんにん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "四人",
+              "reading": "よにん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "五人",
+              "reading": "ごにん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "六人",
+              "reading": "ろくにん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "七人",
+              "reading": "しちにん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "八人",
+              "reading": "はちにん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "九人",
+              "reading": "きゅうにん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十人",
+              "reading": "じゅうにん"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "増",
+              "reading": "ふ"
+            },
+            {
+              "text": "えて"
+            },
+            {
+              "text": "いった"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "帮忙的朋友从一个、两个人增加到十个人。",
+            "en": "The friends grew from one person and two people to ten people."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "カレンダー"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "一月",
+              "reading": "いちがつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二月",
+              "reading": "にがつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "三月",
+              "reading": "さんがつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "四月",
+              "reading": "しがつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "五月",
+              "reading": "ごがつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "六月",
+              "reading": "ろくがつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "七月",
+              "reading": "しちがつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "八月",
+              "reading": "はちがつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "九月",
+              "reading": "くがつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十月",
+              "reading": "じゅうがつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十一月",
+              "reading": "じゅういちがつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "並",
+              "reading": "なら"
+            },
+            {
+              "text": "んでいる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "日历上排列着一月到十二月。",
+            "en": "The calendar shows January through December."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "一年",
+              "reading": "いちねん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "一日",
+              "reading": "ついたち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二日",
+              "reading": "ふつか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "三日",
+              "reading": "みっか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "四日",
+              "reading": "よっか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "五日",
+              "reading": "いつか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "六日",
+              "reading": "むいか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "七日",
+              "reading": "なのか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "八日",
+              "reading": "ようか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "九日",
+              "reading": "ここのか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十日",
+              "reading": "とおか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十一日",
+              "reading": "じゅういちにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十二日",
+              "reading": "じゅうににち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十三日",
+              "reading": "じゅうさんにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十四日",
+              "reading": "じゅうよっか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十五日",
+              "reading": "じゅうごにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十六日",
+              "reading": "じゅうろくにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十七日",
+              "reading": "じゅうしちにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十八日",
+              "reading": "じゅうはちにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十九日",
+              "reading": "じゅうくにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二十日",
+              "reading": "はつか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二十一日",
+              "reading": "にじゅういちにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二十二日",
+              "reading": "にじゅうににち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二十三日",
+              "reading": "にじゅうさんにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二十四日",
+              "reading": "にじゅうよっか"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二十五日",
+              "reading": "にじゅうごにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二十六日",
+              "reading": "にじゅうろくにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二十七日",
+              "reading": "にじゅうしちにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二十八日",
+              "reading": "にじゅうはちにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "二十九日",
+              "reading": "にじゅうくにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "三十日",
+              "reading": "さんじゅうにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "三十一日",
+              "reading": "さんじゅういちにち"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一年中的日期从一日到三十一日都有固定读法。",
+            "en": "The dates of a year have special readings from the first through the thirty-first."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "一月",
+              "reading": "いちがつ"
+            },
+            {
+              "text": "一日",
+              "reading": "ついたち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "雪",
+              "reading": "ゆき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "ひとつ"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一月一日，她收集了雪花。",
+            "en": "On 一月 一日, she collected 雪花."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "二月",
+              "reading": "にがつ"
+            },
+            {
+              "text": "十四日",
+              "reading": "じゅうよっか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "二枚",
+              "reading": "にまい"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "二月十四日，她收集了两封信。",
+            "en": "On 二月 十四日, she collected 两封信."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "三月",
+              "reading": "さんがつ"
+            },
+            {
+              "text": "三日",
+              "reading": "みっか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "花",
+              "reading": "はな"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "三本",
+              "reading": "さんぼん"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "三月三日，她收集了三株花。",
+            "en": "On 三月 三日, she collected 三株花."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p7",
+      "sentences": [
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "四月",
+              "reading": "しがつ"
+            },
+            {
+              "text": "四日",
+              "reading": "よっか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "友だち",
+              "reading": "ともだち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "四人",
+              "reading": "よにん"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "四月四日，她收集了四位朋友。",
+            "en": "On 四月 四日, she collected 四位朋友."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p8",
+      "sentences": [
+        {
+          "id": "s11",
+          "segments": [
+            {
+              "text": "五月",
+              "reading": "ごがつ"
+            },
+            {
+              "text": "五日",
+              "reading": "いつか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "小石",
+              "reading": "こいし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "五個",
+              "reading": "ごこ"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "五月五日，她收集了五颗石子。",
+            "en": "On 五月 五日, she collected 五颗石子."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p9",
+      "sentences": [
+        {
+          "id": "s12",
+          "segments": [
+            {
+              "text": "六月",
+              "reading": "ろくがつ"
+            },
+            {
+              "text": "六日",
+              "reading": "むいか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "雨の音",
+              "reading": "あめのおと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "六時間",
+              "reading": "ろくじかん"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "六月六日，她收集了六小时雨声。",
+            "en": "On 六月 六日, she collected 六小时雨声."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p10",
+      "sentences": [
+        {
+          "id": "s13",
+          "segments": [
+            {
+              "text": "七月",
+              "reading": "しちがつ"
+            },
+            {
+              "text": "七日",
+              "reading": "なのか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "星",
+              "reading": "ほし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "七人",
+              "reading": "しちにん"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "七月七日，她收集了七个人。",
+            "en": "On 七月 七日, she collected 七个人."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p11",
+      "sentences": [
+        {
+          "id": "s14",
+          "segments": [
+            {
+              "text": "八月",
+              "reading": "はちがつ"
+            },
+            {
+              "text": "八日",
+              "reading": "ようか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "貝殻",
+              "reading": "かいがら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "八個",
+              "reading": "はっこ"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "八月八日，她收集了八个贝壳。",
+            "en": "On 八月 八日, she collected 八个贝壳."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p12",
+      "sentences": [
+        {
+          "id": "s15",
+          "segments": [
+            {
+              "text": "九月",
+              "reading": "くがつ"
+            },
+            {
+              "text": "九日",
+              "reading": "ここのか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "落ち葉",
+              "reading": "おちば"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "九つ",
+              "reading": "ここのつ"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "九月九日，她收集了九片落叶。",
+            "en": "On 九月 九日, she collected 九片落叶."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p13",
+      "sentences": [
+        {
+          "id": "s16",
+          "segments": [
+            {
+              "text": "十月",
+              "reading": "じゅうがつ"
+            },
+            {
+              "text": "十日",
+              "reading": "とおか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "収穫祭",
+              "reading": "しゅうかくさい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "十人",
+              "reading": "よみ"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "十月十日，她收集了十个人。",
+            "en": "On 十月 十日, she collected 十个人."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p14",
+      "sentences": [
+        {
+          "id": "s17",
+          "segments": [
+            {
+              "text": "十一月",
+              "reading": "じゅういちがつ"
+            },
+            {
+              "text": "二十日",
+              "reading": "はつか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "灯り",
+              "reading": "あかり"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "十",
+              "reading": "とお"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "十一月二十日，她收集了十盏灯。",
+            "en": "On 十一月 二十日, she collected 十盏灯."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p15",
+      "sentences": [
+        {
+          "id": "s18",
+          "segments": [
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "三十一日",
+              "reading": "さんじゅういちにち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "宝物",
+              "reading": "たからもの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "一年",
+              "reading": "いちねん"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "十二月三十一日，她收集了一年的宝物。",
+            "en": "On 十二月 三十一日, she collected 一年的宝物."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p16",
+      "sentences": [
+        {
+          "id": "s19",
+          "segments": [
+            {
+              "text": "ミナ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "日付",
+              "reading": "ひづけ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "覚",
+              "reading": "おぼ"
+            },
+            {
+              "text": "えると"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "季節",
+              "reading": "きせつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "思い出",
+              "reading": "おもいで"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "って"
+            },
+            {
+              "text": "くる"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "米娜笑着说：“记住日期，季节的回忆也会回来。”",
+            "en": "Mina smiled and said, “When you remember the dates, the memories return too.”"
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "米娜在图书馆学习数量词和日期，并和朋友把一年四季的回忆装进箱子。",
+    "en": "Mina learns counting words and dates at the library, placing seasonal memories into a box with her friends."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "暦",
+      "reading": "こよみ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "日历；历法",
+        "en": "calendar; almanac"
+      },
+      "jlpt": "N2"
+    },
+    {
+      "id": "v2",
+      "expression": "日付",
+      "reading": "ひづけ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "日期",
+        "en": "date"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "v3",
+      "expression": "数量",
+      "reading": "すうりょう",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "数量",
+        "en": "quantity"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "v4",
+      "expression": "季節",
+      "reading": "きせつ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "季节",
+        "en": "season"
+      },
+      "jlpt": "N4"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ことにする",
+      "explanation": {
+        "zh-Hans": "表示经过自己的决定而做某事。",
+        "en": "Expresses a decision made by the speaker."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形或ない形＋ことにする。",
+        "en": "Verb dictionary or ない form + ことにする."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "覚",
+              "reading": "おぼ"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "ことにした"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "决定记住。",
+            "en": "Decided to remember."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}
