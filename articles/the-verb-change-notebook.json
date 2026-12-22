@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0.0",
+  "id": "the-verb-change-notebook",
+  "date": "2026-12-22",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "動詞",
+        "reading": "どうし"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "変形",
+        "reading": "へんけい"
+      },
+      {
+        "text": "ノート"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "动词变形笔记",
+      "en": "The Verb-Conjugation Notebook"
+    }
+  },
+  "summary": {
+    "ja": "ユウタは先生と友だちに助けられながら、動詞のます形、ない形、て形、た形、可能形、意志形を練習する。",
+    "zh-Hans": "裕太在老师和朋友的帮助下，练习动词的ます形、ない形、て形、た形、可能形和意志形。",
+    "en": "With help from his teacher and friend, Yuta practices masu, nai, te, ta, potential, and volitional verb forms."
+  },
+  "level": "N3",
+  "topics": [
+    "grammar",
+    "verbs",
+    "study",
+    "story"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "朝、ユウタは新しいノートを開いた。",
+              "reading": "あさゆうたはあたらしいのーとをひらいた"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "早上，裕太打开了新笔记本。",
+            "en": "In the morning, Yuta opened a new notebook."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "先生は黒板に「読む」と書き、読みます、読まない、読んで、読んだを順番に示した。",
+              "reading": "せんせいはこくばんによむとかきよみますよまないよんでよんだをじゅんばんにしめした"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "老师在黑板上按顺序写出“读”的ます形、ない形、て形和た形。",
+            "en": "The teacher wrote the masu, nai, te, and ta forms of “to read” on the board in order."
+          },
+          "grammar_ids": [
+            "g1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "ユウタは「読める」という可能形を使うと、図書館で長い小説も読めるようになると気づいた。",
+              "reading": "ゆうたはよめるというかのうけいをつかうととしょかんでながいしょうせつもよめるようになるときづいた"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "裕太发现，使用“能读”的可能形后，连图书馆里的长篇小说也能读了。",
+            "en": "Yuta realized that with the potential form “can read,” he could read long novels at the library too."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "「書く」は書きます、書かない、書いて、書いたに変わり、「話す」は話しますと話さないに変わる。",
+              "reading": "かくはかきますかかないかいてかいたにかわりはなすはなしますとはなさないにかわる"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“写”会变成書きます、書かない、書いて、書いた；“说”会变成話します和話さない。",
+            "en": "“Write” changes to kakimasu, kakanai, kaite, and kaita; “speak” changes to hanashimasu and hanasanai."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "友達のサキは、「行く」のます形は行きますになり、音も変わることを教えた。",
+              "reading": "ともだちのさきはいくのますけいはいきますになりおともかわることをおしえた"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "朋友咲告诉他，“去”的ます形会变成行きます，发音也会变化。",
+            "en": "Saki taught him that the masu form of “go” is ikimasu and its sound changes."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "「来る」は来ます、「帰る」は帰りますと声に出して練習した。",
+              "reading": "くるはきますかえるはかえりますとこえにだしてれんしゅうした"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他大声练习了“来”是来ます，“回去”是帰ります。",
+            "en": "He practiced aloud that “come” is kimasu and “return” is kaerimasu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "毎日声に出して練習するうちに、ユウタは間違いを恐れず話せるようになった。",
+              "reading": "まいにちこえにだしてれんしゅうするうちにゆうたはまちがいをおそれずはなせるようになった"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "每天出声练习的过程中，裕太变得不再害怕出错，能够开口说话了。",
+            "en": "By practicing aloud every day, Yuta became able to speak without fearing mistakes."
+          },
+          "grammar_ids": [
+            "g2"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "最後に先生は、「明日も続けよう」と言った。",
+              "reading": "さいごにせんせいはあしたもつづけようといった"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "最后老师说：“明天也继续吧。”",
+            "en": "Finally, the teacher said, “Let’s continue tomorrow.”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "帰り道でユウタはノートに、「変形は暗記だけではなく、使いながら覚えるものだ」と書いた。",
+              "reading": "かえりみちでゆうたはのーとにへんけいはあんきだけではなくつかいながらおぼえるものだとかいた"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "回家的路上，裕太在笔记本上写道：“动词变形不只是死记，而是在使用中记住。”",
+            "en": "On the way home, Yuta wrote, “Verb conjugation is not only memorization; it is learned while using it.”"
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "裕太通过日常练习理解动词变形，并逐渐能够更自信地说日语。",
+    "en": "Through daily practice, Yuta understands verb conjugation and gradually speaks Japanese more confidently."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "動詞",
+      "reading": "どうし",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "动词",
+        "en": "verb"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "v2",
+      "expression": "変形",
+      "reading": "へんけい",
+      "part_of_speech": [
+        "noun",
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "变形；变换形式",
+        "en": "change of form; conjugation"
+      },
+      "jlpt": "N2"
+    },
+    {
+      "id": "v3",
+      "expression": "可能形",
+      "reading": "かのうけい",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "可能形",
+        "en": "potential form"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "v4",
+      "expression": "暗記",
+      "reading": "あんき",
+      "part_of_speech": [
+        "noun",
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "死记；背诵",
+        "en": "memorization"
+      },
+      "jlpt": "N3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜に変わる",
+      "explanation": {
+        "zh-Hans": "表示形式或状态发生变化。",
+        "en": "Shows that a form or state changes."
+      },
+      "formation": {
+        "zh-Hans": "名词＋に変わる。",
+        "en": "Noun + に変わる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "音が変わる",
+              "reading": "おとがかわる"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "发音发生变化。",
+            "en": "The pronunciation changes."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "g2",
+      "pattern": "〜うちに",
+      "explanation": {
+        "zh-Hans": "表示在某种状态持续期间发生变化。",
+        "en": "A change occurs while a state or action continues."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形或ている形＋うちに。",
+        "en": "Verb dictionary or ている form + うちに."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "練習するうちに",
+              "reading": "れんしゅうするうちに"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在练习的过程中。",
+            "en": "While practicing."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    }
+  ],
+  "metadata": {
+    "source_type": "original"
+  }
+}
