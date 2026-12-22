@@ -1,0 +1,739 @@
+{
+  "schema_version": "1.0.0",
+  "id": "a-parcel-after-moving",
+  "date": "2026-12-22",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "引",
+        "reading": "ひ"
+      },
+      {
+        "text": "っ"
+      },
+      {
+        "text": "越",
+        "reading": "こ"
+      },
+      {
+        "text": "し"
+      },
+      {
+        "text": "後",
+        "reading": "ご"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "荷物",
+        "reading": "にもつ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "搬家后的包裹",
+      "en": "A Parcel After Moving"
+    }
+  },
+  "summary": {
+    "ja": "引っ越し後、古い住所に届きそうな荷物について営業所へ電話し、受け取り方法を考える。",
+    "zh-Hans": "搬家后，包裹似乎要送到旧地址，于是打电话给营业所考虑领取方式。",
+    "en": "After moving, a parcel seems headed to the old address, so the narrator calls the delivery office and considers how to receive it."
+  },
+  "level": "N3",
+  "topics": [
+    "搬家",
+    "宅配",
+    "电话"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1-1",
+          "segments": [
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "越",
+              "reading": "こ"
+            },
+            {
+              "text": "しをしたあと、"
+            },
+            {
+              "text": "宅配便",
+              "reading": "たくはいびん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "住所",
+              "reading": "じゅうしょ"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "きそうだと"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "搬家后，我意识到快递包裹好像要送到旧地址。",
+            "en": "After moving, I realized a parcel might be delivered to my old address."
+          }
+        },
+        {
+          "id": "s1-2",
+          "segments": [
+            {
+              "text": "営業所",
+              "reading": "えいぎょうしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "して、「"
+            },
+            {
+              "text": "住所",
+              "reading": "じゅうしょ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "変更",
+              "reading": "へんこう"
+            },
+            {
+              "text": "したいのですが、どうすればいいですか」と"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "くことにした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我决定打电话给营业所问：“我想更改地址，请问该怎么做？”",
+            "en": "I decided to call the delivery office and ask, “I'd like to change the address. What should I do?”"
+          }
+        },
+        {
+          "id": "s1-3",
+          "segments": [
+            {
+              "text": "転送",
+              "reading": "てんそう"
+            },
+            {
+              "text": "料金",
+              "reading": "りょうきん"
+            },
+            {
+              "text": "がかかるなら、"
+            },
+            {
+              "text": "無理",
+              "reading": "むり"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "送",
+              "reading": "おく"
+            },
+            {
+              "text": "ってもらわず、"
+            },
+            {
+              "text": "営業所",
+              "reading": "えいぎょうしょ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "受",
+              "reading": "う"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "方法",
+              "reading": "ほうほう"
+            },
+            {
+              "text": "もある。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果需要转送费，也可以不强行寄送，选择去营业所领取。",
+            "en": "If forwarding costs extra, I could also pick it up at the office instead of having it forwarded."
+          }
+        },
+        {
+          "id": "s1-4",
+          "segments": [
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "っているだけでは、"
+            },
+            {
+              "text": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "迷子",
+              "reading": "まいご"
+            },
+            {
+              "text": "になってしまうかもしれない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "只在新家等着的话，包裹也许会迷路。",
+            "en": "If I only wait at the new home, the parcel might get lost."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s2-1",
+          "segments": [
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "住所",
+              "reading": "じゅうしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "いてしまったら、"
+            },
+            {
+              "text": "本人確認",
+              "reading": "ほんにんかくにん"
+            },
+            {
+              "text": "のために"
+            },
+            {
+              "text": "何",
+              "reading": "なに"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "か、"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "しておこう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果已经送到旧地址，还是先确认一下为了本人确认需要带什么。",
+            "en": "If it reaches the old address, I should check in advance what is needed for identity verification."
+          }
+        },
+        {
+          "id": "s2-2",
+          "segments": [
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "くことを"
+            },
+            {
+              "text": "紙",
+              "reading": "かみ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "いておくと、"
+            },
+            {
+              "text": "緊張",
+              "reading": "きんちょう"
+            },
+            {
+              "text": "しても"
+            },
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れにくい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把打电话要问的事情写在纸上，即使紧张也不容易忘。",
+            "en": "Writing down what to ask makes it easier not to forget when nervous."
+          }
+        },
+        {
+          "id": "s2-3",
+          "segments": [
+            {
+              "text": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "無事",
+              "reading": "ぶじ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "受",
+              "reading": "う"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "れたら、"
+            },
+            {
+              "text": "次",
+              "reading": "つぎ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "住所",
+              "reading": "じゅうしょ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "登録",
+              "reading": "とうろく"
+            },
+            {
+              "text": "しよう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "顺利拿到包裹后，下一步就登记新地址吧。",
+            "en": "Once I receive the parcel safely, I will register my new address next time."
+          }
+        },
+        {
+          "id": "s2-4",
+          "segments": [
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "情報",
+              "reading": "じょうほう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "伝",
+              "reading": "つた"
+            },
+            {
+              "text": "えて、"
+            },
+            {
+              "text": "安心",
+              "reading": "あんしん"
+            },
+            {
+              "text": "して"
+            },
+            {
+              "text": "受",
+              "reading": "う"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "れるようにしたい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我想把必要的信息传达清楚，安心地拿到包裹。",
+            "en": "I want to provide the necessary information so I can receive it safely."
+          }
+        },
+        {
+          "id": "s2-5",
+          "segments": [
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "越",
+              "reading": "こ"
+            },
+            {
+              "text": "しは"
+            },
+            {
+              "text": "大変",
+              "reading": "たいへん"
+            },
+            {
+              "text": "だけれど、"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つずつ"
+            },
+            {
+              "text": "片",
+              "reading": "かた"
+            },
+            {
+              "text": "づければ"
+            },
+            {
+              "text": "大丈夫",
+              "reading": "だいじょうぶ"
+            },
+            {
+              "text": "だ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "搬家虽然辛苦，但一件件处理就没问题。",
+            "en": "Moving is hard, but everything will be fine if I handle it one thing at a time."
+          }
+        },
+        {
+          "id": "s2-6",
+          "segments": [
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "して"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "しよう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "打电话确认吧。",
+            "en": "Let's call and check."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "搬家后，我意识到快递包裹好像要送到旧地址。我决定打电话给营业所问：“我想更改地址，请问该怎么做？”如果需要转送费，也可以不强行寄送，选择去营业所领取。只在新家等着的话，包裹也许会迷路。\n\n如果已经送到旧地址，还是先确认一下为了本人确认需要带什么。把打电话要问的事情写在纸上，即使紧张也不容易忘。顺利拿到包裹后，下一步就登记新地址吧。我想把必要的信息传达清楚，安心地拿到包裹。搬家虽然辛苦，但一件件处理就没问题。打电话确认吧。",
+    "en": "After moving, I realized a parcel might be delivered to my old address. I decided to call the delivery office and ask, “I'd like to change the address. What should I do?” If forwarding costs extra, I could also pick it up at the office instead of having it forwarded. If I only wait at the new home, the parcel might get lost.\n\nIf it reaches the old address, I should check in advance what is needed for identity verification. Writing down what to ask makes it easier not to forget when nervous. Once I receive the parcel safely, I will register my new address next time. I want to provide the necessary information so I can receive it safely. Moving is hard, but everything will be fine if I handle it one thing at a time. Let's call and check."
+  },
+  "vocabulary": [
+    {
+      "id": "moving",
+      "expression": "引っ越し",
+      "reading": "ひっこし",
+      "part_of_speech": [
+        "名詞",
+        "サ変"
+      ],
+      "meanings": {
+        "zh-Hans": "搬家",
+        "en": "moving; relocation"
+      }
+    },
+    {
+      "id": "delivery-office",
+      "expression": "営業所",
+      "reading": "えいぎょうしょ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "营业所、服务网点",
+        "en": "delivery office; branch"
+      }
+    },
+    {
+      "id": "forwarding",
+      "expression": "転送",
+      "reading": "てんそう",
+      "part_of_speech": [
+        "名詞",
+        "サ変"
+      ],
+      "meanings": {
+        "zh-Hans": "转送、转寄",
+        "en": "forwarding"
+      }
+    },
+    {
+      "id": "identity-check",
+      "expression": "本人確認",
+      "reading": "ほんにんかくにん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "本人确认",
+        "en": "identity verification"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "tai-no-desu-ga",
+      "pattern": "～たいのですが",
+      "explanation": {
+        "zh-Hans": "说明自己的愿望后，委婉地提出问题或请求。",
+        "en": "state what you would like to do before making a polite request or question."
+      },
+      "formation": {
+        "zh-Hans": "动词ます形去掉ます＋たいのですが。",
+        "en": "verb stem + たいのですが."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "住所",
+              "reading": "じゅうしょ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "変更",
+              "reading": "へんこう"
+            },
+            {
+              "text": "したいのですが、"
+            },
+            {
+              "text": "手続",
+              "reading": "てつづ"
+            },
+            {
+              "text": "きを"
+            },
+            {
+              "text": "教",
+              "reading": "おし"
+            },
+            {
+              "text": "えてください。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我想更改地址，请告诉我手续。",
+            "en": "I'd like to change my address. Please tell me the procedure."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tara",
+      "pattern": "～たら",
+      "explanation": {
+        "zh-Hans": "表示条件或某事发生之后。",
+        "en": "expresses a condition or what happens after something occurs."
+      },
+      "formation": {
+        "zh-Hans": "动词た形＋ら。",
+        "en": "verb た-form + ら."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "いたら、"
+            },
+            {
+              "text": "連絡",
+              "reading": "れんらく"
+            },
+            {
+              "text": "してください。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "包裹到了后请联系我。",
+            "en": "Please contact me when the parcel arrives."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "user_questions",
+    "notes": "架空の場面。"
+  }
+}
