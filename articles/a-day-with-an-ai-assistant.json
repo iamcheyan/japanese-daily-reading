@@ -1,0 +1,1223 @@
+{
+  "schema_version": "1.0.0",
+  "id": "a-day-with-an-ai-assistant",
+  "category": "diary",
+  "date": "2026-12-24",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "AIアシスタントと",
+        "vocabulary_ids": [
+          "assistant"
+        ]
+      },
+      {
+        "text": "過",
+        "reading": "す"
+      },
+      {
+        "text": "ごした"
+      },
+      {
+        "text": "一日",
+        "reading": "いちにち"
+      },
+      {
+        "text": "を"
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "い"
+      },
+      {
+        "text": "出",
+        "reading": "だ"
+      },
+      {
+        "text": "して"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "回想与AI助手共度的一天",
+      "en": "Looking back on a day spent with an AI assistant"
+    }
+  },
+  "summary": {
+    "ja": "昨日、十二月二十三日のことを振り返り、AIアシスタントを一日中、身近な助手のように使った思い出を書く。",
+    "zh-Hans": "回顾昨天12月23日，写下把AI助手一整天当作身边助理使用的回忆。",
+    "en": "Looking back on yesterday, December 23, and recalling a day spent using an AI assistant as a personal helper close at hand."
+  },
+  "level": "N3",
+  "topics": [
+    "回忆",
+    "AI",
+    "日常",
+    "テクノロジー"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "二十四日",
+              "reading": "にじゅうよっか"
+            },
+            {
+              "text": "だが、"
+            },
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "二十三日",
+              "reading": "にじゅうさんにち"
+            },
+            {
+              "text": "のことを"
+            },
+            {
+              "text": "振",
+              "reading": "ふ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "返",
+              "reading": "かえ"
+            },
+            {
+              "text": "って"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "いている。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天是12月24日，不过我在这里回顾并写下昨天，也就是12月23日的事。",
+            "en": "Today is December 24, but I am looking back on and writing about yesterday, December 23."
+          },
+          "grammar_ids": [
+            "te-iru"
+          ]
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "あの"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "は、AIアシスタントを",
+              "vocabulary_ids": [
+                "assistant"
+              ]
+            },
+            {
+              "text": "一日中",
+              "reading": "いちにちじゅう",
+              "vocabulary_ids": [
+                "ichinichijuu"
+              ]
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "身近",
+              "reading": "みぢか",
+              "vocabulary_ids": [
+                "mijika"
+              ]
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "助手",
+              "reading": "じょしゅ",
+              "vocabulary_ids": [
+                "joshu"
+              ]
+            },
+            {
+              "text": "のように"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "ってみた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那一天，我一整天都把AI助手当作身边的助理来使用。",
+            "en": "That day, I spent the whole day using an AI assistant as if it were a personal helper close at hand."
+          },
+          "grammar_ids": [
+            "you-ni",
+            "te-miru"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "まで、ちょっとした"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "をしたり、"
+            },
+            {
+              "text": "日本語",
+              "reading": "にほんご"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "表現",
+              "reading": "ひょうげん",
+              "vocabulary_ids": [
+                "hyougen"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "質問",
+              "reading": "しつもん"
+            },
+            {
+              "text": "したりした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "从早到晚，我时而和它闲聊几句，时而向它请教日语表达。",
+            "en": "From morning until night, I chatted with it about small things and asked it about Japanese expressions."
+          },
+          "grammar_ids": [
+            "tari-tari"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "予定",
+              "reading": "よてい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "整理",
+              "reading": "せいり",
+              "vocabulary_ids": [
+                "seiri"
+              ]
+            },
+            {
+              "text": "したり、"
+            },
+            {
+              "text": "日常",
+              "reading": "にちじょう",
+              "vocabulary_ids": [
+                "nichijou"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "細",
+              "reading": "こま"
+            },
+            {
+              "text": "かな"
+            },
+            {
+              "text": "用事",
+              "reading": "ようじ",
+              "vocabulary_ids": [
+                "youji"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "頼",
+              "reading": "たの"
+            },
+            {
+              "text": "んだりもした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我也让它帮忙整理购物计划，或处理日常生活中的琐事。",
+            "en": "I also had it organize my shopping plans and take care of small everyday errands."
+          },
+          "grammar_ids": [
+            "tari-tari"
+          ]
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "さらに、いくつかのリポジトリのCIを",
+              "vocabulary_ids": [
+                "repository"
+              ]
+            },
+            {
+              "text": "動",
+              "reading": "うご"
+            },
+            {
+              "text": "かしてもらった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "此外，我还请它运行了几个代码仓库的CI。",
+            "en": "On top of that, I had it run CI for several repositories."
+          },
+          "grammar_ids": [
+            "te-morau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "になって"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "った"
+            },
+            {
+              "text": "量",
+              "reading": "りょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "確",
+              "reading": "たし"
+            },
+            {
+              "text": "かめると、"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "っていたよりずっと"
+            },
+            {
+              "text": "少",
+              "reading": "すく"
+            },
+            {
+              "text": "なかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "到了晚上，我查看了一下用量，发现比预想的少得多。",
+            "en": "When evening came and I checked how much I had used, it was far less than I had expected."
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "こんなにいろいろなことを"
+            },
+            {
+              "text": "任",
+              "reading": "まか"
+            },
+            {
+              "text": "せたのに、と"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "驚",
+              "reading": "おどろ"
+            },
+            {
+              "text": "いた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我有点惊讶：明明交给它做了这么多事情。",
+            "en": "I was a little surprised, thinking that I had entrusted it with so many different things."
+          },
+          "grammar_ids": [
+            "noni"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "個人",
+              "reading": "こじん",
+              "vocabulary_ids": [
+                "kojin"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "アシスタントと",
+              "vocabulary_ids": [
+                "assistant"
+              ]
+            },
+            {
+              "text": "呼",
+              "reading": "よ"
+            },
+            {
+              "text": "べるなら、"
+            },
+            {
+              "text": "少",
+              "reading": "すく"
+            },
+            {
+              "text": "なくともこれくらいのことは、"
+            },
+            {
+              "text": "一日",
+              "reading": "いちにち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "通",
+              "reading": "とお"
+            },
+            {
+              "text": "して"
+            },
+            {
+              "text": "任",
+              "reading": "まか"
+            },
+            {
+              "text": "せられるべきだ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "う。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我想，如果要称得上是私人助理，至少应该能让人一整天都放心地把这些事情交给它。",
+            "en": "I think that if something is to be called a personal assistant, it should at least be able to take on this much throughout the day."
+          },
+          "grammar_ids": [
+            "beki-da"
+          ]
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "便利",
+              "reading": "べんり"
+            },
+            {
+              "text": "さは、"
+            },
+            {
+              "text": "目立",
+              "reading": "めだ"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "機能",
+              "reading": "きのう"
+            },
+            {
+              "text": "よりも、"
+            },
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "用事",
+              "reading": "ようじ",
+              "vocabulary_ids": [
+                "youji"
+              ]
+            },
+            {
+              "text": "をそばで"
+            },
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "受",
+              "reading": "う"
+            },
+            {
+              "text": "けてくれるところにあるのかもしれない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "所谓方便，也许并不在于显眼的功能，而在于它能在身边帮你接手每天的小事。",
+            "en": "Perhaps convenience lies not in flashy features, but in having something beside you that takes care of the small errands of everyday life."
+          },
+          "grammar_ids": [
+            "no-kamoshirenai"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "今天是12月24日，不过我在这里回顾并写下昨天，也就是12月23日的事。那一天，我一整天都把AI助手当作身边的助理来使用。从早到晚，我时而和它闲聊几句，时而向它请教日语表达。我也让它帮忙整理购物计划，或处理日常生活中的琐事。此外，我还请它运行了几个代码仓库的CI。到了晚上，我查看了一下用量，发现比预想的少得多。我有点惊讶：明明交给它做了这么多事情。我想，如果要称得上是私人助理，至少应该能让人一整天都放心地把这些事情交给它。所谓方便，也许并不在于显眼的功能，而在于它能在身边帮你接手每天的小事。",
+    "en": "Today is December 24, but I am looking back on and writing about yesterday, December 23. That day, I spent the whole day using an AI assistant as if it were a personal helper close at hand. From morning until night, I chatted with it about small things and asked it about Japanese expressions. I also had it organize my shopping plans and take care of small everyday errands. On top of that, I had it run CI for several repositories. When evening came and I checked how much I had used, it was far less than I had expected. I was a little surprised, thinking that I had entrusted it with so many different things. I think that if something is to be called a personal assistant, it should at least be able to take on this much throughout the day. Perhaps convenience lies not in flashy features, but in having something beside you that takes care of the small errands of everyday life."
+  },
+  "vocabulary": [
+    {
+      "id": "furikaeru",
+      "expression": "振り返る",
+      "reading": "ふりかえる",
+      "part_of_speech": [
+        "動詞・五段"
+      ],
+      "meanings": {
+        "zh-Hans": "回头看；回顾",
+        "en": "to look back; to reflect on"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "assistant",
+      "expression": "アシスタント",
+      "reading": "アシスタント",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "助理；助手",
+        "en": "assistant"
+      },
+      "loanword": {
+        "japanese_reading": "アシスタント",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "assistant",
+        "source_pronunciation_ipa": "/əˈsɪstənt/",
+        "explanation": {
+          "zh-Hans": "来自英语 assistant，指协助他人工作的人或程序。",
+          "en": "From English assistant, a person or program that helps someone with their work."
+        }
+      }
+    },
+    {
+      "id": "ichinichijuu",
+      "expression": "一日中",
+      "reading": "いちにちじゅう",
+      "part_of_speech": [
+        "副詞"
+      ],
+      "meanings": {
+        "zh-Hans": "一整天",
+        "en": "all day long"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "mijika",
+      "expression": "身近",
+      "reading": "みぢか",
+      "part_of_speech": [
+        "名詞",
+        "形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "身边；切身",
+        "en": "close at hand; familiar"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "joshu",
+      "expression": "助手",
+      "reading": "じょしゅ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "助手",
+        "en": "assistant; helper"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "hyougen",
+      "expression": "表現",
+      "reading": "ひょうげん",
+      "part_of_speech": [
+        "名詞",
+        "動詞・する"
+      ],
+      "meanings": {
+        "zh-Hans": "表达；表现",
+        "en": "expression"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "seiri",
+      "expression": "整理",
+      "reading": "せいり",
+      "part_of_speech": [
+        "名詞",
+        "動詞・する"
+      ],
+      "meanings": {
+        "zh-Hans": "整理；收拾",
+        "en": "organizing; sorting out"
+      },
+      "jlpt": "N4"
+    },
+    {
+      "id": "nichijou",
+      "expression": "日常",
+      "reading": "にちじょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "日常",
+        "en": "everyday life; daily routine"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "youji",
+      "expression": "用事",
+      "reading": "ようじ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "事情；要办的事",
+        "en": "errand; something to do"
+      },
+      "jlpt": "N4"
+    },
+    {
+      "id": "repository",
+      "expression": "リポジトリ",
+      "reading": "リポジトリ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "代码仓库；存储库",
+        "en": "repository"
+      },
+      "loanword": {
+        "japanese_reading": "リポジトリ",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "repository",
+        "explanation": {
+          "zh-Hans": "来自英语 repository，在软件开发中指存放代码和版本历史的仓库。",
+          "en": "From English repository; in software development, a place where code and its version history are stored."
+        }
+      }
+    },
+    {
+      "id": "makaseru",
+      "expression": "任せる",
+      "reading": "まかせる",
+      "part_of_speech": [
+        "動詞・一段"
+      ],
+      "meanings": {
+        "zh-Hans": "委托；交给（别人处理）",
+        "en": "to entrust; to leave (a task) to someone"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "sukunakutomo",
+      "expression": "少なくとも",
+      "reading": "すくなくとも",
+      "part_of_speech": [
+        "副詞"
+      ],
+      "meanings": {
+        "zh-Hans": "至少",
+        "en": "at least"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "kojin",
+      "expression": "個人",
+      "reading": "こじん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "个人",
+        "en": "individual; personal"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "medatsu",
+      "expression": "目立つ",
+      "reading": "めだつ",
+      "part_of_speech": [
+        "動詞・五段"
+      ],
+      "meanings": {
+        "zh-Hans": "显眼；引人注目",
+        "en": "to stand out; to be conspicuous"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "hikiukeru",
+      "expression": "引き受ける",
+      "reading": "ひきうける",
+      "part_of_speech": [
+        "動詞・一段"
+      ],
+      "meanings": {
+        "zh-Hans": "承担；接手",
+        "en": "to take on; to undertake"
+      },
+      "jlpt": "N3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-iru",
+      "pattern": "〜ている",
+      "explanation": {
+        "zh-Hans": "这里表示动作的持续状态：此刻正在做某事。",
+        "en": "Here it describes an action in progress: something being done right now."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋いる。",
+        "en": "Verb te-form + いる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "今",
+              "reading": "いま"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "いている。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "现在正在写昨天的日记。",
+            "en": "I am writing yesterday's diary entry now."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "you-ni",
+      "pattern": "〜のように",
+      "explanation": {
+        "zh-Hans": "表示比喻或举例：像……一样。",
+        "en": "Expresses a comparison or example: like..., as if..."
+      },
+      "formation": {
+        "zh-Hans": "名词＋の＋ように。",
+        "en": "Noun + の + ように."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "兄",
+              "reading": "あに"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "のように"
+            },
+            {
+              "text": "丁寧",
+              "reading": "ていねい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "説明",
+              "reading": "せつめい"
+            },
+            {
+              "text": "してくれた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "哥哥像老师一样耐心地给我讲解。",
+            "en": "My older brother explained it carefully, like a teacher."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "te-miru",
+      "pattern": "〜てみる",
+      "explanation": {
+        "zh-Hans": "表示尝试做某事，看看结果如何。",
+        "en": "Indicates trying something out to see what it is like."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋みる。",
+        "en": "Verb te-form + みる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しいアプリを"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "ってみた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我试着用了新的应用。",
+            "en": "I tried using a new app."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "tari-tari",
+      "pattern": "〜たり〜たりする",
+      "explanation": {
+        "zh-Hans": "列举若干有代表性的动作或状态：时而……时而……，又……又……。",
+        "en": "Lists representative actions or states: doing things like... and..."
+      },
+      "formation": {
+        "zh-Hans": "动词た形＋り＋动词た形＋り＋する。",
+        "en": "Verb ta-form + り + verb ta-form + り + する."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "休",
+              "reading": "やす"
+            },
+            {
+              "text": "みの"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "音楽",
+              "reading": "おんがく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "いたり、"
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "んだりする。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "休息日我会听听音乐、看看书。",
+            "en": "On my days off I do things like listen to music and read books."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "te-morau",
+      "pattern": "〜てもらう",
+      "explanation": {
+        "zh-Hans": "表示请别人为自己做某事，并因此受益。",
+        "en": "Indicates having someone do something for you, with the speaker benefiting."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋もらう（敬语：〜ていただく）。",
+        "en": "Verb te-form + もらう (polite: 〜ていただく)."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "同僚",
+              "reading": "どうりょう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "資料",
+              "reading": "しりょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "してもらった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我请同事帮我确认了资料。",
+            "en": "I had a colleague check the documents for me."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "noni",
+      "pattern": "〜のに",
+      "explanation": {
+        "zh-Hans": "表示转折，后项与前项预期相反，常带有意外、不满或遗憾的语气。",
+        "en": "Expresses contrast: the second part goes against what the first would lead one to expect, often with surprise or disappointment."
+      },
+      "formation": {
+        "zh-Hans": "动词・形容词普通形＋のに；名词、形容动词＋なのに。",
+        "en": "Plain form of a verb or adjective + のに; noun or na-adjective + なのに."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "たのに、"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "遅",
+              "reading": "おく"
+            },
+            {
+              "text": "れてしまった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明明早早出了门，还是没赶上电车。",
+            "en": "Even though I left home early, I missed the train."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "beki-da",
+      "pattern": "〜べきだ",
+      "explanation": {
+        "zh-Hans": "表示从道理或义务上讲应该如此。",
+        "en": "States that something ought to be done, based on what is right or expected."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋べきだ（する→すべきだ／するべきだ）。",
+        "en": "Dictionary form of a verb + べきだ (する becomes すべきだ or するべきだ)."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "なことは"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "めに"
+            },
+            {
+              "text": "伝",
+              "reading": "つた"
+            },
+            {
+              "text": "えるべきだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "重要的事情应该早点告诉对方。",
+            "en": "Important things should be communicated early."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "no-kamoshirenai",
+      "pattern": "〜のかもしれない",
+      "explanation": {
+        "zh-Hans": "表示说话人的推测：也许……，说不定……。比「かもしれない」更带有说明或解释的语气。",
+        "en": "Expresses the speaker's conjecture: perhaps..., maybe.... Compared with かもしれない, it often sounds more explanatory."
+      },
+      "formation": {
+        "zh-Hans": "动词・形容词普通形＋のかもしれない；名词、形容动词＋なのかもしれない。",
+        "en": "Plain form of a verb or adjective + のかもしれない; noun or na-adjective + なのかもしれない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "返事",
+              "reading": "へんじ"
+            },
+            {
+              "text": "をしないのは、"
+            },
+            {
+              "text": "忙",
+              "reading": "いそが"
+            },
+            {
+              "text": "しいのかもしれない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他不回复，也许是因为很忙。",
+            "en": "The reason he hasn't replied may be that he is busy."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "基于作者2026年12月23日发布的一条公开推文改写的回忆日记；已省略产品比较与情绪化表达。"
+  }
+}
