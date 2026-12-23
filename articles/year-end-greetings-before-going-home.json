@@ -1,0 +1,763 @@
+{
+  "schema_version": "1.0.0",
+  "id": "year-end-greetings-before-going-home",
+  "category": "conversation",
+  "date": "2026-12-23",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "年末",
+        "reading": "ねんまつ",
+        "vocabulary_ids": [
+          "nenmatsu"
+        ]
+      },
+      {
+        "text": "の挨拶",
+        "reading": "あいさつ"
+      },
+      {
+        "text": "と帰国",
+        "reading": "きこく"
+      },
+      {
+        "text": "の準備",
+        "reading": "じゅんび"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "年末问候与回国的准备",
+      "en": "Year-end greetings and preparing to go home"
+    }
+  },
+  "summary": {
+    "ja": "年末の挨拶の電話で、明後日の帰国を伝え、遅れて来た同僚にも良いお年をと声をかける会話。",
+    "zh-Hans": "在年末问候的电话中告知后天回国，也向迟到的同事送上新年祝福的对话。",
+    "en": "A conversation about a year-end greeting call, going home the day after tomorrow, and wishing a colleague a happy new year."
+  },
+  "level": "N3",
+  "topics": [
+    "year-end",
+    "greetings",
+    "keigo",
+    "travel",
+    "workplace"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "年末",
+              "reading": "ねんまつ",
+              "vocabulary_ids": [
+                "nenmatsu"
+              ]
+            },
+            {
+              "text": "の挨拶",
+              "reading": "あいさつ"
+            },
+            {
+              "text": "に、取引先",
+              "reading": "とりひきさき"
+            },
+            {
+              "text": "の担当者",
+              "reading": "たんとうしゃ"
+            },
+            {
+              "text": "へ電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "をかけた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "年末问候时，我给客户公司的负责人打了电话。",
+            "en": "For a year-end greeting, I called the person in charge at a client company."
+          },
+          "speaker": "私"
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "「いつもお世話",
+              "reading": "せわ"
+            },
+            {
+              "text": "になっております。今年",
+              "reading": "ことし"
+            },
+            {
+              "text": "もありがとうございました。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“一直承蒙您的关照。今年也非常感谢。”",
+            "en": "\"Thank you for your continued support. Thank you again for everything this year.\""
+          },
+          "grammar_ids": [
+            "te-orimasu"
+          ],
+          "speaker": "私"
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "相手",
+              "reading": "あいて"
+            },
+            {
+              "text": "は笑",
+              "reading": "わら"
+            },
+            {
+              "text": "って、「こちらこそ。明後日",
+              "reading": "あさって"
+            },
+            {
+              "text": "からお休",
+              "reading": "やす"
+            },
+            {
+              "text": "みですか」と聞",
+              "reading": "き"
+            },
+            {
+              "text": "いた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "对方笑着问：“哪里哪里。您后天开始休息吗？”",
+            "en": "They laughed and asked, \"Likewise. Will you be off from the day after tomorrow?\""
+          },
+          "speaker": "担当者"
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "「はい、明後日",
+              "reading": "あさって"
+            },
+            {
+              "text": "、帰国",
+              "reading": "きこく"
+            },
+            {
+              "text": "することにしました。飛行機",
+              "reading": "ひこうき"
+            },
+            {
+              "text": "のチケットはもう買",
+              "reading": "か"
+            },
+            {
+              "text": "っております。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“是的，我决定后天回国。机票已经买好了。”",
+            "en": "\"Yes, I have decided to return to my home country the day after tomorrow. I have already bought my plane ticket.\""
+          },
+          "grammar_ids": [
+            "koto-ni-suru",
+            "te-orimasu"
+          ],
+          "speaker": "私"
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "「それはいいですね。お土産",
+              "reading": "みやげ"
+            },
+            {
+              "text": "など、ご用意",
+              "reading": "ようい"
+            },
+            {
+              "text": "はございますか。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“那太好了。伴手礼之类的，您都准备好了吗？”",
+            "en": "\"That sounds lovely. Have you prepared souvenirs and such?\""
+          },
+          "grammar_ids": [
+            "gozaimasu"
+          ],
+          "speaker": "担当者"
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "「はい、昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "いました。帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "ったら、またご連絡",
+              "reading": "れんらく"
+            },
+            {
+              "text": "いたします。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“是的，昨天买好了。回来后我会再联系您。”",
+            "en": "\"Yes, I bought them yesterday. I will contact you again when I return.\""
+          },
+          "grammar_ids": [
+            "itashimasu"
+          ],
+          "speaker": "私"
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "を切",
+              "reading": "き"
+            },
+            {
+              "text": "ったあと、同僚",
+              "reading": "どうりょう"
+            },
+            {
+              "text": "との約束",
+              "reading": "やくそく"
+            },
+            {
+              "text": "に遅",
+              "reading": "おく"
+            },
+            {
+              "text": "れて来",
+              "reading": "き"
+            },
+            {
+              "text": "たことに気",
+              "reading": "き"
+            },
+            {
+              "text": "づいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "挂断电话后，我才意识到自己赴同事的约已经迟到了。",
+            "en": "After hanging up, I realized I had arrived late for my meeting with a colleague."
+          },
+          "speaker": "私"
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "「遅",
+              "reading": "おく"
+            },
+            {
+              "text": "れてすみません。年末",
+              "reading": "ねんまつ"
+            },
+            {
+              "text": "の挨拶",
+              "reading": "あいさつ"
+            },
+            {
+              "text": "の電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "が長",
+              "reading": "なが"
+            },
+            {
+              "text": "くなってしまって。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“对不起来晚了。年末问候的电话打得有点久。”",
+            "en": "\"Sorry I'm late. The year-end greeting call went on longer than expected.\""
+          },
+          "grammar_ids": [
+            "okurete"
+          ],
+          "speaker": "私"
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "同僚",
+              "reading": "どうりょう"
+            },
+            {
+              "text": "は「大丈夫",
+              "reading": "だいじょうぶ"
+            },
+            {
+              "text": "だよ。じゃあ、良",
+              "reading": "よ"
+            },
+            {
+              "text": "いお年",
+              "reading": "とし"
+            },
+            {
+              "text": "を迎",
+              "reading": "むか"
+            },
+            {
+              "text": "えてね」と手",
+              "reading": "て"
+            },
+            {
+              "text": "を振",
+              "reading": "ふ"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "同事挥了挥手说：“没关系。那就祝你过个好年！”",
+            "en": "My colleague waved and said, \"No problem. Have a happy new year!\""
+          },
+          "speaker": "同僚"
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "も笑顔",
+              "reading": "えがお"
+            },
+            {
+              "text": "で、「ありがとう。良",
+              "reading": "よ"
+            },
+            {
+              "text": "いお年",
+              "reading": "とし"
+            },
+            {
+              "text": "をお迎",
+              "reading": "むか"
+            },
+            {
+              "text": "えください」と返",
+              "reading": "かえ"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我也笑着回道：“谢谢。也祝您新年快乐。”",
+            "en": "Smiling, I replied, \"Thank you. I wish you a happy new year too.\""
+          },
+          "grammar_ids": [
+            "mukaeru"
+          ],
+          "speaker": "私"
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "年末问候时，我给客户公司的负责人打了电话。“一直承蒙您的关照。今年也非常感谢。”对方笑着问：“哪里哪里。您后天开始休息吗？”“是的，我决定后天回国。机票已经买好了。”“那太好了。伴手礼之类的，您都准备好了吗？”“是的，昨天买好了。回来后我会再联系您。”挂断电话后，我才意识到自己赴同事的约已经迟到了。“对不起来晚了。年末问候的电话打得有点久。”同事挥了挥手说：“没关系。那就祝你过个好年！”我也笑着回道：“谢谢。也祝您新年快乐。”",
+    "en": "For a year-end greeting, I called the person in charge at a client company. \"Thank you for your continued support. Thank you again for everything this year.\" They laughed and asked, \"Likewise. Will you be off from the day after tomorrow?\" \"Yes, I have decided to return to my home country the day after tomorrow. I have already bought my plane ticket.\" \"That sounds lovely. Have you prepared souvenirs and such?\" \"Yes, I bought them yesterday. I will contact you again when I return.\" After hanging up, I realized I had arrived late for my meeting with a colleague. \"Sorry I'm late. The year-end greeting call went on longer than expected.\" My colleague waved and said, \"No problem. Have a happy new year!\" Smiling, I replied, \"Thank you. I wish you a happy new year too.\""
+  },
+  "vocabulary": [
+    {
+      "id": "sewa",
+      "expression": "世話",
+      "reading": "せわ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "照顾；关照",
+        "en": "care; support"
+      },
+      "usage_notes": {
+        "zh-Hans": "「お世話になっております」是商务场合的固定问候，表示一直承蒙关照。",
+        "en": "お世話になっております is a set business greeting expressing gratitude for ongoing support."
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "asatte",
+      "expression": "明後日",
+      "reading": "あさって",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "后天",
+        "en": "the day after tomorrow"
+      },
+      "usage_notes": {
+        "zh-Hans": "一昨日（おととい）前天、昨日昨天、今日今天、明日明天、明後日后天。",
+        "en": "The series runs: the day before yesterday, yesterday, today, tomorrow, the day after tomorrow."
+      },
+      "jlpt": "N5"
+    },
+    {
+      "id": "kikoku",
+      "expression": "帰国",
+      "reading": "きこく",
+      "part_of_speech": [
+        "名詞",
+        "する動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "回国",
+        "en": "returning to one's home country"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "nenmatsu",
+      "expression": "年末",
+      "reading": "ねんまつ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "年末；年底",
+        "en": "end of the year"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "aisatsu",
+      "expression": "挨拶",
+      "reading": "あいさつ",
+      "part_of_speech": [
+        "名詞",
+        "する動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "问候；寒暄",
+        "en": "greeting"
+      },
+      "jlpt": "N4"
+    },
+    {
+      "id": "mukaeru",
+      "expression": "迎える",
+      "reading": "むかえる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "迎接",
+        "en": "to welcome; to greet"
+      },
+      "usage_notes": {
+        "zh-Hans": "「良いお年をお迎えください」是年末的祝福语；不要与「向ける」（朝向）混淆。",
+        "en": "良いお年をお迎えください is a year-end wish; do not confuse 迎える with 向ける (to face toward)."
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "okureru",
+      "expression": "遅れる",
+      "reading": "おくれる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "迟到；晚到",
+        "en": "to be late"
+      },
+      "jlpt": "N4"
+    },
+    {
+      "id": "ticket",
+      "expression": "チケット",
+      "reading": "チケット",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "票",
+        "en": "ticket"
+      },
+      "jlpt": "N5",
+      "loanword": {
+        "japanese_reading": "チケット",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "ticket",
+        "source_pronunciation_ipa": "/ˈtɪkɪt/",
+        "explanation": {
+          "zh-Hans": "源自英语 ticket，日语读作チケット。",
+          "en": "From English 'ticket', pronounced チケット in Japanese."
+        }
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-orimasu",
+      "pattern": "〜ております",
+      "explanation": {
+        "zh-Hans": "「〜ている」的谦逊语，用于商务等正式场合谈自己的状态或动作，如「チケットを買っております」。注意不能说「買ったおります」。",
+        "en": "The humble form of 〜ている, used in formal settings for one's own state or actions, e.g. チケットを買っております. Note that 買ったおります is incorrect."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おります。おる是いる的谦逊语。",
+        "en": "Verb te-form + おります. おる is the humble form of いる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "飛行機",
+              "reading": "ひこうき"
+            },
+            {
+              "text": "のチケットはもう買",
+              "reading": "か"
+            },
+            {
+              "text": "っております。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "机票已经买好了。",
+            "en": "I have already bought my plane ticket."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "gozaimasu",
+      "pattern": "ございます",
+      "explanation": {
+        "zh-Hans": "「ある」的郑重语，表示某物存在或具备，如「ご用意はございますか」。记法：人用おる，东西用ござる。",
+        "en": "The polite form of ある, indicating that something exists or is available, e.g. ご用意はございますか. Remember: おる for people, ござる for things."
+      },
+      "formation": {
+        "zh-Hans": "名词＋がございます／はございます。",
+        "en": "Noun + がございます / はございます."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "お土産",
+              "reading": "みやげ"
+            },
+            {
+              "text": "のご用意",
+              "reading": "ようい"
+            },
+            {
+              "text": "はございますか。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "伴手礼准备好了吗？",
+            "en": "Have you prepared souvenirs?"
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "itashimasu",
+      "pattern": "いたします",
+      "explanation": {
+        "zh-Hans": "「する」的谦逊语，常用于「ご連絡いたします」「お願いいたします」等商务表达。",
+        "en": "The humble form of する, common in business expressions such as ご連絡いたします and お願いいたします."
+      },
+      "formation": {
+        "zh-Hans": "动词连用形／名词＋いたします，或ご〜いたします。",
+        "en": "Verb stem or noun + いたします, or ご〜いたします."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "ったら、またご連絡",
+              "reading": "れんらく"
+            },
+            {
+              "text": "いたします。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "回来后我会再联系您。",
+            "en": "I will contact you again when I return."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "koto-ni-suru",
+      "pattern": "〜ことにしました",
+      "explanation": {
+        "zh-Hans": "表示自己做出决定。对比「〜ことになりました」表示由外部情况或他人决定、事情就这样定下来了。",
+        "en": "Indicates a decision made by oneself. Contrast 〜ことになりました, which indicates a decision made by circumstances or others."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形／ない形＋ことにしました。",
+        "en": "Verb dictionary form or nai-form + ことにしました."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明後日",
+              "reading": "あさって",
+              "vocabulary_ids": [
+                "asatte"
+              ]
+            },
+            {
+              "text": "、帰国",
+              "reading": "きこく"
+            },
+            {
+              "text": "することにしました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我决定后天回国。",
+            "en": "I have decided to return home the day after tomorrow."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "okurete",
+      "pattern": "遅れてすみません",
+      "explanation": {
+        "zh-Hans": "迟到时的道歉说法。「遅れて来ました」是来晚了；「遅くなっちゃった」更口语。",
+        "en": "An apology for being late. 遅れて来ました means 'I arrived late'; 遅くなっちゃった is more casual."
+      },
+      "formation": {
+        "zh-Hans": "遅れて＋すみません／来ました。",
+        "en": "遅れて + すみません / 来ました."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "遅",
+              "reading": "おく",
+              "vocabulary_ids": [
+                "okureru"
+              ]
+            },
+            {
+              "text": "れてすみません。電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "が長",
+              "reading": "なが"
+            },
+            {
+              "text": "くなってしまって。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "对不起来晚了，电话打得有点久。",
+            "en": "Sorry I'm late. The call went on longer than expected."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "mukaeru",
+      "pattern": "良いお年をお迎えください",
+      "explanation": {
+        "zh-Hans": "年末祝福对方迎接新年的固定说法，简短版是「良いお年を」。用迎える（迎接），不用向ける（朝向）。",
+        "en": "A set year-end wish for someone to welcome the new year; the short form is 良いお年を. It uses 迎える (to welcome), not 向ける (to face toward)."
+      },
+      "formation": {
+        "zh-Hans": "良いお年を＋お迎えください。",
+        "en": "良いお年を + お迎えください."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "良",
+              "reading": "よ"
+            },
+            {
+              "text": "いお年",
+              "reading": "とし"
+            },
+            {
+              "text": "をお迎",
+              "reading": "むか"
+            },
+            {
+              "text": "えください。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "祝您新年快乐。",
+            "en": "I wish you a happy new year."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    }
+  ],
+  "metadata": {
+    "source_type": "user_questions",
+    "notes": "虚构的年末会话，融合近期询问的敬语与年末表达。"
+  }
+}
