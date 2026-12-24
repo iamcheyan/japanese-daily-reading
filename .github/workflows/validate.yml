@@ -14,3 +14,4 @@ jobs:
       - run: python scripts/validate.py
       - run: python scripts/privacy_check.py
       - run: python scripts/build_index.py --check
+      - run: python scripts/test_study.py
