@@ -1,0 +1,1631 @@
+{
+  "schema_version": "1.0.0",
+  "id": "keeping-x11-working",
+  "category": "diary",
+  "date": "2026-12-26",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "X11でも"
+      },
+      {
+        "text": "動",
+        "reading": "うご"
+      },
+      {
+        "text": "くように"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "为了让它在 X11 上也能运行",
+      "en": "So that it works on X11 too"
+    }
+  },
+  "summary": {
+    "ja": "十二月二十六日の日記。昨日、よく使っているリモートデスクトップの道具について考え、LinuxのX11環境でも動く派生版の手入れを始めたことを書いた。",
+    "zh-Hans": "12月26日的日记。写下昨天思考常用的远程桌面工具，并开始维护一个在 Linux 的 X11 环境下也能运行的派生版本。",
+    "en": "A diary entry for December 26. It records thinking yesterday about a remote desktop tool I often use, and starting to maintain a fork that also works in the Linux X11 environment."
+  },
+  "level": "N3",
+  "topics": [
+    "日记",
+    "オープンソース",
+    "リモートデスクトップ",
+    "日常"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "六",
+              "reading": "ろく"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "のことを、"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき",
+              "vocabulary_ids": [
+                "nikki"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "いておく。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天是12月26日。把昨天的事写进日记。",
+            "en": "Today is December 26. I am writing yesterday’s events in my diary."
+          },
+          "grammar_ids": [
+            "te-oku"
+          ]
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "text": "よく"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "っている"
+            },
+            {
+              "text": "オープンソース",
+              "vocabulary_ids": [
+                "open-source"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "リモートデスクトップ",
+              "vocabulary_ids": [
+                "remote-desktop"
+              ]
+            },
+            {
+              "text": "について"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "昨天，我想了想最近常用的一款开源远程桌面工具。",
+            "en": "Yesterday I thought about an open-source remote desktop tool that I have been using often lately."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "原作者",
+              "reading": "げんさくしゃ",
+              "vocabulary_ids": [
+                "gensakusha"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "開発",
+              "reading": "かいはつ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "けているが、LinuxのX11"
+            },
+            {
+              "text": "環境",
+              "reading": "かんきょう"
+            },
+            {
+              "text": "への"
+            },
+            {
+              "text": "対応",
+              "reading": "たいおう",
+              "vocabulary_ids": [
+                "taiou"
+              ]
+            },
+            {
+              "text": "までは"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "回",
+              "reading": "まわ"
+            },
+            {
+              "text": "らないようだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "原作者仍在继续开发，但似乎顾不上支持 Linux 的 X11 环境。",
+            "en": "The original author is still developing it, but does not seem able to get to supporting the Linux X11 environment."
+          },
+          "grammar_ids": [
+            "you-da"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "いまもX11を"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "機器",
+              "reading": "きき",
+              "vocabulary_ids": [
+                "kiki"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "く、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "っている"
+            },
+            {
+              "text": "クラウド",
+              "vocabulary_ids": [
+                "cloud"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "環境",
+              "reading": "かんきょう"
+            },
+            {
+              "text": "もその"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つである。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "现在仍有很多设备在使用 X11，我所用的云端环境也是其中之一。",
+            "en": "Many devices still use X11, and the cloud environment I use is one of them."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "そこで、"
+            },
+            {
+              "text": "上流",
+              "reading": "じょうりゅう",
+              "vocabulary_ids": [
+                "jouryuu"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "設計",
+              "reading": "せっけい"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "機能",
+              "reading": "きのう"
+            },
+            {
+              "text": "をできるだけ"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "し、X11でも"
+            },
+            {
+              "text": "動",
+              "reading": "うご"
+            },
+            {
+              "text": "くようにした"
+            },
+            {
+              "text": "派生版",
+              "reading": "はせいばん",
+              "vocabulary_ids": [
+                "haseihan"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れを"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "めた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "于是，我开始维护一个尽量保留上游设计和功能、并让它在 X11 上也能运行的派生版本。",
+            "en": "So I began maintaining a fork that keeps the upstream design and features as much as possible, and that I made work on X11 as well."
+          },
+          "grammar_ids": [
+            "you-ni-suru"
+          ]
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "上流",
+              "reading": "じょうりゅう",
+              "vocabulary_ids": [
+                "jouryuu"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "更新",
+              "reading": "こうしん"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "毎週",
+              "reading": "まいしゅう"
+            },
+            {
+              "text": "自動",
+              "reading": "じどう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "込",
+              "reading": "こ"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "仕組",
+              "reading": "しく"
+            },
+            {
+              "text": "みにした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "上游的更新，我做成了每周自动同步进来的机制。",
+            "en": "I set things up so that upstream updates are brought in automatically every week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "便利",
+              "reading": "べんり"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ"
+            },
+            {
+              "text": "ほど、"
+            },
+            {
+              "text": "細",
+              "reading": "こま"
+            },
+            {
+              "text": "かな"
+            },
+            {
+              "text": "環境",
+              "reading": "かんきょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "違",
+              "reading": "ちが"
+            },
+            {
+              "text": "いを"
+            },
+            {
+              "text": "誰",
+              "reading": "だれ"
+            },
+            {
+              "text": "かが"
+            },
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "受",
+              "reading": "う"
+            },
+            {
+              "text": "けないと、"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "えなくなる"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "てくる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "越是方便的工具，如果没有人去承担细小的环境差异，就会有人因此用不了。",
+            "en": "The more useful a tool is, the more some people will end up unable to use it unless someone takes on the small differences between environments."
+          },
+          "grammar_ids": [
+            "hodo",
+            "nai-to"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きな"
+            },
+            {
+              "text": "機能",
+              "reading": "きのう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "足",
+              "reading": "た"
+            },
+            {
+              "text": "すことより、"
+            },
+            {
+              "text": "手元",
+              "reading": "てもと",
+              "vocabulary_ids": [
+                "temoto"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "がきちんとつながることのほうが、"
+            },
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "作業",
+              "reading": "さぎょう"
+            },
+            {
+              "text": "には"
+            },
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "だと"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "比起增加大的功能，我感到对每天的工作来说，手边的屏幕能顺利连上更为重要。",
+            "en": "Rather than adding major features, I felt that having the screen at hand connect properly matters more for everyday work."
+          },
+          "grammar_ids": [
+            "yori-hou-ga"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "今天是12月26日。把昨天的事写进日记。昨天，我想了想最近常用的一款开源远程桌面工具。原作者仍在继续开发，但似乎顾不上支持 Linux 的 X11 环境。现在仍有很多设备在使用 X11，我所用的云端环境也是其中之一。\n\n于是，我开始维护一个尽量保留上游设计和功能、并让它在 X11 上也能运行的派生版本。上游的更新，我做成了每周自动同步进来的机制。\n\n越是方便的工具，如果没有人去承担细小的环境差异，就会有人因此用不了。比起增加大的功能，我感到对每天的工作来说，手边的屏幕能顺利连上更为重要。",
+    "en": "Today is December 26. I am writing yesterday’s events in my diary. Yesterday I thought about an open-source remote desktop tool that I have been using often lately. The original author is still developing it, but does not seem able to get to supporting the Linux X11 environment. Many devices still use X11, and the cloud environment I use is one of them.\n\nSo I began maintaining a fork that keeps the upstream design and features as much as possible, and that I made work on X11 as well. I set things up so that upstream updates are brought in automatically every week.\n\nThe more useful a tool is, the more some people will end up unable to use it unless someone takes on the small differences between environments. Rather than adding major features, I felt that having the screen at hand connect properly matters more for everyday work."
+  },
+  "vocabulary": [
+    {
+      "id": "nikki",
+      "expression": "日記",
+      "reading": "にっき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "日记",
+        "en": "diary"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "日記",
+              "reading": "にっき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "のことを"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "く。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在日记里写下昨天的事。",
+            "en": "I write yesterday’s events in my diary."
+          }
+        }
+      ]
+    },
+    {
+      "id": "open-source",
+      "expression": "オープンソース",
+      "reading": "オープンソース",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "开源；开放源代码",
+        "en": "open source"
+      },
+      "loanword": {
+        "japanese_reading": "オープンソース",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "open source",
+        "explanation": {
+          "zh-Hans": "来自英语 open source。",
+          "en": "From English “open source”."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "オープンソースの"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "う。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "使用开源工具。",
+            "en": "I use an open-source tool."
+          }
+        }
+      ]
+    },
+    {
+      "id": "remote-desktop",
+      "expression": "リモートデスクトップ",
+      "reading": "リモートデスクトップ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "远程桌面",
+        "en": "remote desktop"
+      },
+      "loanword": {
+        "japanese_reading": "リモートデスクトップ",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "remote desktop",
+        "explanation": {
+          "zh-Hans": "来自英语 remote desktop。",
+          "en": "From English “remote desktop”."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "リモートデスクトップで"
+            },
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "する。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "用远程桌面查看画面。",
+            "en": "I check the screen through a remote desktop."
+          }
+        }
+      ]
+    },
+    {
+      "id": "gensakusha",
+      "expression": "原作者",
+      "reading": "げんさくしゃ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "原作者",
+        "en": "original author"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "原作者",
+              "reading": "げんさくしゃ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "感謝",
+              "reading": "かんしゃ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "伝",
+              "reading": "つた"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "向原作者表达了感谢。",
+            "en": "I expressed my thanks to the original author."
+          }
+        }
+      ]
+    },
+    {
+      "id": "taiou",
+      "expression": "対応",
+      "reading": "たいおう",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "应对；支持（某种环境或功能）",
+        "en": "handling; support for an environment or feature"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "環境",
+              "reading": "かんきょう"
+            },
+            {
+              "text": "への"
+            },
+            {
+              "text": "対応",
+              "reading": "たいおう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "進",
+              "reading": "すす"
+            },
+            {
+              "text": "める。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "推进对新环境的支持。",
+            "en": "We are moving ahead with support for the new environment."
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-ga-mawaranai",
+      "expression": "手が回らない",
+      "reading": "てがまわらない",
+      "part_of_speech": [
+        "慣用句"
+      ],
+      "meanings": {
+        "zh-Hans": "忙不过来；顾不上",
+        "en": "to be unable to get to something because one is too busy"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "回",
+              "reading": "まわ"
+            },
+            {
+              "text": "らないので、"
+            },
+            {
+              "text": "手伝",
+              "reading": "てつだ"
+            },
+            {
+              "text": "ってもらった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "因为忙不过来，所以请人帮忙了。",
+            "en": "I could not get to it, so I asked someone to help."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kiki",
+      "expression": "機器",
+      "reading": "きき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "机器；设备",
+        "en": "device; equipment"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "機器",
+              "reading": "きき"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "いが、まだ"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这台设备虽然旧，但还能用。",
+            "en": "This device is old, but it can still be used."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cloud",
+      "expression": "クラウド",
+      "reading": "クラウド",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "云；云端",
+        "en": "cloud"
+      },
+      "loanword": {
+        "japanese_reading": "クラウド",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "cloud",
+        "source_pronunciation_ipa": "/klaʊd/",
+        "explanation": {
+          "zh-Hans": "来自英语 cloud，这里指云端环境。",
+          "en": "From English “cloud,” here meaning a cloud environment."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "クラウドにファイルを"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "く。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把文件放在云端。",
+            "en": "I put the file in the cloud."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jouryuu",
+      "expression": "上流",
+      "reading": "じょうりゅう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "上游；软件开发中指原始项目",
+        "en": "upstream; in software, the original project"
+      },
+      "usage_notes": {
+        "zh-Hans": "河流的上游也读じょうりゅう。软件语境中指派生版本所依据的原始项目。",
+        "en": "The upstream of a river is also じょうりゅう. In software, it means the original project that a fork is based on."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "上流",
+              "reading": "じょうりゅう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "変更",
+              "reading": "へんこう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "してから、"
+            },
+            {
+              "text": "作業",
+              "reading": "さぎょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "めた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "确认了上游的变更之后，才开始工作。",
+            "en": "I started the work after checking the upstream changes."
+          }
+        }
+      ]
+    },
+    {
+      "id": "haseihan",
+      "expression": "派生版",
+      "reading": "はせいばん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "派生版本；分支版本",
+        "en": "fork; derived version"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "派生版",
+              "reading": "はせいばん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "説明",
+              "reading": "せつめい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "む。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "阅读派生版本的说明。",
+            "en": "I read the description of the fork."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teire",
+      "expression": "手入れ",
+      "reading": "ていれ",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "维护；保养；修整",
+        "en": "maintenance; care"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れをする。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "保养旧工具。",
+            "en": "I maintain an old tool."
+          }
+        }
+      ]
+    },
+    {
+      "id": "torikomu",
+      "expression": "取り込む",
+      "reading": "とりこむ",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "纳入；导入；同步进来",
+        "en": "to take in; to incorporate"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "変更",
+              "reading": "へんこう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "込",
+              "reading": "こ"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "内容",
+              "reading": "ないよう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "確",
+              "reading": "たし"
+            },
+            {
+              "text": "かめる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在导入变更之前，先确认内容。",
+            "en": "Before incorporating the changes, I check what they contain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hikiukeru",
+      "expression": "引き受ける",
+      "reading": "ひきうける",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "承担；接受",
+        "en": "to take on; to undertake"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "難",
+              "reading": "むずか"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "受",
+              "reading": "う"
+            },
+            {
+              "text": "ける。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "承担困难的工作。",
+            "en": "I take on a difficult job."
+          }
+        }
+      ]
+    },
+    {
+      "id": "temoto",
+      "expression": "手元",
+      "reading": "てもと",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "手头；身边",
+        "en": "at hand; close by"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "手元",
+              "reading": "てもと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "資料",
+              "reading": "しりょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見直",
+              "reading": "みなお"
+            },
+            {
+              "text": "す。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "重新查看手头的资料。",
+            "en": "I look over the materials at hand again."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-oku",
+      "pattern": "〜ておく",
+      "explanation": {
+        "zh-Hans": "表示为以后做准备而事先做某事，或把某种状态保持下去。",
+        "en": "Doing something in advance for later, or leaving a state as it is."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おく。",
+        "en": "Verb te-form + おく."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れないうちに"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "いておく。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "趁还没忘记，先把日记写下来。",
+            "en": "I write the diary down before I forget."
+          }
+        }
+      ]
+    },
+    {
+      "id": "you-da",
+      "pattern": "〜ようだ",
+      "explanation": {
+        "zh-Hans": "根据看到的情况作出推断，表示“好像……”。",
+        "en": "Expresses a judgment based on what one observes: “it seems that …”."
+      },
+      "formation": {
+        "zh-Hans": "动词・い形容词普通形、な形容词词干＋な、名词＋の＋ようだ。",
+        "en": "Plain form of a verb or i-adjective, na-adjective stem + な, or noun + の, followed by ようだ."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "降",
+              "reading": "ふ"
+            },
+            {
+              "text": "るようだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明天好像要下雨。",
+            "en": "It looks like it will rain tomorrow."
+          }
+        }
+      ]
+    },
+    {
+      "id": "you-ni-suru",
+      "pattern": "〜ようにする",
+      "explanation": {
+        "zh-Hans": "表示为了达到某种状态而采取措施，或努力做到。",
+        "en": "To make an effort or take steps so that a certain state is achieved."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形或ない形＋ようにする。",
+        "en": "Verb dictionary form or nai-form + ようにする."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "毎週",
+              "reading": "まいしゅう"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "上流",
+              "reading": "じょうりゅう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "更新",
+              "reading": "こうしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "込",
+              "reading": "こ"
+            },
+            {
+              "text": "むようにした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我设法做到每周同步上游的更新。",
+            "en": "I arranged things so that upstream updates are brought in every week."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hodo",
+      "pattern": "〜ほど",
+      "explanation": {
+        "zh-Hans": "表示程度。本文的「便利な道具ほど」是“越是方便的工具，就越……”。",
+        "en": "Indicates degree. In 「便利な道具ほど」, it means “the more useful the tool, the more …”."
+      },
+      "formation": {
+        "zh-Hans": "名词＋ほど，或动词・形容词普通形＋ほど。",
+        "en": "Noun + ほど, or the plain form of a verb or adjective + ほど."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "便利",
+              "reading": "べんり"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ"
+            },
+            {
+              "text": "ほど、"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れが"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "になる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "越是方便的工具，就越需要维护。",
+            "en": "The more useful a tool is, the more maintenance it needs."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nai-to",
+      "pattern": "〜ないと",
+      "explanation": {
+        "zh-Hans": "表示如果不做前项，就会出现后项的结果，常带有必要性。",
+        "en": "If the first action is not done, the following result occurs; it often implies necessity."
+      },
+      "formation": {
+        "zh-Hans": "动词ない形＋と。",
+        "en": "Verb nai-form + と."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "準備",
+              "reading": "じゅんび"
+            },
+            {
+              "text": "をしないと、"
+            },
+            {
+              "text": "間",
+              "reading": "ま"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果不做准备，就会来不及。",
+            "en": "If you do not prepare, you will not make it in time."
+          }
+        }
+      ]
+    },
+    {
+      "id": "yori-hou-ga",
+      "pattern": "〜より〜ほうが",
+      "explanation": {
+        "zh-Hans": "用于比较，表示后者比前者更……。",
+        "en": "Used for comparison: the latter is more … than the former."
+      },
+      "formation": {
+        "zh-Hans": "名词＋より、动词辞书形＋ほうが。",
+        "en": "Noun + より, and verb dictionary form + ほうが."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "より、"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "くほうが"
+            },
+            {
+              "text": "好",
+              "reading": "す"
+            },
+            {
+              "text": "きだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "比起电车，我更喜欢走路。",
+            "en": "I prefer walking to taking the train."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "基于作者2026年12月25日（Asia/Tokyo）发布的公开原创推文改写的日记；省略了原作者账号和项目链接等细节。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-26",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}
