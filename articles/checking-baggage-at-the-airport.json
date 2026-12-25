@@ -1,0 +1,1019 @@
+{
+  "schema_version": "1.0.0",
+  "id": "checking-baggage-at-the-airport",
+  "category": "conversation",
+  "date": "2026-12-25",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "空港",
+        "reading": "くうこう"
+      },
+      {
+        "text": "のカウンターで"
+      },
+      {
+        "text": "荷物",
+        "reading": "にもつ",
+        "vocabulary_ids": [
+          "nimotsu"
+        ]
+      },
+      {
+        "text": "を"
+      },
+      {
+        "text": "預",
+        "reading": "あず",
+        "vocabulary_ids": [
+          "azukeru"
+        ]
+      },
+      {
+        "text": "ける"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "在机场柜台托运行李",
+      "en": "Checking Baggage at the Airport Counter"
+    }
+  },
+  "summary": {
+    "ja": "空港のカウンターで荷物を預け、重さを量ってもらう短い会話。重量オーバーへの対応や、もう一度量ってもらう言い方を練習する。",
+    "zh-Hans": "在机场柜台托运行李并请工作人员称重的简短对话，练习超重时的应对和请对方再称一次的说法。",
+    "en": "A short conversation at an airport counter about checking baggage, having it weighed, and dealing with it being overweight."
+  },
+  "level": "N3",
+  "topics": [
+    "travel",
+    "airport",
+    "conversation",
+    "baggage"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "speaker": "旅行者",
+          "segments": [
+            {
+              "text": "「すみません、この"
+            },
+            {
+              "text": "荷物",
+              "reading": "にもつ",
+              "vocabulary_ids": [
+                "nimotsu"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "預",
+              "reading": "あず",
+              "vocabulary_ids": [
+                "azukeru"
+              ]
+            },
+            {
+              "text": "けたいです。"
+            },
+            {
+              "text": "重",
+              "reading": "おも",
+              "vocabulary_ids": [
+                "omosa"
+              ]
+            },
+            {
+              "text": "さも"
+            },
+            {
+              "text": "量",
+              "reading": "はか",
+              "vocabulary_ids": [
+                "hakaru"
+              ]
+            },
+            {
+              "text": "っていただけますか。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“不好意思，我想托运这件行李。能帮我称一下重量吗？”",
+            "en": "\"Excuse me, I would like to check this baggage. Could you weigh it for me as well?\""
+          },
+          "grammar_ids": [
+            "te-itadakemasu-ka"
+          ]
+        },
+        {
+          "id": "s2",
+          "speaker": "係員",
+          "segments": [
+            {
+              "text": "「かしこまりました。ベルトの"
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "いてください。"
+            },
+            {
+              "text": "重",
+              "reading": "おも",
+              "vocabulary_ids": [
+                "omosa"
+              ]
+            },
+            {
+              "text": "さを"
+            },
+            {
+              "text": "量",
+              "reading": "はか",
+              "vocabulary_ids": [
+                "hakaru"
+              ]
+            },
+            {
+              "text": "りますね。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“好的。请放在传送带上。我来称重。”",
+            "en": "\"Certainly. Please place it on the belt. I will weigh it now.\""
+          }
+        },
+        {
+          "id": "s3",
+          "speaker": "係員",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "重量",
+              "reading": "じゅうりょう",
+              "vocabulary_ids": [
+                "juuryou"
+              ]
+            },
+            {
+              "text": "オーバーですね。もし"
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "手荷物",
+              "reading": "てにもつ",
+              "vocabulary_ids": [
+                "tenimotsu"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "移",
+              "reading": "うつ"
+            },
+            {
+              "text": "せば、"
+            },
+            {
+              "text": "料金",
+              "reading": "りょうきん"
+            },
+            {
+              "text": "はかかりません。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“稍微超重了。如果把书移到随身行李里，就不用付费。”",
+            "en": "\"It is slightly overweight. If you move the books to your carry-on baggage, there will be no charge.\""
+          },
+          "grammar_ids": [
+            "moshi-ba"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "speaker": "旅行者",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "かりました。"
+            },
+            {
+              "text": "出発",
+              "reading": "しゅっぱつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "でもう"
+            },
+            {
+              "text": "一度",
+              "reading": "いちど"
+            },
+            {
+              "text": "中身",
+              "reading": "なかみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "しておけばよかったです。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“明白了。出发前要是在家里再确认一次行李里的东西就好了。”",
+            "en": "\"I see. I should have checked the contents once more at home before leaving.\""
+          },
+          "grammar_ids": [
+            "te-okeba-yokatta"
+          ]
+        },
+        {
+          "id": "s5",
+          "speaker": "旅行者",
+          "segments": [
+            {
+              "text": "「では、もう"
+            },
+            {
+              "text": "一度",
+              "reading": "いちど"
+            },
+            {
+              "text": "量",
+              "reading": "はか",
+              "vocabulary_ids": [
+                "hakaru"
+              ]
+            },
+            {
+              "text": "ってください。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“那么，请再称一次。”",
+            "en": "\"Then please weigh it once more.\""
+          },
+          "grammar_ids": [
+            "mou-ichido"
+          ]
+        },
+        {
+          "id": "s6",
+          "speaker": "係員",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "今度",
+              "reading": "こんど"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "大丈夫",
+              "reading": "だいじょうぶ"
+            },
+            {
+              "text": "です。こちらが"
+            },
+            {
+              "text": "荷物",
+              "reading": "にもつ",
+              "vocabulary_ids": [
+                "nimotsu"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "控",
+              "reading": "ひか",
+              "vocabulary_ids": [
+                "hikae"
+              ]
+            },
+            {
+              "text": "えです。"
+            },
+            {
+              "text": "入国",
+              "reading": "にゅうこく",
+              "vocabulary_ids": [
+                "nyuukoku"
+              ]
+            },
+            {
+              "text": "のときまで、なくさないようにしてください。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“这次没问题了。这是行李票存根。请保管好，不要在入境前弄丢。”",
+            "en": "\"It is fine this time. Here is your baggage claim tag. Please keep it safe until you enter the country.\""
+          },
+          "grammar_ids": [
+            "nai-youni"
+          ]
+        },
+        {
+          "id": "s7",
+          "speaker": "旅行者",
+          "segments": [
+            {
+              "text": "「ありがとうございます。もしまた"
+            },
+            {
+              "text": "重",
+              "reading": "おも",
+              "vocabulary_ids": [
+                "omosa"
+              ]
+            },
+            {
+              "text": "さで"
+            },
+            {
+              "text": "困",
+              "reading": "こま"
+            },
+            {
+              "text": "ったら、"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "めに"
+            },
+            {
+              "text": "相談",
+              "reading": "そうだん"
+            },
+            {
+              "text": "します。」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“谢谢。如果下次再为重量发愁，我会早点咨询。”",
+            "en": "\"Thank you. If I run into trouble with the weight again, I will ask for advice early.\""
+          },
+          "grammar_ids": [
+            "moshi-mata-tara"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s8",
+          "speaker": "係員",
+          "segments": [
+            {
+              "text": "係員",
+              "reading": "かかりいん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "って、「お"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "をつけて"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "ってらっしゃい」と"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "工作人员笑着说：“路上小心，一路顺风。”",
+            "en": "The staff member smiled and said, \"Take care and have a good trip.\""
+          }
+        },
+        {
+          "id": "s9",
+          "speaker": "旅行者",
+          "segments": [
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "会話",
+              "reading": "かいわ"
+            },
+            {
+              "text": "だったが、"
+            },
+            {
+              "text": "空港",
+              "reading": "くうこう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つずつ"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "できて、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "安心",
+              "reading": "あんしん"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然只是简短的对话，但能逐一确认机场要用的说法，我稍微安心了。",
+            "en": "It was a short conversation, but being able to check the airport expressions one by one put me a little at ease."
+          }
+        },
+        {
+          "id": "s10",
+          "speaker": "旅行者",
+          "segments": [
+            {
+              "text": "次",
+              "reading": "つぎ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "旅行",
+              "reading": "りょこう"
+            },
+            {
+              "text": "するときは、"
+            },
+            {
+              "text": "再",
+              "reading": "ふたた",
+              "vocabulary_ids": [
+                "futatabi"
+              ]
+            },
+            {
+              "text": "び"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "失敗",
+              "reading": "しっぱい"
+            },
+            {
+              "text": "をしないよう、"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "量",
+              "reading": "はか",
+              "vocabulary_ids": [
+                "hakaru"
+              ]
+            },
+            {
+              "text": "ってから"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "かけるつもりだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "下次旅行时，为了不再犯同样的错误，我打算先在家里称好再出门。",
+            "en": "Next time I travel, I plan to weigh my baggage at home before leaving so I do not make the same mistake again."
+          },
+          "grammar_ids": [
+            "nai-youni"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "“不好意思，我想托运这件行李。能帮我称一下重量吗？”“好的。请放在传送带上。我来称重。”“稍微超重了。如果把书移到随身行李里，就不用付费。”“明白了。出发前要是在家里再确认一次行李里的东西就好了。”“那么，请再称一次。”“这次没问题了。这是行李票存根。请保管好，不要在入境前弄丢。”“谢谢。如果下次再为重量发愁，我会早点咨询。”工作人员笑着说：“路上小心，一路顺风。”虽然只是简短的对话，但能逐一确认机场要用的说法，我稍微安心了。下次旅行时，为了不再犯同样的错误，我打算先在家里称好再出门。",
+    "en": "\"Excuse me, I would like to check this baggage. Could you weigh it for me as well?\" \"Certainly. Please place it on the belt. I will weigh it now.\" \"It is slightly overweight. If you move the books to your carry-on baggage, there will be no charge.\" \"I see. I should have checked the contents once more at home before leaving.\" \"Then please weigh it once more.\" \"It is fine this time. Here is your baggage claim tag. Please keep it safe until you enter the country.\" \"Thank you. If I run into trouble with the weight again, I will ask for advice early.\" The staff member smiled and said, \"Take care and have a good trip.\" It was a short conversation, but being able to check the airport expressions one by one put me a little at ease. Next time I travel, I plan to weigh my baggage at home before leaving so I do not make the same mistake again."
+  },
+  "vocabulary": [
+    {
+      "id": "nimotsu",
+      "expression": "荷物",
+      "reading": "にもつ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "行李；包裹",
+        "en": "baggage; luggage"
+      },
+      "usage_notes": {
+        "zh-Hans": "机场托运时说「荷物を預けたいです」。",
+        "en": "At an airport counter, say 荷物を預けたいです to check baggage."
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "azukeru",
+      "expression": "預ける",
+      "reading": "あずける",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "寄存；托运",
+        "en": "to leave in someone's care; to check (baggage)"
+      },
+      "usage_notes": {
+        "zh-Hans": "把东西交给对方保管时用。",
+        "en": "Used when entrusting something to someone for safekeeping."
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "omosa",
+      "expression": "重さ",
+      "reading": "おもさ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "重量",
+        "en": "weight"
+      },
+      "usage_notes": {
+        "zh-Hans": "「重さを量る」是称重。",
+        "en": "重さを量る means to weigh something."
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "hakaru",
+      "expression": "量る",
+      "reading": "はかる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "称量；测量",
+        "en": "to weigh; to measure"
+      },
+      "usage_notes": {
+        "zh-Hans": "重量、长度等用「量る」；时间也可用。",
+        "en": "Used for measuring weight, length, and similar quantities."
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "juuryou",
+      "expression": "重量",
+      "reading": "じゅうりょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "重量",
+        "en": "weight"
+      },
+      "usage_notes": {
+        "zh-Hans": "「重量オーバー」表示超重。",
+        "en": "重量オーバー means overweight."
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "tenimotsu",
+      "expression": "手荷物",
+      "reading": "てにもつ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "随身行李",
+        "en": "carry-on baggage; hand luggage"
+      },
+      "usage_notes": {
+        "zh-Hans": "带进机舱的行李。",
+        "en": "Baggage carried into the cabin."
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "hikae",
+      "expression": "控え",
+      "reading": "ひかえ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "存根；副本",
+        "en": "copy; stub; claim check"
+      },
+      "usage_notes": {
+        "zh-Hans": "领取行李时出示的凭证也可称控え。",
+        "en": "A copy or stub kept as proof, such as a baggage claim tag."
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "nyuukoku",
+      "expression": "入国",
+      "reading": "にゅうこく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "入境",
+        "en": "entry into a country"
+      },
+      "usage_notes": {
+        "zh-Hans": "反义词是「出国（しゅっこく）」。",
+        "en": "The opposite is 出国 (leaving a country)."
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "futatabi",
+      "expression": "再び",
+      "reading": "ふたたび",
+      "part_of_speech": [
+        "副詞"
+      ],
+      "meanings": {
+        "zh-Hans": "再次；又一次",
+        "en": "again; once more"
+      },
+      "usage_notes": {
+        "zh-Hans": "比「もう一度」更书面。",
+        "en": "More written in tone than もう一度."
+      },
+      "jlpt": "N3"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-itadakemasu-ka",
+      "pattern": "〜ていただけますか",
+      "explanation": {
+        "zh-Hans": "礼貌地请求对方为自己做某事，比「〜てください」更客气。",
+        "en": "A polite way to ask someone to do something for you, softer than 〜てください."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋いただけますか。",
+        "en": "Verb te-form + いただけますか。"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "重",
+              "reading": "おも"
+            },
+            {
+              "text": "さを"
+            },
+            {
+              "text": "量",
+              "reading": "はか"
+            },
+            {
+              "text": "っていただけますか。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "能帮我称一下重量吗？",
+            "en": "Could you weigh it for me?"
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "moshi-ba",
+      "pattern": "もし〜ば",
+      "explanation": {
+        "zh-Hans": "表示假设条件：如果……就……。",
+        "en": "Expresses a hypothetical condition: if ..., then ...."
+      },
+      "formation": {
+        "zh-Hans": "もし＋动词ば形。",
+        "en": "もし + verb ba-form."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "もし"
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "移",
+              "reading": "うつ"
+            },
+            {
+              "text": "せば、"
+            },
+            {
+              "text": "料金",
+              "reading": "りょうきん"
+            },
+            {
+              "text": "はかかりません。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果把书移过去，就不用付费。",
+            "en": "If you move the books, there will be no charge."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "te-okeba-yokatta",
+      "pattern": "〜ておけばよかった",
+      "explanation": {
+        "zh-Hans": "表示后悔：要是事先……就好了。",
+        "en": "Expresses regret: I should have done something in advance."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おけばよかった。",
+        "en": "Verb te-form + おけばよかった."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "しておけばよかったです。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "要是在家里确认好就好了。",
+            "en": "I should have checked at home beforehand."
+          }
+        }
+      ],
+      "jlpt": "N2"
+    },
+    {
+      "id": "mou-ichido",
+      "pattern": "もう一度〜てください",
+      "explanation": {
+        "zh-Hans": "请求对方再做一次某事。",
+        "en": "Asks someone to do something once more."
+      },
+      "formation": {
+        "zh-Hans": "もう一度＋动词て形＋ください。",
+        "en": "もう一度 + verb te-form + ください."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "もう"
+            },
+            {
+              "text": "一度",
+              "reading": "いちど"
+            },
+            {
+              "text": "量",
+              "reading": "はか"
+            },
+            {
+              "text": "ってください。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "请再称一次。",
+            "en": "Please weigh it once more."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "nai-youni",
+      "pattern": "〜ないように",
+      "explanation": {
+        "zh-Hans": "表示目的或提醒：为了不……；请注意不要……。",
+        "en": "Expresses purpose or a reminder: so as not to ...; please be careful not to ...."
+      },
+      "formation": {
+        "zh-Hans": "动词ない形＋ように。",
+        "en": "Verb nai-form + ように."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "なくさないようにしてください。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "请注意不要弄丢。",
+            "en": "Please be careful not to lose it."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "moshi-mata-tara",
+      "pattern": "もしまた〜たら",
+      "explanation": {
+        "zh-Hans": "表示将来假设：如果再……的话。",
+        "en": "Expresses a future hypothetical: if ... again."
+      },
+      "formation": {
+        "zh-Hans": "もしまた＋动词た形＋ら。",
+        "en": "もしまた + verb ta-form + ら."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "もしまた"
+            },
+            {
+              "text": "困",
+              "reading": "こま"
+            },
+            {
+              "text": "ったら、"
+            },
+            {
+              "text": "相談",
+              "reading": "そうだん"
+            },
+            {
+              "text": "します。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果再遇到困难，我会咨询。",
+            "en": "If I have trouble again, I will ask for advice."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    }
+  ],
+  "metadata": {
+    "source_type": "user_questions",
+    "notes": "虚构的机场柜台会话，融合近期询问的行李托运与称重表达。"
+  }
+}
