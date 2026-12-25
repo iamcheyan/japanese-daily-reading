@@ -7,8 +7,19 @@
   "title": {
     "segments": [
       {
-        "text": "祖母の裁縫箱",
-        "reading": "そぼのさいほうばこ"
+        "text": "祖母",
+        "reading": "そぼ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "裁縫",
+        "reading": "さいほう"
+      },
+      {
+        "text": "箱",
+        "reading": "ばこ"
       }
     ],
     "translations": {
@@ -62,7 +73,16 @@
               "reading": "かた"
             },
             {
-              "text": "づけていると"
+              "text": "づけ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "、"
@@ -100,7 +120,16 @@
               "reading": "で"
             },
             {
-              "text": "てきた。"
+              "text": "て"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -119,11 +148,21 @@
               "text": "の"
             },
             {
-              "text": "裁縫箱",
-              "reading": "さいほうばこ"
+              "text": "裁縫",
+              "reading": "さいほう"
             },
             {
-              "text": "だった。"
+              "text": "箱",
+              "reading": "ばこ"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -135,14 +174,20 @@
           "id": "s3",
           "segments": [
             {
-              "text": "ふたを"
+              "text": "ふた"
+            },
+            {
+              "text": "を"
             },
             {
               "text": "開",
               "reading": "あ"
             },
             {
-              "text": "けると"
+              "text": "ける"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "、"
@@ -180,28 +225,43 @@
               "reading": "いとま"
             },
             {
-              "text": "きに"
+              "text": "き"
+            },
+            {
+              "text": "に"
             },
             {
               "text": "巻",
               "reading": "ま"
             },
             {
-              "text": "かれて"
+              "text": "か"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
             },
             {
               "text": "並",
               "reading": "なら"
             },
             {
-              "text": "び、"
+              "text": "び"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "底",
               "reading": "そこ"
             },
             {
-              "text": "には"
+              "text": "に"
+            },
+            {
+              "text": "は"
             },
             {
               "text": "色",
@@ -224,14 +284,29 @@
               "text": "が"
             },
             {
-              "text": "いくつも"
+              "text": "いくつ"
+            },
+            {
+              "text": "も"
             },
             {
               "text": "残",
               "reading": "のこ"
             },
             {
-              "text": "っていた。"
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -267,7 +342,10 @@
               "reading": "と"
             },
             {
-              "text": "れた"
+              "text": "れ"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "ボタン"
@@ -283,7 +361,10 @@
               "reading": "す"
             },
             {
-              "text": "てず"
+              "text": "て"
+            },
+            {
+              "text": "ず"
             },
             {
               "text": "、"
@@ -303,17 +384,29 @@
               "text": "た"
             },
             {
-              "text": "ものを"
+              "text": "もの"
+            },
+            {
+              "text": "を"
             },
             {
               "text": "探",
               "reading": "さが"
             },
             {
-              "text": "して"
+              "text": "し"
             },
             {
-              "text": "くれた。"
+              "text": "て"
+            },
+            {
+              "text": "くれ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -346,17 +439,32 @@
               "reading": "き"
             },
             {
-              "text": "られるように"
+              "text": "られる"
             },
             {
-              "text": "ね」と"
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "ね"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "言",
               "reading": "い"
             },
             {
-              "text": "いながら"
+              "text": "い"
+            },
+            {
+              "text": "ながら"
             },
             {
               "text": "、"
@@ -394,7 +502,16 @@
               "reading": "まよ"
             },
             {
-              "text": "わなかった。"
+              "text": "わ"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -417,7 +534,10 @@
               "reading": "かど"
             },
             {
-              "text": "には"
+              "text": "に"
+            },
+            {
+              "text": "は"
             },
             {
               "text": "小",
@@ -434,7 +554,13 @@
               "text": "が"
             },
             {
-              "text": "あった。"
+              "text": "あっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -457,7 +583,10 @@
               "reading": "いそ"
             },
             {
-              "text": "いで"
+              "text": "い"
+            },
+            {
+              "text": "で"
             },
             {
               "text": "針",
@@ -471,7 +600,10 @@
               "reading": "さが"
             },
             {
-              "text": "した"
+              "text": "し"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "日",
@@ -506,17 +638,26 @@
               "reading": "お"
             },
             {
-              "text": "として"
+              "text": "とし"
             },
             {
-              "text": "しまった"
+              "text": "て"
+            },
+            {
+              "text": "しまっ"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "跡",
               "reading": "あと"
             },
             {
-              "text": "だ。"
+              "text": "だ"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -552,7 +693,16 @@
               "text": "なら"
             },
             {
-              "text": "いいの」と"
+              "text": "いい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "笑",
@@ -586,7 +736,16 @@
               "reading": "すく"
             },
             {
-              "text": "われた。"
+              "text": "わ"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -623,7 +782,10 @@
               "reading": "も"
             },
             {
-              "text": "って"
+              "text": "っ"
+            },
+            {
+              "text": "て"
             },
             {
               "text": "行",
@@ -668,14 +830,23 @@
               "text": "より"
             },
             {
-              "text": "これを"
+              "text": "これ"
+            },
+            {
+              "text": "を"
             },
             {
               "text": "残",
               "reading": "のこ"
             },
             {
-              "text": "した。"
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -718,10 +889,19 @@
               "reading": "そろ"
             },
             {
-              "text": "って"
+              "text": "っ"
             },
             {
-              "text": "いない。"
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -774,7 +954,16 @@
               "reading": "なお"
             },
             {
-              "text": "してくれた"
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "くれ"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "午後",
@@ -788,7 +977,10 @@
               "reading": "しず"
             },
             {
-              "text": "けさまで"
+              "text": "けさ"
+            },
+            {
+              "text": "まで"
             },
             {
               "text": "一緒",
@@ -802,14 +994,26 @@
               "reading": "もど"
             },
             {
-              "text": "ってくる"
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "くる"
             },
             {
               "text": "気",
               "reading": "き"
             },
             {
-              "text": "がする。"
+              "text": "が"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -825,25 +1029,472 @@
     "en": "While sorting through things for the move, I found a wooden box at the back of a shelf. It was Grandma’s sewing box. When I opened the lid, red, navy and other colored threads lay wound on small spools, and several buttons of different colors remained at the bottom. When I was a child, Grandma wouldn’t immediately throw away buttons that had come off; she would also find similar ones for me in the box. “So you can wear your clothes longer,” she would say, her hands threading the needle without hesitation. There was a small scratch on one corner of the box. It was the mark left when Grandma accidentally dropped the box off the table one day as I hurried to look for a needle. Grandma smiled and said, “As long as what’s inside is all right, that’s what matters,” and her words comforted me. When choosing which box to take to my new home, I kept this one rather than a newer one. The thread colors and button shapes don’t match. Even so, whenever I open the box, I feel as though even the quiet of the afternoon when Grandma mended my clothes comes back to me."
   },
   "vocabulary": [
-    {"id": "saihou-bako", "expression": "裁縫箱", "reading": "さいほうばこ", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "针线盒", "en": "sewing box"}},
-    {"id": "katadzukeru", "expression": "片づける", "reading": "かたづける", "part_of_speech": ["動詞"], "meanings": {"zh-Hans": "整理；收拾", "en": "to tidy up; to put in order"}},
-    {"id": "itomaki", "expression": "糸巻き", "reading": "いとまき", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "线轴", "en": "thread spool"}},
-    {"id": "hari-ni-ito", "expression": "針に糸を通す", "reading": "はりにいとをとおす", "part_of_speech": ["表現"], "meanings": {"zh-Hans": "穿针引线", "en": "to thread a needle"}},
-    {"id": "nakami", "expression": "中身", "reading": "なかみ", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "里面的东西；内容物", "en": "contents"}},
-    {"id": "buji", "expression": "無事", "reading": "ぶじ", "part_of_speech": ["名詞", "な形容詞"], "meanings": {"zh-Hans": "平安；完好无损", "en": "safe; undamaged"}},
-    {"id": "sorou", "expression": "揃う", "reading": "そろう", "part_of_speech": ["動詞"], "meanings": {"zh-Hans": "一致；齐全", "en": "to match; to be complete"}},
-    {"id": "shizukesa", "expression": "静けさ", "reading": "しずけさ", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "宁静", "en": "quiet; stillness"}},
-    {"id": "botan", "expression": "ボタン", "reading": "ボタン", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "纽扣", "en": "button"}, "loanword": {"japanese_reading": "ボタン", "origin_status": "known", "source_language": "pt", "source_word": "botão", "explanation": {"zh-Hans": "来自葡萄牙语 botão，指纽扣。", "en": "From Portuguese botão, meaning a button."}}}
+    {
+      "id": "saihou-bako",
+      "expression": "裁縫箱",
+      "reading": "さいほうばこ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "针线盒",
+        "en": "sewing box"
+      }
+    },
+    {
+      "id": "katadzukeru",
+      "expression": "片づける",
+      "reading": "かたづける",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "整理；收拾",
+        "en": "to tidy up; to put in order"
+      }
+    },
+    {
+      "id": "itomaki",
+      "expression": "糸巻き",
+      "reading": "いとまき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "线轴",
+        "en": "thread spool"
+      }
+    },
+    {
+      "id": "hari-ni-ito",
+      "expression": "針に糸を通す",
+      "reading": "はりにいとをとおす",
+      "part_of_speech": [
+        "表現"
+      ],
+      "meanings": {
+        "zh-Hans": "穿针引线",
+        "en": "to thread a needle"
+      }
+    },
+    {
+      "id": "nakami",
+      "expression": "中身",
+      "reading": "なかみ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "里面的东西；内容物",
+        "en": "contents"
+      }
+    },
+    {
+      "id": "buji",
+      "expression": "無事",
+      "reading": "ぶじ",
+      "part_of_speech": [
+        "名詞",
+        "な形容詞"
+      ],
+      "meanings": {
+        "zh-Hans": "平安；完好无损",
+        "en": "safe; undamaged"
+      }
+    },
+    {
+      "id": "sorou",
+      "expression": "揃う",
+      "reading": "そろう",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "一致；齐全",
+        "en": "to match; to be complete"
+      }
+    },
+    {
+      "id": "shizukesa",
+      "expression": "静けさ",
+      "reading": "しずけさ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "宁静",
+        "en": "quiet; stillness"
+      }
+    },
+    {
+      "id": "botan",
+      "expression": "ボタン",
+      "reading": "ボタン",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "纽扣",
+        "en": "button"
+      },
+      "loanword": {
+        "japanese_reading": "ボタン",
+        "origin_status": "known",
+        "source_language": "pt",
+        "source_word": "botão",
+        "explanation": {
+          "zh-Hans": "来自葡萄牙语 botão，指纽扣。",
+          "en": "From Portuguese botão, meaning a button."
+        }
+      }
+    }
   ],
   "grammar": [
-    {"id": "to-discovery", "pattern": "～ていると", "explanation": {"zh-Hans": "表示在持续做某事时，发生了后项的发现或变化。", "en": "While an action is in progress, a discovery or change occurs."}, "formation": {"zh-Hans": "动词て形＋いると。", "en": "Verb te-form + いると."}, "examples": [{"segments": [{"text": "本", "reading": "ほん"}, {"text": "を"}, {"text": "読", "reading": "よ"}, {"text": "んでいると、"}, {"text": "電話", "reading": "でんわ"}, {"text": "が"}, {"text": "鳴", "reading": "な"}, {"text": "った。"}], "translations": {"zh-Hans": "看书时，电话响了。", "en": "While I was reading, the phone rang."}}]},
-    {"id": "zu", "pattern": "～ず", "explanation": {"zh-Hans": "表示不做前项，常相当于～ないで；也可连接两个对照的行为。文中指祖母不马上扔掉纽扣，而是找相似的纽扣。", "en": "Negates the preceding action, often like ～ないで; it can also link contrasting actions. Here Grandma does not throw the button away immediately, but looks for a similar one."}, "formation": {"zh-Hans": "动词ない形去掉ない＋ず；する变为せず。", "en": "Replace ない in the verb’s negative form with ず; する becomes せず."}, "examples": [{"segments": [{"text": "朝", "reading": "あさ"}, {"text": "ごはんを"}, {"text": "食", "reading": "た"}, {"text": "べずに"}, {"text": "出", "reading": "で"}, {"text": "かけた。"}], "translations": {"zh-Hans": "没吃早饭就出门了。", "en": "I went out without eating breakfast."}}]},
-    {"id": "te-kureru", "pattern": "～てくれる", "explanation": {"zh-Hans": "表示别人为说话人或其一方做某事，常含感激之意。", "en": "Someone does something for the speaker or someone close to them, often with a sense of appreciation."}, "formation": {"zh-Hans": "动词て形＋くれる。", "en": "Verb te-form + くれる."}, "examples": [{"segments": [{"text": "友達", "reading": "ともだち"}, {"text": "が"}, {"text": "手伝", "reading": "てつだ"}, {"text": "ってくれた。"}], "translations": {"zh-Hans": "朋友帮了我。", "en": "My friend helped me."}}]},
-    {"id": "you-ni-purpose", "pattern": "～ように", "explanation": {"zh-Hans": "表示希望实现的目的或状态；文中指让衣服能够穿得更久。", "en": "Expresses a desired goal or state; here, being able to wear clothes longer."}, "formation": {"zh-Hans": "动词辞书形或ない形＋ように。", "en": "Verb dictionary or negative form + ように."}, "examples": [{"segments": [{"text": "忘", "reading": "わす"}, {"text": "れないように、メモする。"}], "translations": {"zh-Hans": "为了不忘记，记下来。", "en": "I make a note so I won’t forget."}}]},
-    {"id": "te-shimau", "pattern": "～てしまう", "explanation": {"zh-Hans": "此处表示无意间发生了令人遗憾的事。", "en": "Here it indicates an unintended or regrettable occurrence."}, "formation": {"zh-Hans": "动词て形＋しまう。", "en": "Verb te-form + しまう."}, "examples": [{"segments": [{"text": "皿", "reading": "さら"}, {"text": "を"}, {"text": "割", "reading": "わ"}, {"text": "ってしまった。"}], "translations": {"zh-Hans": "不小心打碎了盘子。", "en": "I accidentally broke a plate."}}]},
-    {"id": "tabi", "pattern": "～たび（に）", "explanation": {"zh-Hans": "表示每当发生前项时，后项也会发生。", "en": "Indicates that the following happens each time the preceding event occurs."}, "formation": {"zh-Hans": "动词辞书形＋たび（に）；名词＋の＋たび（に）。", "en": "Verb dictionary form + たび（に）, or noun + の + たび（に）."}, "examples": [{"segments": [{"text": "写真", "reading": "しゃしん"}, {"text": "を"}, {"text": "見", "reading": "み"}, {"text": "るたびに"}, {"text": "思", "reading": "おも"}, {"text": "い"}, {"text": "出", "reading": "だ"}, {"text": "す。"}], "translations": {"zh-Hans": "每次看照片都会想起来。", "en": "I remember it every time I see the photo."}}]}
+    {
+      "id": "to-discovery",
+      "pattern": "～ていると",
+      "explanation": {
+        "zh-Hans": "表示在持续做某事时，发生了后项的发现或变化。",
+        "en": "While an action is in progress, a discovery or change occurs."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋いると。",
+        "en": "Verb te-form + いると."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "鳴",
+              "reading": "な"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "看书时，电话响了。",
+            "en": "While I was reading, the phone rang."
+          }
+        }
+      ]
+    },
+    {
+      "id": "zu",
+      "pattern": "～ず",
+      "explanation": {
+        "zh-Hans": "表示不做前项，常相当于～ないで；也可连接两个对照的行为。文中指祖母不马上扔掉纽扣，而是找相似的纽扣。",
+        "en": "Negates the preceding action, often like ～ないで; it can also link contrasting actions. Here Grandma does not throw the button away immediately, but looks for a similar one."
+      },
+      "formation": {
+        "zh-Hans": "动词ない形去掉ない＋ず；する变为せず。",
+        "en": "Replace ない in the verb’s negative form with ず; する becomes せず."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "ごはん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "食",
+              "reading": "た"
+            },
+            {
+              "text": "べ"
+            },
+            {
+              "text": "ず"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "かけ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "没吃早饭就出门了。",
+            "en": "I went out without eating breakfast."
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-kureru",
+      "pattern": "～てくれる",
+      "explanation": {
+        "zh-Hans": "表示别人为说话人或其一方做某事，常含感激之意。",
+        "en": "Someone does something for the speaker or someone close to them, often with a sense of appreciation."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋くれる。",
+        "en": "Verb te-form + くれる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "手伝",
+              "reading": "てつだ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "くれ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "朋友帮了我。",
+            "en": "My friend helped me."
+          }
+        }
+      ]
+    },
+    {
+      "id": "you-ni-purpose",
+      "pattern": "～ように",
+      "explanation": {
+        "zh-Hans": "表示希望实现的目的或状态；文中指让衣服能够穿得更久。",
+        "en": "Expresses a desired goal or state; here, being able to wear clothes longer."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形或ない形＋ように。",
+        "en": "Verb dictionary or negative form + ように."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "メモ"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "为了不忘记，记下来。",
+            "en": "I make a note so I won’t forget."
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-shimau",
+      "pattern": "～てしまう",
+      "explanation": {
+        "zh-Hans": "此处表示无意间发生了令人遗憾的事。",
+        "en": "Here it indicates an unintended or regrettable occurrence."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋しまう。",
+        "en": "Verb te-form + しまう."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "皿",
+              "reading": "さら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "割",
+              "reading": "わ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "しまっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不小心打碎了盘子。",
+            "en": "I accidentally broke a plate."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tabi",
+      "pattern": "～たび（に）",
+      "explanation": {
+        "zh-Hans": "表示每当发生前项时，后项也会发生。",
+        "en": "Indicates that the following happens each time the preceding event occurs."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋たび（に）；名词＋の＋たび（に）。",
+        "en": "Verb dictionary form + たび（に）, or noun + の + たび（に）."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "たび"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "每次看照片都会想起来。",
+            "en": "I remember it every time I see the photo."
+          }
+        }
+      ]
+    }
   ],
   "metadata": {
-    "source_type": "original"
+    "source_type": "original",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-25",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
   }
 }

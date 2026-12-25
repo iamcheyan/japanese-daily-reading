@@ -6,8 +6,8 @@
 
 1. 阅读根目录 [AGENTS.md](../AGENTS.md) 和 [JSON Schema](../schema/article.schema.json)，参考 `articles/coffee-after-work.json`。只提取适合公开的日语表达，重新创作虚构、自然的小故事，不转存原始对话。不得上传凭据、API key、银行卡号、姓名、住址、电话号码、邮箱、账户、公司内部信息、私人聊天或其他可识别信息；不确定就省略。切勿把密钥当示例，即便经过部分遮盖也不要上传。
 2. 在 `articles/` 新建一个语义化英文短文件名，如 `quiet-morning.json`；`id` 必须与文件名一致。`date` 为 Tokyo 当天日期（`YYYY-MM-DD`），它与文件名独立。同一天允许多篇，禁止覆盖已有文章。`category` 从 `diary` 日记、`science` 科普、`fiction` 小说、`story` 故事、`essay` 散文、`fairy-tale` 童话、`conversation` 对话中选择；轮换题材。用户要求 N3～N2 程度、每篇日文正文约 300～400 个字符，内容自然成熟，轮换题材。
-3. 提供日语文章概要（`summary.ja`）、中英文翻译、词汇、重要语法，给正文、标题和例句里出现的汉字逐片标注平假名；外来语写明意义、来源与读音，无法确认的来源写 unknown。详见 schema 的字段定义。不要发明例句来源或词源。
-4. 运行 `python3 scripts/build_index.py` 更新网站索引。安装校验依赖 `python3 -m pip install -r requirements.txt`，然后运行 `python3 scripts/validate.py` 与 `python3 scripts/privacy_check.py`。人工审阅所有待公开的文件和 Git diff，确认没有个人信息、凭据或不当内容。自动规则不可能发现所有秘密。检查失败禁止推送，联系维护者修复。
+3. 提供日语文章概要（`summary.ja`）、中英文翻译、词汇、重要语法。正文、标题、词汇表达与例句、语法例句中的振假名，必须先用 `docs/FURIGANA_WORKFLOW.md` 中锁定的 Kuromoji 工具生成候选，再逐项人工核对读音、词界、送り仮名、助词、活用、数字/助数词、专名和上下文。生成结果不是正确性证明；没有可靠依据就改写或避用，不猜读音。检查原文拼接未变，并填写完整的 `metadata.furigana_review`。不合格或仍有疑问的文章禁止提交。外来语写明意义、来源与读音，无法确认的来源写 unknown。详见 schema 的字段定义。不要发明例句来源或词源。
+4. 运行 `python3 scripts/build_index.py` 更新网站索引。安装校验依赖 `python3 -m pip install -r requirements.txt` 和读音工具依赖 `npm ci`，然后运行 `python3 scripts/validate.py`、`python3 scripts/privacy_check.py`、`python3 scripts/build_index.py --check` 及 `python3 scripts/check_furigana_review.py articles/<changed-article>.json`。人工审阅所有待公开文件和 Git diff，确认日语内容及读音合格、没有个人信息、凭据或不当内容。自动规则不可能证明语言内容正确或发现所有秘密。任一人工/自动检查失败都禁止提交或推送，先修正再完整复查。
 5. 提交 JSON 和更新后的索引，通过正常 Git 工作流推送或提交 PR。CI 会检查格式与隐私风险；仓库启用 Pages 时发布最新通过的主分支。不要推送原始对话、附件、个人资料、认证文件或 `.env`。外部工具应在可信环境执行同样的检查。
 
 ## 更新与兼容性

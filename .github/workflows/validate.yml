@@ -7,10 +7,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
       - run: pip install -r requirements.txt
       - run: python scripts/validate.py
       - run: python scripts/privacy_check.py
       - run: python scripts/build_index.py --check
+      - name: Require human furigana review for changed articles
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PUSH_BASE: ${{ github.event.before }}
+        run: |
+          base="$PUSH_BASE"
+          if [ "$GITHUB_EVENT_NAME" = "pull_request" ]; then base="$PR_BASE"; fi
+          if [ -n "$base" ] && [ "$base" != "0000000000000000000000000000000000000000" ]; then
+            python scripts/check_furigana_review.py --changed-since "$base"
+          fi

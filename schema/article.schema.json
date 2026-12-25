@@ -18,7 +18,7 @@
     "translations": {"$ref": "#/$defs/translations"},
     "vocabulary": {"type": "array", "items": {"$ref": "#/$defs/vocabulary"}},
     "grammar": {"type": "array", "items": {"$ref": "#/$defs/grammar"}},
-    "metadata": {"type": "object", "properties": {"created_at": {"type": "string", "format": "date-time"}, "updated_at": {"type": "string", "format": "date-time"}, "source_type": {"type": "string", "enum": ["user_questions", "original", "mixed"]}, "notes": {"type": "string"}}, "additionalProperties": true},
+    "metadata": {"type": "object", "properties": {"created_at": {"type": "string", "format": "date-time"}, "updated_at": {"type": "string", "format": "date-time"}, "source_type": {"type": "string", "enum": ["user_questions", "original", "mixed"]}, "notes": {"type": "string"}, "furigana_review": {"type": "object", "required": ["tool", "human_reviewed", "reviewed_at", "checks"], "properties": {"tool": {"const": "kuromoji@0.1.2"}, "human_reviewed": {"const": true}, "reviewed_at": {"type": "string", "format": "date"}, "checks": {"type": "array", "minItems": 5, "uniqueItems": true, "items": {"type": "string", "enum": ["readings", "word-boundaries", "okurigana-and-particles", "names-and-numbers", "context-and-inflection"]}}}, "additionalProperties": false}}, "additionalProperties": true},
     "extensions": {"type": "object"}
   },
   "$defs": {
