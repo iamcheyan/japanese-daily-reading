@@ -1,0 +1,1982 @@
+{
+  "schema_version": "1.0.0",
+  "id": "synced-with-the-new-upstream",
+  "category": "diary",
+  "date": "2026-12-28",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "上流",
+        "reading": "じょうりゅう",
+        "vocabulary_ids": [
+          "jouryuu"
+        ]
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "新",
+        "reading": "あたら"
+      },
+      {
+        "text": "しい"
+      },
+      {
+        "text": "版",
+        "reading": "ばん"
+      },
+      {
+        "text": "に"
+      },
+      {
+        "text": "合",
+        "reading": "あ"
+      },
+      {
+        "text": "わせた"
+      },
+      {
+        "text": "同期",
+        "reading": "どうき",
+        "vocabulary_ids": [
+          "douki"
+        ]
+      }
+    ],
+    "translations": {
+      "zh-Hans": "与上游新版本对齐的同步",
+      "en": "A sync aligned with the new upstream release"
+    }
+  },
+  "summary": {
+    "ja": "十二月二十八日の日記。LinuxのX11環境向けに手入れしているリモートデスクトップの派生版を、今日、上流の新しい版へ同期し、使い心地の改善を書いた。",
+    "zh-Hans": "12月28日的日记。写下今天把面向 Linux X11 环境维护的远程桌面派生版本同步到上游新版本，以及使用体验上的改进。",
+    "en": "A diary entry for December 28. It records synchronizing, today, the remote-desktop fork maintained for the Linux X11 environment with the new upstream release, and the improvements to how it feels to use."
+  },
+  "level": "N3",
+  "topics": [
+    "日记",
+    "オープンソース",
+    "リモートデスクトップ",
+    "日常"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "二十八日",
+              "reading": "にじゅうはちにち"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "作業",
+              "reading": "さぎょう"
+            },
+            {
+              "text": "を、"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき",
+              "vocabulary_ids": [
+                "nikki"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "いておく。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天是12月28日。把今天的工作写进日记。",
+            "en": "Today is December 28. I will write down today’s work in my diary."
+          },
+          "grammar_ids": [
+            "te-oku"
+          ]
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "LinuxのX11"
+            },
+            {
+              "text": "環境",
+              "reading": "かんきょう"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "けに"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れしている"
+            },
+            {
+              "text": "リモートデスクトップ",
+              "vocabulary_ids": [
+                "remote-desktop"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "派生版",
+              "reading": "はせいばん",
+              "vocabulary_ids": [
+                "haseihan"
+              ]
+            },
+            {
+              "text": "を、"
+            },
+            {
+              "text": "上流",
+              "reading": "じょうりゅう",
+              "vocabulary_ids": [
+                "jouryuu"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "版",
+              "reading": "ばん"
+            },
+            {
+              "text": "へ、まるごと"
+            },
+            {
+              "text": "同期",
+              "reading": "どうき",
+              "vocabulary_ids": [
+                "douki"
+              ]
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我把一直在维护的、面向 Linux X11 环境的远程桌面派生版本，完整同步到了上游的新版本。",
+            "en": "I fully synchronized the remote-desktop fork I maintain for the Linux X11 environment with the new upstream release."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "今回",
+              "reading": "こんかい"
+            },
+            {
+              "text": "は、X11などで"
+            },
+            {
+              "text": "遠隔",
+              "reading": "えんかく",
+              "vocabulary_ids": [
+                "enkaku"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "うときの"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "心地",
+              "reading": "ごこち",
+              "vocabulary_ids": [
+                "tsukaigokochi"
+              ]
+            },
+            {
+              "text": "を、"
+            },
+            {
+              "text": "重点的",
+              "reading": "じゅうてんてき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "整",
+              "reading": "ととの"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这次重点整理了在 X11 等环境中使用远程画面时的使用感受。",
+            "en": "This time, I focused on improving how it feels to use a remote screen on X11 and similar environments."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "止",
+              "reading": "と"
+            },
+            {
+              "text": "まっているときは"
+            },
+            {
+              "text": "余計",
+              "reading": "よけい"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "資源",
+              "reading": "しげん",
+              "vocabulary_ids": [
+                "shigen"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "わず、"
+            },
+            {
+              "text": "高",
+              "reading": "たか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "更新",
+              "reading": "こうしん"
+            },
+            {
+              "text": "頻度",
+              "reading": "ひんど",
+              "vocabulary_ids": [
+                "hindo"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "表示",
+              "reading": "ひょうじ"
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "対応",
+              "reading": "たいおう"
+            },
+            {
+              "text": "している。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "画面静止时不会占用多余资源，同时也支持高刷新率显示。",
+            "en": "When the screen is still, it does not use extra resources, and it also supports a high refresh rate."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "ブラウザ",
+              "vocabulary_ids": [
+                "browser"
+              ]
+            },
+            {
+              "text": "側",
+              "reading": "がわ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "カーソル",
+              "vocabulary_ids": [
+                "cursor"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "形",
+              "reading": "かたち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わせるようにしたので、"
+            },
+            {
+              "text": "操作",
+              "reading": "そうさ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "以前",
+              "reading": "いぜん"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "素直",
+              "reading": "すなお"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じられる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "因为让浏览器一侧对齐光标的形状，操作比以前更跟手。",
+            "en": "Because the browser side now matches the cursor shape, the operation feels more responsive than before."
+          },
+          "grammar_ids": [
+            "you-ni-suru",
+            "node"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "中国語",
+              "reading": "ちゅうごくご"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "入力",
+              "reading": "にゅうりょく"
+            },
+            {
+              "text": "では、"
+            },
+            {
+              "text": "変換",
+              "reading": "へんかん"
+            },
+            {
+              "text": "した"
+            },
+            {
+              "text": "文字",
+              "reading": "もじ"
+            },
+            {
+              "text": "をそのまま"
+            },
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れられ、"
+            },
+            {
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "指",
+              "reading": "ゆび"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "拡大",
+              "reading": "かくだい"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "縮小",
+              "reading": "しゅくしょう"
+            },
+            {
+              "text": "もできる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "输入中文时，可以把转换后的文字直接送上屏幕，也可以用两根手指放大或缩小。",
+            "en": "For Chinese input, converted characters can be entered directly onto the screen, and two fingers can also zoom in or out."
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "クリップボード",
+              "vocabulary_ids": [
+                "clipboard"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "双方向",
+              "reading": "そうほうこう",
+              "vocabulary_ids": [
+                "souhoukou"
+              ]
+            },
+            {
+              "text": "で、"
+            },
+            {
+              "text": "文字",
+              "reading": "もじ"
+            },
+            {
+              "text": "だけでなく、"
+            },
+            {
+              "text": "画像",
+              "reading": "がぞう"
+            },
+            {
+              "text": "、ファイル、"
+            },
+            {
+              "text": "書式",
+              "reading": "しょしき",
+              "vocabulary_ids": [
+                "shoshiki"
+              ]
+            },
+            {
+              "text": "のある"
+            },
+            {
+              "text": "文章",
+              "reading": "ぶんしょう"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "扱",
+              "reading": "あつか"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "剪贴板是双向的，不仅能处理文字，还能处理图片、文件和带格式的文本。",
+            "en": "The clipboard works in both directions and can handle not only text, but also images, files, and formatted text."
+          },
+          "grammar_ids": [
+            "dake-de-naku"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "ブラウザからLinuxの"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "へ、ファイルを"
+            },
+            {
+              "text": "直接",
+              "reading": "ちょくせつ"
+            },
+            {
+              "text": "ドラッグして"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "くこともできる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "也可以从浏览器把文件直接拖放到 Linux 窗口里。",
+            "en": "Files can also be dragged directly from the browser into a Linux window."
+          },
+          "grammar_ids": [
+            "koto-ga-dekiru"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きさはこれまでどおり"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さく、"
+            },
+            {
+              "text": "専用",
+              "reading": "せんよう"
+            },
+            {
+              "text": "のアプリは"
+            },
+            {
+              "text": "要",
+              "reading": "い"
+            },
+            {
+              "text": "らない。ブラウザを"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "けば、そのまま"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "体积仍和以前一样小，不需要专门的应用。打开浏览器就能直接使用。",
+            "en": "It is still as small as before, and no dedicated app is needed. If you open a browser, you can use it as it is."
+          },
+          "grammar_ids": [
+            "ba"
+          ]
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "細",
+              "reading": "こま"
+            },
+            {
+              "text": "かな"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "勝手",
+              "reading": "がって",
+              "vocabulary_ids": [
+                "tsukaigatte"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "直",
+              "reading": "なお"
+            },
+            {
+              "text": "していくと、"
+            },
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "触",
+              "reading": "さわ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "しずつ"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "馴染",
+              "reading": "なじ",
+              "vocabulary_ids": [
+                "najimu"
+              ]
+            },
+            {
+              "text": "んでいく。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一点点修正细小的使用体验，每天都会碰到的工具就会慢慢变得顺手。",
+            "en": "As small points of usability are fixed, a tool touched every day gradually comes to feel familiar in the hand."
+          },
+          "grammar_ids": [
+            "te-iku"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "今天是12月28日。把今天的工作写进日记。我把一直在维护的、面向 Linux X11 环境的远程桌面派生版本，完整同步到了上游的新版本。这次重点整理了在 X11 等环境中使用远程画面时的使用感受。画面静止时不会占用多余资源，同时也支持高刷新率显示。因为让浏览器一侧对齐光标的形状，操作比以前更跟手。输入中文时，可以把转换后的文字直接送上屏幕，也可以用两根手指放大或缩小。剪贴板是双向的，不仅能处理文字，还能处理图片、文件和带格式的文本。也可以从浏览器把文件直接拖放到 Linux 窗口里。体积仍和以前一样小，不需要专门的应用。打开浏览器就能直接使用。一点点修正细小的使用体验，每天都会碰到的工具就会慢慢变得顺手。",
+    "en": "Today is December 28. I will write down today’s work in my diary. I fully synchronized the remote-desktop fork I maintain for the Linux X11 environment with the new upstream release. This time, I focused on improving how it feels to use a remote screen on X11 and similar environments. When the screen is still, it does not use extra resources, and it also supports a high refresh rate. Because the browser side now matches the cursor shape, the operation feels more responsive than before. For Chinese input, converted characters can be entered directly onto the screen, and two fingers can also zoom in or out. The clipboard works in both directions and can handle not only text, but also images, files, and formatted text. Files can also be dragged directly from the browser into a Linux window. It is still as small as before, and no dedicated app is needed. If you open a browser, you can use it as it is. As small points of usability are fixed, a tool touched every day gradually comes to feel familiar in the hand."
+  },
+  "vocabulary": [
+    {
+      "id": "nikki",
+      "expression": "日記",
+      "reading": "にっき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "日记",
+        "en": "diary"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "作業",
+              "reading": "さぎょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "いておく。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把今天的工作写进日记。",
+            "en": "I write down today’s work in my diary."
+          }
+        }
+      ]
+    },
+    {
+      "id": "douki",
+      "expression": "同期",
+      "reading": "どうき",
+      "part_of_speech": [
+        "名詞",
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "同步",
+        "en": "synchronization"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "派生版",
+              "reading": "はせいばん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "上流",
+              "reading": "じょうりゅう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "版",
+              "reading": "ばん"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "同期",
+              "reading": "どうき"
+            },
+            {
+              "text": "する。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把派生版本同步到上游的新版本。",
+            "en": "Synchronize the fork with the new upstream release."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jouryuu",
+      "expression": "上流",
+      "reading": "じょうりゅう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "上游",
+        "en": "upstream"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "上流",
+              "reading": "じょうりゅう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "更新",
+              "reading": "こうしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "込",
+              "reading": "こ"
+            },
+            {
+              "text": "む。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "纳入上游的更新。",
+            "en": "Take in updates from upstream."
+          }
+        }
+      ]
+    },
+    {
+      "id": "haseihan",
+      "expression": "派生版",
+      "reading": "はせいばん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "派生版本；分支版本",
+        "en": "fork; derivative version"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "X11"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "けの"
+            },
+            {
+              "text": "派生版",
+              "reading": "はせいばん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れする。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "维护面向 X11 的派生版本。",
+            "en": "Maintain the fork intended for X11."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teire",
+      "expression": "手入れ",
+      "reading": "ていれ",
+      "part_of_speech": [
+        "名詞",
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "维护；照料",
+        "en": "maintenance; care"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れをする。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "维护每天使用的工具。",
+            "en": "Maintain a tool used every day."
+          }
+        }
+      ]
+    },
+    {
+      "id": "enkaku",
+      "expression": "遠隔",
+      "reading": "えんかく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "远程；远距离",
+        "en": "remote; distant"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "遠隔",
+              "reading": "えんかく"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "をブラウザで"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "る。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "用浏览器查看远程画面。",
+            "en": "View a remote screen in a browser."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tsukaigokochi",
+      "expression": "使い心地",
+      "reading": "つかいごこち",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "使用感受；用起来的感觉",
+        "en": "feel in use; usability"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "心地",
+              "reading": "ごこち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "整",
+              "reading": "ととの"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "改善画面的使用感受。",
+            "en": "Improve how the screen feels to use."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shigen",
+      "expression": "資源",
+      "reading": "しげん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "资源",
+        "en": "resources"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "止",
+              "reading": "と"
+            },
+            {
+              "text": "まっている"
+            },
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "余計",
+              "reading": "よけい"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "資源",
+              "reading": "しげん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "わない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "静止的画面不会占用多余资源。",
+            "en": "A still screen does not use extra resources."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hindo",
+      "expression": "頻度",
+      "reading": "ひんど",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "频率",
+        "en": "frequency"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "高",
+              "reading": "たか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "更新",
+              "reading": "こうしん"
+            },
+            {
+              "text": "頻度",
+              "reading": "ひんど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "表示",
+              "reading": "ひょうじ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "対応",
+              "reading": "たいおう"
+            },
+            {
+              "text": "する。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "支持高刷新频率的显示。",
+            "en": "Support display at a high refresh frequency."
+          }
+        }
+      ]
+    },
+    {
+      "id": "souhoukou",
+      "expression": "双方向",
+      "reading": "そうほうこう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "双向",
+        "en": "bidirectional; two-way"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "クリップボードは"
+            },
+            {
+              "text": "双方向",
+              "reading": "そうほうこう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "剪贴板可以双向使用。",
+            "en": "The clipboard can be used in both directions."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shoshiki",
+      "expression": "書式",
+      "reading": "しょしき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "格式；书写格式",
+        "en": "format; formatting"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "書式",
+              "reading": "しょしき"
+            },
+            {
+              "text": "のある"
+            },
+            {
+              "text": "文章",
+              "reading": "ぶんしょう"
+            },
+            {
+              "text": "をコピーする。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "复制带格式的文本。",
+            "en": "Copy formatted text."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tsukaigatte",
+      "expression": "使い勝手",
+      "reading": "つかいがって",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "使用便利程度；好不好用",
+        "en": "ease of use; usability"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "細",
+              "reading": "こま"
+            },
+            {
+              "text": "かな"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "勝手",
+              "reading": "がって"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "直",
+              "reading": "なお"
+            },
+            {
+              "text": "していく。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "逐步改进细小的使用便利性。",
+            "en": "Gradually fix small points of usability."
+          }
+        }
+      ]
+    },
+    {
+      "id": "najimu",
+      "expression": "馴染む",
+      "reading": "なじむ",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "熟悉；变得顺手",
+        "en": "to become familiar; to feel natural"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "触",
+              "reading": "さわ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "馴染",
+              "reading": "なじ"
+            },
+            {
+              "text": "む。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "每天都会用到的工具变得顺手。",
+            "en": "A tool used every day comes to feel familiar in the hand."
+          }
+        }
+      ]
+    },
+    {
+      "id": "remote-desktop",
+      "expression": "リモートデスクトップ",
+      "reading": "リモートデスクトップ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "远程桌面",
+        "en": "remote desktop"
+      },
+      "loanword": {
+        "japanese_reading": "リモートデスクトップ",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "remote desktop",
+        "explanation": {
+          "zh-Hans": "来自英语 remote desktop。",
+          "en": "From English “remote desktop”."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "リモートデスクトップで"
+            },
+            {
+              "text": "別",
+              "reading": "べつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "操作",
+              "reading": "そうさ"
+            },
+            {
+              "text": "する。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "用远程桌面操作另一处的画面。",
+            "en": "Operate another screen through a remote desktop."
+          }
+        }
+      ]
+    },
+    {
+      "id": "browser",
+      "expression": "ブラウザ",
+      "reading": "ブラウザ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "浏览器",
+        "en": "browser"
+      },
+      "loanword": {
+        "japanese_reading": "ブラウザ",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "browser",
+        "explanation": {
+          "zh-Hans": "来自英语 browser。",
+          "en": "From English “browser”."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "ブラウザを"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "けば、そのまま"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "打开浏览器就能直接使用。",
+            "en": "If you open a browser, you can use it as it is."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cursor",
+      "expression": "カーソル",
+      "reading": "カーソル",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "光标",
+        "en": "cursor"
+      },
+      "loanword": {
+        "japanese_reading": "カーソル",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "cursor",
+        "explanation": {
+          "zh-Hans": "来自英语 cursor。",
+          "en": "From English “cursor”."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "カーソルの"
+            },
+            {
+              "text": "形",
+              "reading": "かたち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "手元",
+              "reading": "てもと"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わせる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "让光标的形状与手边的一致。",
+            "en": "Match the cursor shape with the one at hand."
+          }
+        }
+      ]
+    },
+    {
+      "id": "clipboard",
+      "expression": "クリップボード",
+      "reading": "クリップボード",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "剪贴板",
+        "en": "clipboard"
+      },
+      "loanword": {
+        "japanese_reading": "クリップボード",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "clipboard",
+        "explanation": {
+          "zh-Hans": "来自英语 clipboard。",
+          "en": "From English “clipboard”."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "クリップボードに"
+            },
+            {
+              "text": "画像",
+              "reading": "がぞう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把图片放入剪贴板。",
+            "en": "Put an image on the clipboard."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-oku",
+      "pattern": "〜ておく",
+      "explanation": {
+        "zh-Hans": "表示为以后做准备而事先做某事，或把某种状态保持下去。",
+        "en": "Doing something in advance for later, or leaving a state as it is."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おく。",
+        "en": "Verb te-form + おく."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れないうちに"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "いておく。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "趁还没忘记，先把日记写下来。",
+            "en": "I write the diary down before I forget."
+          }
+        }
+      ]
+    },
+    {
+      "id": "you-ni-suru",
+      "pattern": "〜ようにする",
+      "explanation": {
+        "zh-Hans": "表示为了达到某种状态而设法做到，或有意识地采取某种做法。",
+        "en": "Making an effort so that something becomes the case, or deliberately arranging things that way."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形或ない形＋ようにする。",
+        "en": "Dictionary form or nai-form + ようにする."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "カーソルの"
+            },
+            {
+              "text": "形",
+              "reading": "かたち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わせるようにする。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "设法让光标的形状保持一致。",
+            "en": "Arrange things so that the cursor shape matches."
+          }
+        }
+      ]
+    },
+    {
+      "id": "node",
+      "pattern": "〜ので",
+      "explanation": {
+        "zh-Hans": "表示原因或理由，语气比「から」更客观、柔和。",
+        "en": "Gives a reason or cause, often more objective or softer than から."
+      },
+      "formation": {
+        "zh-Hans": "动词、形容词的普通形＋ので。名词和な形容词用「なので」。",
+        "en": "Plain form + ので. Nouns and na-adjectives use なので."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わせるようにしたので、"
+            },
+            {
+              "text": "操作",
+              "reading": "そうさ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "素直",
+              "reading": "すなお"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じられる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "因为设法对齐了，所以操作感觉更顺。",
+            "en": "Because it was arranged to match, the operation feels more natural."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dake-de-naku",
+      "pattern": "〜だけでなく",
+      "explanation": {
+        "zh-Hans": "表示不限于前者，后者也包括在内。",
+        "en": "Not only the former, but the latter as well."
+      },
+      "formation": {
+        "zh-Hans": "名词或动词普通形＋だけでなく。",
+        "en": "Noun or plain verb form + だけでなく."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "文字",
+              "reading": "もじ"
+            },
+            {
+              "text": "だけでなく、"
+            },
+            {
+              "text": "画像",
+              "reading": "がぞう"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "扱",
+              "reading": "あつか"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不仅能处理文字，也能处理图片。",
+            "en": "It can handle not only text, but images as well."
+          }
+        }
+      ]
+    },
+    {
+      "id": "koto-ga-dekiru",
+      "pattern": "〜ことができる",
+      "explanation": {
+        "zh-Hans": "表示能够做某事。",
+        "en": "Expresses that one can do something."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋ことができる。",
+        "en": "Dictionary form + ことができる."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "ファイルを"
+            },
+            {
+              "text": "直接",
+              "reading": "ちょくせつ"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "くこともできる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "也可以直接把文件放上去。",
+            "en": "It is also possible to place a file there directly."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ba",
+      "pattern": "〜ば",
+      "explanation": {
+        "zh-Hans": "表示假定条件：如果前项成立，后项就会成立。",
+        "en": "A conditional: if the first part holds, the second follows."
+      },
+      "formation": {
+        "zh-Hans": "动词ば形。",
+        "en": "Verb ba-form."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "ブラウザを"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "けば、そのまま"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "只要打开浏览器，就能直接使用。",
+            "en": "If you open a browser, you can use it as it is."
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-iku",
+      "pattern": "〜ていく",
+      "explanation": {
+        "zh-Hans": "表示动作或变化从现在开始继续下去，或逐渐发展。",
+        "en": "An action or change continuing from now on, or developing gradually."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋いく。",
+        "en": "Verb te-form + いく."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "勝手",
+              "reading": "がって"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "直",
+              "reading": "なお"
+            },
+            {
+              "text": "していく。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "逐步改进使用便利性。",
+            "en": "Keep improving the ease of use."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "基于作者2026年12月28日（Asia/Tokyo）发布的公开原创推文改写的日记；省略了项目名称、原作者账号和链接等细节。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-28",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}
