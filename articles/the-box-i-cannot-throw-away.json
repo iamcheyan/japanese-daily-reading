@@ -1,0 +1,1754 @@
+{
+  "schema_version": "1.0.0",
+  "id": "the-box-i-cannot-throw-away",
+  "category": "essay",
+  "date": "2026-12-27",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "捨",
+        "reading": "す"
+      },
+      {
+        "text": "て"
+      },
+      {
+        "text": "られ"
+      },
+      {
+        "text": "ない"
+      },
+      {
+        "text": "箱",
+        "reading": "はこ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "舍不得扔的箱子",
+      "en": "The Box I Cannot Throw Away"
+    }
+  },
+  "summary": {
+    "ja": "年末に部屋の隅の段ボール箱を開け、思い出のあるものと手放すべきものについて考える短い随筆。",
+    "zh-Hans": "年底打开房间角落的纸箱，思考哪些东西承载回忆、哪些该放手的一篇短随笔。",
+    "en": "A short essay about opening a cardboard box at year's end and thinking about what to keep and what to let go."
+  },
+  "level": "N3",
+  "topics": [
+    "年末",
+    "片付け",
+    "思い出"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "年末",
+              "reading": "ねんまつ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "部屋",
+              "reading": "へや"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "隅",
+              "reading": "すみ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "段",
+              "reading": "だん"
+            },
+            {
+              "text": "ボール"
+            },
+            {
+              "text": "箱",
+              "reading": "ばこ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なり"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一到年底，就会开始在意房间角落里的纸箱。",
+            "en": "As the year ends, I start noticing the cardboard box in the corner of the room."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "もう"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "わ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "ケーブル"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "わっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "越",
+              "reading": "こ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "とき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "そのまま"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "小物",
+              "reading": "こもの"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "眠",
+              "reading": "ねむ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "里面沉睡着不再使用的线缆、读完的书，还有搬家时直接塞进去的小物件。",
+            "en": "Inside lie cables I no longer use, books I have finished, and small items I packed away as they were when I moved."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "捨",
+              "reading": "す"
+            },
+            {
+              "text": "てよ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "ける"
+            },
+            {
+              "text": "のに"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "つい"
+            },
+            {
+              "text": "中身",
+              "reading": "なかみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "ずつ"
+            },
+            {
+              "text": "眺",
+              "reading": "なが"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "しまう"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明明想扔掉才打开，却忍不住一件一件地端详里面的东西。",
+            "en": "I open it meaning to throw things away, yet I end up looking through the contents one by one."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "もの"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "値段",
+              "reading": "ねだん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "測",
+              "reading": "はか"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "承载回忆的东西，无法用价格衡量。",
+            "en": "Things that hold memories cannot be measured by price."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "もらっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "旅行",
+              "reading": "りょこう"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "置物",
+              "reading": "おきもの"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "たび"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "景色",
+              "reading": "けしき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "せ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "くれる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "朋友送的信、旅行时买的小摆件，每次看到都会让我想起那天的景色。",
+            "en": "A letter from a friend or a small ornament bought on a trip brings back the scenery of that day whenever I see it."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "一方",
+              "reading": "いっぽう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "いつか"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おい"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "もの"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "たいてい"
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "年",
+              "reading": "ねん"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "わ"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "まま"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "另一方面，想着“也许哪天会用”而留下的东西，大多好几年都派不上用场。",
+            "en": "On the other hand, things I kept thinking I might use someday usually stay unused for years."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "今年",
+              "reading": "ことし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "迷",
+              "reading": "まよ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "もの"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "期限",
+              "reading": "きげん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今年，我决定给拿不定主意的东西定一个期限。",
+            "en": "This year, I decided to set a deadline for the things I cannot decide about."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "来年",
+              "reading": "らいねん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "年末",
+              "reading": "ねんまつ"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "度",
+              "reading": "ど"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "触",
+              "reading": "さわ"
+            },
+            {
+              "text": "ら"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "たら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "とき"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "手放",
+              "reading": "てばな"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果到明年年底一次都没碰过，到时就放手。",
+            "en": "If I have not touched them once by the end of next year, I will let them go then."
+          }
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "そう"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中身",
+              "reading": "なかみ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "軽",
+              "reading": "かる"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "光是这样决定，就觉得箱子里的东西变轻了一些。",
+            "en": "Just deciding that makes the contents of the box feel a little lighter."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "減",
+              "reading": "へ"
+            },
+            {
+              "text": "らす"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "そのもの"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "何",
+              "reading": "なに"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "知",
+              "reading": "し"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "重要的也许不是减少物品本身，而是知道自己想留下什么。",
+            "en": "What matters may not be reducing things itself, but knowing what I want to keep."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "一到年底，就会开始在意房间角落里的纸箱。里面沉睡着不再使用的线缆、读完的书，还有搬家时直接塞进去的小物件。明明想扔掉才打开，却忍不住一件一件地端详里面的东西。承载回忆的东西，无法用价格衡量。朋友送的信、旅行时买的小摆件，每次看到都会让我想起那天的景色。另一方面，想着“也许哪天会用”而留下的东西，大多好几年都派不上用场。今年，我决定给拿不定主意的东西定一个期限。如果到明年年底一次都没碰过，到时就放手。光是这样决定，就觉得箱子里的东西变轻了一些。重要的也许不是减少物品本身，而是知道自己想留下什么。",
+    "en": "As the year ends, I start noticing the cardboard box in the corner of the room. Inside lie cables I no longer use, books I have finished, and small items I packed away as they were when I moved. I open it meaning to throw things away, yet I end up looking through the contents one by one. Things that hold memories cannot be measured by price. A letter from a friend or a small ornament bought on a trip brings back the scenery of that day whenever I see it. On the other hand, things I kept thinking I might use someday usually stay unused for years. This year, I decided to set a deadline for the things I cannot decide about. If I have not touched them once by the end of next year, I will let them go then. Just deciding that makes the contents of the box feel a little lighter. What matters may not be reducing things itself, but knowing what I want to keep."
+  },
+  "vocabulary": [
+    {
+      "id": "nenmatsu",
+      "expression": "年末",
+      "reading": "ねんまつ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "年底；年末",
+        "en": "the end of the year"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "年末",
+              "reading": "ねんまつ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "忙",
+              "reading": "いそが"
+            },
+            {
+              "text": "しく"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "年底会变得忙碌。",
+            "en": "Things get busy at the end of the year."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sumi",
+      "expression": "隅",
+      "reading": "すみ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "角落",
+        "en": "corner"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "部屋",
+              "reading": "へや"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "隅",
+              "reading": "すみ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "房间角落里有个箱子。",
+            "en": "There is a box in the corner of the room."
+          }
+        }
+      ]
+    },
+    {
+      "id": "komono",
+      "expression": "小物",
+      "reading": "こもの",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "小物件；小东西",
+        "en": "small items"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "小物",
+              "reading": "こもの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "まとめ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把小物件收进了箱子里。",
+            "en": "I gathered the small items into a box."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nakami",
+      "expression": "中身",
+      "reading": "なかみ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "里面的东西；内容",
+        "en": "contents"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中身",
+              "reading": "なかみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "确认了箱子里的东西。",
+            "en": "I checked the contents of the box."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nagameru",
+      "expression": "眺める",
+      "reading": "ながめる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "眺望；端详",
+        "en": "to gaze at; to look over"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "海",
+              "reading": "うみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "眺",
+              "reading": "なが"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "从窗户眺望大海。",
+            "en": "I gaze at the sea from the window."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nedan",
+      "expression": "値段",
+      "reading": "ねだん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "价格",
+        "en": "price"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "値段",
+              "reading": "ねだん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "いくら"
+            },
+            {
+              "text": "です"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这本书多少钱？",
+            "en": "How much is this book?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hakaru",
+      "expression": "測る",
+      "reading": "はかる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "测量；衡量",
+        "en": "to measure"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "長",
+              "reading": "なが"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "測",
+              "reading": "はか"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "量长度。",
+            "en": "I measure the length."
+          }
+        }
+      ]
+    },
+    {
+      "id": "okimono",
+      "expression": "置物",
+      "reading": "おきもの",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "摆件；装饰品",
+        "en": "ornament"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "棚",
+              "reading": "たな"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "置物",
+              "reading": "おきもの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "飾",
+              "reading": "かざ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在架子上摆了小摆件。",
+            "en": "I placed a small ornament on the shelf."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kigen",
+      "expression": "期限",
+      "reading": "きげん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "期限",
+        "en": "deadline; time limit"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "期限",
+              "reading": "きげん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "進",
+              "reading": "すす"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "定好期限再推进。",
+            "en": "We set a deadline and proceed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tebanasu",
+      "expression": "手放す",
+      "reading": "てばなす",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "放手；舍弃",
+        "en": "to let go of"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "手放",
+              "reading": "てばな"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把旧书处理掉了。",
+            "en": "I let go of my old books."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "noni",
+      "pattern": "〜のに",
+      "explanation": {
+        "zh-Hans": "表示逆接：明明……却……，常带意外或不满的语气。",
+        "en": "Expresses contrast: even though, despite; often with surprise or dissatisfaction."
+      },
+      "formation": {
+        "zh-Hans": "动词、形容词普通形＋のに；名词、な形容词＋なのに。",
+        "en": "Plain form + のに; nouns and na-adjectives take なのに."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "起",
+              "reading": "お"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "のに"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "遅",
+              "reading": "おく"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明明早起了，却没赶上电车。",
+            "en": "Even though I got up early, I missed the train."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tabi-ni",
+      "pattern": "〜たびに",
+      "explanation": {
+        "zh-Hans": "表示每当做某事时，总是发生后面的事。",
+        "en": "Whenever something happens, the following always happens."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋たびに；名词＋のたびに。",
+        "en": "Dictionary form + たびに; noun + のたびに."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "曲",
+              "reading": "きょく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "たび"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "学生",
+              "reading": "がくせい"
+            },
+            {
+              "text": "時代",
+              "reading": "じだい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "每次听这首歌，就会想起学生时代。",
+            "en": "Whenever I hear this song, I remember my student days."
+          }
+        }
+      ]
+    },
+    {
+      "id": "koto-ni-suru",
+      "pattern": "〜ことにする",
+      "explanation": {
+        "zh-Hans": "表示自己决定做某事。",
+        "en": "Expresses one's own decision to do something."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形・ない形＋ことにする。",
+        "en": "Dictionary or nai form + ことにする."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "寝",
+              "reading": "ね"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我决定从明天开始早睡。",
+            "en": "I decided to go to bed early from tomorrow."
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-dewa-naku",
+      "pattern": "〜のではなく",
+      "explanation": {
+        "zh-Hans": "表示不是前者，而是后者，用于纠正或强调。",
+        "en": "Not the former, but the latter; used for correction or emphasis."
+      },
+      "formation": {
+        "zh-Hans": "名词・普通形＋のではなく、〜。",
+        "en": "Noun or plain form + のではなく, followed by the alternative."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "大事",
+              "reading": "だいじ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "速",
+              "reading": "はや"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "正確",
+              "reading": "せいかく"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "重要的不是速度，而是准确。",
+            "en": "What matters is not speed but accuracy."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "自行创作的随笔，未使用聊天内容。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-27",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}
