@@ -1,0 +1,2981 @@
+{
+  "schema_version": "1.0.0",
+  "id": "remembering-a-quick-response",
+  "date": "2026-12-29",
+  "category": "diary",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "理由",
+        "reading": "りゆう"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "わから"
+      },
+      {
+        "text": "ない"
+      },
+      {
+        "text": "軽快",
+        "reading": "けいかい",
+        "vocabulary_ids": [
+          "keikai"
+        ]
+      },
+      {
+        "text": "さ"
+      },
+      {
+        "text": "を"
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "い"
+      },
+      {
+        "text": "出",
+        "reading": "だ"
+      },
+      {
+        "text": "し"
+      },
+      {
+        "text": "て"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "想起那种说不清原因的轻快感",
+      "en": "Remembering a lightness I couldn't explain"
+    }
+  },
+  "summary": {
+    "ja": "以前、十二月二十二日にある道具を試したときのことを思い出した。理由はわからないまま感じた軽快さと、道具を使った瞬間の心地よさについて振り返る。",
+    "zh-Hans": "想起了以前12月22日试用某个工具时的事。回顾了当时说不清原因却感受到的轻快感，以及使用工具那一瞬间的舒畅感。",
+    "en": "I remembered trying out a certain tool back on December 22. I look back on the lightness I felt without knowing why, and on the pleasant feeling of using the tool."
+  },
+  "level": "N3",
+  "topics": [
+    "回忆",
+    "道具",
+    "テクノロジー",
+    "日常"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "以前",
+              "reading": "いぜん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "二十二日",
+              "reading": "にじゅうににち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ",
+              "vocabulary_ids": [
+                "dougu"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "試",
+              "reading": "ため",
+              "vocabulary_ids": [
+                "tamesu"
+              ]
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "とき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我想起以前，12月22日试过某个工具时的情景。",
+            "en": "I remembered the time, back on December 22, when I tried out a certain tool."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ",
+              "vocabulary_ids": [
+                "dougu"
+              ]
+            },
+            {
+              "text": "について"
+            },
+            {
+              "text": "最初",
+              "reading": "さいしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "とにかく",
+              "vocabulary_ids": [
+                "tonikaku"
+              ]
+            },
+            {
+              "text": "速",
+              "reading": "はや"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "という"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "对于那个工具，我最初的感受就是，它实在太快了。",
+            "en": "My first impression of that tool was simply that it was extremely fast."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "よく"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "刃物",
+              "reading": "はもの"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "一気",
+              "reading": "いっき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "心地",
+              "reading": "ここち",
+              "vocabulary_ids": [
+                "kokochiyoi"
+              ]
+            },
+            {
+              "text": "よ"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "あっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "なぜ"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "わから"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "有一种像用锋利的刀一下子切开东西那样的舒畅感，但为什么会有这种感觉，我自己也说不清。",
+            "en": "There was a pleasant feeling, like cutting through something in one stroke with a sharp blade, but I couldn't tell myself why I felt that way."
+          },
+          "grammar_ids": [
+            "you-na"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "道具",
+              "reading": "どうぐ",
+              "vocabulary_ids": [
+                "dougu"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "選",
+              "reading": "えら"
+            },
+            {
+              "text": "ぶ"
+            },
+            {
+              "text": "とき"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "機能",
+              "reading": "きのう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "測定",
+              "reading": "そくてい"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "数値",
+              "reading": "すうち"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "わかり"
+            },
+            {
+              "text": "やすい"
+            },
+            {
+              "text": "手",
+              "reading": "て",
+              "vocabulary_ids": [
+                "tegakari"
+              ]
+            },
+            {
+              "text": "がかり"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "选择工具时，功能的多寡和测得的数值是容易理解的参考。",
+            "en": "When choosing a tool, the number of features and measured figures provide easy-to-understand clues."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "けれども"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "瞬間",
+              "reading": "しゅんかん",
+              "vocabulary_ids": [
+                "shunkan"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "伝",
+              "reading": "つた"
+            },
+            {
+              "text": "わる"
+            },
+            {
+              "text": "軽快",
+              "reading": "けいかい",
+              "vocabulary_ids": [
+                "keikai"
+              ]
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "必",
+              "reading": "かなら"
+            },
+            {
+              "text": "ずしも"
+            },
+            {
+              "text": "そうした"
+            },
+            {
+              "text": "指標",
+              "reading": "しひょう",
+              "vocabulary_ids": [
+                "shihyou"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "表",
+              "reading": "あらわ"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "然而，使用那一瞬间感受到的轻快感，并不一定会体现在这些指标上。",
+            "en": "However, the sense of lightness conveyed the moment you use something does not necessarily show up in such indicators."
+          },
+          "grammar_ids": [
+            "hissu-wake"
+          ]
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "操作",
+              "reading": "そうさ",
+              "vocabulary_ids": [
+                "sousa"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "結果",
+              "reading": "けっか"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "現",
+              "reading": "あらわ"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "間",
+              "reading": "ま"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ほとんど"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "られ"
+            },
+            {
+              "text": "なけれ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ストレス",
+              "vocabulary_ids": [
+                "sutoresu"
+              ]
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さい"
+            },
+            {
+              "text": "だろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果几乎感觉不到从操作到结果出现之间的间隔，压力大概也会比较小吧。",
+            "en": "If you barely notice any interval between performing an action and seeing the result, the stress is probably smaller too."
+          },
+          "grammar_ids": [
+            "te-kara",
+            "ba",
+            "darou"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "もちろん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "最初",
+              "reading": "さいしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "受",
+              "reading": "う"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "印象",
+              "reading": "いんしょう",
+              "vocabulary_ids": [
+                "inshou"
+              ]
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ",
+              "vocabulary_ids": [
+                "dougu"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "すべて"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "まる"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "当然，一个工具的全部价值，并不会仅由最初的印象决定。",
+            "en": "Of course, the first impression alone does not determine everything about a tool."
+          },
+          "grammar_ids": [
+            "wake-dewa-nai"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "長",
+              "reading": "なが"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "不便",
+              "reading": "ふべん"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "点",
+              "reading": "てん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づく"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "あれ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "速",
+              "reading": "はや"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "当",
+              "reading": "あ",
+              "vocabulary_ids": [
+                "atarimae"
+              ]
+            },
+            {
+              "text": "たり"
+            },
+            {
+              "text": "前",
+              "reading": "まえ",
+              "vocabulary_ids": [
+                "atarimae"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "意識",
+              "reading": "いしき"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "长期使用之后，既可能发现不便之处，也可能因为速度变得理所当然而不再留意。",
+            "en": "With long use, you may notice inconveniences, or the speed may become so normal that you stop being aware of it."
+          },
+          "grammar_ids": [
+            "mo-areba",
+            "ba"
+          ]
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "それでも"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "理由",
+              "reading": "りゆう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "説明",
+              "reading": "せつめい"
+            },
+            {
+              "text": "でき"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "まま"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "よい"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "あの"
+            },
+            {
+              "text": "瞬間",
+              "reading": "しゅんかん",
+              "vocabulary_ids": [
+                "shunkan"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "今",
+              "reading": "いま"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "鮮明",
+              "reading": "せんめい",
+              "vocabulary_ids": [
+                "senmei"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即便如此，那个说不出理由却感到心情舒畅的瞬间，如今依然清晰地留在记忆中。",
+            "en": "Even so, that moment when I felt a pleasure I couldn't explain remains vivid in my memory."
+          },
+          "grammar_ids": [
+            "mama"
+          ]
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "便利",
+              "reading": "べんり"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "ずつ"
+            },
+            {
+              "text": "分析",
+              "reading": "ぶんせき"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "くらい"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "そうした"
+            },
+            {
+              "text": "素直",
+              "reading": "すなお",
+              "vocabulary_ids": [
+                "sunao"
+              ]
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "感覚",
+              "reading": "かんかく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "よい"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我觉得，珍惜这种直接的感受，和逐一分析便利之处同样重要。",
+            "en": "I think it is just as worthwhile to value such straightforward feelings as it is to analyze convenience one aspect at a time."
+          },
+          "grammar_ids": [
+            "to-onaji-kurai"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "我想起以前，12月22日试过某个工具时的情景。对于那个工具，我最初的感受就是，它实在太快了。有一种像用锋利的刀一下子切开东西那样的舒畅感，但为什么会有这种感觉，我自己也说不清。\n\n选择工具时，功能的多寡和测得的数值是容易理解的参考。然而，使用那一瞬间感受到的轻快感，并不一定会体现在这些指标上。如果几乎感觉不到从操作到结果出现之间的间隔，压力大概也会比较小吧。\n\n当然，一个工具的全部价值，并不会仅由最初的印象决定。长期使用之后，既可能发现不便之处，也可能因为速度变得理所当然而不再留意。即便如此，那个说不出理由却感到心情舒畅的瞬间，如今依然清晰地留在记忆中。我觉得，珍惜这种直接的感受，和逐一分析便利之处同样重要。",
+    "en": "I remembered the time, back on December 22, when I tried out a certain tool. My first impression of that tool was simply that it was extremely fast. There was a pleasant feeling, like cutting through something in one stroke with a sharp blade, but I couldn't tell myself why I felt that way.\n\nWhen choosing a tool, the number of features and measured figures provide easy-to-understand clues. However, the sense of lightness conveyed the moment you use something does not necessarily show up in such indicators. If you barely notice any interval between performing an action and seeing the result, the stress is probably smaller too.\n\nOf course, the first impression alone does not determine everything about a tool. With long use, you may notice inconveniences, or the speed may become so normal that you stop being aware of it. Even so, that moment when I felt a pleasure I couldn't explain remains vivid in my memory. I think it is just as worthwhile to value such straightforward feelings as it is to analyze convenience one aspect at a time."
+  },
+  "vocabulary": [
+    {
+      "id": "dougu",
+      "expression": "道具",
+      "reading": "どうぐ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "工具；用具",
+        "en": "tool; implement"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "欠",
+              "reading": "か"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "せ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这个工具是做菜时必不可少的。",
+            "en": "This tool is indispensable for cooking."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "tamesu",
+      "expression": "試す",
+      "reading": "ためす",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "尝试；试用",
+        "en": "to try; to test"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "購入",
+              "reading": "こうにゅう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "実際",
+              "reading": "じっさい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "試",
+              "reading": "ため"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "购买之前，我想实际试一试。",
+            "en": "I would like to actually try it before buying it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tonikaku",
+      "expression": "とにかく",
+      "reading": "とにかく",
+      "part_of_speech": [
+        "副詞"
+      ],
+      "meanings": {
+        "zh-Hans": "总之；无论如何",
+        "en": "anyhow; in any case; extremely"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "詳",
+              "reading": "くわ"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "ので"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "とにかく"
+            },
+            {
+              "text": "出発",
+              "reading": "しゅっぱつ"
+            },
+            {
+              "text": "しよ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "详细情况之后再说，总之先出发吧。",
+            "en": "I'll tell you the details later, so let's just set off."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kokochiyoi",
+      "expression": "心地よい",
+      "reading": "ここちよい",
+      "part_of_speech": [
+        "い形容詞"
+      ],
+      "meanings": {
+        "zh-Hans": "舒适的；令人愉快的",
+        "en": "pleasant; comfortable"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "心地",
+              "reading": "ここち"
+            },
+            {
+              "text": "よい"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一阵舒适的风从窗户吹了进来。",
+            "en": "A pleasant breeze came in through the window."
+          }
+        }
+      ],
+      "usage_notes": {
+        "zh-Hans": "「心地よい」的词尾「い」换成「さ」，变成名词「心地よさ」，表示舒适、愉快的程度或感觉。",
+        "en": "Replacing the final い of 心地よい with さ forms the noun 心地よさ, the degree or quality of feeling pleasant."
+      }
+    },
+    {
+      "id": "tegakari",
+      "expression": "手がかり",
+      "reading": "てがかり",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "线索；依据",
+        "en": "clue; lead"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "メモ",
+              "vocabulary_ids": [
+                "memo"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "問題",
+              "reading": "もんだい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "解決",
+              "reading": "かいけつ"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "がかり"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "留下的便条成了解决问题的线索。",
+            "en": "The note that was left behind became a clue to solving the problem."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shunkan",
+      "expression": "瞬間",
+      "reading": "しゅんかん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "瞬间",
+        "en": "moment; instant"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "ドア",
+              "vocabulary_ids": [
+                "doa"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "瞬間",
+              "reading": "しゅんかん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "冷",
+              "reading": "つめ"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "打开门的那一瞬间，冷空气涌了进来。",
+            "en": "The moment I opened the door, cold air came in."
+          }
+        }
+      ]
+    },
+    {
+      "id": "keikai",
+      "expression": "軽快",
+      "reading": "けいかい",
+      "part_of_speech": [
+        "な形容詞",
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "轻快的；敏捷的",
+        "en": "light; brisk; nimble"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "アプリ",
+              "vocabulary_ids": [
+                "appu"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "動作",
+              "reading": "どうさ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "軽快",
+              "reading": "けいかい"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这个应用运行起来很轻快。",
+            "en": "This app runs quickly and smoothly."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shihyou",
+      "expression": "指標",
+      "reading": "しひょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "指标",
+        "en": "indicator; index"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "売上",
+              "reading": "うりあげ"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "満足度",
+              "reading": "まんぞくど"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "測",
+              "reading": "はか"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "指標",
+              "reading": "しひょう"
+            },
+            {
+              "text": "として"
+            },
+            {
+              "text": "不十分",
+              "reading": "ふじゅうぶん"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "仅凭销售额，不足以作为衡量满意度的指标。",
+            "en": "Sales figures alone are not a sufficient indicator for measuring satisfaction."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sousa",
+      "expression": "操作",
+      "reading": "そうさ",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "操作",
+        "en": "operation; control"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "機械",
+              "reading": "きかい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "操作",
+              "reading": "そうさ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "同僚",
+              "reading": "どうりょう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "教",
+              "reading": "おし"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "もらっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我请同事教了我新机器的操作方法。",
+            "en": "A colleague taught me how to operate the new machine."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sutoresu",
+      "expression": "ストレス",
+      "reading": "ストレス",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "压力；精神负担",
+        "en": "stress"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "重",
+              "reading": "かさ"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "ストレス",
+              "vocabulary_ids": [
+                "sutoresu"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使是短暂的等待，累积起来也会变成压力。",
+            "en": "Even short waits become stressful when they add up."
+          }
+        }
+      ],
+      "loanword": {
+        "japanese_reading": "ストレス",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "stress",
+        "source_pronunciation_ipa": "/stres/",
+        "explanation": {
+          "zh-Hans": "来自英语 stress，在本文中指心理上的压力或紧张。",
+          "en": "From English stress; here it refers to mental pressure or tension."
+        }
+      }
+    },
+    {
+      "id": "inshou",
+      "expression": "印象",
+      "reading": "いんしょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "印象",
+        "en": "impression"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "方",
+              "reading": "かた"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "印象",
+              "reading": "いんしょう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那平静的说话方式给我留下了印象。",
+            "en": "The calm way of speaking remains in my memory."
+          }
+        }
+      ]
+    },
+    {
+      "id": "atarimae",
+      "expression": "当たり前",
+      "reading": "あたりまえ",
+      "part_of_speech": [
+        "な形容詞",
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "理所当然；自然",
+        "en": "natural; taken for granted"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "約束",
+              "reading": "やくそく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "守",
+              "reading": "まも"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "当",
+              "reading": "あ"
+            },
+            {
+              "text": "たり"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "遵守约定是理所当然的。",
+            "en": "Keeping a promise is only natural."
+          }
+        }
+      ]
+    },
+    {
+      "id": "senmei",
+      "expression": "鮮明",
+      "reading": "せんめい",
+      "part_of_speech": [
+        "な形容詞"
+      ],
+      "meanings": {
+        "zh-Hans": "鲜明的；清晰的",
+        "en": "vivid; clear"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "初",
+              "reading": "はじ"
+            },
+            {
+              "text": "めて"
+            },
+            {
+              "text": "海",
+              "reading": "うみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "今",
+              "reading": "いま"
+            },
+            {
+              "text": "でも"
+            },
+            {
+              "text": "鮮明",
+              "reading": "せんめい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "覚",
+              "reading": "おぼ"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "第一次看到大海那天的事，我至今仍记得很清楚。",
+            "en": "I still vividly remember the day I first saw the sea."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sunao",
+      "expression": "素直",
+      "reading": "すなお",
+      "part_of_speech": [
+        "な形容詞"
+      ],
+      "meanings": {
+        "zh-Hans": "坦率的；直接的；不加修饰的",
+        "en": "honest; straightforward; candid"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "相手",
+              "reading": "あいて"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "助言",
+              "reading": "じょげん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "素直",
+              "reading": "すなお"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "受",
+              "reading": "う"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我坦然接受了对方的建议。",
+            "en": "I accepted the other person's advice with an open mind."
+          }
+        }
+      ]
+    },
+    {
+      "id": "appu",
+      "expression": "アプリ",
+      "reading": "アプリ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "应用软件；应用程序",
+        "en": "app; application"
+      },
+      "usage_notes": {
+        "zh-Hans": "「アプリケーション」的缩略形式。",
+        "en": "Shortened form of アプリケーション."
+      },
+      "loanword": {
+        "japanese_reading": "アプリ",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "application",
+        "source_pronunciation_ipa": "/ˌæplɪˈkeɪʃən/",
+        "explanation": {
+          "zh-Hans": "「アプリケーション」来自英语 application，アプリ是其日语中的常用缩略形式。",
+          "en": "アプリケーション comes from English application; アプリ is its common abbreviated form in Japanese."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "アプリ",
+              "vocabulary_ids": [
+                "appu"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "説明",
+              "reading": "せつめい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "ま"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这个应用不看说明也能使用。",
+            "en": "You can use this app without reading the instructions."
+          }
+        }
+      ]
+    },
+    {
+      "id": "memo",
+      "expression": "メモ",
+      "reading": "メモ",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "便条；记录；做笔记",
+        "en": "memo; note; to make a note"
+      },
+      "loanword": {
+        "japanese_reading": "メモ",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "memo",
+        "source_pronunciation_ipa": "/ˈmemoʊ/",
+        "explanation": {
+          "zh-Hans": "来自英语 memo（memorandum 的缩略），指简短的记录。",
+          "en": "From English memo, short for memorandum; a brief written note."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づい"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "メモ",
+              "vocabulary_ids": [
+                "memo"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おく"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把注意到的事情记在笔记里。",
+            "en": "I jot down what I notice in a memo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "doa",
+      "expression": "ドア",
+      "reading": "ドア",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "门",
+        "en": "door"
+      },
+      "loanword": {
+        "japanese_reading": "ドア",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "door",
+        "source_pronunciation_ipa": "/dɔːr/",
+        "explanation": {
+          "zh-Hans": "来自英语 door，指建筑物或房间的门。",
+          "en": "From English door; the door of a building or room."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "玄関",
+              "reading": "げんかん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ドア",
+              "vocabulary_ids": [
+                "doa"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "閉",
+              "reading": "し"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "鍵",
+              "reading": "かぎ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "かけ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "关上玄关的门，锁上了锁。",
+            "en": "I closed the front door and locked it."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "you-na",
+      "pattern": "〜ような",
+      "explanation": {
+        "zh-Hans": "接在用言连体形后，表示比喻或类似的样子。本文把操作时的感受比作利落切开东西的感觉。",
+        "en": "Attached to the attributive form, it expresses a simile or resemblance. Here it compares the feeling of using the tool to cutting something cleanly."
+      },
+      "formation": {
+        "zh-Hans": "动词连体形＋ような；名词＋のような。",
+        "en": "Attributive verb + ような; noun + のような."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "夢",
+              "reading": "ゆめ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "不思議",
+              "reading": "ふしぎ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "景色",
+              "reading": "けしき"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那是一片不可思议的景色，仿佛置身梦中。",
+            "en": "It was a strange scene, as if I were dreaming."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hissu-wake",
+      "pattern": "必ずしも〜わけではない",
+      "explanation": {
+        "zh-Hans": "与否定形式呼应，表示部分否定，即“未必、不一定”。",
+        "en": "Used with a negative ending, it forms a partial negation: “not necessarily” or “not always.”"
+      },
+      "formation": {
+        "zh-Hans": "必ずしも＋动词・い形容词普通形／名词・な形容词＋な／である＋わけではない。",
+        "en": "必ずしも + plain verb or i-adjective / noun or na-adjective + な or である + わけではない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "値段",
+              "reading": "ねだん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "高",
+              "reading": "たか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "もの"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "必",
+              "reading": "かなら"
+            },
+            {
+              "text": "ずしも"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "价格高的东西不一定适合自己。",
+            "en": "Expensive things are not necessarily right for you."
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-kara",
+      "pattern": "〜てから〜まで",
+      "explanation": {
+        "zh-Hans": "表示时间范围，从某个动作完成之后，一直到另一个事件发生。",
+        "en": "Marks a span of time beginning after one action and continuing until another event."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋から＋动词辞书形／名词＋まで。",
+        "en": "Verb te-form + から + dictionary-form verb or noun + まで."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "注文",
+              "reading": "ちゅうもん"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "眺",
+              "reading": "なが"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "从点餐到饭菜上来，我一直望着窗外。",
+            "en": "From the time I ordered until the food arrived, I was looking out the window."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ba",
+      "pattern": "〜ば",
+      "explanation": {
+        "zh-Hans": "动词或形容词的假定形，表示假设或一般条件。本文的「感じられなければ」意为“如果感觉不到”。",
+        "en": "The conditional form of a verb or adjective expresses a hypothetical or general condition. 感じられなければ in the text means “if one cannot feel.”"
+      },
+      "formation": {
+        "zh-Hans": "五段动词把词尾改成え段＋ば（一段动词去る加れば）；ない→なければ；い形容词去い加ければ。",
+        "en": "Godan verb: e-row + ば; ichidan verb: drop る and add れば; ない → なければ; i-adjective: drop い and add ければ."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "あれ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "もう"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "ゆっくり"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果有时间，我想再慢慢走一会儿。",
+            "en": "If I have time, I would like to walk a little more slowly."
+          }
+        }
+      ]
+    },
+    {
+      "id": "darou",
+      "pattern": "〜だろう",
+      "explanation": {
+        "zh-Hans": "表示说话人的推测或判断。",
+        "en": "Expresses the speaker's conjecture or judgment."
+      },
+      "formation": {
+        "zh-Hans": "动词・い形容词普通形＋だろう；名词・な形容词词干＋だろう。",
+        "en": "Plain verb or i-adjective + だろう; noun or na-adjective stem + だろう."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "降",
+              "reading": "ふ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "だろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明天从早上开始大概会下雨。",
+            "en": "It will probably rain from the morning tomorrow."
+          }
+        }
+      ]
+    },
+    {
+      "id": "wake-dewa-nai",
+      "pattern": "〜わけではない",
+      "explanation": {
+        "zh-Hans": "表示部分否定，即并非某种情况完全成立，避免下过于绝对的结论。",
+        "en": "A partial negative meaning “it is not the case that…”; used to avoid an overly absolute conclusion."
+      },
+      "formation": {
+        "zh-Hans": "动词・い形容词普通形＋わけではない；名词＋な／である＋わけではない；な形容词＋な＋わけではない。",
+        "en": "Plain verb or i-adjective + わけではない; noun + な or である + わけではない; na-adjective + な + わけではない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "忙",
+              "reading": "いそが"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "いっ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "休",
+              "reading": "やす"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽说很忙，但也不是不能休息。",
+            "en": "Just because I'm busy doesn't mean I can't take a rest."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mo-areba",
+      "pattern": "〜こともあれば、〜こともある",
+      "explanation": {
+        "zh-Hans": "列举两种并存的可能性，表示“既有……的情况，也有……的情况”。",
+        "en": "Lists two possible cases that coexist: “there are times when…, and there are also times when…”"
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋こともあれば＋动词辞书形＋こともある。",
+        "en": "Dictionary-form verb + こともあれば + dictionary-form verb + こともある."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "あれ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "有时坐电车去，有时走着去。",
+            "en": "Sometimes I go by train, and sometimes I go on foot."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "pattern": "〜まま",
+      "explanation": {
+        "zh-Hans": "表示保持原来的状态不变，在该状态下进行另一动作或处于另一状态。",
+        "en": "Indicates that an existing state remains unchanged while another action or state occurs."
+      },
+      "formation": {
+        "zh-Hans": "动词た形／ない形＋まま；名词＋のまま。",
+        "en": "Verb た-form or ない-form + まま; noun + のまま."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電気",
+              "reading": "でんき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "つけ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "まま"
+            },
+            {
+              "text": "寝",
+              "reading": "ね"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "しまっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我忘了关灯就睡着了。",
+            "en": "I fell asleep with the light still on."
+          }
+        }
+      ]
+    },
+    {
+      "id": "to-onaji-kurai",
+      "pattern": "Aと同じくらいB",
+      "explanation": {
+        "zh-Hans": "表示B与A程度大致相同。",
+        "en": "Indicates that B is roughly equal to A in degree."
+      },
+      "formation": {
+        "zh-Hans": "名词＋と同じくらい；动词辞书形可加こと名词化。",
+        "en": "Noun + と同じくらい; a dictionary-form verb can be nominalized with こと."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "兄",
+              "reading": "あに"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "くらい"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "弟",
+              "reading": "おとうと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "背",
+              "reading": "せ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "高",
+              "reading": "たか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "弟弟和哥哥一样高。",
+            "en": "The younger brother is about as tall as the older brother."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "基于作者2026年12月22日（Asia/Tokyo）发布的公开原创推文改写的回忆短文；省略了产品名称等细节。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-29",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}
