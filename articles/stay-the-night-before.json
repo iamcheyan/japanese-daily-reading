@@ -1,0 +1,2134 @@
+{
+  "schema_version": "1.0.0",
+  "id": "stay-the-night-before",
+  "category": "conversation",
+  "date": "2026-12-28",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "前泊",
+        "reading": "ぜんはく",
+        "vocabulary_ids": [
+          "zenpaku"
+        ]
+      },
+      {
+        "text": "する"
+      },
+      {
+        "text": "か"
+      },
+      {
+        "text": "、"
+      },
+      {
+        "text": "朝",
+        "reading": "あさ"
+      },
+      {
+        "text": "出",
+        "reading": "で"
+      },
+      {
+        "text": "る"
+      },
+      {
+        "text": "か"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "提前住一晚，还是早上出发",
+      "en": "Stay the Night Before, or Leave in the Morning"
+    }
+  },
+  "summary": {
+    "ja": "朝早い飛行機に乗る前に、前泊するか始発で向かうかを友人同士で話し合う会話。",
+    "zh-Hans": "在搭乘清晨航班之前，朋友之间商量是提前住一晚还是坐首班车出发的对话。",
+    "en": "A conversation between friends deciding whether to stay near the airport the night before an early flight or take the first train."
+  },
+  "level": "N3",
+  "topics": [
+    "旅行",
+    "空港",
+    "会話"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "飛行機",
+              "reading": "ひこうき"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "よ"
+            },
+            {
+              "text": "ね"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "空港",
+              "reading": "くうこう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "前泊",
+              "reading": "ぜんはく",
+              "vocabulary_ids": [
+                "zenpaku"
+              ]
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "つもり"
+            },
+            {
+              "text": "？"
+            },
+            {
+              "text": "」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“明天的飞机很早吧？你打算在机场附近提前住一晚吗？”",
+            "en": "\"Tomorrow's flight is early, isn't it? Are you planning to stay near the airport tonight?\""
+          },
+          "speaker": "友人A"
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "迷",
+              "reading": "まよ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "始発",
+              "reading": "しはつ",
+              "vocabulary_ids": [
+                "shihatsu"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "間",
+              "reading": "ま"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "はず"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "けど"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "乗",
+              "reading": "の",
+              "vocabulary_ids": [
+                "norikae"
+              ]
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "換",
+              "reading": "か"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "回",
+              "reading": "かい"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“我正犹豫呢。从家里坐首班车应该来得及，但要换乘两次。”",
+            "en": "\"I'm still deciding. The first train from home should get me there in time, but I have to change trains twice.\""
+          },
+          "speaker": "友人B",
+          "grammar_ids": [
+            "hazu-da"
+          ]
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "万",
+              "reading": "まん",
+              "vocabulary_ids": [
+                "mangaichi"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "遅",
+              "reading": "おく"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "たら"
+            },
+            {
+              "text": "どう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "？"
+            },
+            {
+              "text": "国際線",
+              "reading": "こくさいせん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "手続",
+              "reading": "てつづ",
+              "vocabulary_ids": [
+                "tetsuzuki"
+              ]
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "かかる"
+            },
+            {
+              "text": "よ"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“万一电车晚点怎么办？国际航班办手续很花时间的。”",
+            "en": "\"What if the train is delayed? International flights take a long time for procedures.\""
+          },
+          "speaker": "友人A",
+          "grammar_ids": [
+            "mangaichi-tara"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "そう"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "遅",
+              "reading": "おく"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "いか"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "やっぱり"
+            },
+            {
+              "text": "今夜",
+              "reading": "こんや"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "うち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "移動",
+              "reading": "いどう"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おこ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“是啊。我不能迟到，所以还是今晚就先移动过去吧。”",
+            "en": "\"True. I can't afford to be late, so I think I'll head over tonight after all.\""
+          },
+          "speaker": "友人B",
+          "grammar_ids": [
+            "wake-niwa-ikanai",
+            "te-oku"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "ホテル"
+            },
+            {
+              "text": "代",
+              "reading": "だい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "かかる"
+            },
+            {
+              "text": "けれど"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "慌",
+              "reading": "あわ",
+              "vocabulary_ids": [
+                "awateru"
+              ]
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "ず"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "済",
+              "reading": "す"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きい"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“虽然要花酒店钱，但早上不用手忙脚乱，这一点很重要。”",
+            "en": "\"The hotel costs money, but not having to rush in the morning is a big plus.\""
+          },
+          "speaker": "友人A",
+          "grammar_ids": [
+            "zuni-sumu"
+          ]
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "うん"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "今夜",
+              "reading": "こんや"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "うち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "まとめ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おけ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "身軽",
+              "reading": "みがる",
+              "vocabulary_ids": [
+                "migaru"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "かけ"
+            },
+            {
+              "text": "られる"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“嗯。今晚把行李收拾好，明天就能轻装出发了。”",
+            "en": "\"Yeah. If I pack my bags tonight, I can head out light tomorrow.\""
+          },
+          "speaker": "友人B",
+          "grammar_ids": [
+            "te-oku"
+          ]
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "じゃあ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "駅前",
+              "reading": "えきまえ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "夕食",
+              "reading": "ゆうしょく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "食",
+              "reading": "た"
+            },
+            {
+              "text": "べ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "チェックイン"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "たら"
+            },
+            {
+              "text": "？"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "ほう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "落",
+              "reading": "お",
+              "vocabulary_ids": [
+                "ochitsuku"
+              ]
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "よ"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“那就在站前吃完晚饭再入住吧？那样更安心。”",
+            "en": "\"Then why not have dinner near the station before checking in? You'll feel more settled.\""
+          },
+          "speaker": "友人A"
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "いい"
+            },
+            {
+              "text": "ね"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "余裕",
+              "reading": "よゆう",
+              "vocabulary_ids": [
+                "yoyuu"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "行動",
+              "reading": "こうどう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "結局",
+              "reading": "けっきょく",
+              "vocabulary_ids": [
+                "kekkyoku"
+              ]
+            },
+            {
+              "text": "いちばん"
+            },
+            {
+              "text": "安",
+              "reading": "やす"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "つく"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“好主意。留有余裕地行动，说不定结果反而最省钱。”",
+            "en": "\"Good idea. Acting with time to spare may end up being the cheapest option after all.\""
+          },
+          "speaker": "友人B",
+          "grammar_ids": [
+            "no-kamoshirenai"
+          ]
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "二人",
+              "reading": "ふたり"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "駅前",
+              "reading": "えきまえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "心配",
+              "reading": "しんぱい"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "今夜",
+              "reading": "こんや"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "夕食",
+              "reading": "ゆうしょく"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "品書",
+              "reading": "しなが"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "ゆっくり"
+            },
+            {
+              "text": "選",
+              "reading": "えら"
+            },
+            {
+              "text": "ぶ"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "两人走进站前的店里，决定不再担心明天的事，而是慢慢挑选今晚的菜单。",
+            "en": "The two went into a restaurant near the station and decided to stop worrying about tomorrow and take their time choosing tonight's dinner."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "“明天的飞机很早吧？你打算在机场附近提前住一晚吗？”“我正犹豫呢。从家里坐首班车应该来得及，但要换乘两次。”“万一电车晚点怎么办？国际航班办手续很花时间的。”“是啊。我不能迟到，所以还是今晚就先移动过去吧。”“虽然要花酒店钱，但早上不用手忙脚乱，这一点很重要。”“嗯。今晚把行李收拾好，明天就能轻装出发了。”“那就在站前吃完晚饭再入住吧？那样更安心。”“好主意。留有余裕地行动，说不定结果反而最省钱。”两人走进站前的店里，决定不再担心明天的事，而是慢慢挑选今晚的菜单。",
+    "en": "\"Tomorrow's flight is early, isn't it? Are you planning to stay near the airport tonight?\" \"I'm still deciding. The first train from home should get me there in time, but I have to change trains twice.\" \"What if the train is delayed? International flights take a long time for procedures.\" \"True. I can't afford to be late, so I think I'll head over tonight after all.\" \"The hotel costs money, but not having to rush in the morning is a big plus.\" \"Yeah. If I pack my bags tonight, I can head out light tomorrow.\" \"Then why not have dinner near the station before checking in? You'll feel more settled.\" \"Good idea. Acting with time to spare may end up being the cheapest option after all.\" The two went into a restaurant near the station and decided to stop worrying about tomorrow and take their time choosing tonight's dinner."
+  },
+  "vocabulary": [
+    {
+      "id": "zenpaku",
+      "expression": "前泊",
+      "reading": "ぜんはく",
+      "part_of_speech": [
+        "名詞",
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "提前一晚住宿（在出发地附近）",
+        "en": "staying overnight near the departure point the night before"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "試験",
+              "reading": "しけん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "前日",
+              "reading": "ぜんじつ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "会場",
+              "reading": "かいじょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "前泊",
+              "reading": "ぜんはく",
+              "vocabulary_ids": [
+                "zenpaku"
+              ]
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "考试前一天，我在考场附近提前住了一晚。",
+            "en": "I stayed near the exam venue the night before the test."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shihatsu",
+      "expression": "始発",
+      "reading": "しはつ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "首班车",
+        "en": "the first train of the day"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "始発",
+              "reading": "しはつ",
+              "vocabulary_ids": [
+                "shihatsu"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "乗",
+              "reading": "の"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "六",
+              "reading": "ろく"
+            },
+            {
+              "text": "時",
+              "reading": "じ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "坐首班车的话，六点就能到。",
+            "en": "If I take the first train, I will arrive by six."
+          }
+        }
+      ]
+    },
+    {
+      "id": "norikae",
+      "expression": "乗り換え",
+      "reading": "のりかえ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "换乘",
+        "en": "a transfer (between trains)"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "乗",
+              "reading": "の",
+              "vocabulary_ids": [
+                "norikae"
+              ]
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "換",
+              "reading": "か"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "五",
+              "reading": "ご"
+            },
+            {
+              "text": "分",
+              "reading": "ふん"
+            },
+            {
+              "text": "かかる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在这座车站换乘需要五分钟。",
+            "en": "Changing trains at this station takes five minutes."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mangaichi",
+      "expression": "万が一",
+      "reading": "まんがいち",
+      "part_of_speech": [
+        "副詞"
+      ],
+      "meanings": {
+        "zh-Hans": "万一；以防万一",
+        "en": "in the unlikely event; just in case"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "万",
+              "reading": "まん",
+              "vocabulary_ids": [
+                "mangaichi"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "備",
+              "reading": "そな"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "現金",
+              "reading": "げんきん"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いく"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "以防万一，我也带上现金。",
+            "en": "I will take cash too, just in case."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tetsuzuki",
+      "expression": "手続き",
+      "reading": "てつづき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "手续；流程",
+        "en": "procedures; formalities"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "空港",
+              "reading": "くうこう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "手続",
+              "reading": "てつづ",
+              "vocabulary_ids": [
+                "tetsuzuki"
+              ]
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "かっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "机场的手续比想象中快。",
+            "en": "The procedures at the airport were quicker than I expected."
+          }
+        }
+      ]
+    },
+    {
+      "id": "awateru",
+      "expression": "慌てる",
+      "reading": "あわてる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "慌张；手忙脚乱",
+        "en": "to panic; to be flustered"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "慌",
+              "reading": "あわ",
+              "vocabulary_ids": [
+                "awateru"
+              ]
+            },
+            {
+              "text": "てる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "増",
+              "reading": "ふ"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一慌张，就更容易忘东西。",
+            "en": "When I rush, I tend to forget more things."
+          }
+        }
+      ]
+    },
+    {
+      "id": "migaru",
+      "expression": "身軽",
+      "reading": "みがる",
+      "part_of_speech": [
+        "形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "轻装；行动轻便",
+        "en": "lightly equipped; unencumbered"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "少",
+              "reading": "すく"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "身軽",
+              "reading": "みがる",
+              "vocabulary_ids": [
+                "migaru"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "動",
+              "reading": "うご"
+            },
+            {
+              "text": "ける"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "行李少的话，行动起来很轻便。",
+            "en": "With little luggage, you can move around easily."
+          }
+        }
+      ]
+    },
+    {
+      "id": "yoyuu",
+      "expression": "余裕",
+      "reading": "よゆう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "余裕；宽裕（时间/心态）",
+        "en": "leeway; room to spare"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "余裕",
+              "reading": "よゆう",
+              "vocabulary_ids": [
+                "yoyuu"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "时间宽裕的话，心情也会安定下来。",
+            "en": "Having time to spare helps you feel calm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kekkyoku",
+      "expression": "結局",
+      "reading": "けっきょく",
+      "part_of_speech": [
+        "副詞"
+      ],
+      "meanings": {
+        "zh-Hans": "结果；归根结底",
+        "en": "in the end; after all"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "結局",
+              "reading": "けっきょく",
+              "vocabulary_ids": [
+                "kekkyoku"
+              ]
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "正解",
+              "reading": "せいかい"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "结果，提前出发是对的。",
+            "en": "In the end, leaving early was the right call."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ochitsuku",
+      "expression": "落ち着く",
+      "reading": "おちつく",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "平静下来；安顿",
+        "en": "to calm down; to settle"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "温",
+              "reading": "あたた"
+            },
+            {
+              "text": "かい"
+            },
+            {
+              "text": "お"
+            },
+            {
+              "text": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "飲",
+              "reading": "の"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "落",
+              "reading": "お",
+              "vocabulary_ids": [
+                "ochitsuku"
+              ]
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "喝了热茶后，心情平静了一些。",
+            "en": "A cup of hot tea helped me calm down a little."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "hazu-da",
+      "pattern": "〜はずだ",
+      "explanation": {
+        "zh-Hans": "根据理由推断“应该……、理应……”。",
+        "en": "Used to say something should be the case based on reasoning."
+      },
+      "formation": {
+        "zh-Hans": "动词、形容词普通形＋はずだ；名词、な形容词＋なはずだ。",
+        "en": "Plain form + はずだ; nouns and na-adjectives take なはずだ."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "もう"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "はず"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他应该已经到车站了。",
+            "en": "He should have arrived at the station by now."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mangaichi-tara",
+      "pattern": "万が一〜たら",
+      "explanation": {
+        "zh-Hans": "假设可能性很低但后果严重的情况：“万一……的话”。",
+        "en": "Introduces an unlikely but serious hypothetical: 'if, by any chance, ...'."
+      },
+      "formation": {
+        "zh-Hans": "万が一＋动词たら形。",
+        "en": "万が一 + the たら form of a verb."
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "万",
+              "reading": "まん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "止",
+              "reading": "と"
+            },
+            {
+              "text": "まっ"
+            },
+            {
+              "text": "たら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "タクシー"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "お"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "万一电车因雨停运，就坐出租车吧。",
+            "en": "If the trains stop because of rain, let's take a taxi."
+          }
+        }
+      ]
+    },
+    {
+      "id": "wake-niwa-ikanai",
+      "pattern": "〜わけにはいかない",
+      "explanation": {
+        "zh-Hans": "表示“不能……”，因为有责任或情理上的原因。",
+        "en": "Means 'cannot afford to / must not' because of duty or circumstances."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋わけにはいかない。",
+        "en": "Dictionary form of a verb + わけにはいかない."
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "大事",
+              "reading": "だいじ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "会議",
+              "reading": "かいぎ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "ので"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "休",
+              "reading": "やす"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "いか"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "因为有重要会议，不能请假。",
+            "en": "I have an important meeting, so I cannot take the day off."
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-oku",
+      "pattern": "〜ておく",
+      "explanation": {
+        "zh-Hans": "表示提前做好准备，或让某种状态保持下去。",
+        "en": "Indicates doing something in advance in preparation, or leaving a state as is."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おく。",
+        "en": "Te-form of a verb + おく."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "かける"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "閉",
+              "reading": "し"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おい"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "出门前，我把窗户关好了。",
+            "en": "I closed the windows before going out."
+          }
+        }
+      ]
+    },
+    {
+      "id": "zuni-sumu",
+      "pattern": "〜ずに済む",
+      "explanation": {
+        "zh-Hans": "表示“不用……就可以解决/了事”，常带松一口气的语气。",
+        "en": "Means something can be managed without doing a troublesome action."
+      },
+      "formation": {
+        "zh-Hans": "动词ない形去ない＋ずに済む（する→せずに済む）。",
+        "en": "Verb stem (ない form minus ない) + ずに済む; する becomes せずに済む."
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "ので"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "遠",
+              "reading": "とお"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "ず"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "済",
+              "reading": "す"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "附近有商店，所以不用跑远了。",
+            "en": "There is a shop nearby, so I did not have to go far."
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-kamoshirenai",
+      "pattern": "〜のかもしれない",
+      "explanation": {
+        "zh-Hans": "委婉地推测：“也许是……、说不定……”。",
+        "en": "A soft conjecture: 'it may be that ...'."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋のかもしれない；名词、な形容词＋なのかもしれない。",
+        "en": "Plain form + のかもしれない; nouns and na-adjectives take なのかもしれない."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他也许是累了。",
+            "en": "He may be tired."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "自行创作的虚构会话，未使用聊天内容。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-28",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}
