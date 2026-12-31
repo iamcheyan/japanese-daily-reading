@@ -1,0 +1,2208 @@
+{
+  "schema_version": "1.0.0",
+  "id": "a-short-greeting-for-the-new-year",
+  "date": "2027-01-01",
+  "category": "diary",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "短",
+        "reading": "みじか"
+      },
+      {
+        "text": "い"
+      },
+      {
+        "text": "言葉",
+        "reading": "ことば"
+      },
+      {
+        "text": "に"
+      },
+      {
+        "text": "込",
+        "reading": "こ"
+      },
+      {
+        "text": "め"
+      },
+      {
+        "text": "た"
+      },
+      {
+        "text": "新年",
+        "reading": "しんねん",
+        "vocabulary_ids": [
+          "shinnen"
+        ]
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "あいさつ",
+        "vocabulary_ids": [
+          "aisatsu"
+        ]
+      }
+    ],
+    "translations": {
+      "zh-Hans": "简短话语中的新年问候",
+      "en": "A New Year greeting in a few words"
+    }
+  },
+  "summary": {
+    "ja": "一月一日の日記。今日の未明に投稿した短い新年のあいさつから、今年は感謝や喜びをその都度言葉にして伝えたいと考えたことを書いた。",
+    "zh-Hans": "1月1日的日记。从今天凌晨发布的简短新年问候写起，记录了今年想随时把感谢和喜悦说出来、传达给别人的想法。",
+    "en": "A diary entry for January 1. Starting from a short New Year greeting posted in the early hours of today, it records the thought that this year I want to express gratitude and joy in words whenever I feel them."
+  },
+  "level": "N3",
+  "topics": [
+    "日记",
+    "新年",
+    "あいさつ",
+    "日常"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "一月",
+              "reading": "いちがつ"
+            },
+            {
+              "text": "一日",
+              "reading": "ついたち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "年",
+              "reading": "とし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "まる"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天是1月1日，是新的一年开始的日子。",
+            "en": "Today is January 1, the day a new year begins."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "未明",
+              "reading": "みめい",
+              "vocabulary_ids": [
+                "mimei"
+              ]
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "年",
+              "reading": "とし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "ばかり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ころ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "添",
+              "reading": "そ",
+              "vocabulary_ids": [
+                "soeru"
+              ]
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "ハッピー",
+              "vocabulary_ids": [
+                "happy"
+              ]
+            },
+            {
+              "text": "ニューイヤー"
+            },
+            {
+              "text": "！"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "投稿",
+              "reading": "とうこう",
+              "vocabulary_ids": [
+                "toukou"
+              ]
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天凌晨，新年刚开始的时候，我附上照片发布了“新年快乐！”。",
+            "en": "In the early hours of today, just after the new year began, I posted “Happy New Year!” along with some photos."
+          },
+          "grammar_ids": [
+            "ta-bakari"
+          ]
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "とき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき",
+              "vocabulary_ids": [
+                "nikki"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おこ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我想把当时的心情留在今天的日记里。",
+            "en": "I think I will record how I felt then in today’s diary."
+          },
+          "grammar_ids": [
+            "te-oku"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "新年",
+              "reading": "しんねん",
+              "vocabulary_ids": [
+                "shinnen"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "あいさつ",
+              "vocabulary_ids": [
+                "aisatsu"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "毎年",
+              "reading": "まいとし"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "繰",
+              "reading": "く"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "返",
+              "reading": "かえ"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "まっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "表現",
+              "reading": "ひょうげん"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "新年问候是几乎每年都会重复的固定表达。",
+            "en": "New Year greetings are set expressions that are repeated almost every year."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "けれども"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "こそ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "まっすぐ"
+            },
+            {
+              "text": "伝",
+              "reading": "つた"
+            },
+            {
+              "text": "わる"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "だろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不过，也许正因为话语简短，心意反而能更直接地传达出去。",
+            "en": "Even so, perhaps it is precisely because the words are short that feelings can sometimes come through directly."
+          },
+          "grammar_ids": [
+            "kara-koso"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "去年",
+              "reading": "きょねん"
+            },
+            {
+              "text": "やり"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "あれ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "途中",
+              "reading": "とちゅう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "止",
+              "reading": "と"
+            },
+            {
+              "text": "まっ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "しまっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "去年既有做完的事，也有中途停下来的事。",
+            "en": "There are things I finished last year, and there are things that stopped halfway."
+          },
+          "grammar_ids": [
+            "mo-areba-mo"
+          ]
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "それでも"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "年",
+              "reading": "とし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "誰",
+              "reading": "だれ"
+            },
+            {
+              "text": "にとって"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "区切",
+              "reading": "くぎ",
+              "vocabulary_ids": [
+                "kugiri"
+              ]
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即便如此，新的一年对每个人来说都是一个分界点。",
+            "en": "Even so, a new year is a turning point for everyone."
+          },
+          "grammar_ids": [
+            "ni-totte"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きな"
+            },
+            {
+              "text": "目標",
+              "reading": "もくひょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "掲",
+              "reading": "かか",
+              "vocabulary_ids": [
+                "kakanageru"
+              ]
+            },
+            {
+              "text": "げる"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "今年",
+              "reading": "ことし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "日々",
+              "reading": "ひび"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らし"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "感謝",
+              "reading": "かんしゃ",
+              "vocabulary_ids": [
+                "kansha"
+              ]
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "喜",
+              "reading": "よろこ"
+            },
+            {
+              "text": "び"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "都度",
+              "reading": "つど",
+              "vocabulary_ids": [
+                "tsudo"
+              ]
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "伝",
+              "reading": "つた"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "比起树立宏大的目标，今年我更想随时把日常生活中感受到的感谢和喜悦说出来、传达给别人。",
+            "en": "Rather than setting grand goals, this year I want to put into words and share the gratitude and joy I feel in daily life whenever I feel them."
+          },
+          "grammar_ids": [
+            "yori"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "あいさつ",
+              "vocabulary_ids": [
+                "aisatsu"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "ける"
+            },
+            {
+              "text": "のに"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "特別",
+              "reading": "とくべつ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "理由",
+              "reading": "りゆう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "送上一句问候，并不需要特别的理由。",
+            "en": "There is no need for a special reason to send a greeting."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "メッセージ",
+              "vocabulary_ids": [
+                "message"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "くれる"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "にとって"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "穏",
+              "reading": "おだ",
+              "vocabulary_ids": [
+                "odayaka"
+              ]
+            },
+            {
+              "text": "やか"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "楽",
+              "reading": "たの"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "年",
+              "reading": "ねん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なり"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "也祝愿读到这段文字的人度过平静而愉快的一年。",
+            "en": "I hope that everyone who reads this message will also have a peaceful and enjoyable year."
+          },
+          "grammar_ids": [
+            "ni-totte",
+            "you-ni"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "今天是1月1日，是新的一年开始的日子。今天凌晨，新年刚开始的时候，我附上照片发布了“新年快乐！”。我想把当时的心情留在今天的日记里。\n\n新年问候是几乎每年都会重复的固定表达。不过，也许正因为话语简短，心意反而能更直接地传达出去。\n\n去年既有做完的事，也有中途停下来的事。即便如此，新的一年对每个人来说都是一个分界点。比起树立宏大的目标，今年我更想随时把日常生活中感受到的感谢和喜悦说出来、传达给别人。\n\n送上一句问候，并不需要特别的理由。也祝愿读到这段文字的人度过平静而愉快的一年。",
+    "en": "Today is January 1, the day a new year begins. In the early hours of today, just after the new year began, I posted “Happy New Year!” along with some photos. I think I will record how I felt then in today’s diary.\n\nNew Year greetings are set expressions that are repeated almost every year. Even so, perhaps it is precisely because the words are short that feelings can sometimes come through directly.\n\nThere are things I finished last year, and there are things that stopped halfway. Even so, a new year is a turning point for everyone. Rather than setting grand goals, this year I want to put into words and share the gratitude and joy I feel in daily life whenever I feel them.\n\nThere is no need for a special reason to send a greeting. I hope that everyone who reads this message will also have a peaceful and enjoyable year."
+  },
+  "vocabulary": [
+    {
+      "id": "shinnen",
+      "expression": "新年",
+      "reading": "しんねん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "新年",
+        "en": "new year"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "新年",
+              "reading": "しんねん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "ゆっくり"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ごし"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "新年我想和家人悠闲地过。",
+            "en": "I want to spend the New Year relaxing with my family."
+          }
+        }
+      ],
+      "related": [
+        "新しい年"
+      ]
+    },
+    {
+      "id": "mimei",
+      "expression": "未明",
+      "reading": "みめい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "凌晨，天还未亮的时候",
+        "en": "the early hours before dawn"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "未明",
+              "reading": "みめい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "降",
+              "reading": "ふ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "凌晨开始下雨了。",
+            "en": "It started raining in the early hours before dawn."
+          }
+        }
+      ],
+      "related": [
+        "夜明け前"
+      ]
+    },
+    {
+      "id": "toukou",
+      "expression": "投稿",
+      "reading": "とうこう",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "投稿；发布内容",
+        "en": "posting; a post or contribution"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "旅行",
+              "reading": "りょこう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "投稿",
+              "reading": "とうこう"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我发布了旅行照片。",
+            "en": "I posted photos from my trip."
+          }
+        }
+      ],
+      "usage_notes": {
+        "zh-Hans": "“投稿する”也用于在网上公开发布文章或照片。",
+        "en": "投稿する is also used for publishing text or photos on the internet."
+      }
+    },
+    {
+      "id": "soeru",
+      "expression": "添える",
+      "reading": "そえる",
+      "part_of_speech": [
+        "動詞",
+        "一段動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "添加；附上",
+        "en": "to attach; to add"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "添",
+              "reading": "そ"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在信里附上照片。",
+            "en": "I enclose a photo with the letter."
+          }
+        }
+      ],
+      "related": [
+        "加える"
+      ]
+    },
+    {
+      "id": "aisatsu",
+      "expression": "あいさつ",
+      "reading": "あいさつ",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "问候，打招呼",
+        "en": "greeting"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "近所",
+              "reading": "きんじょ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "あいさつ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "早上，我向邻居打了招呼。",
+            "en": "In the morning, I greeted a neighbor."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kugiri",
+      "expression": "区切り",
+      "reading": "くぎり",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "分界；段落；告一段落",
+        "en": "a dividing point; a break"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "ここ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "区切",
+              "reading": "くぎ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "つけ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "ろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "工作就先到此告一段落，回家吧。",
+            "en": "Let’s stop work here for now and go home."
+          }
+        }
+      ],
+      "usage_notes": {
+        "zh-Hans": "“区切りをつける”表示先把工作等告一段落。",
+        "en": "区切りをつける means bringing a piece of work or another activity to a stopping point."
+      },
+      "related": [
+        "節目"
+      ]
+    },
+    {
+      "id": "kakanageru",
+      "expression": "掲げる",
+      "reading": "かかげる",
+      "part_of_speech": [
+        "動詞",
+        "一段動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "举起；提出（目标、方针）",
+        "en": "to raise; to set forth (a goal or policy)"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "チーム"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "目標",
+              "reading": "もくひょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "掲",
+              "reading": "かか"
+            },
+            {
+              "text": "げ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "团队提出了新的目标。",
+            "en": "The team set forth a new goal."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kansha",
+      "expression": "感謝",
+      "reading": "かんしゃ",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "感谢",
+        "en": "gratitude"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "手伝",
+              "reading": "てつだ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "くれ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "友人",
+              "reading": "ゆうじん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "感謝",
+              "reading": "かんしゃ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我很感谢帮助过我的朋友。",
+            "en": "I am grateful to the friend who helped me."
+          }
+        }
+      ],
+      "related": [
+        "お礼"
+      ]
+    },
+    {
+      "id": "tsudo",
+      "expression": "都度",
+      "reading": "つど",
+      "part_of_speech": [
+        "名詞",
+        "副詞"
+      ],
+      "meanings": {
+        "zh-Hans": "每次",
+        "en": "each time; whenever"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "わから"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "あれ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "都度",
+              "reading": "つど"
+            },
+            {
+              "text": "質問",
+              "reading": "しつもん"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "遇到不懂的地方，每次都会提问。",
+            "en": "Whenever there is something I don’t understand, I ask each time."
+          }
+        }
+      ],
+      "usage_notes": {
+        "zh-Hans": "“その都度”表示每当某事发生时。",
+        "en": "その都度 means every time something happens."
+      },
+      "related": [
+        "毎回"
+      ]
+    },
+    {
+      "id": "odayaka",
+      "expression": "穏やか",
+      "reading": "おだやか",
+      "part_of_speech": [
+        "形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "平静的；温和的",
+        "en": "calm; peaceful; gentle"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "穏",
+              "reading": "おだ"
+            },
+            {
+              "text": "やか"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天是平静的一天。",
+            "en": "Today was a peaceful day."
+          }
+        }
+      ],
+      "related": [
+        "静か"
+      ]
+    },
+    {
+      "id": "message",
+      "expression": "メッセージ",
+      "reading": "メッセージ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "信息；留言；想传达的话",
+        "en": "message"
+      },
+      "jlpt": "N5",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "友人",
+              "reading": "ゆうじん"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "メッセージ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "收到了朋友发来的信息。",
+            "en": "A message arrived from a friend."
+          }
+        }
+      ],
+      "loanword": {
+        "japanese_reading": "メッセージ",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "message",
+        "source_pronunciation_ipa": "/ˈmesɪdʒ/",
+        "explanation": {
+          "zh-Hans": "来自英语 message，指传达给他人的信息或话语。",
+          "en": "From English message, information or words conveyed to someone."
+        }
+      }
+    },
+    {
+      "id": "happy",
+      "expression": "ハッピー",
+      "reading": "ハッピー",
+      "part_of_speech": [
+        "形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "快乐的；幸福的",
+        "en": "happy"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "映画",
+              "reading": "えいが"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ハッピー"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "結末",
+              "reading": "けつまつ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "わっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那部电影以幸福的结局收尾。",
+            "en": "That movie ended happily."
+          }
+        }
+      ],
+      "related": [
+        "幸せ"
+      ],
+      "loanword": {
+        "japanese_reading": "ハッピー",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "happy",
+        "source_pronunciation_ipa": "/ˈhæpi/",
+        "explanation": {
+          "zh-Hans": "来自英语 happy，表示快乐或幸福。「ハッピーニューイヤー」来自英语新年问候 Happy New Year。",
+          "en": "From English happy. ハッピーニューイヤー comes from the English New Year greeting “Happy New Year.”"
+        }
+      }
+    },
+    {
+      "id": "nikki",
+      "expression": "日記",
+      "reading": "にっき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "日记",
+        "en": "diary"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "寝",
+              "reading": "ね"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "睡前写日记。",
+            "en": "I write in my diary before going to bed."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "ta-bakari",
+      "pattern": "〜たばかり",
+      "explanation": {
+        "zh-Hans": "表示动作刚刚完成，或某个变化发生后不久。本句指新年开始后没过多久。",
+        "en": "Indicates that an action has just been completed or that little time has passed since a change. Here, the new year had only just begun."
+      },
+      "formation": {
+        "zh-Hans": "动词た形＋ばかり。后接名词时用「ばかりの」。",
+        "en": "Verb past (た) form + ばかり. Add の before a noun."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "先週",
+              "reading": "せんしゅう"
+            },
+            {
+              "text": "オープン"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "ばかり"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这家店上周刚刚开业。",
+            "en": "This shop just opened last week."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "te-oku",
+      "pattern": "〜ておく",
+      "explanation": {
+        "zh-Hans": "表示为将来做准备而事先完成某事，或保留某种状态。",
+        "en": "Doing something in advance for future use, or leaving something in a certain state."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おく。「残しておこう」是其意志形。",
+        "en": "Verb te-form + おく. 残しておこう is the volitional form."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "メモ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おこ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把在意的词语先记下来吧。",
+            "en": "I’ll jot down the words that caught my attention for later."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "kara-koso",
+      "pattern": "〜からこそ",
+      "explanation": {
+        "zh-Hans": "强调原因，表示“正因为……才……”。",
+        "en": "Emphasizes a reason: “precisely because…”"
+      },
+      "formation": {
+        "zh-Hans": "动词、形容词的简体形＋からこそ。名词和な形容词词干后接「だからこそ」。",
+        "en": "Plain form of a verb or adjective + からこそ. Nouns and na-adjective stems take だからこそ."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "ける"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "こそ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "ずつ"
+            },
+            {
+              "text": "上達",
+              "reading": "じょうたつ"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "正因为每天坚持，才会一点一点进步。",
+            "en": "It is precisely because I keep at it every day that I gradually improve."
+          }
+        }
+      ],
+      "jlpt": "N2"
+    },
+    {
+      "id": "mo-areba-mo",
+      "pattern": "〜もあれば、〜もある",
+      "explanation": {
+        "zh-Hans": "并列列举并存的不同事物，表示既有甲，也有乙。",
+        "en": "Lists different things that coexist: there are both some of one kind and some of another."
+      },
+      "formation": {
+        "zh-Hans": "名词A＋もあれば、名词B＋もある。あれば是「ある」的ば形。",
+        "en": "Noun A + もあれば, noun B + もある. あれば is the ば-form of ある."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "好",
+              "reading": "す"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "あれ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "苦手",
+              "reading": "にがて"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "既有喜欢的菜，也有不爱吃的菜。",
+            "en": "There are dishes I like, and there are dishes I don’t care for."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "ni-totte",
+      "pattern": "〜にとって",
+      "explanation": {
+        "zh-Hans": "表示评价或感受的立场，即“对……来说”。",
+        "en": "Marks the standpoint from which something is judged or felt: “for…” or “from the perspective of…”"
+      },
+      "formation": {
+        "zh-Hans": "名词＋にとって。也可加「も」表示“也对……来说”。",
+        "en": "Noun + にとって. Adding も gives “also for…”"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "にとって"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "散歩",
+              "reading": "さんぽ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "对我来说，散步是重要的时间。",
+            "en": "For me, walking is precious time."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "yori",
+      "pattern": "〜より",
+      "explanation": {
+        "zh-Hans": "比较两个选项，表示比起前者更倾向于后者。",
+        "en": "Compares two options and indicates a preference for the latter over the former."
+      },
+      "formation": {
+        "zh-Hans": "名词或动词原形＋より。",
+        "en": "Noun or dictionary-form verb + より."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "比起坐电车，我更想走着去。",
+            "en": "I would rather walk than go by train."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "you-ni",
+      "pattern": "〜ように",
+      "explanation": {
+        "zh-Hans": "句末的「〜ように」表示愿望或祈祷，常省略「願っています」等说法。",
+        "en": "At the end of a sentence, 〜ように expresses a wish or prayer, often omitting a phrase such as 願っています (“I hope”)."
+      },
+      "formation": {
+        "zh-Hans": "动词原形或动词ない形＋ように。",
+        "en": "Dictionary-form verb or ない-form verb + ように."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "いい"
+            },
+            {
+              "text": "天気",
+              "reading": "てんき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なり"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "希望明天是个好天气。",
+            "en": "I hope the weather will be nice tomorrow."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "基于作者2027年1月1日（Asia/Tokyo）发布的公开原创推文改写的当日日记。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2027-01-01",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}
