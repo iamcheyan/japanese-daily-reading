@@ -1,0 +1,1815 @@
+{
+  "schema_version": "1.0.0",
+  "id": "why-the-new-year-bell-carries-far",
+  "date": "2026-12-31",
+  "category": "science",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "除夜",
+        "reading": "じょや",
+        "vocabulary_ids": [
+          "joya-no-kane"
+        ]
+      },
+      {
+        "text": "の",
+        "vocabulary_ids": [
+          "joya-no-kane"
+        ]
+      },
+      {
+        "text": "鐘",
+        "reading": "かね",
+        "vocabulary_ids": [
+          "joya-no-kane"
+        ]
+      },
+      {
+        "text": "が"
+      },
+      {
+        "text": "遠",
+        "reading": "とお"
+      },
+      {
+        "text": "く"
+      },
+      {
+        "text": "まで"
+      },
+      {
+        "text": "聞",
+        "reading": "き"
+      },
+      {
+        "text": "こえる"
+      },
+      {
+        "text": "理由",
+        "reading": "りゆう"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "为什么除夜的钟声能传得很远",
+      "en": "Why the New Year's Eve Bell Carries So Far"
+    }
+  },
+  "summary": {
+    "ja": "大晦日の夜に遠くの寺の鐘がよく聞こえる理由を、冷えた空気と音の曲がり方、夜の静けさから説明する短い科学読み物。",
+    "zh-Hans": "一篇短小的科普读物，从冷空气、声音的弯曲和夜晚的安静，解释为什么大晦日夜里远处寺庙的钟声听得格外清楚。",
+    "en": "A short science piece explaining why a distant temple bell sounds so clear on New Year's Eve, through cold air, bending sound, and the quiet of night."
+  },
+  "level": "N3",
+  "topics": [
+    "year-end",
+    "sound",
+    "winter-night"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "大晦日",
+              "reading": "おおみそか",
+              "vocabulary_ids": [
+                "oomisoka"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "遠",
+              "reading": "とお"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "寺",
+              "reading": "てら"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "鐘",
+              "reading": "かね"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "昼間",
+              "reading": "ひるま"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "はっきり"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "こえる"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "あり"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "大晦日夜里，远处寺庙的钟声有时比白天听得更清楚。",
+            "en": "On New Year's Eve, the sound of a distant temple bell sometimes carries more clearly than in the daytime."
+          },
+          "grammar_ids": [
+            "g-koto-ga-aru"
+          ]
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "あれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "せい"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "冬",
+              "reading": "ふゆ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "状態",
+              "reading": "じょうたい"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "関係",
+              "reading": "かんけい"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那不只是错觉，还与冬夜空气的状态有关。",
+            "en": "That is not just your imagination; it is related to the state of the air on a winter night."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "地面",
+              "reading": "じめん",
+              "vocabulary_ids": [
+                "jimen"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "冷",
+              "reading": "ひ"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "上空",
+              "reading": "じょうくう",
+              "vocabulary_ids": [
+                "joukuu"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "温度",
+              "reading": "おんど"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "低",
+              "reading": "ひく"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "あり"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "到了夜里，靠近地面的空气变冷，有时会比上空的空气温度更低。",
+            "en": "At night, the air near the ground cools and can become colder than the air above."
+          },
+          "grammar_ids": [
+            "g-koto-ga-aru"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "温度",
+              "reading": "おんど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "低",
+              "reading": "ひく"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "進",
+              "reading": "すす"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "速",
+              "reading": "はや"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "遅",
+              "reading": "おそ"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "なり"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "進",
+              "reading": "すす"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "ずつ"
+            },
+            {
+              "text": "曲",
+              "reading": "ま"
+            },
+            {
+              "text": "がり"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "声音在温度较低的空气中传播速度变慢，前进的方向会一点点弯曲。",
+            "en": "Sound travels more slowly through colder air, so its direction bends little by little."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "ため"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "逃",
+              "reading": "に"
+            },
+            {
+              "text": "げる"
+            },
+            {
+              "text": "はず"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "地面",
+              "reading": "じめん",
+              "vocabulary_ids": [
+                "jimen"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ほう"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "遠",
+              "reading": "とお"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "やすく"
+            },
+            {
+              "text": "なり"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "因此，本应向上散去的声音被送回地面方向，更容易传到远处。",
+            "en": "As a result, sound that would have escaped upward is bent back toward the ground and reaches farther."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "また"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "車",
+              "reading": "くるま"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "少",
+              "reading": "すく"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "ので"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づき"
+            },
+            {
+              "text": "やすい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "です"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "另外，夜里车辆和人声少、很安静，所以更容易注意到细小的声音。",
+            "en": "Also, with fewer cars and voices at night, it is quieter, so even faint sounds are easier to notice."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "によって"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "こえ"
+            },
+            {
+              "text": "方",
+              "reading": "かた"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わり"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "風下",
+              "reading": "かざしも",
+              "vocabulary_ids": [
+                "kazashimo"
+              ]
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "まり"
+            },
+            {
+              "text": "やすく"
+            },
+            {
+              "text": "なり"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "风向也会改变听到的效果，在下风处声音更容易聚集。",
+            "en": "The wind direction also changes how it sounds; downwind, sound tends to gather."
+          },
+          "grammar_ids": [
+            "g-ni-yotte"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "だから"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "鐘",
+              "reading": "かね"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "年",
+              "reading": "とし"
+            },
+            {
+              "text": "によって"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "たり"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "遠",
+              "reading": "とお"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "たり"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "所以，同一口钟，在不同年份听起来有时近、有时远。",
+            "en": "So the same bell may feel near one year and far another."
+          },
+          "grammar_ids": [
+            "g-ni-yotte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "除夜",
+              "reading": "じょや",
+              "vocabulary_ids": [
+                "joya-no-kane"
+              ]
+            },
+            {
+              "text": "の",
+              "vocabulary_ids": [
+                "joya-no-kane"
+              ]
+            },
+            {
+              "text": "鐘",
+              "reading": "かね",
+              "vocabulary_ids": [
+                "joya-no-kane"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "ながら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "今年",
+              "reading": "ことし"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "年",
+              "reading": "ねん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "振",
+              "reading": "ふ",
+              "vocabulary_ids": [
+                "furikaeru"
+              ]
+            },
+            {
+              "text": "り",
+              "vocabulary_ids": [
+                "furikaeru"
+              ]
+            },
+            {
+              "text": "返",
+              "reading": "かえ",
+              "vocabulary_ids": [
+                "furikaeru"
+              ]
+            },
+            {
+              "text": "る",
+              "vocabulary_ids": [
+                "furikaeru"
+              ]
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "でしょ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "许多人大概会一边听除夜的钟声，一边回顾这一年。",
+            "en": "Many people probably look back on the year while listening to the New Year's Eve bell."
+          },
+          "grammar_ids": [
+            "g-nagara"
+          ]
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "冷",
+              "reading": "つめ"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "響",
+              "reading": "ひび"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "年",
+              "reading": "とし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "づい"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "知",
+              "reading": "し"
+            },
+            {
+              "text": "らせ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "くれ"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在冷空气中回响的钟声，静静地告诉我们新年正在临近。",
+            "en": "The sound ringing through the cold air quietly tells us that the new year is approaching."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "大晦日夜里，远处寺庙的钟声有时比白天听得更清楚。 那不只是错觉，还与冬夜空气的状态有关。 到了夜里，靠近地面的空气变冷，有时会比上空的空气温度更低。 声音在温度较低的空气中传播速度变慢，前进的方向会一点点弯曲。 因此，本应向上散去的声音被送回地面方向，更容易传到远处。 另外，夜里车辆和人声少、很安静，所以更容易注意到细小的声音。 风向也会改变听到的效果，在下风处声音更容易聚集。 所以，同一口钟，在不同年份听起来有时近、有时远。 许多人大概会一边听除夜的钟声，一边回顾这一年。 在冷空气中回响的钟声，静静地告诉我们新年正在临近。",
+    "en": "On New Year's Eve, the sound of a distant temple bell sometimes carries more clearly than in the daytime. That is not just your imagination; it is related to the state of the air on a winter night. At night, the air near the ground cools and can become colder than the air above. Sound travels more slowly through colder air, so its direction bends little by little. As a result, sound that would have escaped upward is bent back toward the ground and reaches farther. Also, with fewer cars and voices at night, it is quieter, so even faint sounds are easier to notice. The wind direction also changes how it sounds; downwind, sound tends to gather. So the same bell may feel near one year and far another. Many people probably look back on the year while listening to the New Year's Eve bell. The sound ringing through the cold air quietly tells us that the new year is approaching."
+  },
+  "vocabulary": [
+    {
+      "id": "oomisoka",
+      "expression": "大晦日",
+      "reading": "おおみそか",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "大晦日；除夕",
+        "en": "New Year's Eve"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "大晦日",
+              "reading": "おおみそか",
+              "vocabulary_ids": [
+                "oomisoka"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "年越",
+              "reading": "としこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "そば"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "食",
+              "reading": "た"
+            },
+            {
+              "text": "べ"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "大晦日时，我们全家吃跨年荞麦面。",
+            "en": "On New Year's Eve, our family eats toshikoshi soba."
+          }
+        }
+      ]
+    },
+    {
+      "id": "joya-no-kane",
+      "expression": "除夜の鐘",
+      "reading": "じょやのかね",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "除夜的钟声（大晦日夜里寺庙敲的钟）",
+        "en": "the New Year's Eve temple bell"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "除夜",
+              "reading": "じょや",
+              "vocabulary_ids": [
+                "joya-no-kane"
+              ]
+            },
+            {
+              "text": "の",
+              "vocabulary_ids": [
+                "joya-no-kane"
+              ]
+            },
+            {
+              "text": "鐘",
+              "reading": "かね",
+              "vocabulary_ids": [
+                "joya-no-kane"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "年",
+              "reading": "ねん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "わる"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "听到除夜的钟声，会感到这一年要结束了。",
+            "en": "Hearing the New Year's Eve bell makes it feel as if the year is ending."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jimen",
+      "expression": "地面",
+      "reading": "じめん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "地面",
+        "en": "the ground; the surface of the earth"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "あと"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "地面",
+              "reading": "じめん",
+              "vocabulary_ids": [
+                "jimen"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ぬれ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "まし"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "雨后，地面湿了。",
+            "en": "After the rain, the ground was wet."
+          }
+        }
+      ]
+    },
+    {
+      "id": "joukuu",
+      "expression": "上空",
+      "reading": "じょうくう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "上空；高空",
+        "en": "the sky above; upper air"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "上空",
+              "reading": "じょうくう",
+              "vocabulary_ids": [
+                "joukuu"
+              ]
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "風",
+              "reading": "かぜ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "強",
+              "reading": "つよ"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "吹",
+              "reading": "ふ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "上空的风刮得很强。",
+            "en": "The wind is blowing strongly high above."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kazashimo",
+      "expression": "風下",
+      "reading": "かざしも",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "下风处；下风方向",
+        "en": "downwind; leeward side"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "風下",
+              "reading": "かざしも",
+              "vocabulary_ids": [
+                "kazashimo"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "煙",
+              "reading": "けむり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "におい"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "站在下风处，会闻到烟味。",
+            "en": "If you stand downwind, you can smell the smoke."
+          }
+        }
+      ]
+    },
+    {
+      "id": "furikaeru",
+      "expression": "振り返る",
+      "reading": "ふりかえる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "回头看；回顾",
+        "en": "to look back; to reflect on"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "わっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "あと"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "作業",
+              "reading": "さぎょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "振",
+              "reading": "ふ",
+              "vocabulary_ids": [
+                "furikaeru"
+              ]
+            },
+            {
+              "text": "り",
+              "vocabulary_ids": [
+                "furikaeru"
+              ]
+            },
+            {
+              "text": "返",
+              "reading": "かえ",
+              "vocabulary_ids": [
+                "furikaeru"
+              ]
+            },
+            {
+              "text": "り",
+              "vocabulary_ids": [
+                "furikaeru"
+              ]
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "工作结束后，我会回顾一天的工作。",
+            "en": "After work, I look back on the day's tasks."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-koto-ga-aru",
+      "pattern": "〜ことがある",
+      "explanation": {
+        "zh-Hans": "表示有时会发生某事、偶尔出现某种情况。",
+        "en": "Indicates that something sometimes happens."
+      },
+      "formation": {
+        "zh-Hans": "動詞辞書形・ない形＋ことがある",
+        "en": "Verb dictionary form / nai-form + koto ga aru"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "忙",
+              "reading": "いそが"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "昼",
+              "reading": "ひる"
+            },
+            {
+              "text": "ごはん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "食",
+              "reading": "た"
+            },
+            {
+              "text": "べ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "あり"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "忙的时候，有时会不吃午饭。",
+            "en": "On busy days, I sometimes skip lunch."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g-ni-yotte",
+      "pattern": "〜によって",
+      "explanation": {
+        "zh-Hans": "表示根据某条件不同，结果也不同；或表示原因、手段。",
+        "en": "Indicates that the result varies depending on something, or marks a cause or means."
+      },
+      "formation": {
+        "zh-Hans": "名詞＋によって",
+        "en": "Noun + ni yotte"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "季節",
+              "reading": "きせつ"
+            },
+            {
+              "text": "によって"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "こえる"
+            },
+            {
+              "text": "鳥",
+              "reading": "とり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わり"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "根据季节不同，能听到的鸟鸣声也会变化。",
+            "en": "The birdsong you hear changes with the season."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g-nagara",
+      "pattern": "〜ながら",
+      "explanation": {
+        "zh-Hans": "表示同一人同时做两个动作，一边……一边……。",
+        "en": "Indicates doing two actions at the same time."
+      },
+      "formation": {
+        "zh-Hans": "動詞ます形の語幹＋ながら",
+        "en": "Verb masu-stem + nagara"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "音楽",
+              "reading": "おんがく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "ながら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "部屋",
+              "reading": "へや"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "片",
+              "reading": "かた"
+            },
+            {
+              "text": "づけ"
+            },
+            {
+              "text": "まし"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我一边听音乐，一边收拾了房间。",
+            "en": "I tidied the room while listening to music."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "自行创作的科学短文，写大晦日夜里除夜の鐘听得远的原因；虚构场景，不含个人信息。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-31",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}
