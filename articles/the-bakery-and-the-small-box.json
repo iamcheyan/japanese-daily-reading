@@ -1,0 +1,1634 @@
+{
+  "schema_version": "1.0.0",
+  "id": "the-bakery-and-the-small-box",
+  "date": "2027-01-01",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "元日",
+        "reading": "がんじつ",
+        "vocabulary_ids": [
+          "ganjitsu"
+        ]
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "パン"
+      },
+      {
+        "text": "屋",
+        "reading": "や"
+      },
+      {
+        "text": "と"
+      },
+      {
+        "text": "小",
+        "reading": "ちい"
+      },
+      {
+        "text": "さな"
+      },
+      {
+        "text": "箱",
+        "reading": "はこ"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "元旦的面包店与小箱子",
+      "en": "The Bakery and the Small Box on New Year's Day"
+    }
+  },
+  "summary": {
+    "ja": "元日に休むパン屋の店主が店先に置いた小さな箱から、見知らぬ人同士のささやかな贈り合いが広がっていく短い物語。",
+    "zh-Hans": "一个短故事：元旦休息的面包店店主在店门前放了一个小箱子，由此在陌生人之间展开了小小的互赠。",
+    "en": "A short story in which a small box left outside a bakery closed for New Year's Day leads to quiet gift-giving among strangers."
+  },
+  "level": "N3",
+  "topics": [
+    "new-year",
+    "bakery",
+    "kindness"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "元日",
+              "reading": "がんじつ",
+              "vocabulary_ids": [
+                "ganjitsu"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "駅前",
+              "reading": "えきまえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "パン"
+            },
+            {
+              "text": "屋",
+              "reading": "や"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "閉",
+              "reading": "し"
+            },
+            {
+              "text": "まっ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "元旦清晨，车站前的面包店关着门。",
+            "en": "On New Year's morning, the bakery in front of the station was closed."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "店主",
+              "reading": "てんしゅ",
+              "vocabulary_ids": [
+                "tenshu"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "老人",
+              "reading": "ろうじん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "毎年",
+              "reading": "まいとし"
+            },
+            {
+              "text": "この"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "休",
+              "reading": "やす"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "店主老人每年只有这一天休息，这是他定下的习惯。",
+            "en": "The elderly owner makes a point of taking only this day off each year."
+          },
+          "grammar_ids": [
+            "g-koto-ni-shite-iru"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "今年",
+              "reading": "ことし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今年，他在店门前放了一个小箱子。",
+            "en": "This year, he had placed a small box in front of the shop."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "焼",
+              "reading": "や",
+              "vocabulary_ids": [
+                "yakitete"
+              ]
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "たて"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "パン"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "手書",
+              "reading": "てが"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "メモ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "里面放着刚烤好的面包和一张手写的便条。",
+            "en": "Inside were freshly baked bread and a handwritten note."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "お",
+              "vocabulary_ids": [
+                "otoshidama"
+              ]
+            },
+            {
+              "text": "年玉",
+              "reading": "としだま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "代",
+              "reading": "か"
+            },
+            {
+              "text": "わり"
+            },
+            {
+              "text": "です"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "よかっ"
+            },
+            {
+              "text": "たら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "どうぞ"
+            },
+            {
+              "text": "」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“这是代替压岁钱的。如果不嫌弃，请拿吧。”",
+            "en": "\"This is instead of New Year's money. Please help yourself.\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "最初",
+              "reading": "さいしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づい"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "夜勤",
+              "reading": "やきん",
+              "vocabulary_ids": [
+                "yakin-ake"
+              ]
+            },
+            {
+              "text": "明",
+              "reading": "あ"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "看護",
+              "reading": "かんご"
+            },
+            {
+              "text": "師",
+              "reading": "し"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "最先注意到的是刚结束夜班的护士。",
+            "en": "The first to notice was a nurse who had just finished a night shift."
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "パン"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "みかん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "她拿了一个面包，又往箱子里放了一个橘子。",
+            "en": "She took a piece of bread and put a mandarin orange into the box."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "次",
+              "reading": "つぎ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "学生",
+              "reading": "がくせい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "温",
+              "reading": "あたた"
+            },
+            {
+              "text": "かい"
+            },
+            {
+              "text": "お"
+            },
+            {
+              "text": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "接着来的学生留下了一杯热茶。",
+            "en": "The student who came next left a warm cup of tea."
+          },
+          "grammar_ids": [
+            "g-te-iku"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "昼",
+              "reading": "ひる"
+            },
+            {
+              "text": "ごろ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "箱",
+              "reading": "はこ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "パン"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "贈",
+              "reading": "おく"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ほう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "到了中午，箱子里的礼物已经比面包还多了。",
+            "en": "By around noon, there were more gifts than bread in the box."
+          },
+          "grammar_ids": [
+            "g-yori-hou-ga"
+          ]
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "老人",
+              "reading": "ろうじん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "様子",
+              "reading": "ようす"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ながら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "老人从窗边看着这一幕，静静地笑了。",
+            "en": "Watching from the window, the old man smiled quietly."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s11",
+          "segments": [
+            {
+              "text": "翌日",
+              "reading": "よくじつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "ける"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "常連",
+              "reading": "じょうれん",
+              "vocabulary_ids": [
+                "jourenkyaku"
+              ]
+            },
+            {
+              "text": "客",
+              "reading": "きゃく"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "次々",
+              "reading": "つぎつぎ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "かけ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "第二天开店后，老顾客们一个接一个地跟他打招呼。",
+            "en": "The next day, when he opened the shop, regular customers greeted him one after another."
+          }
+        },
+        {
+          "id": "s12",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ありがとう"
+            },
+            {
+              "text": "ござい"
+            },
+            {
+              "text": "まし"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "老人",
+              "reading": "ろうじん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "照",
+              "reading": "て"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ながら"
+            },
+            {
+              "text": "答",
+              "reading": "こた"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "こちら"
+            },
+            {
+              "text": "こそ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "いい"
+            },
+            {
+              "text": "元日",
+              "reading": "がんじつ",
+              "vocabulary_ids": [
+                "ganjitsu"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なり"
+            },
+            {
+              "text": "まし"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“昨天谢谢您了。”老人有点不好意思地回答：“我才要感谢大家，度过了一个很好的元旦。”",
+            "en": "\"Thank you for yesterday.\" A little embarrassed, the old man replied, \"Thank you, too. It turned into a lovely New Year's Day.\""
+          }
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "sentences": [
+        {
+          "id": "s13",
+          "segments": [
+            {
+              "text": "パン"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "面包一天就没了，但人们的心意留在了店里。",
+            "en": "The bread was gone within a day, but people's kindness remained in the shop."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "元旦清晨，车站前的面包店关着门。 店主老人每年只有这一天休息，这是他定下的习惯。 今年，他在店门前放了一个小箱子。 里面放着刚烤好的面包和一张手写的便条。 “这是代替压岁钱的。如果不嫌弃，请拿吧。” 最先注意到的是刚结束夜班的护士。 她拿了一个面包，又往箱子里放了一个橘子。 接着来的学生留下了一杯热茶。 到了中午，箱子里的礼物已经比面包还多了。 老人从窗边看着这一幕，静静地笑了。 第二天开店后，老顾客们一个接一个地跟他打招呼。 “昨天谢谢您了。”老人有点不好意思地回答：“我才要感谢大家，度过了一个很好的元旦。” 面包一天就没了，但人们的心意留在了店里。",
+    "en": "On New Year's morning, the bakery in front of the station was closed. The elderly owner makes a point of taking only this day off each year. This year, he had placed a small box in front of the shop. Inside were freshly baked bread and a handwritten note. \"This is instead of New Year's money. Please help yourself.\" The first to notice was a nurse who had just finished a night shift. She took a piece of bread and put a mandarin orange into the box. The student who came next left a warm cup of tea. By around noon, there were more gifts than bread in the box. Watching from the window, the old man smiled quietly. The next day, when he opened the shop, regular customers greeted him one after another. \"Thank you for yesterday.\" A little embarrassed, the old man replied, \"Thank you, too. It turned into a lovely New Year's Day.\" The bread was gone within a day, but people's kindness remained in the shop."
+  },
+  "vocabulary": [
+    {
+      "id": "ganjitsu",
+      "expression": "元日",
+      "reading": "がんじつ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "元旦；1月1日",
+        "en": "New Year's Day (January 1)"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "元日",
+              "reading": "がんじつ",
+              "vocabulary_ids": [
+                "ganjitsu"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "ゆっくり"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ごし"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "元旦想和家人慢慢度过。",
+            "en": "I want to spend New Year's Day relaxing with my family."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tenshu",
+      "expression": "店主",
+      "reading": "てんしゅ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "店主；老板",
+        "en": "shop owner"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "店主",
+              "reading": "てんしゅ",
+              "vocabulary_ids": [
+                "tenshu"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "常連",
+              "reading": "じょうれん"
+            },
+            {
+              "text": "客",
+              "reading": "きゃく"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "好",
+              "reading": "この"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "よく"
+            },
+            {
+              "text": "覚",
+              "reading": "おぼ"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "店主很记得老顾客的喜好。",
+            "en": "The shop owner remembers regular customers' preferences well."
+          }
+        }
+      ]
+    },
+    {
+      "id": "yakitete",
+      "expression": "焼きたて",
+      "reading": "やきたて",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "刚烤好的",
+        "en": "freshly baked"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "焼",
+              "reading": "や",
+              "vocabulary_ids": [
+                "yakitete"
+              ]
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "たて"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "パン"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "香",
+              "reading": "かお"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "いい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "刚烤好的面包香气很好。",
+            "en": "Freshly baked bread smells wonderful."
+          }
+        }
+      ]
+    },
+    {
+      "id": "otoshidama",
+      "expression": "お年玉",
+      "reading": "おとしだま",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "压岁钱（新年给孩子的钱）",
+        "en": "New Year's money given to children"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "ども"
+            },
+            {
+              "text": "たち"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "お",
+              "vocabulary_ids": [
+                "otoshidama"
+              ]
+            },
+            {
+              "text": "年玉",
+              "reading": "としだま"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "楽",
+              "reading": "たの"
+            },
+            {
+              "text": "しみ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "孩子们很期待压岁钱。",
+            "en": "The children are looking forward to their New Year's money."
+          }
+        }
+      ]
+    },
+    {
+      "id": "yakin-ake",
+      "expression": "夜勤明け",
+      "reading": "やきんあけ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "夜班结束之后",
+        "en": "after finishing a night shift"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "夜勤",
+              "reading": "やきん",
+              "vocabulary_ids": [
+                "yakin-ake"
+              ]
+            },
+            {
+              "text": "明",
+              "reading": "あ"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "ゆっくり"
+            },
+            {
+              "text": "休",
+              "reading": "やす"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "夜班结束后在家好好休息。",
+            "en": "After a night shift, I rest well at home."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jourenkyaku",
+      "expression": "常連客",
+      "reading": "じょうれんきゃく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "老顾客；常客",
+        "en": "regular customer"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "常連",
+              "reading": "じょうれん",
+              "vocabulary_ids": [
+                "jourenkyaku"
+              ]
+            },
+            {
+              "text": "客",
+              "reading": "きゃく"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "人気",
+              "reading": "にんき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那家店很受老顾客欢迎。",
+            "en": "That shop is popular with its regular customers."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g-koto-ni-shite-iru",
+      "pattern": "〜ことにしている",
+      "explanation": {
+        "zh-Hans": "表示自己定下习惯、坚持做某事。",
+        "en": "Indicates a personal rule or habit one keeps."
+      },
+      "formation": {
+        "zh-Hans": "動詞辞書形・ない形＋ことにしている",
+        "en": "Verb dictionary form / nai-form + koto ni shite iru"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "毎朝",
+              "reading": "まいあさ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "駅",
+              "reading": "えき"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我坚持每天早上走到车站。",
+            "en": "I make a point of walking to the station every morning."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g-yori-hou-ga",
+      "pattern": "〜より〜のほうが",
+      "explanation": {
+        "zh-Hans": "表示比较：与前者相比，后者更……。",
+        "en": "Compares two things: the latter is more so than the former."
+      },
+      "formation": {
+        "zh-Hans": "名詞＋より、名詞＋のほうが＋形容詞・動詞",
+        "en": "Noun + yori, noun + no hou ga + adjective/verb"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "バス"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ほう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "空",
+              "reading": "あ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "公交车比电车空。",
+            "en": "The bus is less crowded than the train."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g-te-iku",
+      "pattern": "〜ていく",
+      "explanation": {
+        "zh-Hans": "表示做完某动作后离开，或把某物留下后离去。",
+        "en": "Indicates doing something and then leaving, or leaving something behind."
+      },
+      "formation": {
+        "zh-Hans": "動詞て形＋いく",
+        "en": "Verb te-form + iku"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "彼女",
+              "reading": "かのじょ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "傘",
+              "reading": "かさ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "她把伞落下了。",
+            "en": "She left her umbrella behind."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "自行创作的短篇故事，写元旦面包店店先小箱子引发的互赠；虚构场景，不含个人信息。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2027-01-01",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}
