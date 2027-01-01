@@ -1,0 +1,2244 @@
+{
+  "schema_version": "1.0.0",
+  "id": "no-energy-left-to-be-angry",
+  "date": "2027-01-02",
+  "category": "diary",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "怒",
+        "reading": "おこ"
+      },
+      {
+        "text": "る"
+      },
+      {
+        "text": "気力",
+        "reading": "きりょく"
+      },
+      {
+        "text": "も"
+      },
+      {
+        "text": "なくなっ"
+      },
+      {
+        "text": "た"
+      },
+      {
+        "text": "、"
+      },
+      {
+        "text": "住宅",
+        "reading": "じゅうたく"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "話",
+        "reading": "はなし"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "连生气的力气都没了的住宅话题",
+      "en": "A housing issue that no longer leaves me the energy to be angry"
+    }
+  },
+  "summary": {
+    "ja": "一月二日の日記。今日の未明に目にした、近所の人たちが住宅の品質をめぐって声を上げているという話から、以前は一緒に焦っていたのに、今は怒る気力さえ湧かないという気持ちの変化を書いた。",
+    "zh-Hans": "1月2日的日记。从今天凌晨看到的、附近的人仍在围绕住宅质量发声的消息写起，记录了以前会跟着着急，如今却连生气的力气都涌不上来的心情变化。",
+    "en": "A diary entry for January 2. Starting from a story I came across in the early hours of today, that people nearby are still speaking up about housing quality, it records how I used to get anxious along with them, but now cannot even summon the energy to be angry."
+  },
+  "level": "N3",
+  "topics": [
+    "日记",
+    "住まい",
+    "気持ち",
+    "日常"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "一月",
+              "reading": "いちがつ"
+            },
+            {
+              "text": "二日",
+              "reading": "ふつか"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天是1月2日。",
+            "en": "Today is January 2."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "未明",
+              "reading": "みめい",
+              "vocabulary_ids": [
+                "mimei"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "近所",
+              "reading": "きんじょ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "たち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "いま"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "住宅",
+              "reading": "じゅうたく"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "品質",
+              "reading": "ひんしつ",
+              "vocabulary_ids": [
+                "hinshitsu"
+              ]
+            },
+            {
+              "text": "をめぐって"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "上",
+              "reading": "あ"
+            },
+            {
+              "text": "げ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "という"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "目",
+              "reading": "め"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "凌晨，我看到一则消息：附近的人现在仍在围绕住宅质量发声。",
+            "en": "In the early hours, I came across a story that people nearby are still speaking up about the quality of housing."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "以前",
+              "reading": "いぜん"
+            },
+            {
+              "text": "なら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "たび"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "一緒",
+              "reading": "いっしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "焦",
+              "reading": "あせ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "腹",
+              "reading": "はら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "立",
+              "reading": "た"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "要是以前，每当听到那件事，我都会跟着着急，并且生气。",
+            "en": "In the past, whenever I heard about it, I would get anxious and angry along with them."
+          },
+          "grammar_ids": [
+            "tabini"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "ところが"
+            },
+            {
+              "text": "今",
+              "reading": "いま"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "怒",
+              "reading": "おこ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "気力",
+              "reading": "きりょく",
+              "vocabulary_ids": [
+                "kiryoku"
+              ]
+            },
+            {
+              "text": "さえ"
+            },
+            {
+              "text": "湧",
+              "reading": "わ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "こ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "可是现在，我连生气的力气都涌不上来。",
+            "en": "Now, though, I cannot even summon the energy to be angry."
+          },
+          "grammar_ids": [
+            "sae"
+          ]
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "まるで"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "関係",
+              "reading": "かんけい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "しまう"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不由得觉得这好像跟自己没有关系。",
+            "en": "I even find myself feeling as if it has nothing to do with me."
+          },
+          "grammar_ids": [
+            "marude-youni"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "変化",
+              "reading": "へんか"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき",
+              "vocabulary_ids": [
+                "nikki"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おき"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我想把这种变化记在今天的日记里。",
+            "en": "I want to record this change in today’s diary."
+          },
+          "grammar_ids": [
+            "te-oku"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "住",
+              "reading": "す"
+            },
+            {
+              "text": "まい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ごす"
+            },
+            {
+              "text": "場所",
+              "reading": "ばしょ"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "品質",
+              "reading": "ひんしつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "問題",
+              "reading": "もんだい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らし"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "直接",
+              "reading": "ちょくせつ"
+            },
+            {
+              "text": "響",
+              "reading": "ひび"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "住宅是每天生活的地方，所以质量问题会直接影响生活。",
+            "en": "A home is where people spend every day, so problems with its quality affect daily life directly."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "住",
+              "reading": "す"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "にとって"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "見過",
+              "reading": "みす",
+              "vocabulary_ids": [
+                "misugosu"
+              ]
+            },
+            {
+              "text": "ごせ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "だろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "对住在那里的人来说，这大概是无法忽视的事。",
+            "en": "For the people living there, it is probably something they cannot overlook."
+          },
+          "grammar_ids": [
+            "nitotte"
+          ]
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "上",
+              "reading": "あ"
+            },
+            {
+              "text": "げる"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "自体",
+              "reading": "じたい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "当然",
+              "reading": "とうぜん"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我认为发声本身是理所当然的。",
+            "en": "I think speaking up is, in itself, only natural."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "それでも"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "似",
+              "reading": "に"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "重",
+              "reading": "かさ"
+            },
+            {
+              "text": "ね"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "うち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ほう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "しまう"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即便如此，类似的事情听多了，有时心情会先疲惫下来。",
+            "en": "Even so, after hearing similar stories again and again, one’s feelings can grow tired first."
+          },
+          "grammar_ids": [
+            "uchini"
+          ]
+        },
+        {
+          "id": "s11",
+          "segments": [
+            {
+              "text": "関心",
+              "reading": "かんしん",
+              "vocabulary_ids": [
+                "kanshin"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "失",
+              "reading": "うしな"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "いう"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "関",
+              "reading": "かか"
+            },
+            {
+              "text": "わり"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "ける"
+            },
+            {
+              "text": "余裕",
+              "reading": "よゆう",
+              "vocabulary_ids": [
+                "yoyuu"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "なくなっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "という"
+            },
+            {
+              "text": "ほう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "与其说是失去了关心，不如说是没有余力继续介入，这样说更接近。",
+            "en": "Rather than having lost interest, it is closer to say that I no longer have the room to keep being involved."
+          },
+          "grammar_ids": [
+            "toiu-yori"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s12",
+          "segments": [
+            {
+              "text": "冷",
+              "reading": "さ"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "めつける"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "也许不必断定自己已经冷淡了。",
+            "en": "Perhaps there is no need to conclude that I have become indifferent."
+          }
+        },
+        {
+          "id": "s13",
+          "segments": [
+            {
+              "text": "すべて"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "怒",
+              "reading": "いか"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "として"
+            },
+            {
+              "text": "抱",
+              "reading": "かか",
+              "vocabulary_ids": [
+                "kakaekomu"
+              ]
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "込",
+              "reading": "こ"
+            },
+            {
+              "text": "ま"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "問題",
+              "reading": "もんだい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "重",
+              "reading": "おも"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "消",
+              "reading": "き"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使不把一切都当作愤怒扛在身上，问题的分量也不会消失。",
+            "en": "Even if I do not take everything on as anger, the weight of the problem does not disappear."
+          },
+          "grammar_ids": [
+            "nakutemo"
+          ]
+        },
+        {
+          "id": "s14",
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "距離",
+              "reading": "きょり"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "置",
+              "reading": "お"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "ながら"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "目",
+              "reading": "め"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "丁寧",
+              "reading": "ていねい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "整",
+              "reading": "ととの"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いき"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天我想，即使保持一点距离，也要把眼前的生活仔细整理好。",
+            "en": "Today I thought that, while keeping some distance, I still want to carefully put the life in front of me in order."
+          },
+          "grammar_ids": [
+            "nagara-mo"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "今天是1月2日。凌晨，我看到一则消息：附近的人现在仍在围绕住宅质量发声。要是以前，每当听到那件事，我都会跟着着急，并且生气。可是现在，我连生气的力气都涌不上来。不由得觉得这好像跟自己没有关系。\n\n我想把这种变化记在今天的日记里。\n\n住宅是每天生活的地方，所以质量问题会直接影响生活。对住在那里的人来说，这大概是无法忽视的事。我认为发声本身是理所当然的。\n\n即便如此，类似的事情听多了，有时心情会先疲惫下来。与其说是失去了关心，不如说是没有余力继续介入，这样说更接近。\n\n也许不必断定自己已经冷淡了。即使不把一切都当作愤怒扛在身上，问题的分量也不会消失。今天我想，即使保持一点距离，也要把眼前的生活仔细整理好。",
+    "en": "Today is January 2. In the early hours, I came across a story that people nearby are still speaking up about the quality of housing. In the past, whenever I heard about it, I would get anxious and angry along with them. Now, though, I cannot even summon the energy to be angry. I even find myself feeling as if it has nothing to do with me.\n\nI want to record this change in today’s diary.\n\nA home is where people spend every day, so problems with its quality affect daily life directly. For the people living there, it is probably something they cannot overlook. I think speaking up is, in itself, only natural.\n\nEven so, after hearing similar stories again and again, one’s feelings can grow tired first. Rather than having lost interest, it is closer to say that I no longer have the room to keep being involved.\n\nPerhaps there is no need to conclude that I have become indifferent. Even if I do not take everything on as anger, the weight of the problem does not disappear. Today I thought that, while keeping some distance, I still want to carefully put the life in front of me in order."
+  },
+  "vocabulary": [
+    {
+      "id": "mimei",
+      "expression": "未明",
+      "reading": "みめい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "凌晨，天还未亮的时候",
+        "en": "the early hours before dawn"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "未明",
+              "reading": "みめい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "電話",
+              "reading": "でんわ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "鳴",
+              "reading": "な"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "凌晨电话响了。",
+            "en": "The phone rang in the early hours before dawn."
+          }
+        }
+      ],
+      "related": [
+        "夜明け前"
+      ]
+    },
+    {
+      "id": "hinshitsu",
+      "expression": "品質",
+      "reading": "ひんしつ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "质量",
+        "en": "quality"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "商品",
+              "reading": "しょうひん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "品質",
+              "reading": "ひんしつ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "安定",
+              "reading": "あんてい"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这种商品的质量很稳定。",
+            "en": "This product has stable quality."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kiryoku",
+      "expression": "気力",
+      "reading": "きりょく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "精神力气；干劲",
+        "en": "energy; willpower"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "かける"
+            },
+            {
+              "text": "気力",
+              "reading": "きりょく"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天没有出门的力气。",
+            "en": "Today I have no energy to go out."
+          }
+        }
+      ]
+    },
+    {
+      "id": "yoyuu",
+      "expression": "余裕",
+      "reading": "よゆう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "余裕；富余的时间或心力",
+        "en": "room; spare capacity; leeway"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "返事",
+              "reading": "へんじ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "余裕",
+              "reading": "よゆう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "当时没有余力回复。",
+            "en": "There was no room to reply."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kanshin",
+      "expression": "関心",
+      "reading": "かんしん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "关心；兴趣",
+        "en": "interest; concern"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "建物",
+              "reading": "たてもの"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "関心",
+              "reading": "かんしん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他对老建筑有兴趣。",
+            "en": "He is interested in old buildings."
+          }
+        }
+      ]
+    },
+    {
+      "id": "misugosu",
+      "expression": "見過ごす",
+      "reading": "みすごす",
+      "part_of_speech": [
+        "動詞",
+        "五段動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "忽视；放过",
+        "en": "to overlook; to let pass"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "変化",
+              "reading": "へんか"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見過",
+              "reading": "みす"
+            },
+            {
+              "text": "ごし"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "いけ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不能忽视细小的变化。",
+            "en": "You must not overlook small changes."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kakaekomu",
+      "expression": "抱え込む",
+      "reading": "かかえこむ",
+      "part_of_speech": [
+        "動詞",
+        "五段動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "独自承担；揽在身上",
+        "en": "to take on; to shoulder alone"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "悩",
+              "reading": "なや"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "一人",
+              "reading": "ひとり"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "抱",
+              "reading": "かか"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "込",
+              "reading": "こ"
+            },
+            {
+              "text": "ま"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "ください"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "请不要一个人把烦恼都揽在身上。",
+            "en": "Please do not shoulder your worries all by yourself."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nikki",
+      "expression": "日記",
+      "reading": "にっき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "日记",
+        "en": "diary"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "寝",
+              "reading": "ね"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "睡前写日记。",
+            "en": "I write in my diary before going to bed."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "tabini",
+      "pattern": "〜たびに",
+      "explanation": {
+        "zh-Hans": "表示每当发生前项，后项就会出现。本句指以前每当听到那件事，就会跟着着急。",
+        "en": "Indicates that whenever the first event happens, the second follows. Here, the writer used to get anxious whenever hearing that story."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋たびに。名词＋の＋たびに。",
+        "en": "Dictionary form of a verb + たびに. Noun + の + たびに."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "曲",
+              "reading": "きょく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "たび"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "昔",
+              "reading": "むかし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "每当听到这首曲子，我就会想起从前。",
+            "en": "Whenever I hear this song, I remember the old days."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "sae",
+      "pattern": "〜さえ",
+      "explanation": {
+        "zh-Hans": "举出一个极端的例子，表示“连……都”。本句指连生气的力气都没有。",
+        "en": "Presents an extreme example: “even…”. Here, the writer cannot summon even the energy to be angry."
+      },
+      "formation": {
+        "zh-Hans": "名词＋さえ。",
+        "en": "Noun + さえ."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "立",
+              "reading": "た"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "さえ"
+            },
+            {
+              "text": "でき"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "累得连站都站不起来。",
+            "en": "I was so tired that I could not even stand."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "marude-youni",
+      "pattern": "まるで〜ようだ",
+      "explanation": {
+        "zh-Hans": "表示好像、仿佛。本句指感觉仿佛事情与自己无关。",
+        "en": "Means “as if” or “just like”. Here, it feels as if the matter has nothing to do with the writer."
+      },
+      "formation": {
+        "zh-Hans": "まるで＋名词＋のようだ／ように。也可接动词普通形。",
+        "en": "まるで + noun + のようだ/ように. It can also follow the plain form of a verb."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "まるで"
+            },
+            {
+              "text": "夢",
+              "reading": "ゆめ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "简直像在做梦一样。",
+            "en": "It is as if I am dreaming."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "te-oku",
+      "pattern": "〜ておく",
+      "explanation": {
+        "zh-Hans": "表示为以后保留某种状态，或事先做好某事。本句是想把变化记在日记里。",
+        "en": "Doing something in advance, or leaving something in a certain state for later. Here, the writer wants to record the change in the diary."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おく。",
+        "en": "Verb te-form + おく."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おこ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把今天的事写进日记里吧。",
+            "en": "I’ll write down what happened today in my diary."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "nitotte",
+      "pattern": "〜にとって",
+      "explanation": {
+        "zh-Hans": "表示从某人的立场来看。本句指对住在那里的人来说。",
+        "en": "Means “for” someone, from that person’s standpoint. Here, for the people living there."
+      },
+      "formation": {
+        "zh-Hans": "名词＋にとって。",
+        "en": "Noun + にとって."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "ども"
+            },
+            {
+              "text": "にとって"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "遊",
+              "reading": "あそ"
+            },
+            {
+              "text": "び"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "学",
+              "reading": "まな"
+            },
+            {
+              "text": "び"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "对孩子来说，玩耍也是重要的学习。",
+            "en": "For children, play is also important learning."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "uchini",
+      "pattern": "〜うちに",
+      "explanation": {
+        "zh-Hans": "表示在某个状态持续期间，发生了变化。本句指类似的话听着听着，心情先疲惫了。",
+        "en": "Indicates that a change occurs while a state continues. Here, feelings grow tired while similar stories keep being heard."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形／ている形＋うちに。",
+        "en": "Dictionary form or ている form of a verb + うちに."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "うち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "眠",
+              "reading": "ねむ"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "读着读着书，就困了。",
+            "en": "While I was reading, I became sleepy."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "toiu-yori",
+      "pattern": "〜というより",
+      "explanation": {
+        "zh-Hans": "表示比起前一种说法，后一种说法更合适。",
+        "en": "Indicates that the latter description is more appropriate than the former."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋というより。名词、な形容词也可直接接。",
+        "en": "Plain form + というより. Nouns and na-adjectives can attach directly."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "失敗",
+              "reading": "しっぱい"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "いう"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "準備",
+              "reading": "じゅんび"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "足",
+              "reading": "た"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "与其说是失败，不如说是准备不足。",
+            "en": "Rather than a failure, I think the preparation was insufficient."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "nakutemo",
+      "pattern": "〜なくても",
+      "explanation": {
+        "zh-Hans": "表示即使不做前项，后项也成立。本句指即使不把一切当作愤怒承担，问题的分量也不会消失。",
+        "en": "Means “even if one does not…”. Here, even if the writer does not take everything on as anger, the weight of the problem remains."
+      },
+      "formation": {
+        "zh-Hans": "动词ない形去掉い＋くても。",
+        "en": "Negative ない form, replace い with くても."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "運動",
+              "reading": "うんどう"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "散歩",
+              "reading": "さんぽ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "よい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使不每天运动，只散步也可以。",
+            "en": "Even if you do not exercise every day, just taking a walk is enough."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "nagara-mo",
+      "pattern": "〜ながらも",
+      "explanation": {
+        "zh-Hans": "表示虽然处于前项状态，后项仍然成立。本句指虽然保持距离，仍想整理眼前的生活。",
+        "en": "Means “even while…” or “although…”. Here, even while keeping some distance, the writer wants to put daily life in order."
+      },
+      "formation": {
+        "zh-Hans": "动词ます形去掉ます＋ながらも。",
+        "en": "Verb masu-stem + ながらも."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "残念",
+              "reading": "ざんねん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ながら"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "進",
+              "reading": "すす"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然感到遗憾，还是决定向前走。",
+            "en": "Even while feeling regret, I decided to move forward."
+          }
+        }
+      ],
+      "jlpt": "N2"
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "基于作者2027年1月2日（Asia/Tokyo）发布的公开原创推文改写的当日日记。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2027-01-02",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}
