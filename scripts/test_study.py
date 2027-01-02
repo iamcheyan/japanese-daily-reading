@@ -23,6 +23,8 @@ class StudyTests(unittest.TestCase):
 
     def test_search_fields(self):
         index = json.loads((ROOT / 'articles/search/index.json').read_text(encoding='utf-8'))
+        manifest = json.loads((ROOT / 'articles/index.json').read_text(encoding='utf-8'))
+        self.assertCountEqual([f"articles/{entry['id']}.json" for entry in index], manifest)
         entries = {entry['id']: entry for entry in index}
         for article in self.articles:
             entry = entries[article['id']]
