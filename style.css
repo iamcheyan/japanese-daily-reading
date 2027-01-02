@@ -4,3 +4,25 @@
 
 .category-filters{display:flex;flex-wrap:wrap;gap:6px;padding:20px 0 5px}.category-filters button{border:1px solid #dfe5dc;background:transparent;color:#738074;padding:7px 12px;border-radius:18px;font-size:12px}.category-filters button.selected{background:var(--green);border-color:var(--green);color:white}
 .reader-layout,.paper,.translation,.note-card,.passage,.translation p,.grammar-list,.vocab-grid{min-width:0}.passage,.translation p,.note-card,.formation{overflow-wrap:anywhere}.passage ruby{white-space:normal;overflow-wrap:anywhere}
+.search {
+  display: grid;
+  grid-template-columns: 2fr minmax(0, 1fr) auto auto;
+  gap: 10px;
+  align-items: center;
+  margin: 15px 0;
+}
+.search input, .search select {
+  min-width: 0;
+  padding: 10px;
+  font: inherit;
+  font-size: 14px;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.result-count { color: var(--green); font-size: 13px; }
+@media (max-width: 650px) {
+  .search { grid-template-columns: minmax(0, 1fr) auto auto; }
+  .search input { grid-column: 1 / -1; font-size: 16px; }
+}

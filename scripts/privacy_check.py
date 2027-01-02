@@ -29,7 +29,7 @@ def luhn(value):
     return total % 10 == 0
 
 # Only published content, never print a matching value.
-files = list((ROOT / 'articles').glob('*.json'))
+files = list((ROOT / 'articles').rglob('*.json'))
 issues = []
 for path in files:
     data = path.read_text(encoding='utf-8')

@@ -21,6 +21,7 @@ jobs:
       - run: python scripts/validate.py
       - run: python scripts/privacy_check.py
       - run: python scripts/build_index.py --check
+      - run: python scripts/test_study.py
       - name: Require human furigana review for changed articles
         env:
           PR_BASE: ${{ github.event.pull_request.base.sha }}

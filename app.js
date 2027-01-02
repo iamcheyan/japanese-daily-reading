@@ -16,11 +16,52 @@ const translated = object => text(object?.[language] || '');
 const favButton = article => `<button class="favorite ${favorites.has(article.id) ? 'active' : ''}" data-favorite="${text(article.id)}" aria-pressed="${favorites.has(article.id)}" aria-label="${favorites.has(article.id) ? 'お気に入りを解除' : 'お気に入り'}">${favorites.has(article.id) ? '♥' : '♡'} <span>${favorites.has(article.id) ? '登録済み' : 'お気に入り'}</span></button>`;
 const date = value => text(value.replaceAll('-', '.'));
 
+const normalize = value => value.normalize('NFKC').toLowerCase();
+let keyword = '';
+let pattern = '';
+let level = '';
+
+function options(values, selected) {
+  return [...new Set(values)].sort((a, b) => a.localeCompare(b, 'ja'))
+    .map(value => `<option value="${text(value)}" ${value === selected ? 'selected' : ''}>${text(value === 'mixed' ? '複合' : value)}</option>`).join('');
+}
+
+function showResults() {
+  const query = normalize(keyword).trim();
+  const visible = articles.filter(a =>
+    (filter !== 'favorites' || favorites.has(a.id)) &&
+    (category === 'all' || (category === 'uncategorized' ? !categories[a.category] : a.category === category)) &&
+    (!level || a.level === level) &&
+    (!pattern || a.patterns.includes(pattern)) &&
+    a.keywords.includes(query)
+  );
+  app.querySelector('.result-count').textContent = `${visible.length}件`;
+  app.querySelector('.article-list').innerHTML = visible.length ? visible.map(a => `<article class="list-card"><a href="#/article/${encodeURIComponent(a.id)}" class="card-main"><div class="card-meta"><span>${date(a.date)}</span><span class="level">${text(a.level)}</span><span>${categoryName(a.category)}</span></div><h3 lang="ja">${segments(a.title)}</h3><p>${text(a.summary)}</p><span class="read-more">記事を読む <span>↗</span></span></a>${favButton(a)}</article>`).join('')
+    : '<p class="empty">条件に合う記事がありません。</p>';
+}
+
 function list() {
-  const visible = articles.filter(a => (filter !== 'favorites' || favorites.has(a.id)) && (category === 'all' || (category === 'uncategorized' ? !categories[a.category] : a.category === category)));
   app.innerHTML = `<section class="intro"><div><p class="eyebrow">一日一篇の日本語</p><h1>日本語を、日々の暮らしに。</h1><p class="intro-copy">毎日少しの時間を、読書に。<br>さまざまな文章を通して、日本語の表現に親しみましょう。</p></div><div class="intro-art" aria-hidden="true"><span>読む</span><small>ことばを、ひとつずつ。</small></div></section>
   <section class="collection"><div class="section-heading"><div><p class="eyebrow">読みもの</p><h2>記事一覧</h2></div><div class="filters" aria-label="記事の絞り込み"><button data-filter="all" class="${filter === 'all' ? 'selected' : ''}">すべて <span>${articles.length}</span></button><button data-filter="favorites" class="${filter === 'favorites' ? 'selected' : ''}">お気に入り <span>${articles.filter(a => favorites.has(a.id)).length}</span></button></div></div>
-  <div class="category-filters" aria-label="記事の分類">${[['all', 'すべての分類'], ...Object.entries(categories), ['uncategorized', '未分類']].map(([key, label]) => `<button data-category="${key}" class="${category === key ? 'selected' : ''}" aria-pressed="${category === key}">${label}</button>`).join('')}</div><div class="article-list">${visible.length ? visible.map(a => `<article class="list-card"><a href="#/article/${encodeURIComponent(a.id)}" class="card-main"><div class="card-meta"><span>${date(a.date)}</span><span class="level">${text(a.level)}</span><span>${categoryName(a.category)}</span></div><h3 lang="ja">${segments(a.title.segments)}</h3><p>${text(a.summary.ja || '')}</p><span class="read-more">記事を読む <span>↗</span></span></a>${favButton(a)}</article>`).join('') : '<p class="empty">記事がありません。お気に入りの記事はここに表示されます。</p>'}</div></section>`;
+  <div class="category-filters" aria-label="記事の分類">${[['all', 'すべての分類'], ...Object.entries(categories), ['uncategorized', '未分類']].map(([key, label]) => `<button data-category="${key}" class="${category === key ? 'selected' : ''}" aria-pressed="${category === key}">${label}</button>`).join('')}</div>
+  <div class="search" role="search">
+    <input type="search" aria-label="記事を検索" placeholder="タイトル・本文・語彙を検索" value="${text(keyword)}">
+    <select aria-label="文法"><option value="">すべての文法</option>${options(articles.flatMap(a => a.patterns), pattern)}</select>
+    <select aria-label="レベル"><option value="">全レベル</option>${options(articles.map(a => a.level), level)}</select>
+    <span class="result-count"></span>
+  </div>
+  <div class="article-list"></div></section>`;
+  const [grammarSelect, levelSelect] = app.querySelectorAll('.search select');
+  app.querySelector('.search input').oninput = event => {
+    keyword = event.target.value;
+    showResults();
+  };
+  grammarSelect.onchange = levelSelect.onchange = () => {
+    pattern = grammarSelect.value;
+    level = levelSelect.value;
+    showResults();
+  };
+  showResults();
 }
 function examples(items) { return (items || []).map(e => `<div class="example"><div lang="ja">${segments(e.segments)}</div><p>${translated(e.translations)}</p></div>`).join(''); }
 function detail(a) {
@@ -31,12 +72,28 @@ function detail(a) {
   <section class="notes" id="vocabulary"><div class="notes-heading"><div><p class="eyebrow">ことばと表現</p><h2>語彙 <span>ことば</span></h2></div><span>${String(a.vocabulary.length).padStart(2, '0')}</span></div><div class="vocab-grid">${a.vocabulary.map(v => `<div class="note-card"><div class="word-title"><h3 lang="ja">${text(v.expression)}</h3><span>${text(v.reading)}</span></div><p class="word-type">${text(v.part_of_speech.map(partOfSpeech).join(' / '))}</p><p>${translated(v.meanings)}</p>${v.usage_notes ? `<p class="muted">${translated(v.usage_notes)}</p>` : ''}${v.loanword ? `<div class="origin"><strong>外来語 · ${text(v.loanword.japanese_reading)}</strong><p>${translated(v.loanword.explanation)}</p><small>${[v.loanword.source_language, v.loanword.source_word, v.loanword.source_pronunciation_ipa ? `/${v.loanword.source_pronunciation_ipa}/` : '', v.loanword.origin_status === 'unknown' ? '語源は不明' : v.loanword.origin_status === 'uncertain' ? '語源は未確定' : ''].filter(Boolean).map(text).join(' · ')}</small></div>` : ''}${examples(v.examples)}${v.related?.length ? `<p class="muted">関連：${v.related.map(text).join('、')}</p>` : ''}</div>`).join('') || '<p class="empty">語彙の解説はまだありません。</p>'}</div></section>
   <section class="notes" id="grammar"><div class="notes-heading"><div><p class="eyebrow">文法のポイント</p><h2>文法</h2></div><span>${String(a.grammar.length).padStart(2, '0')}</span></div><div class="grammar-list">${a.grammar.map(g => `<div class="note-card"><h3 lang="ja">${text(g.pattern)}</h3><p>${translated(g.explanation)}</p><p class="formation"><strong>接続</strong> ${translated(g.formation)}</p>${examples(g.examples)}</div>`).join('') || '<p class="empty">文法の解説はまだありません。</p>'}</div></section></article>`;
 }
-function render() {
+const details = new Map();
+async function render() {
   const match = location.hash.match(/^#\/article\/([^/]+)$/);
   if (!match) { list(); return; }
   let id; try { id = decodeURIComponent(match[1]); } catch (_) { id = ''; }
   const article = articles.find(a => a.id === id);
-  if (article) detail(article); else app.innerHTML = '<p class="notice">記事が見つかりません。 <a href="#/">一覧へ戻る</a></p>';
+  if (!article) {
+    app.innerHTML = '<p class="notice">記事が見つかりません。 <a href="#/">一覧へ戻る</a></p>';
+    return;
+  }
+  const route = location.hash;
+  try {
+    if (!details.has(id)) {
+      app.innerHTML = '<p class="notice">記事を読み込んでいます…</p>';
+      const response = await fetch(`articles/${encodeURIComponent(id)}.json`);
+      if (!response.ok) throw new Error();
+      details.set(id, await response.json());
+    }
+    if (location.hash === route) detail(details.get(id));
+  } catch {
+    if (location.hash === route) app.innerHTML = '<p class="notice">記事を読み込めません。 <a href="#/">一覧へ戻る</a></p>';
+  }
 }
 app.addEventListener('click', event => {
   const favorite = event.target.closest('[data-favorite]');
@@ -51,11 +108,10 @@ app.addEventListener('click', event => {
 window.addEventListener('hashchange', () => { if (!location.hash || location.hash.startsWith('#/')) { render(); window.scrollTo(0, 0); } });
 async function load() {
   try {
-    const response = await fetch('articles/index.json');
+    const response = await fetch('articles/search/index.json');
     if (!response.ok) throw new Error('記事の索引を読み込めません');
-    const paths = await response.json();
-    if (!Array.isArray(paths) || paths.some(path => typeof path !== 'string')) throw new Error('記事の索引形式が正しくありません');
-    const results = await Promise.all(paths.map(async path => { const response = await fetch(path); if (!response.ok) throw new Error(`記事を読み込めません：${path}`); return response.json(); }));
+    const results = await response.json();
+    for (const article of results) article.keywords = normalize(article.keywords);
     articles = results.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
     render();
   } catch (error) { app.innerHTML = `<p class="notice">読み込みに失敗しました：${text(error.message)}。HTTP サーバー経由で開き、もう一度お試しください。</p>`; }
