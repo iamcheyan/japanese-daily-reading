@@ -45,8 +45,45 @@
         {
           "id": "s1",
           "segments": [
-            {"text": "朝", "reading": "あさ"}, {"text": "、"}, {"text": "ユウタ"}, {"text": "は"},
-            {"text": "新しい", "reading": "あたらしい"}, {"text": "ノート"}, {"text": "を"}, {"text": "開いた", "reading": "ひらいた"}, {"text": "。"}
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ユウタ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "ノート"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "開",
+              "reading": "ひら"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
           "translations": {
             "zh-Hans": "早上，裕太打开了新笔记本。",
@@ -56,11 +93,118 @@
         {
           "id": "s2",
           "segments": [
-            {"text": "先生", "reading": "せんせい"}, {"text": "は"}, {"text": "黒板", "reading": "こくばん"}, {"text": "に"}, {"text": "「"},
-            {"text": "読む", "reading": "よむ"}, {"text": "」"}, {"text": "と"}, {"text": "書き", "reading": "かき"}, {"text": "、"},
-            {"text": "読みます", "reading": "よみます"}, {"text": "、"}, {"text": "読まない", "reading": "よまない"}, {"text": "、"},
-            {"text": "読んで", "reading": "よんで"}, {"text": "、"}, {"text": "読んだ", "reading": "よんだ"}, {"text": "を"},
-            {"text": "順番", "reading": "じゅんばん"}, {"text": "に"}, {"text": "示した", "reading": "しめした"}, {"text": "。"}
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "黒板",
+              "reading": "こくばん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "ま"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "順番",
+              "reading": "じゅんばん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "示",
+              "reading": "しめ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
           "translations": {
             "zh-Hans": "老师在黑板上按顺序写出“读”的ます形、ない形、て形和た形。",
@@ -78,10 +222,111 @@
         {
           "id": "s3",
           "segments": [
-            {"text": "ユウタ"}, {"text": "は"}, {"text": "「"}, {"text": "読める", "reading": "よめる"}, {"text": "」という"},
-            {"text": "可能形", "reading": "かのうけい", "vocabulary_ids": ["v3"]}, {"text": "を"}, {"text": "使う", "reading": "つかう"}, {"text": "と、"},
-            {"text": "図書館", "reading": "としょかん"}, {"text": "で"}, {"text": "長い", "reading": "ながい"}, {"text": "小説", "reading": "しょうせつ"}, {"text": "も"},
-            {"text": "読める", "reading": "よめる"}, {"text": "ように"}, {"text": "なる"}, {"text": "と"}, {"text": "気づいた", "reading": "きづいた"}, {"text": "。"}
+            {
+              "text": "ユウタ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "という"
+            },
+            {
+              "text": "可能",
+              "reading": "かのう",
+              "vocabulary_ids": [
+                "v3"
+              ]
+            },
+            {
+              "text": "形",
+              "reading": "けい",
+              "vocabulary_ids": [
+                "v3"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "図書館",
+              "reading": "としょかん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "長",
+              "reading": "なが"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "小説",
+              "reading": "しょうせつ"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づい"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
           "translations": {
             "zh-Hans": "裕太发现，使用“能读”的可能形后，连图书馆里的长篇小说也能读了。",
@@ -96,11 +341,136 @@
         {
           "id": "s4",
           "segments": [
-            {"text": "「"}, {"text": "書く", "reading": "かく"}, {"text": "」は"}, {"text": "書きます", "reading": "かきます"}, {"text": "、"},
-            {"text": "書かない", "reading": "かかない"}, {"text": "、"}, {"text": "書いて", "reading": "かいて"}, {"text": "、"},
-            {"text": "書いた", "reading": "かいた"}, {"text": "に"}, {"text": "変わり", "reading": "かわり"}, {"text": "、"},
-            {"text": "「"}, {"text": "話す", "reading": "はなす"}, {"text": "」は"}, {"text": "話します", "reading": "はなします"}, {"text": "と"},
-            {"text": "話さない", "reading": "はなさない"}, {"text": "に"}, {"text": "変わる", "reading": "かわる"}, {"text": "。"}
+            {
+              "text": "「"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わり"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わる"
+            },
+            {
+              "text": "。"
+            }
           ],
           "translations": {
             "zh-Hans": "“写”会变成書きます、書かない、書いて、書いた；“说”会变成話します和話さない。",
@@ -115,10 +485,100 @@
         {
           "id": "s5",
           "segments": [
-            {"text": "友達", "reading": "ともだち"}, {"text": "の"}, {"text": "サキ"}, {"text": "は、"}, {"text": "「"},
-            {"text": "行く", "reading": "いく"}, {"text": "」の"}, {"text": "ます形", "reading": "ますけい"}, {"text": "は"},
-            {"text": "行きます", "reading": "いきます"}, {"text": "になり、"}, {"text": "音", "reading": "おと"}, {"text": "も"},
-            {"text": "変わる", "reading": "かわる"}, {"text": "ことを"}, {"text": "教えた", "reading": "おしえた"}, {"text": "。"}
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "サキ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "形",
+              "reading": "けい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なり"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わる"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "教",
+              "reading": "おし"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
           "translations": {
             "zh-Hans": "朋友咲告诉他，“去”的ます形会变成行きます，发音也会变化。",
@@ -128,9 +588,91 @@
         {
           "id": "s6",
           "segments": [
-            {"text": "「"}, {"text": "来る", "reading": "くる"}, {"text": "」は"}, {"text": "来ます", "reading": "きます"}, {"text": "、"},
-            {"text": "「"}, {"text": "帰る", "reading": "かえる"}, {"text": "」は"}, {"text": "帰ります", "reading": "かえります"}, {"text": "と"},
-            {"text": "声", "reading": "こえ"}, {"text": "に"}, {"text": "出して", "reading": "だして"}, {"text": "練習した", "reading": "れんしゅうした"}, {"text": "。"}
+            {
+              "text": "「"
+            },
+            {
+              "text": "来",
+              "reading": "く"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "練習",
+              "reading": "れんしゅう"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
           "translations": {
             "zh-Hans": "他大声练习了“来”是来ます，“回去”是帰ります。",
@@ -145,10 +687,91 @@
         {
           "id": "s7",
           "segments": [
-            {"text": "毎日", "reading": "まいにち"}, {"text": "声", "reading": "こえ"}, {"text": "に"}, {"text": "出して", "reading": "だして"},
-            {"text": "練習する", "reading": "れんしゅうする"}, {"text": "うちに、"}, {"text": "ユウタ"}, {"text": "は"},
-            {"text": "間違い", "reading": "まちがい"}, {"text": "を"}, {"text": "恐れず", "reading": "おそれず"}, {"text": "話せる", "reading": "はなせる"},
-            {"text": "ようになった。"}
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "声",
+              "reading": "ごえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "練習",
+              "reading": "れんしゅう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "うち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ユウタ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "間違",
+              "reading": "まちが"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "恐",
+              "reading": "おそ"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ず"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "せる"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
           "translations": {
             "zh-Hans": "每天出声练习的过程中，裕太变得不再害怕出错，能够开口说话了。",
@@ -161,9 +784,62 @@
         {
           "id": "s8",
           "segments": [
-            {"text": "最後", "reading": "さいご"}, {"text": "に"}, {"text": "先生", "reading": "せんせい"}, {"text": "は、"},
-            {"text": "「"}, {"text": "明日", "reading": "あした"}, {"text": "も"}, {"text": "続けよう", "reading": "つづけよう"}, {"text": "」と"},
-            {"text": "言った", "reading": "いった"}, {"text": "。"}
+            {
+              "text": "最後",
+              "reading": "さいご"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "けよ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
           "translations": {
             "zh-Hans": "最后老师说：“明天也继续吧。”",
@@ -178,10 +854,112 @@
         {
           "id": "s9",
           "segments": [
-            {"text": "帰り道", "reading": "かえりみち"}, {"text": "で"}, {"text": "ユウタ"}, {"text": "は"}, {"text": "ノート"}, {"text": "に、"}, {"text": "「"},
-            {"text": "変形", "reading": "へんけい", "vocabulary_ids": ["v2"]}, {"text": "は"}, {"text": "暗記", "reading": "あんき", "vocabulary_ids": ["v4"]},
-            {"text": "だけではなく、"}, {"text": "使いながら", "reading": "つかいながら"}, {"text": "覚える", "reading": "おぼえる"}, {"text": "ものだ」"}, {"text": "と"},
-            {"text": "書いた", "reading": "かいた"}, {"text": "。"}
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "道",
+              "reading": "みち"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "ユウタ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ノート"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "変形",
+              "reading": "へんけい",
+              "vocabulary_ids": [
+                "v2"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "暗記",
+              "reading": "あんき",
+              "vocabulary_ids": [
+                "v4"
+              ]
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ながら"
+            },
+            {
+              "text": "覚",
+              "reading": "おぼ"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "もの"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
           "translations": {
             "zh-Hans": "回家的路上，裕太在笔记本上写道：“动词变形不只是死记，而是在使用中记住。”",
@@ -267,8 +1045,18 @@
         {
           "segments": [
             {
-              "text": "音が変わる",
-              "reading": "おとがかわる"
+              "text": "音",
+              "reading": "おと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わる"
             }
           ],
           "translations": {
@@ -294,8 +1082,17 @@
         {
           "segments": [
             {
-              "text": "練習するうちに",
-              "reading": "れんしゅうするうちに"
+              "text": "練習",
+              "reading": "れんしゅう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "うち"
+            },
+            {
+              "text": "に"
             }
           ],
           "translations": {
@@ -308,6 +1105,18 @@
     }
   ],
   "metadata": {
-    "source_type": "original"
+    "source_type": "original",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-25",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
   }
 }

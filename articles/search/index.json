@@ -91,6 +91,66 @@
     "keywords": "図書館までの回り道\n去图书馆的绕行路\nA Detour to the Library\n土曜日の朝、図書館の入口で友人と待ち合わせることにしていた。\nところが駅に着くと、乗るはずの電車が運転を見合わせていた。\n友人に電話してみたが、つながらない。\n急いでいる時ほど、どの道が近いのか分からなくなる。\n駅前のバス停には、見たことのない行き先が並んでいた。\n地図で近く見えるからといって、早く着けるとは限らない。\nゆっくり朝ご飯を食べるどころではなくなり、窓口で別の行き方を聞いてみた。\n教えてもらったバスに乗ると、友人から「先に着いたから、受付のそばで待ってるね」と連絡が来た。\n窓の外には、いつもの電車からは見えない川が広がっていた。\n水面が朝の光を受けて、きらきらしていた。\n到着は少し遅れたが、今度は急がない日に、この川沿いを歩いてみたい。\n待ち合わせる\nまちあわせる\n约好在某处见面\nto arrange to meet up\n見合わせる\nみあわせる\n暂停（运行）；暂缓\nto suspend; to hold off\nつながる\nつながる\n接通；连上\nto connect; to get through\n受付\nうけつけ\n受理、接待处\nreception; front desk\n窓口\nまどぐち\n窗口、柜台\nservice counter\n川沿い\nかわぞい\n河边、沿河地带\nalong the river; riverside\nバス\nバス\n公共汽车\nbus"
   },
   {
+    "id": "a-letter-without-an-addressee",
+    "date": "2026-12-29",
+    "category": "fiction",
+    "level": "N3",
+    "title": [
+      {
+        "text": "宛名",
+        "reading": "あてな"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "ない",
+        "reading": null
+      },
+      {
+        "text": "手紙",
+        "reading": "てがみ"
+      },
+      {
+        "text": "と",
+        "reading": null
+      },
+      {
+        "text": "、",
+        "reading": null
+      },
+      {
+        "text": "年末",
+        "reading": "ねんまつ"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "郵便",
+        "reading": "ゆうびん"
+      },
+      {
+        "text": "局",
+        "reading": "きょく"
+      }
+    ],
+    "summary": "年末の郵便局で、宛名のない封筒が見つかる。閉店間際に慌てて現れた老人と、その手紙をめぐる小さな物語。",
+    "patterns": [
+      "〜ても",
+      "〜ようだ",
+      "〜しかない",
+      "〜まま",
+      "〜てしまう",
+      "〜そうだ（伝聞）",
+      "〜はずだ",
+      "〜かもしれない"
+    ],
+    "keywords": "宛名のない手紙と、年末の郵便局\n没有收件人姓名的信与年末的邮局\nA Letter Without an Addressee and the Year-End Post Office\n年末の郵便局は、夕方になっても人の列が途切れなかった。\n年賀状を出す人、荷物を送る人、それぞれが急いでいるようだった。\n窓口の奥で働く佐藤は、宛名の書かれていない封筒を見つけた。\n中身は開けられないので、差出人の住所も分からないまま、保管箱に入れるしかなかった。\n閉店の少し前、一人の老人が慌てて入ってきた。\n「孫への手紙を、住所を書き忘れて出してしまったんです」。\n佐藤が封筒を見せると、老人はほっとした顔で笑った。\n封筒の隅に小さな星の絵があったので、自分のものだとすぐに分かったそうだ。\n老人はその場で住所を書き、丁寧にお礼を言って帰っていった。\n忙しい一日だったが、佐藤は少しだけ心が温かくなった。\n手紙は、届くはずの場所へ向かう途中で、誰かの思いやりにも支えられているのかもしれない。\n年末\nねんまつ\n年末、年底\nyear-end\n途切れる\nとぎれる\n中断、断续\nto be interrupted; to break off\n年賀状\nねんがじょう\n贺年卡\nNew Year's card\n宛名\nあてな\n收件人姓名（地址）\naddressee's name\n封筒\nふうとう\n信封\nenvelope\n差出人\nさしだしにん\n寄件人\nsender\n保管\nほかん\n保管、保存\nstorage; safekeeping\n慌てる\nあわてる\n慌张、匆忙\nto hurry; to panic\n隅\nすみ\n角落\ncorner\n丁寧\nていねい\n礼貌、郑重、细致\npolite; careful\n思いやり\nおもいやり\n体贴、关怀\nconsideration; kindness\n支える\nささえる\n支撑、支持\nto support"
+  },
+  {
     "id": "a-parcel-after-moving",
     "date": "2026-12-22",
     "category": "story",
@@ -159,17 +219,178 @@
     "keywords": "ランプのかさを一つ\n一个台灯灯罩\nOne Lampshade\n机のランプのかさが割れた。\n捨てるには惜しくて、買った店のサイトを開いたが、かさだけは載っていなかった。\n店まで行くとなると電車を二回乗り換えるので、まず電話で聞いてみることにした。\n「お忙しいところすみません。ランプのかさだけ購入したいのですが、電話で注文できますか」\n店員さんは型番を聞くと、「お調べしますので、少々お待ちください」と言った。\nしばらくして、「倉庫に一つだけ在庫がございます。送料はかかりますが、ご自宅にお送りできますよ」と教えてくれた。\n届くまで数日かかるとのことだったが、すぐに必要なわけではなかったので、そのまま注文した。\n箱が届いた晩、かさを取り替えて明かりをつけた。\n机の上に前と同じ丸い光が戻ってきた。\n購入\nこうにゅう\n购买；比「買う」稍正式\npurchase; a slightly more formal term than 買う\n注文\nちゅうもん\n订购、下单\norder; place an order\n型番\nかたばん\n产品型号\nproduct model number\n在庫\nざいこ\n库存、现货\nstock; inventory\n送料\nそうりょう\n运费\nshipping charge"
   },
   {
+    "id": "a-short-greeting-for-the-new-year",
+    "date": "2027-01-01",
+    "category": "diary",
+    "level": "N3",
+    "title": [
+      {
+        "text": "短",
+        "reading": "みじか"
+      },
+      {
+        "text": "い",
+        "reading": null
+      },
+      {
+        "text": "言葉",
+        "reading": "ことば"
+      },
+      {
+        "text": "に",
+        "reading": null
+      },
+      {
+        "text": "込",
+        "reading": "こ"
+      },
+      {
+        "text": "め",
+        "reading": null
+      },
+      {
+        "text": "た",
+        "reading": null
+      },
+      {
+        "text": "新年",
+        "reading": "しんねん"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "あいさつ",
+        "reading": null
+      }
+    ],
+    "summary": "一月一日の日記。今日の未明に投稿した短い新年のあいさつから、今年は感謝や喜びをその都度言葉にして伝えたいと考えたことを書いた。",
+    "patterns": [
+      "〜たばかり",
+      "〜ておく",
+      "〜からこそ",
+      "〜もあれば、〜もある",
+      "〜にとって",
+      "〜より",
+      "〜ように"
+    ],
+    "keywords": "短い言葉に込めた新年のあいさつ\n简短话语中的新年问候\nA New Year greeting in a few words\n今日は一月一日、新しい年が始まる日だ。\n今日の未明、年が変わったばかりのころに、写真を添えて「ハッピーニューイヤー！」と投稿した。\nそのときの気持ちを、今日の日記に残しておこうと思う。\n新年のあいさつは、毎年のように繰り返される決まった表現だ。\nけれども、短い言葉だからこそ、気持ちがまっすぐ伝わることもあるのではないだろうか。\n去年やり終えたこともあれば、途中で止まってしまったこともある。\nそれでも、新しい年は誰にとっても一つの区切りになる。\n大きな目標を掲げるより、今年は日々の暮らしの中で感じた感謝や喜びを、その都度言葉にして伝えたい。\nあいさつを届けるのに、特別な理由は必要ない。\nこのメッセージを読んでくれる人にとっても、穏やかで楽しい一年になりますように。\n新年\nしんねん\n新年\nnew year\n未明\nみめい\n凌晨，天还未亮的时候\nthe early hours before dawn\n投稿\nとうこう\n投稿；发布内容\nposting; a post or contribution\n添える\nそえる\n添加；附上\nto attach; to add\nあいさつ\nあいさつ\n问候，打招呼\ngreeting\n区切り\nくぎり\n分界；段落；告一段落\na dividing point; a break\n掲げる\nかかげる\n举起；提出（目标、方针）\nto raise; to set forth (a goal or policy)\n感謝\nかんしゃ\n感谢\ngratitude\n都度\nつど\n每次\neach time; whenever\n穏やか\nおだやか\n平静的；温和的\ncalm; peaceful; gentle\nメッセージ\nメッセージ\n信息；留言；想传达的话\nmessage\nハッピー\nハッピー\n快乐的；幸福的\nhappy\n日記\nにっき\n日记\ndiary"
+  },
+  {
+    "id": "advantages-that-cannot-be-carried",
+    "date": "2026-12-30",
+    "category": "diary",
+    "level": "N3",
+    "title": [
+      {
+        "text": "持",
+        "reading": "も"
+      },
+      {
+        "text": "っ",
+        "reading": null
+      },
+      {
+        "text": "て",
+        "reading": null
+      },
+      {
+        "text": "いけ",
+        "reading": null
+      },
+      {
+        "text": "ない",
+        "reading": null
+      },
+      {
+        "text": "利点",
+        "reading": "りてん"
+      },
+      {
+        "text": "について",
+        "reading": null
+      }
+    ],
+    "summary": "十二月三十日の日記。今日の未明に、母国で持っている利点は別の国へ全部持っていけるわけではないと考えたことを書いた。それまでの環境によって、移った先での感じ方が違うことにも触れている。",
+    "patterns": [
+      "〜ておく",
+      "〜わけではない",
+      "〜にとって",
+      "〜かもしれない",
+      "〜ほど",
+      "〜だろう",
+      "〜によって",
+      "〜ようにする"
+    ],
+    "keywords": "持っていけない利点について\n无法一并带走的优势\nOn advantages that cannot be carried over\n今日は十二月三十日。未明に、国を移って暮らすことについて考えたことを、日記に書いておく。\n人が母国で持っている利点は、別の国へそのまま全部持っていけるわけではない。\nもともと多くの社会的な資源を持っている人にとっては、国境を越えて暮らすことが、これまでの利点や便利さをいくつも失うことにつながるかもしれない。\nたとえば、大きな都市で生まれ育った人ほど、移った先で失うものが多く感じられることもあるだろう。\n一方で、母国での暮らしがそれほど楽ではなかった人にとっては、移った先のほうが過ごしやすく感じられることもあるだろう。\n同じ土地に暮らしていても、それまでの環境によって、日々の感じ方は大きく変わる。\nどちらが正しいと決める必要はない。\nただ、自分の実感を、ほかの人の経験と同じ尺度で測らないようにしたい。\n今日は、その違いを丁寧に見ておきたいと思う。\n日記\nにっき\n日记\ndiary\n未明\nみめい\n凌晨，天还没亮的时候\nthe early hours before dawn\n利点\nりてん\n优点，优势\nadvantage, merit\n母国\nぼこく\n祖国，母国\nhome country, mother country\n資源\nしげん\n资源\nresources\n国境\nこっきょう\n国境，国界\nnational border\n便利\nべんり\n方便，便利\nconvenience, convenient\n都市\nとし\n都市，城市\ncity\n環境\nかんきょう\n环境\nenvironment, surroundings\n実感\nじっかん\n真实感受，切身感受\nlived feeling, real sense\n経験\nけいけん\n经验，经历\nexperience\n尺度\nしゃくど\n尺度，衡量标准\nyardstick, measure"
+  },
+  {
+    "id": "anything-is-fine-tonight",
+    "date": "2026-12-24",
+    "category": "story",
+    "level": "N3",
+    "title": [
+      {
+        "text": "「",
+        "reading": null
+      },
+      {
+        "text": "何",
+        "reading": "なん"
+      },
+      {
+        "text": "でもいいよ」と",
+        "reading": null
+      },
+      {
+        "text": "言",
+        "reading": "い"
+      },
+      {
+        "text": "える",
+        "reading": null
+      },
+      {
+        "text": "夜",
+        "reading": "よる"
+      }
+    ],
+    "summary": "夕食の店選びで「何でもいいよ」と言った主人公が、任せる言葉に自分の希望を添える大切さに気づく短い物語。",
+    "patterns": [
+      "何でもいい（よ／ですよ）",
+      "〜に任せる",
+      "〜以外なら",
+      "〜てしまう",
+      "お任せします",
+      "〜だけで"
+    ],
+    "keywords": "「何でもいいよ」と言える夜\n能说出“什么都可以”的夜晚\nThe Night I Learned to Say “Anything Is Fine”\n仕事の後、同僚と駅前で夕食の店を探していた。\n「和食と中華、どっちがいい？」と聞かれて、私はいつものように答えた。\n「何でもいいよ。君のおすすめに任せるよ」\nすると同僚は少し笑って、「本当に何でもいいの？」と聞き返した。\n私は相手を困らせたくなくて、そう言ったつもりだった。\nでも、何でもいいという言葉は、時々「興味がない」とも聞こえてしまう。\nそこで、「辛いもの以外なら何でもいいよ。君が行きたい店を選んで」と言い直した。\n同僚はうなずいて、静かな定食屋を提案してくれた。\n翌日、会議の昼食を注文するとき、上司にも同じことを聞かれた。\n今度は「何でもいいですよ」とだけ言わず、「お任せします。温かいものがうれしいです」と伝えた。\n任せることは、考えることをやめることではない。\n相手への信頼に、自分の希望を少し添える。それだけで、言葉はずっと温かくなる。\n同僚\nどうりょう\n同事\ncolleague\n何でもいい\nなんでもいい\n什么都可以；无所谓\nanything is fine\n任せる\nまかせる\n交给；委托；听凭\nto leave (a decision) to someone; to entrust\n困らせる\nこまらせる\n使为难\nto trouble; to put someone on the spot\n興味\nきょうみ\n兴趣\ninterest\n辛い\nからい\n辣的\nspicy; hot\n以外\nいがい\n以外；除……之外\nother than; except\n言い直す\nいいなおす\n改口重说\nto rephrase; to say again differently\n定食屋\nていしょくや\n定食店（供应套餐的餐馆）\nset-meal restaurant\n注文\nちゅうもん\n点餐；订购\norder (food or goods)\n上司\nじょうし\n上司\nboss; superior\n信頼\nしんらい\n信任\ntrust\n希望\nきぼう\n希望；愿望\nhope; wish; preference\n添える\nそえる\n添加；附上\nto add; to attach"
+  },
+  {
     "id": "bakery-before-dawn",
     "date": "2026-12-20",
     "category": "fiction",
     "level": "N3",
     "title": [
       {
-        "text": "夜明け前",
-        "reading": "よあけまえ"
+        "text": "夜明",
+        "reading": "よあ"
       },
       {
-        "text": "のパン",
+        "text": "け",
+        "reading": null
+      },
+      {
+        "text": "前",
+        "reading": "まえ"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "パン",
         "reading": null
       },
       {
@@ -265,6 +486,48 @@
       "〜てしまう"
     ],
     "keywords": "手袋を買いに――新美南吉の作品による再話\n《去买手套》——根据新美南吉作品改写\nBuying Mittens — retold from Nankichi Niimi\n雪の中で遊んだ子狐は、手がすっかり冷たくなった。\n母狐は子の手を温め、しもやけにならないように毛糸の手袋を買おうと決めた。\n夜、二匹は町へ向かったが、母狐は以前人間に追われたことを思い出し、足がすくんだ。\nそこで子の片手を人間の手に変え、帽子屋ではその手を出すようにと教えて、一人で行かせた。\n店の戸が開くと、まぶしい光に驚いた子狐は、間違えて狐の手を差し出してしまった。\n店主は狐だと気づいたが、渡された硬貨が本物だと確かめ、手袋を売った。\n帰り道、子狐は家から聞こえる人間の母親の歌に、自分の母を思い出した。\n待っていた母狐に手袋を見せ、人間は怖くなかったと話す。\n母狐は喜びながらも、人間は本当にいいものなのかと繰り返しつぶやいた。\nしもやけ\nしもやけ\n冻疮\nchilblains\n毛糸\nけいと\n毛线\nwool yarn\nすくむ\nすくむ\n因害怕而僵住\nfreeze with fear\n差し出す\nさしだす\n伸出；递出\nhold out; offer\n硬貨\nこうか\n硬币\ncoin\nつぶやく\nつぶやく\n低声说\nmurmur"
+  },
+  {
+    "id": "checking-baggage-at-the-airport",
+    "date": "2026-12-25",
+    "category": "conversation",
+    "level": "N3",
+    "title": [
+      {
+        "text": "空港",
+        "reading": "くうこう"
+      },
+      {
+        "text": "のカウンターで",
+        "reading": null
+      },
+      {
+        "text": "荷物",
+        "reading": "にもつ"
+      },
+      {
+        "text": "を",
+        "reading": null
+      },
+      {
+        "text": "預",
+        "reading": "あず"
+      },
+      {
+        "text": "ける",
+        "reading": null
+      }
+    ],
+    "summary": "空港のカウンターで荷物を預け、重さを量ってもらう短い会話。重量オーバーへの対応や、もう一度量ってもらう言い方を練習する。",
+    "patterns": [
+      "〜ていただけますか",
+      "もし〜ば",
+      "〜ておけばよかった",
+      "もう一度〜てください",
+      "〜ないように",
+      "もしまた〜たら"
+    ],
+    "keywords": "空港のカウンターで荷物を預ける\n在机场柜台托运行李\nChecking Baggage at the Airport Counter\n「すみません、この荷物を預けたいです。重さも量っていただけますか。」\n「かしこまりました。ベルトの上に置いてください。重さを量りますね。」\n「少し重量オーバーですね。もし本を手荷物に移せば、料金はかかりません。」\n「分かりました。出発の前に、家でもう一度中身を確認しておけばよかったです。」\n「では、もう一度量ってください。」\n「今度は大丈夫です。こちらが荷物の控えです。入国のときまで、なくさないようにしてください。」\n「ありがとうございます。もしまた重さで困ったら、早めに相談します。」\n係員は笑って、「お気をつけて行ってらっしゃい」と言った。\n短い会話だったが、空港で使う言葉を一つずつ確認できて、少し安心した。\n次に旅行するときは、再び同じ失敗をしないよう、家で量ってから出かけるつもりだ。\n荷物\nにもつ\n行李；包裹\nbaggage; luggage\n預ける\nあずける\n寄存；托运\nto leave in someone's care; to check (baggage)\n重さ\nおもさ\n重量\nweight\n量る\nはかる\n称量；测量\nto weigh; to measure\n重量\nじゅうりょう\n重量\nweight\n手荷物\nてにもつ\n随身行李\ncarry-on baggage; hand luggage\n控え\nひかえ\n存根；副本\ncopy; stub; claim check\n入国\nにゅうこく\n入境\nentry into a country\n再び\nふたたび\n再次；又一次\nagain; once more"
   },
   {
     "id": "chumon-no-oi-ryoriten-retold",
@@ -388,6 +651,53 @@
     "keywords": "仕事の後のコーヒー\n下班后的咖啡\nCoffee after work\n「今日の資料、確認してくださってありがとうございました。おかげで予定どおりに提出できました」\n「いえ、こちらこそ。細かいところまで準備していただいたので、助かりました」\n「もしこの後お時間があれば、駅の近くでコーヒーでも飲みませんか」\n「いいですね。ただ、今日は家に早く帰らないといけないので、三十分くらいでもいいですか」\n「もちろんです。短い時間でも、一息つけたらうれしいです」\n「それなら、改札の向かいにある店はどうでしょう。静かなので、話もしやすいですよ」\n「よさそうですね。明日の打ち合わせについても、少し相談させてください」\n「わかりました。でも、せっかくですから、仕事の話はほどほどにしましょう。おいしいコーヒーも楽しみですね」\n予定どおり\nよていどおり\n按计划\nas planned\n提出\nていしゅつ\n提交\nsubmission\n一息つく\nひといきつく\n歇口气\ntake a breather\n改札\nかいさつ\n检票口\nticket gate\nほどほど\nほどほど\n适度；适可而止\nin moderation"
   },
   {
+    "id": "finishing-paperwork-before-the-deadline",
+    "date": "2026-12-30",
+    "category": "essay",
+    "level": "N3",
+    "title": [
+      {
+        "text": "期限",
+        "reading": "きげん"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "前",
+        "reading": "まえ"
+      },
+      {
+        "text": "に、",
+        "reading": null
+      },
+      {
+        "text": "手続",
+        "reading": "てつづ"
+      },
+      {
+        "text": "きを",
+        "reading": null
+      },
+      {
+        "text": "終",
+        "reading": "お"
+      },
+      {
+        "text": "える",
+        "reading": null
+      }
+    ],
+    "summary": "年末の手続きを、混み合う前に始めて早めに終えることの安心感について書いた短い随筆。",
+    "patterns": [
+      "〜ておく",
+      "〜ずに済む",
+      "〜より、〜ほうが"
+    ],
+    "keywords": "期限の前に、手続きを終える\n在期限之前办完手续\nFinishing the paperwork before the deadline\n年末になると、提出しなければいけない書類や、期限のある手続きが一度に増える気がする。\n仕事でも生活でも、「あとでやろう」と思っているうちに、締め切りが近づいてくることがある。\n最近は、ワンストップで済む手続きや、オンラインで申請できる仕組みも増えた。\n窓口まで行かなくても、家から申し込めるのはありがたい。\nそれでも、確認する項目が多いと、つい後回しにしてしまう。\n大事なのは、混み合う前に始めることだと思う。\n必要なものを先にそろえておけば、途中で止まらずに済む。\nもし分からないところがあれば、その場で調べるより、メモしておいてまとめて確認するほうが早い。\n期限に間に合うかどうかを心配しながら過ごすより、早めに終わらせて、残りの時間を静かに使いたい。\n手続きそのものは地味でも、終わったあとの安心感は大きい。\n締め切り\nしめきり\n截止时间；期限\ndeadline\nワンストップ\nワンストップ\n一站式（在一个地方办完）\none-stop (completed in one place)\n申請\nしんせい\n申请\napplication; to apply\n後回しにする\nあとまわしにする\n往后拖；推迟处理\nto put off; to postpone\nそろえる\nそろえる\n备齐；凑齐\nto gather; to prepare in full\n地味\nじみ\n朴素；不起眼\nplain; understated"
+  },
+  {
     "id": "gon-the-fox-retold",
     "date": "2026-12-21",
     "category": "fairy-tale",
@@ -436,8 +746,20 @@
     "level": "N3",
     "title": [
       {
-        "text": "祖母の裁縫箱",
-        "reading": "そぼのさいほうばこ"
+        "text": "祖母",
+        "reading": "そぼ"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "裁縫",
+        "reading": "さいほう"
+      },
+      {
+        "text": "箱",
+        "reading": "ばこ"
       }
     ],
     "summary": "引っ越しの片づけで見つけた祖母の裁縫箱から、服を直してもらった日の記憶がよみがえる。",
@@ -531,6 +853,79 @@
       "〜かもしれない"
     ],
     "keywords": "風の又三郎――宮沢賢治の作品による再話\n《风之又三郎》——根据宫泽贤治作品改写\nMatasaburo of the Wind — retold from a story by Kenji Miyazawa\n九月の風が強い朝、谷川のそばの小さな学校に、高田三郎という転校生がやって来た。\n赤い髪や見慣れない服を見て、子どもたちは、この少年が風の又三郎ではないかと噂した。\n三郎は初め、土地の言葉がよくわからず、みんなと距離があった。\nそれでも、一緒に野原を歩いたり、馬を追いかけたりするうちに、少しずつ仲良くなっていった。\n川で遊んだ日には、三郎がみんなに水をかけ、子どもたちも負けずに騒いだ。\nけれども、深い水のそばでは三郎も怖がり、仲間の方へ走ってきた。\nやがて、また激しい風と雨が村を通り過ぎた。\n休み明けに学校へ行くと、先生は、三郎が父親と別の土地へ移ったと話した。\n別れの挨拶もなかったので、子どもたちは驚き、やはり彼は風だったのかもしれないと思った。\n短い出会いは、不思議な記憶として、みんなの心に残った。\n転校生\nてんこうせい\n转学生\ntransfer student\n噂\nうわさ\n传闻\nrumor\n距離\nきょり\n距离；隔阂\ndistance; emotional distance\n仲間\nなかま\n伙伴\ncompanion\n激しい\nはげしい\n猛烈的\nfierce\n出会い\nであい\n相遇\nencounter"
+  },
+  {
+    "id": "keeping-x11-working",
+    "date": "2026-12-26",
+    "category": "diary",
+    "level": "N3",
+    "title": [
+      {
+        "text": "X11でも",
+        "reading": null
+      },
+      {
+        "text": "動",
+        "reading": "うご"
+      },
+      {
+        "text": "くように",
+        "reading": null
+      }
+    ],
+    "summary": "十二月二十六日の日記。昨日、よく使っているリモートデスクトップの道具について考え、LinuxのX11環境でも動く派生版の手入れを始めたことを書いた。",
+    "patterns": [
+      "〜ておく",
+      "〜ようだ",
+      "〜ようにする",
+      "〜ほど",
+      "〜ないと",
+      "〜より〜ほうが"
+    ],
+    "keywords": "X11でも動くように\n为了让它在 X11 上也能运行\nSo that it works on X11 too\n今日は十二月二十六日。昨日のことを、日記に書いておく。\n昨日は、最近よく使っているオープンソースのリモートデスクトップについて考えた。\n原作者は開発を続けているが、LinuxのX11環境への対応までは手が回らないようだ。\nいまもX11を使う機器は多く、私が使っているクラウドの環境もその一つである。\nそこで、上流の設計や機能をできるだけ残し、X11でも動くようにした派生版の手入れを始めた。\n上流の更新は、毎週自動で取り込む仕組みにした。\n便利な道具ほど、細かな環境の違いを誰かが引き受けないと、使えなくなる人が出てくる。\n大きな機能を足すことより、手元の画面がきちんとつながることのほうが、毎日の作業には大切だと感じた。\n日記\nにっき\n日记\ndiary\nオープンソース\nオープンソース\n开源；开放源代码\nopen source\nリモートデスクトップ\nリモートデスクトップ\n远程桌面\nremote desktop\n原作者\nげんさくしゃ\n原作者\noriginal author\n対応\nたいおう\n应对；支持（某种环境或功能）\nhandling; support for an environment or feature\n手が回らない\nてがまわらない\n忙不过来；顾不上\nto be unable to get to something because one is too busy\n機器\nきき\n机器；设备\ndevice; equipment\nクラウド\nクラウド\n云；云端\ncloud\n上流\nじょうりゅう\n上游；软件开发中指原始项目\nupstream; in software, the original project\n派生版\nはせいばん\n派生版本；分支版本\nfork; derived version\n手入れ\nていれ\n维护；保养；修整\nmaintenance; care\n取り込む\nとりこむ\n纳入；导入；同步进来\nto take in; to incorporate\n引き受ける\nひきうける\n承担；接受\nto take on; to undertake\n手元\nてもと\n手头；身边\nat hand; close by"
+  },
+  {
+    "id": "last-workday-and-a-spicy-christmas-eve",
+    "date": "2026-12-25",
+    "category": "diary",
+    "level": "N3",
+    "title": [
+      {
+        "text": "仕事納",
+        "reading": "しごとおさ"
+      },
+      {
+        "text": "めの",
+        "reading": null
+      },
+      {
+        "text": "日",
+        "reading": "ひ"
+      },
+      {
+        "text": "に",
+        "reading": null
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "ったこと",
+        "reading": null
+      }
+    ],
+    "summary": "クリスマスの朝、昨日の仕事納めに職場を去る同僚へ贈り物をしたことや、辛い料理で過ごしたイブの夜を振り返って書いた日記。",
+    "patterns": [
+      "〜ないうちに",
+      "〜ておく",
+      "〜てみる",
+      "〜かもしれない",
+      "〜ばいいのに",
+      "〜のだろう",
+      "〜なくていい"
+    ],
+    "keywords": "仕事納めの日に思ったこと\n仕事纳日（年终收工那天）想到的事\nThoughts on the last workday of the year\nクリスマスの朝、昨日のことを忘れないうちに書いておく。\n昨日は今年最後の出勤日で、職場を去る同僚に小さなプレゼントを渡した。\n本当は、どうして辞めるのか聞いてみたかった。\nでも、少し考えて、やめておいた。\n仕事というのは、人が来ては去っていくものだし、いつか自分が去る側になるかもしれない。\n前に彼から仕事はどうかと聞かれたとき、「特に何もないけど、ちょっと退屈かな」と答えた。\n彼も「そうだね、もう少し面白ければいいのに」と笑っていた。\nきっと彼は、面白いことを探しに行くのだろう。\nビザの心配をしなくていい地元の人が、少しうらやましくもある。\n夜はしびれるほど辛い料理でクリスマスイブを祝い、おなかいっぱいになってから、今年もこうして終わっていくのだなと感じた。\n仕事納め\nしごとおさめ\n年末最后一个工作日；年终收工\nthe last workday of the year\nクリスマス\nクリスマス\n圣诞节\nChristmas\n出勤日\nしゅっきんび\n上班日；出勤的日子\nworkday; a day one goes to work\n職場\nしょくば\n工作单位；职场\nworkplace\n同僚\nどうりょう\n同事\ncoworker; colleague\nプレゼント\nプレゼント\n礼物；送礼\npresent; gift\n辞める\nやめる\n辞去（工作）；辞职\nto quit (a job); to resign\n側\nがわ\n一方；一侧\nside; the party on one side\n退屈\nたいくつ\n无聊；乏味\nboring; boredom\nビザ\nビザ\n签证\nvisa\n地元\nじもと\n当地；本地\nlocal area; locals\n羨ましい\nうらやましい\n羡慕的\nenvious\n痺れる\nしびれる\n发麻\nto go numb; to tingle\nクリスマスイブ\nクリスマスイブ\n平安夜；圣诞夜\nChristmas Eve"
   },
   {
     "id": "laundry-on-a-sunny-day",
@@ -709,6 +1104,67 @@
     "keywords": "銀河鉄道の夜――宮沢賢治の作品による再話\n《银河铁道之夜》——根据宫泽贤治作品改写\nNight on the Galactic Railroad — retold from Kenji Miyazawa\n病気の母と暮らすジョバンニは、学校の後も働き、友達と遊ぶ時間がなかった。\n星祭りの夜、母のための牛乳を取りに行ったが、まだ届いていなかった。\n一人で丘に登って空を見上げていると、いつのまにか銀河を走る列車に乗っていた。\n向かいには、仲のよいカムパネルラが座っていた。\n二人は窓から光る川や星を眺め、不思議な景色の中を旅した。\n途中で出会った人たちの話を聞きながら、ジョバンニは本当の幸いとは何かを考えた。\nみんなの幸せのためなら、どんな困難にも向き合いたいと彼は思う。\nやがてカムパネルラの姿は見えなくなり、気がつくとジョバンニは丘に戻っていた。\n町では、川に落ちた子を助けたカムパネルラが行方不明だと知る。\n悲しみを抱えながらも、ジョバンニは牛乳を取りに牛乳屋へ走った。\n星祭り\nほしまつり\n星祭\nstar festival\n銀河\nぎんが\n银河\nMilky Way; galaxy\n眺める\nながめる\n眺望\ngaze at\n不思議\nふしぎ\n不可思议\nmysterious; wondrous\n幸い\nさいわい\n幸福\nhappiness; good fortune\n困難\nこんなん\n困难\ndifficulty; hardship\n向き合う\nむきあう\n面对\nface; confront\n行方不明\nゆくえふめい\n下落不明\nmissing; whereabouts unknown"
   },
   {
+    "id": "no-energy-left-to-be-angry",
+    "date": "2027-01-02",
+    "category": "diary",
+    "level": "N3",
+    "title": [
+      {
+        "text": "怒",
+        "reading": "おこ"
+      },
+      {
+        "text": "る",
+        "reading": null
+      },
+      {
+        "text": "気力",
+        "reading": "きりょく"
+      },
+      {
+        "text": "も",
+        "reading": null
+      },
+      {
+        "text": "なくなっ",
+        "reading": null
+      },
+      {
+        "text": "た",
+        "reading": null
+      },
+      {
+        "text": "、",
+        "reading": null
+      },
+      {
+        "text": "住宅",
+        "reading": "じゅうたく"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "話",
+        "reading": "はなし"
+      }
+    ],
+    "summary": "一月二日の日記。今日の未明に目にした、近所の人たちが住宅の品質をめぐって声を上げているという話から、以前は一緒に焦っていたのに、今は怒る気力さえ湧かないという気持ちの変化を書いた。",
+    "patterns": [
+      "〜たびに",
+      "〜さえ",
+      "まるで〜ようだ",
+      "〜ておく",
+      "〜にとって",
+      "〜うちに",
+      "〜というより",
+      "〜なくても",
+      "〜ながらも"
+    ],
+    "keywords": "怒る気力もなくなった、住宅の話\n连生气的力气都没了的住宅话题\nA housing issue that no longer leaves me the energy to be angry\n今日は一月二日だ。\n未明に、近所の人たちがいまも住宅の品質をめぐって声を上げている、という話を目にした。\n以前なら、その話を聞くたびに一緒になって焦り、腹を立てていた。\nところが今は、怒る気力さえ湧いてこない。\nまるで自分には関係のないことのように感じてしまう。\nこの変化を、今日の日記に残しておきたい。\n住まいは毎日を過ごす場所だから、品質の問題は暮らしに直接響く。\n住んでいる人にとっては、見過ごせないことだろう。\n声を上げること自体は、当然だと思う。\nそれでも、似た話を重ねて聞くうちに、気持ちのほうが先に疲れてしまうことがある。\n関心を失ったというより、関わり続ける余裕がなくなった、というほうが近い。\n冷めたのだと決めつける必要はないのかもしれない。\nすべてを怒りとして抱え込まなくても、問題の重さは消えない。\n今日は、距離を置きながらも、目の前の暮らしを丁寧に整えていきたいと思った。\n未明\nみめい\n凌晨，天还未亮的时候\nthe early hours before dawn\n品質\nひんしつ\n质量\nquality\n気力\nきりょく\n精神力气；干劲\nenergy; willpower\n余裕\nよゆう\n余裕；富余的时间或心力\nroom; spare capacity; leeway\n関心\nかんしん\n关心；兴趣\ninterest; concern\n見過ごす\nみすごす\n忽视；放过\nto overlook; to let pass\n抱え込む\nかかえこむ\n独自承担；揽在身上\nto take on; to shoulder alone\n日記\nにっき\n日记\ndiary"
+  },
+  {
     "id": "quiet-evening",
     "date": "2026-12-16",
     "category": "essay",
@@ -865,6 +1321,154 @@
     "keywords": "通知から離れて読む\n离开通知去阅读\nReading Away from Notifications\n通勤の電車に乗ると、ついスマートフォンを開いてしまう。\n通知が一つ届くたびに目が画面へ戻り、次の駅までの時間が細切れになる。\n短い知らせを追っているうちに、何を考えていたのかさえ忘れてしまうことがある。\nそこで最近は、ポケットに入る小さな読書端末だけを持って乗るようにしている。\n紙に近い画面なので、短い文章でも落ち着いて追いやすい。\n通知が来ない分、数ページ読むあいだは頭の中が少し静かになる。\n周りがざわついていても、文字だけを追えば自分の速さを保てる。\n家に帰ってからも、寝る前の十分だけは机の上に端末を置き、同じ速さで読み進める。\n読む量を増やす必要はない。\n短い一節でも、最後まで自分の速さで読めれば十分だ。\n急いで情報を受け取るより、一文ずつ確かめる時間のほうが、一日をきちんと閉じるのに向いていると思う。\n通知\nつうち\n通知；提醒\nnotification; notice\n画面\nがめん\n画面；屏幕\nscreen; display\n細切れ\nこまぎれ\n碎片；零碎；被切成小段的状态\nfragments; something cut into small pieces\n読書端末\nどくしょたんまつ\n阅读终端；电子阅读器\nreading device; e-reader\n端末\nたんまつ\n终端；设备\ndevice; terminal\n一節\nいっせつ\n一节；一段文字\na passage; a section of text\n一文\nいちぶん\n一句；一句话\none sentence\nスマートフォン\nスマートフォン\n智能手机\nsmartphone\nポケット\nポケット\n口袋；衣袋\npocket\nページ\nページ\n页；页面\npage"
   },
   {
+    "id": "remembering-a-quick-response",
+    "date": "2026-12-29",
+    "category": "diary",
+    "level": "N3",
+    "title": [
+      {
+        "text": "理由",
+        "reading": "りゆう"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "わから",
+        "reading": null
+      },
+      {
+        "text": "ない",
+        "reading": null
+      },
+      {
+        "text": "軽快",
+        "reading": "けいかい"
+      },
+      {
+        "text": "さ",
+        "reading": null
+      },
+      {
+        "text": "を",
+        "reading": null
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "い",
+        "reading": null
+      },
+      {
+        "text": "出",
+        "reading": "だ"
+      },
+      {
+        "text": "し",
+        "reading": null
+      },
+      {
+        "text": "て",
+        "reading": null
+      }
+    ],
+    "summary": "以前、十二月二十二日にある道具を試したときのことを思い出した。理由はわからないまま感じた軽快さと、道具を使った瞬間の心地よさについて振り返る。",
+    "patterns": [
+      "〜ような",
+      "必ずしも〜わけではない",
+      "〜てから〜まで",
+      "〜ば",
+      "〜だろう",
+      "〜わけではない",
+      "〜こともあれば、〜こともある",
+      "〜まま",
+      "Aと同じくらいB"
+    ],
+    "keywords": "理由のわからない軽快さを思い出して\n想起那种说不清原因的轻快感\nRemembering a lightness I couldn't explain\n以前、十二月二十二日にある道具を試したときのことを思い出した。\nその道具について最初に感じたのは、とにかく速いということだった。\nよく切れる刃物で一気に切ったような心地よさがあったが、なぜかは自分でもわからなかった。\n道具を選ぶとき、機能の多さや測定された数値は、わかりやすい手がかりになる。\nけれども、使った瞬間に伝わる軽快さは、必ずしもそうした指標に表れるわけではない。\n操作をしてから結果が現れるまでの間がほとんど感じられなければ、ストレスも小さいだろう。\nもちろん、最初に受けた印象だけで、その道具のすべてが決まるわけではない。\n長く使えば不便な点に気づくこともあれば、速さが当たり前になって、意識しなくなることもある。\nそれでも、理由を説明できないまま気持ちがよいと感じたあの瞬間は、今も鮮明に残っている。\n便利さを一つずつ分析することと同じくらい、そうした素直な感覚を大切にしてもよいと思う。\n道具\nどうぐ\n工具；用具\ntool; implement\n試す\nためす\n尝试；试用\nto try; to test\nとにかく\nとにかく\n总之；无论如何\nanyhow; in any case; extremely\n心地よい\nここちよい\n舒适的；令人愉快的\npleasant; comfortable\n手がかり\nてがかり\n线索；依据\nclue; lead\n瞬間\nしゅんかん\n瞬间\nmoment; instant\n軽快\nけいかい\n轻快的；敏捷的\nlight; brisk; nimble\n指標\nしひょう\n指标\nindicator; index\n操作\nそうさ\n操作\noperation; control\nストレス\nストレス\n压力；精神负担\nstress\n印象\nいんしょう\n印象\nimpression\n当たり前\nあたりまえ\n理所当然；自然\nnatural; taken for granted\n鮮明\nせんめい\n鲜明的；清晰的\nvivid; clear\n素直\nすなお\n坦率的；直接的；不加修饰的\nhonest; straightforward; candid\nアプリ\nアプリ\n应用软件；应用程序\napp; application\nメモ\nメモ\n便条；记录；做笔记\nmemo; note; to make a note\nドア\nドア\n门\ndoor"
+  },
+  {
+    "id": "remembering-ai-in-my-youth",
+    "date": "2026-12-31",
+    "category": "diary",
+    "level": "N3",
+    "title": [
+      {
+        "text": "若",
+        "reading": "わか"
+      },
+      {
+        "text": "い",
+        "reading": null
+      },
+      {
+        "text": "ころ",
+        "reading": null
+      },
+      {
+        "text": "に",
+        "reading": null
+      },
+      {
+        "text": "AI",
+        "reading": null
+      },
+      {
+        "text": "が",
+        "reading": null
+      },
+      {
+        "text": "あっ",
+        "reading": null
+      },
+      {
+        "text": "たら",
+        "reading": null
+      },
+      {
+        "text": "、",
+        "reading": null
+      },
+      {
+        "text": "と",
+        "reading": null
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "い",
+        "reading": null
+      },
+      {
+        "text": "出",
+        "reading": "だ"
+      },
+      {
+        "text": "し",
+        "reading": null
+      },
+      {
+        "text": "て",
+        "reading": null
+      }
+    ],
+    "summary": "十二月三十一日に、以前の十二月二十九日の夜に考えたことを思い出した。若いころにAIの時代が来ていたらどうだったか、という想像と、人と比べるより暮らしへ目を向けたいという考えを振り返る。",
+    "patterns": [
+      "〜たら",
+      "〜のではないか",
+      "〜かもしれない",
+      "〜だろう",
+      "〜ば",
+      "〜わけではない",
+      "〜より"
+    ],
+    "keywords": "若いころにAIがあったら、と思い出して\n回想起“如果年轻时就有AI”\nRemembering the thought of having AI when I was young\n以前、十二月二十九日の夜に考えたことを思い出した。\nもし十代や二十代のころにAIの時代が来ていたら、もっと多くのものを作り、違う人生を歩めたのではないか、という思いだった。\nしかし、よく考えると、結果はむしろ逆だったかもしれない。\n若いころは毎月の生活費さえ、食事にも足りないほどで、AIを使い続ける費用など出せなかっただろう。\n自分にあったのは、コンピューターへの少しの熱意くらいだった。\nけれども、その熱意は珍しいものではなかった。\nお金をかければ取り戻せる、という自信もなかった。\n今でも、本業のほかにAIで何かを稼いだわけではない。\n若いころに出会っていたら、資源の多い同年代に引き離されていたかもしれない。\nそう考えると、人と比べるより、目の前の暮らしへ時間を戻したい。\n人と人との差はなくならない。\nだからこそ、生活の小さなよさに目を向けたい、と以前の自分は考えていた。\n以前\nいぜん\n以前；过去\nbefore; formerly\n時代\nじだい\n时代\nera; age\n人生\nじんせい\n人生\nlife; one's life\n結果\nけっか\n结果\nresult; outcome\n生活費\nせいかつひ\n生活费\nliving expenses\n費用\nひよう\n费用；开销\ncost; expense\n熱意\nねつい\n热情；热忱\nenthusiasm; zeal\n自信\nじしん\n自信\nconfidence\n本業\nほんぎょう\n本职工作；主业\nmain occupation; one's regular job\n同年代\nどうねんだい\n同龄人；同一年代的人\npeople of the same generation or age\n資源\nしげん\n资源\nresources\n暮らし\nくらし\n生活；过日子\ndaily life; living\nAI\nエーアイ\n人工智能\nartificial intelligence\nコンピューター\nコンピューター\n计算机；电脑\ncomputer"
+  },
+  {
     "id": "run-melos-retold",
     "date": "2026-12-21",
     "category": "fiction",
@@ -914,6 +1518,77 @@
       "〜ながら"
     ],
     "keywords": "走れメロス――友との約束（学習用翻案）\n奔跑吧，梅洛斯：与朋友的约定（学习用改写）\nRun, Melos: A Promise to a Friend (Learner’s Retelling)\n羊飼いのメロスは、人を信じずに処刑を重ねる王の話を聞き、怒りのあまり城に入って捕らえられた。\n死を命じられた彼は、妹の結婚式を済ませるため、三日の猶予を願い出た。\n代わりに親友が人質となり、期限までに戻らなければ友が死ぬという約束だった。\n式を終えて村を出たメロスは、増水した川を泳ぎ渡り、山賊を振り払いながら、町を目指した。\n疲れ果てた彼は一度走るのをやめ、友を見捨ててしまおうかと弱気になった。\nそれでも水を飲んで力を取り戻すと、自分を信じる友のために、もう一度走り出した。\n日が沈む前に刑場へ着くと、メロスは一度諦めかけたことを、友はメロスを疑ったことを打ち明け、互いを殴ってから抱き合った。\nその姿を見た王は、二人の仲間に加えてほしいと願った。\n処刑\nしょけい\n处决\nexecution; to execute\n猶予\nゆうよ\n宽限；缓期\ngrace period; postponement\n人質\nひとじち\n人质\nhostage\n期限\nきげん\n期限\ndeadline\n増水\nぞうすい\n涨水\nrising water; to swell\n見捨てる\nみすてる\n抛弃；见死不救\nto abandon\n弱気\nよわき\n怯懦；缺乏信心\ntimidity; loss of confidence\n打ち明ける\nうちあける\n坦白；吐露\nto confide; reveal"
+  },
+  {
+    "id": "saved-posts-as-reading",
+    "date": "2026-12-27",
+    "category": "diary",
+    "level": "N3",
+    "title": [
+      {
+        "text": "保存",
+        "reading": "ほぞん"
+      },
+      {
+        "text": "し",
+        "reading": null
+      },
+      {
+        "text": "て",
+        "reading": null
+      },
+      {
+        "text": "おい",
+        "reading": null
+      },
+      {
+        "text": "た",
+        "reading": null
+      },
+      {
+        "text": "投稿",
+        "reading": "とうこう"
+      },
+      {
+        "text": "を",
+        "reading": null
+      },
+      {
+        "text": "、",
+        "reading": null
+      },
+      {
+        "text": "読",
+        "reading": "よ"
+      },
+      {
+        "text": "み",
+        "reading": null
+      },
+      {
+        "text": "物",
+        "reading": "もの"
+      },
+      {
+        "text": "に",
+        "reading": null
+      },
+      {
+        "text": "する",
+        "reading": null
+      }
+    ],
+    "summary": "十二月二十七日に、以前の十二月二十五日のことを思い出した。保存しておいた技術の投稿を解説の文章にし、小さな読み物の機器へ届くのを待つ流れについて書いた。",
+    "patterns": [
+      "〜ておく",
+      "〜のだ",
+      "〜てもらう",
+      "〜わけではない",
+      "〜ときに",
+      "〜より〜ほうが",
+      "〜だけでは"
+    ],
+    "keywords": "保存しておいた投稿を、読み物にする\n把保存的帖子变成读物\nTurning saved posts into reading material\n今日は十二月二十七日。以前、十二月二十五日に書いたことを思い出して、ここに残しておく。\nその日、私は、ある道具の取り柄について考えていた。\nほかの点では物足りなくても、投稿を集めて読む流れだけは、自分の生活に合っていると感じたのだ。\n毎日、保存しておいた投稿の中から、技術について書かれたものを一つ選んでもらう。\nそれを、あとから読み返せる解説の文章にしてもらい、自分の記録用の場所へ送ってもらう。\n小さな読み物の機器は、いつもつながっているわけではない。\nだから、機器がネットにつながったときに、その文章が手元へ届くのを待つ。\n画面の前で急いで読むより、あとで落ち着いて読める形にしておくほうが、私には合っている。\n保存しただけでは埋もれてしまう投稿も、こうして一度、読みやすい解説として戻ってくる。\n保存\nほぞん\n保存\nsaving; keeping\n投稿\nとうこう\n投稿；帖子\na post; posting\n読み物\nよみもの\n读物；阅读材料\nreading material\n以前\nいぜん\n以前\nbefore; earlier\n取り柄\nとりえ\n长处；可取之处\na merit; a redeeming point\n物足りない\nものたりない\n不够；有所欠缺\nunsatisfying; not quite enough\n流れ\nながれ\n流程；流向\nflow; sequence\n技術\nぎじゅつ\n技术\ntechnology; technique\n解説\nかいせつ\n解说；讲解\nexplanation; commentary\n文章\nぶんしょう\n文章\na piece of writing; text\n機器\nきき\n机器；设备\ndevice; equipment\nネット\nネット\n网络；互联网\nthe internet; the net\n手元\nてもと\n手头；身边\nat hand; close by\n埋もれる\nうずもれる\n被埋没；被淹没\nto be buried; to be lost among other things\n落ち着く\nおちつく\n平静下来；沉下心\nto calm down; to settle"
   },
   {
     "id": "spiders-thread-retold",
@@ -968,6 +1643,138 @@
       "～のではないか"
     ],
     "keywords": "蜘蛛の糸――細い救い（翻案）\n蜘蛛之丝：纤细的救赎（改写）\nThe Spider’s Thread: A Slender Chance of Salvation (Retelling)\n極楽の池のそばで、お釈迦様は水の下にある地獄をのぞきました。\nそこには、多くの悪事を重ねた泥棒、犍陀多が、ほかの罪人たちと苦しんでいました。\nけれども昔、犍陀多は林で小さな蜘蛛を踏みそうになり、命を奪わずに通り過ぎたことがありました。\nそのことを思い出したお釈迦様は、彼を救おうと、細い蜘蛛の糸を地獄へ下ろしました。\n犍陀多は糸をつかんで懸命に上りましたが、疲れて途中で休み、下を見ました。\nすると、ほかの罪人たちも後から大勢のぼってくるのが見えました。\n糸が切れるのではないかと怖くなった犍陀多は、これは自分の糸だと叫び、みんなに下りるよう命じました。\nその直後、糸は犍陀多のところで切れ、彼は再び暗い底へ落ちていきました。\n一部始終を見ていたお釈迦様は悲しそうに立ち去りましたが、池の蓮は変わらず白い花を咲かせていました。\n極楽\nごくらく\n极乐世界\nparadise\n地獄\nじごく\n地狱\nhell\n悪事\nあくじ\n恶行\nevil deed\n罪人\nざいにん\n罪人\nsinner\n蜘蛛\nくも\n蜘蛛\nspider\n一部始終\nいちぶしじゅう\n事情的整个经过\nthe whole course of events"
+  },
+  {
+    "id": "stars-at-the-anniversary",
+    "date": "2026-12-24",
+    "category": "story",
+    "level": "N3",
+    "title": [
+      {
+        "text": "星空",
+        "reading": "ほしぞら"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "記念日",
+        "reading": "きねんび"
+      }
+    ],
+    "summary": "科学館の開館記念展に向けて星空を撮影し、写真を通して思いがけない喜びに出会う。",
+    "patterns": [
+      "～ものの",
+      "～ながら",
+      "～さえ"
+    ],
+    "keywords": "星空の記念日\n星空纪念日\nAn Anniversary Under the Stars\n町の科学館が開館の十周年を迎えることになり、星空の写真を集めた展覧会が企画された。\n私は以前から星を撮ってみたかったので、入選を目指して作品を応募することにした。\nしかし、最初の一枚は光が弱く、何が写っているのかさえよく分からなかった。\n次の週末、街灯の少ない丘へ向かい、設定を少しずつ変えながら撮影を続けた。\n寒さで指がかじかんだものの、雲の切れ間に明るい星が現れた瞬間、思わず息をのんだ。\nそのときの写真を選び、締め切りの前日にエントリーした。\n数日後、審査を通ったという知らせが届いた。\n記念日の当日、家族で科学館を訪れると、壁に飾られた自分の写真の前で、一人の子どもが立ち止まっていた。\n「本当にこんなに星が見えるの？」という声を聞いて、賞をもらうことよりも、誰かに空を見上げるきっかけを届けられたことがうれしくなった。\n記念日\nきねんび\n纪念日\nanniversary; commemorative day\n周年\nしゅうねん\n周年\nanniversary (number of years)\n目指す\nめざす\n以……为目标；前往\naim for; head toward\nエントリー\nエントリー\n报名；参赛\nentry; registration\n通る\nとおる\n通过（审核、选拔等）；经过\npass (screening); go through\nきっかけ\nきっかけ\n契机；缘由\ntrigger; opportunity"
+  },
+  {
+    "id": "stay-the-night-before",
+    "date": "2026-12-28",
+    "category": "conversation",
+    "level": "N3",
+    "title": [
+      {
+        "text": "前泊",
+        "reading": "ぜんはく"
+      },
+      {
+        "text": "する",
+        "reading": null
+      },
+      {
+        "text": "か",
+        "reading": null
+      },
+      {
+        "text": "、",
+        "reading": null
+      },
+      {
+        "text": "朝",
+        "reading": "あさ"
+      },
+      {
+        "text": "出",
+        "reading": "で"
+      },
+      {
+        "text": "る",
+        "reading": null
+      },
+      {
+        "text": "か",
+        "reading": null
+      }
+    ],
+    "summary": "朝早い飛行機に乗る前に、前泊するか始発で向かうかを友人同士で話し合う会話。",
+    "patterns": [
+      "〜はずだ",
+      "万が一〜たら",
+      "〜わけにはいかない",
+      "〜ておく",
+      "〜ずに済む",
+      "〜のかもしれない"
+    ],
+    "keywords": "前泊するか、朝出るか\n提前住一晚，还是早上出发\nStay the Night Before, or Leave in the Morning\n「明日の飛行機は朝早いんだよね。空港の近くに前泊するつもり？」\n「迷っているんだ。家から始発に乗れば間に合うはずだけど、乗り換えが二回ある。」\n「万が一、電車が遅れたらどうするの？国際線は手続きに時間がかかるよ。」\n「そうなんだ。遅れるわけにはいかないから、やっぱり今夜のうちに移動しておこうかな。」\n「ホテル代はかかるけれど、朝、慌てずに済むのは大きいと思う。」\n「うん。荷物も今夜のうちにまとめておけば、明日は身軽に出かけられる。」\n「じゃあ、駅前で夕食を食べてからチェックインしたら？そのほうが落ち着くよ。」\n「いいね。余裕を持って行動するのが、結局いちばん安くつくのかもしれない。」\n二人は駅前の店に入り、明日の心配ではなく、今夜の夕食の品書きをゆっくり選ぶことにした。\n前泊\nぜんはく\n提前一晚住宿（在出发地附近）\nstaying overnight near the departure point the night before\n始発\nしはつ\n首班车\nthe first train of the day\n乗り換え\nのりかえ\n换乘\na transfer (between trains)\n万が一\nまんがいち\n万一；以防万一\nin the unlikely event; just in case\n手続き\nてつづき\n手续；流程\nprocedures; formalities\n慌てる\nあわてる\n慌张；手忙脚乱\nto panic; to be flustered\n身軽\nみがる\n轻装；行动轻便\nlightly equipped; unencumbered\n余裕\nよゆう\n余裕；宽裕（时间/心态）\nleeway; room to spare\n結局\nけっきょく\n结果；归根结底\nin the end; after all\n落ち着く\nおちつく\n平静下来；安顿\nto calm down; to settle"
+  },
+  {
+    "id": "synced-with-the-new-upstream",
+    "date": "2026-12-28",
+    "category": "diary",
+    "level": "N3",
+    "title": [
+      {
+        "text": "上流",
+        "reading": "じょうりゅう"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "新",
+        "reading": "あたら"
+      },
+      {
+        "text": "しい",
+        "reading": null
+      },
+      {
+        "text": "版",
+        "reading": "ばん"
+      },
+      {
+        "text": "に",
+        "reading": null
+      },
+      {
+        "text": "合",
+        "reading": "あ"
+      },
+      {
+        "text": "わせた",
+        "reading": null
+      },
+      {
+        "text": "同期",
+        "reading": "どうき"
+      }
+    ],
+    "summary": "十二月二十八日の日記。LinuxのX11環境向けに手入れしているリモートデスクトップの派生版を、今日、上流の新しい版へ同期し、使い心地の改善を書いた。",
+    "patterns": [
+      "〜ておく",
+      "〜ようにする",
+      "〜ので",
+      "〜だけでなく",
+      "〜ことができる",
+      "〜ば",
+      "〜ていく"
+    ],
+    "keywords": "上流の新しい版に合わせた同期\n与上游新版本对齐的同步\nA sync aligned with the new upstream release\n今日は十二月二十八日。今日の作業を、日記に書いておく。\nLinuxのX11環境向けに手入れしているリモートデスクトップの派生版を、上流の新しい版へ、まるごと同期した。\n今回は、X11などで遠隔の画面を使うときの使い心地を、重点的に整えた。\n画面が止まっているときは余計な資源を使わず、高い更新頻度の表示にも対応している。\nブラウザ側でカーソルの形を合わせるようにしたので、操作が以前より素直に感じられる。\n中国語の入力では、変換した文字をそのまま画面へ入れられ、二本の指で拡大や縮小もできる。\nクリップボードは双方向で、文字だけでなく、画像、ファイル、書式のある文章も扱える。\nブラウザからLinuxの窓へ、ファイルを直接ドラッグして置くこともできる。\n大きさはこれまでどおり小さく、専用のアプリは要らない。ブラウザを開けば、そのまま使える。\n細かな使い勝手を直していくと、毎日触る道具は、少しずつ手に馴染んでいく。\n日記\nにっき\n日记\ndiary\n同期\nどうき\n同步\nsynchronization\n上流\nじょうりゅう\n上游\nupstream\n派生版\nはせいばん\n派生版本；分支版本\nfork; derivative version\n手入れ\nていれ\n维护；照料\nmaintenance; care\n遠隔\nえんかく\n远程；远距离\nremote; distant\n使い心地\nつかいごこち\n使用感受；用起来的感觉\nfeel in use; usability\n資源\nしげん\n资源\nresources\n頻度\nひんど\n频率\nfrequency\n双方向\nそうほうこう\n双向\nbidirectional; two-way\n書式\nしょしき\n格式；书写格式\nformat; formatting\n使い勝手\nつかいがって\n使用便利程度；好不好用\nease of use; usability\n馴染む\nなじむ\n熟悉；变得顺手\nto become familiar; to feel natural\nリモートデスクトップ\nリモートデスクトップ\n远程桌面\nremote desktop\nブラウザ\nブラウザ\n浏览器\nbrowser\nカーソル\nカーソル\n光标\ncursor\nクリップボード\nクリップボード\n剪贴板\nclipboard"
   },
   {
     "id": "takasebune-retold",
@@ -1063,6 +1870,89 @@
     "keywords": "夢十夜・第一夜（翻案）\n梦十夜·第一夜（改写）\nTen Nights of Dreams: The First Night (Retelling)\nある夜、私は夢を見た。\n静かに横たわる女が、もう死ぬと言う。\n私が顔をのぞくと、女は大きな目でこちらを見て、百年、墓のそばで待ってほしいと頼んだ。\nきっとまた会いに来ると約束して、女は息を引き取った。\n私は貝殻で土を掘り、女を埋め、星から落ちてきた石を墓の印にした。\nその石を見つめながら、女の言葉を信じて待つことにした。\n太陽は東から昇っては西に沈み、いくつもの日が過ぎていった。私は赤い日を数えたが、やがて数えきれなくなった。\nいつしか墓石には苔が生え、私は約束が本当だったのかと疑い始めた。\nそのとき、石の下から緑の芽が伸び、白い百合の花が咲いた。\n花が甘い香りを届けたとき、私は百年がもう過ぎていたのだと気づいた。\n墓\nはか\n坟墓\ngrave\n貝殻\nかいがら\n贝壳\nshell\n苔\nこけ\n苔藓\nmoss\n疑う\nうたがう\n怀疑\nto doubt\n百合\nゆり\n百合\nlily\n気づく\nきづく\n意识到\nto realize"
   },
   {
+    "id": "the-bakery-and-the-small-box",
+    "date": "2027-01-01",
+    "category": "story",
+    "level": "N3",
+    "title": [
+      {
+        "text": "元日",
+        "reading": "がんじつ"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "パン",
+        "reading": null
+      },
+      {
+        "text": "屋",
+        "reading": "や"
+      },
+      {
+        "text": "と",
+        "reading": null
+      },
+      {
+        "text": "小",
+        "reading": "ちい"
+      },
+      {
+        "text": "さな",
+        "reading": null
+      },
+      {
+        "text": "箱",
+        "reading": "はこ"
+      }
+    ],
+    "summary": "元日に休むパン屋の店主が店先に置いた小さな箱から、見知らぬ人同士のささやかな贈り合いが広がっていく短い物語。",
+    "patterns": [
+      "〜ことにしている",
+      "〜より〜のほうが",
+      "〜ていく"
+    ],
+    "keywords": "元日のパン屋と小さな箱\n元旦的面包店与小箱子\nThe Bakery and the Small Box on New Year's Day\n元日の朝、駅前のパン屋は閉まっていた。\n店主の老人は、毎年この日だけ休むことにしている。\n今年は、彼は店の前に小さな箱を置いた。\n中には焼きたてのパンと、手書きのメモが入っていた。\n「お年玉の代わりです。よかったら、どうぞ」\n最初に気づいたのは、夜勤明けの看護師だった。\n彼女はパンを一つ取ると、箱の中にみかんを入れた。\n次に来た学生は、温かいお茶を置いていった。\n昼ごろ、箱の中はパンより贈り物のほうが多くなっていた。\n老人は窓からその様子を見ながら、静かに笑った。\n翌日、店を開けると、常連客が次々に声をかけた。\n「昨日はありがとうございました」老人は少し照れながら答えた。「こちらこそ、いい元日になりました」\nパンは一日でなくなったが、人の気持ちは店の中に残った。\n元日\nがんじつ\n元旦；1月1日\nNew Year's Day (January 1)\n店主\nてんしゅ\n店主；老板\nshop owner\n焼きたて\nやきたて\n刚烤好的\nfreshly baked\nお年玉\nおとしだま\n压岁钱（新年给孩子的钱）\nNew Year's money given to children\n夜勤明け\nやきんあけ\n夜班结束之后\nafter finishing a night shift\n常連客\nじょうれんきゃく\n老顾客；常客\nregular customer"
+  },
+  {
+    "id": "the-box-i-cannot-throw-away",
+    "date": "2026-12-27",
+    "category": "essay",
+    "level": "N3",
+    "title": [
+      {
+        "text": "捨",
+        "reading": "す"
+      },
+      {
+        "text": "て",
+        "reading": null
+      },
+      {
+        "text": "られ",
+        "reading": null
+      },
+      {
+        "text": "ない",
+        "reading": null
+      },
+      {
+        "text": "箱",
+        "reading": "はこ"
+      }
+    ],
+    "summary": "年末に部屋の隅の段ボール箱を開け、思い出のあるものと手放すべきものについて考える短い随筆。",
+    "patterns": [
+      "〜のに",
+      "〜たびに",
+      "〜ことにする",
+      "〜のではなく"
+    ],
+    "keywords": "捨てられない箱\n舍不得扔的箱子\nThe Box I Cannot Throw Away\n年末になると、部屋の隅にある段ボール箱が気になり始める。\n中には、もう使わないケーブルや、読み終わった本、引っ越しのときにそのまま入れた小物が眠っている。\n捨てようと思って開けるのに、つい中身を一つずつ眺めてしまう。\n思い出があるものは、値段では測れない。\n友達からもらった手紙や、旅行先で買った小さな置物は、見るたびにその日の景色を思い出させてくれる。\n一方で、「いつか使うかもしれない」と思って取っておいたものは、たいてい何年も使われないままだ。\n今年は、迷ったものに期限を決めることにした。\n来年の年末まで一度も触らなかったら、そのときは手放す。\nそう決めるだけで、箱の中身は少し軽くなった気がする。\n大切なのは、物を減らすことそのものではなく、自分が何を残したいのかを知ることなのかもしれない。\n年末\nねんまつ\n年底；年末\nthe end of the year\n隅\nすみ\n角落\ncorner\n小物\nこもの\n小物件；小东西\nsmall items\n中身\nなかみ\n里面的东西；内容\ncontents\n眺める\nながめる\n眺望；端详\nto gaze at; to look over\n値段\nねだん\n价格\nprice\n測る\nはかる\n测量；衡量\nto measure\n置物\nおきもの\n摆件；装饰品\nornament\n期限\nきげん\n期限\ndeadline; time limit\n手放す\nてばなす\n放手；舍弃\nto let go of"
+  },
+  {
     "id": "the-calendar-treasure",
     "date": "2026-12-22",
     "category": "story",
@@ -1098,7 +1988,11 @@
         "reading": "のこ"
       },
       {
-        "text": "りの",
+        "text": "り",
+        "reading": null
+      },
+      {
+        "text": "の",
         "reading": null
       },
       {
@@ -1196,8 +2090,36 @@
     "level": "N2",
     "title": [
       {
-        "text": "同じ道を歩くということ",
-        "reading": "おなじみちをあるくということ"
+        "text": "同",
+        "reading": "おな"
+      },
+      {
+        "text": "じ",
+        "reading": null
+      },
+      {
+        "text": "道",
+        "reading": "みち"
+      },
+      {
+        "text": "を",
+        "reading": null
+      },
+      {
+        "text": "歩",
+        "reading": "ある"
+      },
+      {
+        "text": "く",
+        "reading": null
+      },
+      {
+        "text": "という",
+        "reading": null
+      },
+      {
+        "text": "こと",
+        "reading": null
       }
     ],
     "summary": "同じ道を歩くということをめぐる短い文章。",
@@ -1445,6 +2367,61 @@
     "keywords": "猫はなぜゴロゴロと喉を鳴らすのか\n猫为什么会发出呼噜声\nWhy Cats Purr\n猫が喉を鳴らすゴロゴロという音は、どのように生まれるのだろう。\nかつては、喉の奥にある骨が震えるためだという説もあった。\n現在は、喉頭の声帯を含む組織が、呼吸の空気によって振動して音が生まれると考えられている。\n筋肉の働きも関係すると考えられるが、仕組みの詳細にはまだ不明な点がある。\nゴロゴロは息を吸う時にも吐く時にも聞こえるが、音だけで猫の気持ちを決めつけることはできない。\n安心している時によく聞かれる一方、痛みや不安を感じる時にも鳴らす場合がある。\n子猫と母猫は授乳の際にも喉を鳴らし、その音が互いのやり取りに役立っている可能性がある。\n成猫が人やほかの猫に近づく時にも聞かれるが、その意味は状況によって異なるだろう。\n振動が骨や傷の回復を助けるという仮説もあるが、猫のゴロゴロにその効果があると証明されたわけではない。\n食欲や呼吸、普段との違いも合わせて観察し、異変があれば獣医師に相談したい。\n喉を鳴らす\nのどをならす\n发出呼噜声\nto purr\n声帯\nせいたい\n声带\nvocal folds\n振動\nしんどう\n振动\nvibration; to vibrate\n決めつける\nきめつける\n主观断定\nto jump to a conclusion\n授乳\nじゅにゅう\n哺乳\nnursing; suckling\n仮説\nかせつ\n假说\nhypothesis\n異変\nいへん\n异常变化\nabnormal change"
   },
   {
+    "id": "why-the-new-year-bell-carries-far",
+    "date": "2026-12-31",
+    "category": "science",
+    "level": "N3",
+    "title": [
+      {
+        "text": "除夜",
+        "reading": "じょや"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "鐘",
+        "reading": "かね"
+      },
+      {
+        "text": "が",
+        "reading": null
+      },
+      {
+        "text": "遠",
+        "reading": "とお"
+      },
+      {
+        "text": "く",
+        "reading": null
+      },
+      {
+        "text": "まで",
+        "reading": null
+      },
+      {
+        "text": "聞",
+        "reading": "き"
+      },
+      {
+        "text": "こえる",
+        "reading": null
+      },
+      {
+        "text": "理由",
+        "reading": "りゆう"
+      }
+    ],
+    "summary": "大晦日の夜に遠くの寺の鐘がよく聞こえる理由を、冷えた空気と音の曲がり方、夜の静けさから説明する短い科学読み物。",
+    "patterns": [
+      "〜ことがある",
+      "〜によって",
+      "〜ながら"
+    ],
+    "keywords": "除夜の鐘が遠くまで聞こえる理由\n为什么除夜的钟声能传得很远\nWhy the New Year's Eve Bell Carries So Far\n大晦日の夜、遠くの寺の鐘の音が、昼間よりはっきり聞こえることがあります。\nあれは気のせいだけではなく、冬の夜の空気の状態と関係しています。\n夜になると地面に近い空気が冷え、上空の空気より温度が低くなることがあります。\n音は温度の低い空気の中では進む速さが遅くなり、進む向きが少しずつ曲がります。\nそのため、上へ逃げるはずだった音が地面のほうへ戻され、遠くまで届きやすくなります。\nまた、夜は車や人の音が少なく、静かなので、小さな音にも気づきやすいのです。\n風の向きによっても聞こえ方は変わり、風下では音が集まりやすくなります。\nだから、同じ鐘でも、年によって近く感じたり、遠く感じたりします。\n除夜の鐘を聞きながら、今年一年を振り返る人も多いでしょう。\n冷たい空気の中で響く音は、新しい年が近づいていることを静かに知らせてくれます。\n大晦日\nおおみそか\n大晦日；除夕\nNew Year's Eve\n除夜の鐘\nじょやのかね\n除夜的钟声（大晦日夜里寺庙敲的钟）\nthe New Year's Eve temple bell\n地面\nじめん\n地面\nthe ground; the surface of the earth\n上空\nじょうくう\n上空；高空\nthe sky above; upper air\n風下\nかざしも\n下风处；下风方向\ndownwind; leeward side\n振り返る\nふりかえる\n回头看；回顾\nto look back; to reflect on"
+  },
+  {
     "id": "why-the-sky-is-blue",
     "date": "2026-12-18",
     "category": "science",
@@ -1475,6 +2452,51 @@
     "keywords": "空はなぜ青いのか\n天空为什么是蓝色的\nWhy is the sky blue?\n晴れた日に空を見上げると、どこまでも青く広がっているように見えます。\nところが、私たちに届く太陽の光は、青だけでなく、さまざまな色が混ざったものです。\nその光が地球を包む大気に入ると、空気の小さな分子によって、あらゆる方向に散らされます。\nこの現象を散乱といい、色によって散らばりやすさが違います。\n青い光は赤い光より波長が短いため、大気中でより強く散乱します。\nその結果、太陽のない方向からも青い光が目に届き、空が青く見えるのです。\n夕方になると、太陽の光は昼よりも長い距離を大気の中で進みます。\nその間に青い光の多くが途中で散らされるため、太陽から直接届く光は赤みを帯びます。\n夕焼けの色や濃さは、雲や空気中のちりなどによっても変わります。\nいつもの景色も、光の長い旅を想像すると、少し違って見えるかもしれません。\n大気\nたいき\n大气\natmosphere\n分子\nぶんし\n分子\nmolecule\n散乱\nさんらん\n散射\nscattering\n波長\nはちょう\n波长\nwavelength\n帯びる\nおびる\n带有；呈现\nto take on; to have a tinge of\n夕焼け\nゆうやけ\n晚霞\nsunset glow"
   },
   {
+    "id": "why-windows-fog-in-winter",
+    "date": "2026-12-26",
+    "category": "science",
+    "level": "N3",
+    "title": [
+      {
+        "text": "冬",
+        "reading": "ふゆ"
+      },
+      {
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "窓",
+        "reading": "まど"
+      },
+      {
+        "text": "が",
+        "reading": null
+      },
+      {
+        "text": "曇",
+        "reading": "くも"
+      },
+      {
+        "text": "る",
+        "reading": null
+      },
+      {
+        "text": "理由",
+        "reading": "りゆう"
+      }
+    ],
+    "summary": "寒い朝に窓の内側へ水滴がつく結露の仕組みと、湿度や温度差との関係、そして拭き取りや換気といった日常の対策を説明する。",
+    "patterns": [
+      "〜ことで",
+      "〜ほど",
+      "〜やすくなる",
+      "〜といった",
+      "〜ようになる"
+    ],
+    "keywords": "冬の窓が曇る理由\n冬天窗户起雾的原因\nWhy windows fog up in winter\n寒い朝、窓ガラスの内側に細かい水の粒がついていることがある。\nこれは結露と呼ばれ、部屋の空気に含まれる水蒸気が冷たいガラスに触れて水に戻ることで起こる。\n空気は温度が高いほど多くの水蒸気を含むことができる。\nそのため、暖房で暖まった部屋の空気が窓の近くで急に冷えると、含みきれなくなった分が水滴として現れる。\n料理をしたり洗濯物を室内に干したりすることも、湿度を上げる原因になる。\n結露をそのままにしておくと、窓枠にカビが生えやすくなる。\n朝に水滴を拭き取り、短い時間でも換気すると、部屋の湿った空気を外の乾いた空気と入れ替えられる。\nただし、外が雨の日は湿度が高いため、換気だけでは十分でない場合もある。\n窓が曇るのは、家の中と外の温度差が大きいという合図でもある。\n仕組みを知れば、拭く、換気する、暖房の使い方を見直すといった対策を、状況に合わせて選べるようになる。\n結露\nけつろ\n结露；凝结水\ncondensation\n水蒸気\nすいじょうき\n水蒸气\nwater vapor\n湿度\nしつど\n湿度\nhumidity\n温度差\nおんどさ\n温差\ntemperature difference\n水滴\nすいてき\n水滴\ndroplet of water\n換気\nかんき\n通风换气\nventilation\n窓枠\nまどわく\n窗框\nwindow frame\nカビ\nカビ\n霉菌；霉\nmold\n拭き取る\nふきとる\n擦掉；拭去\nto wipe off\n仕組み\nしくみ\n机制；原理；结构\nmechanism; how something works\n対策\nたいさく\n对策；应对措施\ncountermeasure; measure\n合図\nあいず\n信号；暗号\nsignal; sign"
+  },
+  {
     "id": "year-end-greetings-before-going-home",
     "date": "2026-12-23",
     "category": "conversation",
@@ -1485,15 +2507,27 @@
         "reading": "ねんまつ"
       },
       {
-        "text": "の挨拶",
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "挨拶",
         "reading": "あいさつ"
       },
       {
-        "text": "と帰国",
+        "text": "と",
+        "reading": null
+      },
+      {
+        "text": "帰国",
         "reading": "きこく"
       },
       {
-        "text": "の準備",
+        "text": "の",
+        "reading": null
+      },
+      {
+        "text": "準備",
         "reading": "じゅんび"
       }
     ],

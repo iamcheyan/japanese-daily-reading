@@ -1,0 +1,1030 @@
+{
+  "schema_version": "1.0.0",
+  "id": "finishing-paperwork-before-the-deadline",
+  "date": "2026-12-30",
+  "category": "essay",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "期限",
+        "reading": "きげん"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "前",
+        "reading": "まえ"
+      },
+      {
+        "text": "に、"
+      },
+      {
+        "text": "手続",
+        "reading": "てつづ"
+      },
+      {
+        "text": "きを"
+      },
+      {
+        "text": "終",
+        "reading": "お"
+      },
+      {
+        "text": "える"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "在期限之前办完手续",
+      "en": "Finishing the paperwork before the deadline"
+    }
+  },
+  "summary": {
+    "ja": "年末の手続きを、混み合う前に始めて早めに終えることの安心感について書いた短い随筆。",
+    "zh-Hans": "一篇短随笔，写在年末手续拥挤之前开始、早点办完带来的安心感。",
+    "en": "A short essay on the peace of mind that comes from starting year-end paperwork before the rush and finishing early."
+  },
+  "level": "N3",
+  "topics": [
+    "daily-life",
+    "paperwork",
+    "year-end"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "年末",
+              "reading": "ねんまつ"
+            },
+            {
+              "text": "になると、"
+            },
+            {
+              "text": "提出",
+              "reading": "ていしゅつ"
+            },
+            {
+              "text": "しなければいけない"
+            },
+            {
+              "text": "書類",
+              "reading": "しょるい"
+            },
+            {
+              "text": "や、"
+            },
+            {
+              "text": "期限",
+              "reading": "きげん"
+            },
+            {
+              "text": "のある"
+            },
+            {
+              "text": "手続",
+              "reading": "てつづ"
+            },
+            {
+              "text": "きが"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "度",
+              "reading": "ど"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "増",
+              "reading": "ふ"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "がする。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一到年末，要提交的文件和有期限的手续好像一下子都多了起来。",
+            "en": "At year-end, documents to submit and procedures with deadlines all seem to pile up at once."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "でも"
+            },
+            {
+              "text": "生活",
+              "reading": "せいかつ"
+            },
+            {
+              "text": "でも、「あとでやろう」と"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "っているうちに、"
+            },
+            {
+              "text": "締",
+              "reading": "し"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "りが"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "づいてくることがある。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "无论工作还是生活，常常想着“之后再做”，截止时间就慢慢逼近了。",
+            "en": "At work and in daily life, deadlines often draw near while we keep thinking we will do it later."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "text": "は、ワンストップで"
+            },
+            {
+              "text": "済",
+              "reading": "す"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "手続",
+              "reading": "てつづ"
+            },
+            {
+              "text": "きや、オンラインで"
+            },
+            {
+              "text": "申請",
+              "reading": "しんせい"
+            },
+            {
+              "text": "できる"
+            },
+            {
+              "text": "仕組",
+              "reading": "しく"
+            },
+            {
+              "text": "みも"
+            },
+            {
+              "text": "増",
+              "reading": "ふ"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "最近，能一站式办完的手续和可以在线申请的机制也变多了。",
+            "en": "Lately, more procedures can be finished in one stop or applied for online."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "窓口",
+              "reading": "まどぐち"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "かなくても、"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "申",
+              "reading": "もう"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "込",
+              "reading": "こ"
+            },
+            {
+              "text": "めるのはありがたい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不用去窗口、在家就能申请，这一点很方便。",
+            "en": "It is a relief to be able to apply from home without going to a service counter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "それでも、"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "項目",
+              "reading": "こうもく"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "いと、つい"
+            },
+            {
+              "text": "後回",
+              "reading": "あとまわ"
+            },
+            {
+              "text": "しにしてしまう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即便如此，要确认的项目一多，还是会不由自主地往后拖。",
+            "en": "Even so, when there are many items to check, it is easy to put it off."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "大事",
+              "reading": "だいじ"
+            },
+            {
+              "text": "なのは、"
+            },
+            {
+              "text": "混",
+              "reading": "こ"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "めることだと"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "う。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我觉得关键是在拥挤之前就开始。",
+            "en": "I think what matters is starting before things get crowded."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "なものを"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "にそろえておけば、"
+            },
+            {
+              "text": "途中",
+              "reading": "とちゅう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "止",
+              "reading": "と"
+            },
+            {
+              "text": "まらずに"
+            },
+            {
+              "text": "済",
+              "reading": "す"
+            },
+            {
+              "text": "む。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "事先把需要的东西备齐，就不会中途卡住。",
+            "en": "If you gather what you need beforehand, you will not get stuck halfway."
+          },
+          "grammar_ids": [
+            "g1",
+            "g2"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "もし"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "からないところがあれば、その"
+            },
+            {
+              "text": "場",
+              "reading": "ば"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "調",
+              "reading": "しら"
+            },
+            {
+              "text": "べるより、メモしておいてまとめて"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "するほうが"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "い。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果有不懂的地方，与其当场查，不如先记下来集中确认更快。",
+            "en": "If something is unclear, noting it down and checking everything together is faster than looking it up on the spot."
+          },
+          "grammar_ids": [
+            "g1",
+            "g3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "期限",
+              "reading": "きげん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "間",
+              "reading": "ま"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "うかどうかを"
+            },
+            {
+              "text": "心配",
+              "reading": "しんぱい"
+            },
+            {
+              "text": "しながら"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ごすより、"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "めに"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "わらせて、"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "りの"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "かに"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "いたい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "与其担心能不能赶上期限，不如早点办完，安安静静地用剩下的时间。",
+            "en": "Rather than worrying about meeting the deadline, I would finish early and spend the remaining time quietly."
+          },
+          "grammar_ids": [
+            "g3"
+          ]
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "手続",
+              "reading": "てつづ"
+            },
+            {
+              "text": "きそのものは"
+            },
+            {
+              "text": "地味",
+              "reading": "じみ"
+            },
+            {
+              "text": "でも、"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "わったあとの"
+            },
+            {
+              "text": "安心",
+              "reading": "あんしん"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "手续本身虽然不起眼，办完之后的安心感却很大。",
+            "en": "The procedure itself may be plain, but the peace of mind afterward is considerable."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "一到年末，要提交的文件和有期限的手续好像一下子都多了起来。 无论工作还是生活，常常想着“之后再做”，截止时间就慢慢逼近了。 最近，能一站式办完的手续和可以在线申请的机制也变多了。 不用去窗口、在家就能申请，这一点很方便。 即便如此，要确认的项目一多，还是会不由自主地往后拖。 我觉得关键是在拥挤之前就开始。 事先把需要的东西备齐，就不会中途卡住。 如果有不懂的地方，与其当场查，不如先记下来集中确认更快。 与其担心能不能赶上期限，不如早点办完，安安静静地用剩下的时间。 手续本身虽然不起眼，办完之后的安心感却很大。",
+    "en": "At year-end, documents to submit and procedures with deadlines all seem to pile up at once. At work and in daily life, deadlines often draw near while we keep thinking we will do it later. Lately, more procedures can be finished in one stop or applied for online. It is a relief to be able to apply from home without going to a service counter. Even so, when there are many items to check, it is easy to put it off. I think what matters is starting before things get crowded. If you gather what you need beforehand, you will not get stuck halfway. If something is unclear, noting it down and checking everything together is faster than looking it up on the spot. Rather than worrying about meeting the deadline, I would finish early and spend the remaining time quietly. The procedure itself may be plain, but the peace of mind afterward is considerable."
+  },
+  "vocabulary": [
+    {
+      "id": "v1",
+      "expression": "締め切り",
+      "reading": "しめきり",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "截止时间；期限",
+        "en": "deadline"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "締",
+              "reading": "し"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "りは"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "夕方",
+              "reading": "ゆうがた"
+            },
+            {
+              "text": "です。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "截止时间是明天傍晚。",
+            "en": "The deadline is tomorrow evening."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v2",
+      "expression": "ワンストップ",
+      "reading": "ワンストップ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "一站式（在一个地方办完）",
+        "en": "one-stop (completed in one place)"
+      },
+      "loanword": {
+        "japanese_reading": "ワンストップ",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "one-stop",
+        "explanation": {
+          "zh-Hans": "源自英语 one-stop，指在一个窗口或一次操作中办完。",
+          "en": "From English 'one-stop', meaning completed at a single counter or in one operation."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "申請",
+              "reading": "しんせい"
+            },
+            {
+              "text": "はワンストップで"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "わります。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这个申请可以一站式办完。",
+            "en": "This application can be completed in one stop."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v3",
+      "expression": "申請",
+      "reading": "しんせい",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "申请",
+        "en": "application; to apply"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "オンラインで"
+            },
+            {
+              "text": "申請",
+              "reading": "しんせい"
+            },
+            {
+              "text": "できます。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "可以在线申请。",
+            "en": "You can apply online."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v4",
+      "expression": "後回しにする",
+      "reading": "あとまわしにする",
+      "part_of_speech": [
+        "動詞句"
+      ],
+      "meanings": {
+        "zh-Hans": "往后拖；推迟处理",
+        "en": "to put off; to postpone"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "面倒",
+              "reading": "めんどう"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "後回",
+              "reading": "あとまわ"
+            },
+            {
+              "text": "しにしないでください。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "请不要把麻烦的工作往后拖。",
+            "en": "Please do not put off troublesome work."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v5",
+      "expression": "そろえる",
+      "reading": "そろえる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "备齐；凑齐",
+        "en": "to gather; to prepare in full"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "書類",
+              "reading": "しょるい"
+            },
+            {
+              "text": "をそろえました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我把需要的材料备齐了。",
+            "en": "I gathered the necessary documents."
+          }
+        }
+      ]
+    },
+    {
+      "id": "v6",
+      "expression": "地味",
+      "reading": "じみ",
+      "part_of_speech": [
+        "形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "朴素；不起眼",
+        "en": "plain; understated"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "地味",
+              "reading": "じみ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "作業",
+              "reading": "さぎょう"
+            },
+            {
+              "text": "ですが、"
+            },
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "です。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这是不起眼的工作，但很重要。",
+            "en": "It is plain work, but it matters."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "g1",
+      "pattern": "〜ておく",
+      "explanation": {
+        "zh-Hans": "事先做好某事，为之后做准备。",
+        "en": "To do something in advance in preparation."
+      },
+      "formation": {
+        "zh-Hans": "動詞て形＋おく",
+        "en": "Verb te-form + oku"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "資料",
+              "reading": "しりょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "んでおきます。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我先把资料读好。",
+            "en": "I will read the documents in advance."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2",
+      "pattern": "〜ずに済む",
+      "explanation": {
+        "zh-Hans": "不用做某事也能解决；避免了某事。",
+        "en": "To manage without doing something; to avoid needing to do it."
+      },
+      "formation": {
+        "zh-Hans": "動詞ない形の語幹＋ずに済む（する→せずに済む）",
+        "en": "Verb nai-stem + zuni sumu (suru becomes sezuni sumu)"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "並",
+              "reading": "なら"
+            },
+            {
+              "text": "ばずに"
+            },
+            {
+              "text": "済",
+              "reading": "す"
+            },
+            {
+              "text": "みました。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不用排队就办好了。",
+            "en": "I managed without having to line up."
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3",
+      "pattern": "〜より、〜ほうが",
+      "explanation": {
+        "zh-Hans": "与其……，不如……；比较两种做法。",
+        "en": "Rather than A, B is better; compares two options."
+      },
+      "formation": {
+        "zh-Hans": "動詞辞書形＋より、〜ほうが＋形容詞",
+        "en": "Verb dictionary form + yori, ~ hou ga + adjective"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "くより、"
+            },
+            {
+              "text": "自転車",
+              "reading": "じてんしゃ"
+            },
+            {
+              "text": "のほうが"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "いです。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "骑自行车比走路快。",
+            "en": "Cycling is faster than walking."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "虚构随笔，融入ワンストップ、オンラインで申請できる、期限に間に合う等表达。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-30",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}

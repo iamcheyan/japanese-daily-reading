@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "furigana": "node scripts/generate_furigana.mjs",
+    "furigana:article": "node scripts/regenerate_article_furigana.mjs"
+  },
+  "devDependencies": {
+    "kuromoji": "0.1.2"
+  }
+}

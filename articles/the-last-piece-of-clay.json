@@ -11,7 +11,10 @@
         "reading": "のこ"
       },
       {
-        "text": "りの"
+        "text": "り"
+      },
+      {
+        "text": "の"
       },
       {
         "text": "粘土",
@@ -67,11 +70,14 @@
               "reading": "はじ"
             },
             {
-              "text": "めて"
+              "text": "め"
+            },
+            {
+              "text": "て"
             },
             {
               "text": "三",
-              "reading": "みっ"
+              "reading": "さん"
             },
             {
               "text": "か"
@@ -81,7 +87,16 @@
               "reading": "げつ"
             },
             {
-              "text": "になるが、"
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "同",
@@ -109,7 +124,16 @@
               "reading": "ひと"
             },
             {
-              "text": "のことは、"
+              "text": "の"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "顔",
@@ -123,7 +147,16 @@
               "reading": "し"
             },
             {
-              "text": "らなかった。"
+              "text": "ら"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -149,7 +182,13 @@
               "reading": "たな"
             },
             {
-              "text": "にあった"
+              "text": "に"
+            },
+            {
+              "text": "あっ"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "粘土",
@@ -166,7 +205,13 @@
               "reading": "すく"
             },
             {
-              "text": "なくなり、"
+              "text": "なく"
+            },
+            {
+              "text": "なり"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "隣",
@@ -187,21 +232,60 @@
               "reading": "ひと"
             },
             {
-              "text": "が「あとどれくらい"
+              "text": "が"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "あと"
+            },
+            {
+              "text": "どれ"
+            },
+            {
+              "text": "くらい"
             },
             {
               "text": "残",
               "reading": "のこ"
             },
             {
-              "text": "ってますか」と"
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "話",
               "reading": "はな"
             },
             {
-              "text": "しかけてくれた。"
+              "text": "しかけ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "くれ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -227,7 +311,13 @@
               "reading": "たし"
             },
             {
-              "text": "かめると、"
+              "text": "かめる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "小",
@@ -244,8 +334,12 @@
               "text": "なら"
             },
             {
-              "text": "二枚",
-              "reading": "にまい"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "枚",
+              "reading": "まい"
             },
             {
               "text": "は"
@@ -255,7 +349,19 @@
               "reading": "つく"
             },
             {
-              "text": "れそうだった。"
+              "text": "れ"
+            },
+            {
+              "text": "そう"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -276,7 +382,13 @@
               "reading": "まえ"
             },
             {
-              "text": "から、その"
+              "text": "から"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "その"
             },
             {
               "text": "人",
@@ -314,14 +426,35 @@
               "reading": "かたち"
             },
             {
-              "text": "がきれいだと"
+              "text": "が"
+            },
+            {
+              "text": "きれい"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "思",
               "reading": "おも"
             },
             {
-              "text": "っていた。"
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -333,28 +466,82 @@
           "id": "s2-2",
           "segments": [
             {
-              "text": "それを"
+              "text": "それ"
+            },
+            {
+              "text": "を"
             },
             {
               "text": "伝",
               "reading": "つた"
             },
             {
-              "text": "えようかどうか"
+              "text": "えよ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "どう"
+            },
+            {
+              "text": "か"
             },
             {
               "text": "迷",
               "reading": "まよ"
             },
             {
-              "text": "ったが、せっかく"
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "せっかく"
             },
             {
               "text": "話",
               "reading": "はな"
             },
             {
-              "text": "すきっかけができたのだからと、"
+              "text": "す"
+            },
+            {
+              "text": "きっかけ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "でき"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "思",
@@ -368,14 +555,29 @@
               "reading": "き"
             },
             {
-              "text": "って"
+              "text": "っ"
+            },
+            {
+              "text": "て"
             },
             {
               "text": "言",
               "reading": "い"
             },
             {
-              "text": "ってみた。"
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -397,14 +599,23 @@
               "reading": "あいて"
             },
             {
-              "text": "は「"
+              "text": "は"
+            },
+            {
+              "text": "「"
             },
             {
               "text": "実",
               "reading": "じつ"
             },
             {
-              "text": "は、いつも"
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "いつも"
             },
             {
               "text": "縁",
@@ -418,21 +629,54 @@
               "reading": "うす"
             },
             {
-              "text": "すぎないか"
+              "text": "すぎ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "か"
             },
             {
               "text": "気",
               "reading": "き"
             },
             {
-              "text": "になってたんです」と"
+              "text": "に"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "です"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "笑",
               "reading": "わら"
             },
             {
-              "text": "った。"
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -460,7 +704,10 @@
               "reading": "のこ"
             },
             {
-              "text": "りの"
+              "text": "り"
+            },
+            {
+              "text": "の"
             },
             {
               "text": "粘土",
@@ -484,7 +731,16 @@
               "reading": "わ"
             },
             {
-              "text": "けて、それぞれ"
+              "text": "け"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "それぞれ"
             },
             {
               "text": "皿",
@@ -498,7 +754,13 @@
               "reading": "つく"
             },
             {
-              "text": "った。"
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -549,7 +811,13 @@
               "reading": "ゆび"
             },
             {
-              "text": "さして「"
+              "text": "さし"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "「"
             },
             {
               "text": "焼",
@@ -563,11 +831,17 @@
               "reading": "あ"
             },
             {
-              "text": "がったら、"
+              "text": "がっ"
+            },
+            {
+              "text": "たら"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "並",
-              "reading": "なら"
+              "reading": "な"
             },
             {
               "text": "べて"
@@ -577,14 +851,38 @@
               "reading": "み"
             },
             {
-              "text": "てみませんか」と"
+              "text": "て"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "ませ"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "言",
               "reading": "い"
             },
             {
-              "text": "った。"
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -624,14 +922,29 @@
               "reading": "こえ"
             },
             {
-              "text": "をかけようと"
+              "text": "を"
+            },
+            {
+              "text": "かけよ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "思",
               "reading": "おも"
             },
             {
-              "text": "った。"
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -725,7 +1038,19 @@
               "reading": "おし"
             },
             {
-              "text": "えてくれた。"
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "くれ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -753,22 +1078,47 @@
               "text": "もう"
             },
             {
-              "text": "一枚",
-              "reading": "いちまい"
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "枚",
+              "reading": "まい"
             },
             {
               "text": "作",
               "reading": "つく"
             },
             {
-              "text": "ろうかどうか"
+              "text": "ろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "どう"
+            },
+            {
+              "text": "か"
             },
             {
               "text": "迷",
               "reading": "まよ"
             },
             {
-              "text": "っている。"
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -797,21 +1147,36 @@
               "reading": "かたづ"
             },
             {
-              "text": "けが"
+              "text": "け"
+            },
+            {
+              "text": "が"
             },
             {
               "text": "終",
               "reading": "お"
             },
             {
-              "text": "わったら、"
+              "text": "わっ"
+            },
+            {
+              "text": "たら"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "帰",
               "reading": "かえ"
             },
             {
-              "text": "ろう。"
+              "text": "ろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -824,6 +1189,18 @@
   ],
   "metadata": {
     "source_type": "user_questions",
-    "notes": "架空の場面。"
+    "notes": "架空の場面。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-25",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
   }
 }

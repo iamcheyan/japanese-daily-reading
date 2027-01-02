@@ -1,0 +1,1093 @@
+{
+  "schema_version": "1.0.0",
+  "id": "stars-at-the-anniversary",
+  "date": "2026-12-24",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "星空",
+        "reading": "ほしぞら"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "記念日",
+        "reading": "きねんび"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "星空纪念日",
+      "en": "An Anniversary Under the Stars"
+    }
+  },
+  "summary": {
+    "ja": "科学館の開館記念展に向けて星空を撮影し、写真を通して思いがけない喜びに出会う。",
+    "zh-Hans": "为了科学馆的开馆纪念展拍摄星空，并通过照片收获意想不到的喜悦。",
+    "en": "The narrator photographs the night sky for a museum anniversary exhibition and discovers an unexpected joy."
+  },
+  "level": "N3",
+  "topics": [
+    "写真",
+    "記念日",
+    "挑戦"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1-1",
+          "segments": [
+            {
+              "text": "町",
+              "reading": "まち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "科学館",
+              "reading": "かがくかん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "開館",
+              "reading": "かいかん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "十周年",
+              "reading": "じゅっしゅうねん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "迎",
+              "reading": "むか"
+            },
+            {
+              "text": "えることになり、"
+            },
+            {
+              "text": "星空",
+              "reading": "ほしぞら"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "めた"
+            },
+            {
+              "text": "展覧会",
+              "reading": "てんらんかい"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "企画",
+              "reading": "きかく"
+            },
+            {
+              "text": "された。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "镇上的科学馆即将迎来开馆十周年，于是策划了一场星空摄影展。",
+            "en": "The town's science museum was approaching its tenth anniversary, so an exhibition of night-sky photographs was planned."
+          }
+        },
+        {
+          "id": "s1-2",
+          "segments": [
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "以前",
+              "reading": "いぜん"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "星",
+              "reading": "ほし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "撮",
+              "reading": "と"
+            },
+            {
+              "text": "ってみたかったので、"
+            },
+            {
+              "text": "入選",
+              "reading": "にゅうせん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "目指",
+              "reading": "めざ"
+            },
+            {
+              "text": "して"
+            },
+            {
+              "text": "作品",
+              "reading": "さくひん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "応募",
+              "reading": "おうぼ"
+            },
+            {
+              "text": "することにした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我早就想试着拍星星，于是决定投稿，争取入选。",
+            "en": "I had long wanted to photograph the stars, so I decided to submit a photograph, aiming to be selected."
+          }
+        },
+        {
+          "id": "s1-3",
+          "segments": [
+            {
+              "text": "しかし、"
+            },
+            {
+              "text": "最初",
+              "reading": "さいしょ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "一枚",
+              "reading": "いちまい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "光",
+              "reading": "ひかり"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "弱",
+              "reading": "よわ"
+            },
+            {
+              "text": "く、"
+            },
+            {
+              "text": "何",
+              "reading": "なに"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "写",
+              "reading": "うつ"
+            },
+            {
+              "text": "っているのかさえよく"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "からなかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "然而，第一张照片光线太弱，甚至看不太清拍到了什么。",
+            "en": "But the light in the first photograph was so faint that I could hardly tell what was in it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s2-1",
+          "segments": [
+            {
+              "text": "次",
+              "reading": "つぎ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "週末",
+              "reading": "しゅうまつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "街灯",
+              "reading": "がいとう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "少",
+              "reading": "すく"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "丘",
+              "reading": "おか"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "かい、"
+            },
+            {
+              "text": "設定",
+              "reading": "せってい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "しずつ"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "えながら"
+            },
+            {
+              "text": "撮影",
+              "reading": "さつえい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "けた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "下一个周末，我去了路灯较少的小山丘，一边逐步调整设置，一边继续拍摄。",
+            "en": "The following weekend, I went to a hill with few streetlights and kept shooting while gradually adjusting the settings."
+          }
+        },
+        {
+          "id": "s2-2",
+          "segments": [
+            {
+              "text": "寒",
+              "reading": "さむ"
+            },
+            {
+              "text": "さで"
+            },
+            {
+              "text": "指",
+              "reading": "ゆび"
+            },
+            {
+              "text": "がかじかんだものの、"
+            },
+            {
+              "text": "雲",
+              "reading": "くも"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "間",
+              "reading": "ま"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "明",
+              "reading": "あか"
+            },
+            {
+              "text": "るい"
+            },
+            {
+              "text": "星",
+              "reading": "ほし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "現",
+              "reading": "あらわ"
+            },
+            {
+              "text": "れた"
+            },
+            {
+              "text": "瞬間",
+              "reading": "しゅんかん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "わず"
+            },
+            {
+              "text": "息",
+              "reading": "いき"
+            },
+            {
+              "text": "をのんだ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "尽管手指冻得发僵，但当明亮的星星出现在云隙中的那一刻，我还是不由得屏住了呼吸。",
+            "en": "Although my fingers were numb from the cold, I gasped when a bright star appeared in a gap in the clouds."
+          }
+        },
+        {
+          "id": "s2-3",
+          "segments": [
+            {
+              "text": "そのときの"
+            },
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "選",
+              "reading": "えら"
+            },
+            {
+              "text": "び、"
+            },
+            {
+              "text": "締",
+              "reading": "し"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "切",
+              "reading": "き"
+            },
+            {
+              "text": "りの"
+            },
+            {
+              "text": "前日",
+              "reading": "ぜんじつ"
+            },
+            {
+              "text": "にエントリーした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我选了当时的那张照片，在截止日期的前一天报名参展。",
+            "en": "I chose that photograph and entered the exhibition the day before the deadline."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s3-1",
+          "segments": [
+            {
+              "text": "数日後",
+              "reading": "すうじつご"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "審査",
+              "reading": "しんさ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "通",
+              "reading": "とお"
+            },
+            {
+              "text": "ったという"
+            },
+            {
+              "text": "知",
+              "reading": "し"
+            },
+            {
+              "text": "らせが"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "いた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "几天后，我收到通过评审的通知。",
+            "en": "A few days later, I received word that my photograph had passed the selection process."
+          }
+        },
+        {
+          "id": "s3-2",
+          "segments": [
+            {
+              "text": "記念日",
+              "reading": "きねんび"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "当日",
+              "reading": "とうじつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "科学館",
+              "reading": "かがくかん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "訪",
+              "reading": "おとず"
+            },
+            {
+              "text": "れると、"
+            },
+            {
+              "text": "壁",
+              "reading": "かべ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "飾",
+              "reading": "かざ"
+            },
+            {
+              "text": "られた"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "で、"
+            },
+            {
+              "text": "一人",
+              "reading": "ひとり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "子",
+              "reading": "こ"
+            },
+            {
+              "text": "どもが"
+            },
+            {
+              "text": "立",
+              "reading": "た"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "止",
+              "reading": "ど"
+            },
+            {
+              "text": "まっていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "纪念日当天，我们一家人来到科学馆，看到一个孩子正站在挂在墙上的我的照片前。",
+            "en": "On the anniversary, I visited the museum with my family and saw a child standing in front of my photograph on the wall."
+          }
+        },
+        {
+          "id": "s3-3",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "text": "にこんなに"
+            },
+            {
+              "text": "星",
+              "reading": "ほし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "えるの？」という"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "いて、"
+            },
+            {
+              "text": "賞",
+              "reading": "しょう"
+            },
+            {
+              "text": "をもらうことよりも、"
+            },
+            {
+              "text": "誰",
+              "reading": "だれ"
+            },
+            {
+              "text": "かに"
+            },
+            {
+              "text": "空",
+              "reading": "そら"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見上",
+              "reading": "みあ"
+            },
+            {
+              "text": "げるきっかけを"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "けられたことがうれしくなった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "听到孩子问“真的能看到这么多星星吗？”，比起获得奖项，我更开心的是能给别人一个仰望天空的契机。",
+            "en": "Hearing the child ask, ‘Can you really see this many stars?’, I felt happier about giving someone a reason to look up at the sky than about winning a prize."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "镇上的科学馆即将迎来开馆十周年，于是策划了一场星空摄影展。我早就想试着拍星星，于是决定投稿，争取入选。然而，第一张照片光线太弱，甚至看不太清拍到了什么。\n\n下一个周末，我去了路灯较少的小山丘，一边逐步调整设置，一边继续拍摄。尽管手指冻得发僵，但当明亮的星星出现在云隙中的那一刻，我还是不由得屏住了呼吸。我选了当时的那张照片，在截止日期的前一天报名参展。\n\n几天后，我收到通过评审的通知。纪念日当天，我们一家人来到科学馆，看到一个孩子正站在挂在墙上的我的照片前。听到孩子问“真的能看到这么多星星吗？”，比起获得奖项，我更开心的是能给别人一个仰望天空的契机。",
+    "en": "The town's science museum was approaching its tenth anniversary, so an exhibition of night-sky photographs was planned. I had long wanted to photograph the stars, so I decided to submit a photograph, aiming to be selected. But the light in the first photograph was so faint that I could hardly tell what was in it.\n\nThe following weekend, I went to a hill with few streetlights and kept shooting while gradually adjusting the settings. Although my fingers were numb from the cold, I gasped when a bright star appeared in a gap in the clouds. I chose that photograph and entered the exhibition the day before the deadline.\n\nA few days later, I received word that my photograph had passed the selection process. On the anniversary, I visited the museum with my family and saw a child standing in front of my photograph on the wall. Hearing the child ask, ‘Can you really see this many stars?’, I felt happier about giving someone a reason to look up at the sky than about winning a prize."
+  },
+  "vocabulary": [
+    {
+      "id": "kinenbi",
+      "expression": "記念日",
+      "reading": "きねんび",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "纪念日",
+        "en": "anniversary; commemorative day"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "結婚",
+              "reading": "けっこん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "記念日",
+              "reading": "きねんび"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "祝",
+              "reading": "いわ"
+            },
+            {
+              "text": "う。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "庆祝结婚纪念日。",
+            "en": "Celebrate a wedding anniversary."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shuunen",
+      "expression": "周年",
+      "reading": "しゅうねん",
+      "part_of_speech": [
+        "名詞・接尾語"
+      ],
+      "meanings": {
+        "zh-Hans": "周年",
+        "en": "anniversary (number of years)"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "開店",
+              "reading": "かいてん"
+            },
+            {
+              "text": "五周年",
+              "reading": "ごしゅうねん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "迎",
+              "reading": "むか"
+            },
+            {
+              "text": "える。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "迎来开业五周年。",
+            "en": "Reach the fifth anniversary of opening."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mezasu",
+      "expression": "目指す",
+      "reading": "めざす",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "以……为目标；前往",
+        "en": "aim for; head toward"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "優勝",
+              "reading": "ゆうしょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "目指",
+              "reading": "めざ"
+            },
+            {
+              "text": "して"
+            },
+            {
+              "text": "練習",
+              "reading": "れんしゅう"
+            },
+            {
+              "text": "する。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "以夺冠为目标练习。",
+            "en": "Practice with the aim of winning."
+          }
+        }
+      ]
+    },
+    {
+      "id": "entry",
+      "expression": "エントリー",
+      "reading": "エントリー",
+      "part_of_speech": [
+        "名詞・サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "报名；参赛",
+        "en": "entry; registration"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "マラソンにエントリーした。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "报名参加了马拉松。",
+            "en": "I registered for the marathon."
+          }
+        }
+      ],
+      "loanword": {
+        "japanese_reading": "エントリー",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "entry",
+        "source_pronunciation_ipa": "/ˈɛntri/",
+        "explanation": {
+          "zh-Hans": "来自英语 entry；日语中常指报名或参赛。",
+          "en": "From English entry; in Japanese it often means registering for an event or competition."
+        }
+      }
+    },
+    {
+      "id": "tooru",
+      "expression": "通る",
+      "reading": "とおる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "通过（审核、选拔等）；经过",
+        "en": "pass (screening); go through"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "書類",
+              "reading": "しょるい"
+            },
+            {
+              "text": "審査",
+              "reading": "しんさ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "通",
+              "reading": "とお"
+            },
+            {
+              "text": "った。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "通过了材料审核。",
+            "en": "I passed the document screening."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kikkake",
+      "expression": "きっかけ",
+      "reading": "きっかけ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "契机；缘由",
+        "en": "trigger; opportunity"
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "旅",
+              "reading": "たび"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "始",
+              "reading": "はじ"
+            },
+            {
+              "text": "めるきっかけになった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "旅行成了开始摄影的契机。",
+            "en": "Travel prompted me to take up photography."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "monono",
+      "pattern": "～ものの",
+      "jlpt": "N2",
+      "explanation": {
+        "zh-Hans": "虽说……，但是……。先承认前项事实，再提出与预期不同的结果。",
+        "en": "Although; acknowledges a fact before presenting a contrasting outcome."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形／イ形容词普通形／ナ形容词＋な／名词＋である ＋ ものの",
+        "en": "Plain verb or i-adjective; na-adjective + na; noun + de aru, followed by mono no."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "予約",
+              "reading": "よやく"
+            },
+            {
+              "text": "したものの、"
+            },
+            {
+              "text": "予定",
+              "reading": "よてい"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わってしまった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽说预约了，安排却变了。",
+            "en": "Although I made a reservation, my plans changed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nagara",
+      "pattern": "～ながら",
+      "jlpt": "N4",
+      "explanation": {
+        "zh-Hans": "一边……一边……，表示同一主体同时进行两种动作。",
+        "en": "While doing; indicates two simultaneous actions by the same subject."
+      },
+      "formation": {
+        "zh-Hans": "动词ます形去掉ます＋ながら",
+        "en": "Verb masu-stem + nagara."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "音楽",
+              "reading": "おんがく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "きながら"
+            },
+            {
+              "text": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "text": "をする。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一边听音乐一边做饭。",
+            "en": "Cook while listening to music."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sae",
+      "pattern": "～さえ",
+      "jlpt": "N3",
+      "explanation": {
+        "zh-Hans": "连……都……。举出极端例子来强调程度。",
+        "en": "Even; highlights an extreme example to emphasize extent."
+      },
+      "formation": {
+        "zh-Hans": "名词或短语＋さえ",
+        "en": "Noun or phrase + sae."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れて"
+            },
+            {
+              "text": "立",
+              "reading": "た"
+            },
+            {
+              "text": "つことさえできない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "累得连站起来都做不到。",
+            "en": "I am so tired that I cannot even stand up."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "user_questions",
+    "notes": "日常的な日本語表現の練習用に創作した架空の物語。"
+  }
+}

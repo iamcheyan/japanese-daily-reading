@@ -6,12 +6,25 @@
   "language": "ja",
   "title": {
     "segments": [
-      {"text": "動詞", "reading": "どうし"},
-      {"text": "の"},
-      {"text": "着替", "reading": "きが"},
-      {"text": "え"}
+      {
+        "text": "動詞",
+        "reading": "どうし"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "着替",
+        "reading": "きが"
+      },
+      {
+        "text": "え"
+      }
     ],
-    "translations": {"zh-Hans": "动词的换装", "en": "Verbs Change Clothes"}
+    "translations": {
+      "zh-Hans": "动词的换装",
+      "en": "Verbs Change Clothes"
+    }
   },
   "summary": {
     "ja": "図書館で動詞の辞書形、て形、ない形、た形を練習し、場面に合わせて形を変える感覚を学ぶ。",
@@ -19,7 +32,12 @@
     "en": "In a library, a learner practices dictionary, て, ない, and た forms and learns to change verb forms to fit the situation."
   },
   "level": "N3",
-  "topics": ["verbs", "conjugation", "study", "conversation"],
+  "topics": [
+    "verbs",
+    "conjugation",
+    "study",
+    "conversation"
+  ],
   "paragraphs": [
     {
       "id": "p1",
@@ -27,38 +45,358 @@
         {
           "id": "s1",
           "segments": [
-            {"text": "放課後", "reading": "ほうかご"}, {"text": "、"},
-            {"text": "図書館", "reading": "としょかん"}, {"text": "の"},
-            {"text": "学習室", "reading": "がくしゅうしつ"}, {"text": "で、"},
-            {"text": "学生", "reading": "がくせい"}, {"text": "の"}, {"text": "ユウ"}, {"text": "は"},
-            {"text": "「読む」", "reading": "よむ"}, {"text": "を"}, {"text": "使", "reading": "つか"}, {"text": "った"},
-            {"text": "短", "reading": "みじか"}, {"text": "い"}, {"text": "文", "reading": "ぶん", "vocabulary_ids": ["v1"]},
-            {"text": "を"}, {"text": "ノート"}, {"text": "に"}, {"text": "書", "reading": "か"}, {"text": "いた。"}
+            {
+              "text": "放課後",
+              "reading": "ほうかご"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "図書館",
+              "reading": "としょかん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "学習",
+              "reading": "がくしゅう"
+            },
+            {
+              "text": "室",
+              "reading": "しつ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "学生",
+              "reading": "がくせい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ユウ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "文",
+              "reading": "ぶん",
+              "vocabulary_ids": [
+                "v1"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "ノート"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
-          "translations": {"zh-Hans": "放学后，学生优在图书馆的学习室里，用“読む”写了一句短文。", "en": "After school, Yuu wrote a short sentence using “読む” in the library study room."}
+          "translations": {
+            "zh-Hans": "放学后，学生优在图书馆的学习室里，用“読む”写了一句短文。",
+            "en": "After school, Yuu wrote a short sentence using “読む” in the library study room."
+          }
         },
         {
           "id": "s2",
           "segments": [
-            {"text": "「"}, {"text": "辞書形", "reading": "じしょけい"}, {"text": "は"}, {"text": "『読む』", "reading": "よむ"}, {"text": "、"},
-            {"text": "ます形", "reading": "ますけい"}, {"text": "は"}, {"text": "『読みます』", "reading": "よみます"}, {"text": "。でも、"},
-            {"text": "て形", "reading": "てけい"}, {"text": "や"}, {"text": "ない形", "reading": "ないけい"}, {"text": "になると"},
-            {"text": "迷", "reading": "まよ", "vocabulary_ids": ["v2"]}, {"text": "います」"}, {"text": "と"}, {"text": "言", "reading": "い"}, {"text": "った。"}
+            {
+              "text": "「"
+            },
+            {
+              "text": "辞書",
+              "reading": "じしょ"
+            },
+            {
+              "text": "形",
+              "reading": "けい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "『"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "』"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "形",
+              "reading": "けい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "『"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "』"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "でも"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "形",
+              "reading": "けい"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "形",
+              "reading": "けい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "迷",
+              "reading": "まよ",
+              "vocabulary_ids": [
+                "v2"
+              ]
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
-          "translations": {"zh-Hans": "“辞书形是‘読む’，ます形是‘読みます’。但是变成て形和ない形时，我就会困惑。”", "en": "“The dictionary form is ‘読む’, and the ます form is ‘読みます’. But I get confused when I change them to the て or ない form.”"},
-          "grammar_ids": ["g1", "g2"]
+          "translations": {
+            "zh-Hans": "“辞书形是‘読む’，ます形是‘読みます’。但是变成て形和ない形时，我就会困惑。”",
+            "en": "“The dictionary form is ‘読む’, and the ます form is ‘読みます’. But I get confused when I change them to the て or ない form.”"
+          },
+          "grammar_ids": [
+            "g1",
+            "g2"
+          ]
         },
         {
           "id": "s3",
           "segments": [
-            {"text": "先生", "reading": "せんせい"}, {"text": "は"}, {"text": "「"},
-            {"text": "動詞", "reading": "どうし"}, {"text": "は"}, {"text": "場面", "reading": "ばめん"}, {"text": "に"},
-            {"text": "合", "reading": "あ"}, {"text": "わせて"}, {"text": "形", "reading": "かたち"}, {"text": "を"},
-            {"text": "着替", "reading": "きが"}, {"text": "える"}, {"text": "と"}, {"text": "考", "reading": "かんが"}, {"text": "えると"},
-            {"text": "覚", "reading": "おぼ"}, {"text": "えやすいですよ」"}, {"text": "と"}, {"text": "答", "reading": "こた"}, {"text": "えた。"}
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "動詞",
+              "reading": "どうし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "場面",
+              "reading": "ばめん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わせ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "形",
+              "reading": "けい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "着替",
+              "reading": "きが"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "覚",
+              "reading": "おぼ"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "やすい"
+            },
+            {
+              "text": "です"
+            },
+            {
+              "text": "よ"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "答",
+              "reading": "こた"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
-          "translations": {"zh-Hans": "老师回答：“把动词想成会根据场景换装的词，就容易记了。”", "en": "The teacher replied, “It is easier to remember verbs if you think of them as changing clothes to fit the situation.”"},
-          "grammar_ids": ["g3"]
+          "translations": {
+            "zh-Hans": "老师回答：“把动词想成会根据场景换装的词，就容易记了。”",
+            "en": "The teacher replied, “It is easier to remember verbs if you think of them as changing clothes to fit the situation.”"
+          },
+          "grammar_ids": [
+            "g3"
+          ]
         }
       ]
     },
@@ -68,33 +406,446 @@
         {
           "id": "s4",
           "segments": [
-            {"text": "まず、"}, {"text": "五段動詞", "reading": "ごだんどうし"}, {"text": "の"}, {"text": "「書く」", "reading": "かく"}, {"text": "は"},
-            {"text": "「書きます」", "reading": "かきます"}, {"text": "、"}, {"text": "「書いて」", "reading": "かいて"}, {"text": "、"}, {"text": "「書かない」", "reading": "かかない"}, {"text": "、"}, {"text": "「書いた」", "reading": "かいた"}, {"text": "と"},
-            {"text": "変", "reading": "か"}, {"text": "わる。"}
+            {
+              "text": "まず"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "五",
+              "reading": "ご"
+            },
+            {
+              "text": "段",
+              "reading": "だん"
+            },
+            {
+              "text": "動詞",
+              "reading": "どうし"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わる"
+            },
+            {
+              "text": "。"
+            }
           ],
-          "translations": {"zh-Hans": "首先，五段动词“書く”会变成“書きます”、“書いて”、“書かない”和“書いた”。", "en": "First, the godan verb “書く” changes to “書きます”, “書いて”, “書かない”, and “書いた”."},
-          "grammar_ids": ["g1", "g2", "g4"]
+          "translations": {
+            "zh-Hans": "首先，五段动词“書く”会变成“書きます”、“書いて”、“書かない”和“書いた”。",
+            "en": "First, the godan verb “書く” changes to “書きます”, “書いて”, “書かない”, and “書いた”."
+          },
+          "grammar_ids": [
+            "g1",
+            "g2",
+            "g4"
+          ]
         },
         {
           "id": "s5",
           "segments": [
-            {"text": "「"}, {"text": "て形", "reading": "てけい"}, {"text": "では、"}, {"text": "く"}, {"text": "が"}, {"text": "いて"}, {"text": "になるんですね」"}, {"text": "と"},
-            {"text": "ユウ"}, {"text": "が"}, {"text": "確認", "reading": "かくにん"}, {"text": "すると、"}, {"text": "先生", "reading": "せんせい"}, {"text": "は"},
-            {"text": "「"}, {"text": "ただし、"}, {"text": "行", "reading": "い"}, {"text": "く"}, {"text": "は"}, {"text": "『行って』", "reading": "いって"}, {"text": "という"},
-            {"text": "特別", "reading": "とくべつ", "vocabulary_ids": ["v3"]}, {"text": "な"}, {"text": "形", "reading": "かたち"}, {"text": "です」"}, {"text": "と"}, {"text": "付", "reading": "つ"}, {"text": "け"}, {"text": "加", "reading": "くわ"}, {"text": "えた。"}
+            {
+              "text": "「"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "形",
+              "reading": "けい"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "です"
+            },
+            {
+              "text": "ね"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "ユウ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "ただし"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "『"
+            },
+            {
+              "text": "行",
+              "reading": "おこな"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "』"
+            },
+            {
+              "text": "という"
+            },
+            {
+              "text": "特別",
+              "reading": "とくべつ",
+              "vocabulary_ids": [
+                "v3"
+              ]
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "形",
+              "reading": "かたち"
+            },
+            {
+              "text": "です"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "付",
+              "reading": "つ"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "加",
+              "reading": "くわ"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
-          "translations": {"zh-Hans": "“在て形中，く会变成いて，对吧？”优确认后，老师补充：“不过，行く是一个特殊形式，变成‘行って’。”", "en": "“In the て form, く becomes いて, right?” Yuu checked. The teacher added, “However, 行く is special and becomes ‘行って’.”"},
-          "grammar_ids": ["g1"]
+          "translations": {
+            "zh-Hans": "“在て形中，く会变成いて，对吧？”优确认后，老师补充：“不过，行く是一个特殊形式，变成‘行って’。”",
+            "en": "“In the て form, く becomes いて, right?” Yuu checked. The teacher added, “However, 行く is special and becomes ‘行って’.”"
+          },
+          "grammar_ids": [
+            "g1"
+          ]
         },
         {
           "id": "s6",
           "segments": [
-            {"text": "一段動詞", "reading": "いちだんどうし"}, {"text": "の"}, {"text": "「見る」", "reading": "みる"}, {"text": "なら、"},
-            {"text": "「見ます」", "reading": "みます"}, {"text": "、"}, {"text": "「見て」", "reading": "みて"}, {"text": "、"}, {"text": "「見ない」", "reading": "みない"}, {"text": "、"}, {"text": "「見た」", "reading": "みた"}, {"text": "と、"},
-            {"text": "る"}, {"text": "を"}, {"text": "外", "reading": "はず"}, {"text": "して"}, {"text": "つなげられる。"}
+            {
+              "text": "一段",
+              "reading": "いちだん"
+            },
+            {
+              "text": "動詞",
+              "reading": "どうし"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "なら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "外",
+              "reading": "はず"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "つなげ"
+            },
+            {
+              "text": "られる"
+            },
+            {
+              "text": "。"
+            }
           ],
-          "translations": {"zh-Hans": "如果是一段动词“見る”，就可以去掉る，接成“見ます”、“見て”、“見ない”和“見た”。", "en": "With the ichidan verb “見る”, you can remove る and attach the endings to make “見ます”, “見て”, “見ない”, and “見た”."},
-          "grammar_ids": ["g1", "g2", "g4"]
+          "translations": {
+            "zh-Hans": "如果是一段动词“見る”，就可以去掉る，接成“見ます”、“見て”、“見ない”和“見た”。",
+            "en": "With the ichidan verb “見る”, you can remove る and attach the endings to make “見ます”, “見て”, “見ない”, and “見た”."
+          },
+          "grammar_ids": [
+            "g1",
+            "g2",
+            "g4"
+          ]
         }
       ]
     },
@@ -104,29 +855,355 @@
         {
           "id": "s7",
           "segments": [
-            {"text": "最後", "reading": "さいご"}, {"text": "に、"}, {"text": "ユウ"}, {"text": "は"}, {"text": "「"},
-            {"text": "明日", "reading": "あした"}, {"text": "は"}, {"text": "友", "reading": "とも"}, {"text": "だちに"}, {"text": "説明", "reading": "せつめい"}, {"text": "してみます」"}, {"text": "と"}, {"text": "言", "reading": "い"}, {"text": "い、"},
-            {"text": "例文", "reading": "れいぶん"}, {"text": "を"}, {"text": "四", "reading": "よっ"}, {"text": "つ"}, {"text": "作", "reading": "つく"}, {"text": "った。"}
+            {
+              "text": "最後",
+              "reading": "さいご"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ユウ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "友",
+              "reading": "とも"
+            },
+            {
+              "text": "だち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "説明",
+              "reading": "せつめい"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "例文",
+              "reading": "れいぶん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "四",
+              "reading": "よっ"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "作",
+              "reading": "つく"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
-          "translations": {"zh-Hans": "最后，优说：“明天我试着向朋友说明。”然后写了四个例句。", "en": "Finally, Yuu said, “Tomorrow, I will try explaining it to a friend,” and wrote four example sentences."}
+          "translations": {
+            "zh-Hans": "最后，优说：“明天我试着向朋友说明。”然后写了四个例句。",
+            "en": "Finally, Yuu said, “Tomorrow, I will try explaining it to a friend,” and wrote four example sentences."
+          }
         },
         {
           "id": "s8",
           "segments": [
-            {"text": "書", "reading": "か"}, {"text": "いた"}, {"text": "文", "reading": "ぶん"}, {"text": "を"}, {"text": "声", "reading": "こえ"}, {"text": "に"}, {"text": "出", "reading": "だ"}, {"text": "して"}, {"text": "読", "reading": "よ"}, {"text": "むと、"},
-            {"text": "形", "reading": "かたち"}, {"text": "の"}, {"text": "違", "reading": "ちが"}, {"text": "いだけでなく、"}, {"text": "時間", "reading": "じかん"}, {"text": "や"}, {"text": "否定", "reading": "ひてい"}, {"text": "の"}, {"text": "意味", "reading": "いみ"}, {"text": "も"}, {"text": "見", "reading": "み"}, {"text": "えてきた。"}
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "文",
+              "reading": "ぶん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "声",
+              "reading": "こえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "形",
+              "reading": "かたち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "違",
+              "reading": "ちが"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "否定",
+              "reading": "ひてい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "意味",
+              "reading": "いみ"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
-          "translations": {"zh-Hans": "把写好的句子读出声后，他不仅看到了形式的差异，也看到了时间和否定的含义。", "en": "Reading the sentences aloud showed him not only differences in form, but also meanings of time and negation."},
-          "grammar_ids": ["g4"]
+          "translations": {
+            "zh-Hans": "把写好的句子读出声后，他不仅看到了形式的差异，也看到了时间和否定的含义。",
+            "en": "Reading the sentences aloud showed him not only differences in form, but also meanings of time and negation."
+          },
+          "grammar_ids": [
+            "g4"
+          ]
         },
         {
           "id": "s9",
           "segments": [
-            {"text": "先生", "reading": "せんせい"}, {"text": "は"}, {"text": "「"}, {"text": "正解", "reading": "せいかい"}, {"text": "を"}, {"text": "暗記", "reading": "あんき"}, {"text": "するだけでなく、"},
-            {"text": "使", "reading": "つか"}, {"text": "う"}, {"text": "場面", "reading": "ばめん"}, {"text": "を"}, {"text": "想像", "reading": "そうぞう"}, {"text": "すると、"}, {"text": "活用", "reading": "かつよう", "vocabulary_ids": ["v5"]}, {"text": "は"}, {"text": "会話", "reading": "かいわ"}, {"text": "の"}, {"text": "道具", "reading": "どうぐ"}, {"text": "になります」"}, {"text": "と"}, {"text": "笑", "reading": "わら"}, {"text": "った。"}
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "正解",
+              "reading": "せいかい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "暗記",
+              "reading": "あんき"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "場面",
+              "reading": "ばめん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "想像",
+              "reading": "そうぞう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "活用",
+              "reading": "かつよう",
+              "vocabulary_ids": [
+                "v5"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "会話",
+              "reading": "かいわ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なり"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
           ],
-          "translations": {"zh-Hans": "老师笑着说：“不要只背正确答案，想象使用的场景，动词变形就会成为会话的工具。”", "en": "The teacher smiled and said, “When you imagine the situation where you will use it, conjugation becomes a tool for conversation instead of just an answer to memorize.”"},
-          "grammar_ids": ["g3"]
+          "translations": {
+            "zh-Hans": "老师笑着说：“不要只背正确答案，想象使用的场景，动词变形就会成为会话的工具。”",
+            "en": "The teacher smiled and said, “When you imagine the situation where you will use it, conjugation becomes a tool for conversation instead of just an answer to memorize.”"
+          },
+          "grammar_ids": [
+            "g3"
+          ]
         }
       ]
     }
@@ -136,45 +1213,297 @@
     "en": "After school, Yuu wrote a short sentence using “読む” in the library study room. “The dictionary form is ‘読む’, and the ます form is ‘読みます’. But I get confused when I change them to the て or ない form.” The teacher replied, “It is easier to remember verbs if you think of them as changing clothes to fit the situation.”\n\nFirst, the godan verb “書く” changes to “書きます”, “書いて”, “書かない”, and “書いた”. “In the て form, く becomes いて, right?” Yuu checked. The teacher added, “However, 行く is special and becomes ‘行って’.” With the ichidan verb “見る”, you can remove る and attach the endings to make “見ます”, “見て”, “見ない”, and “見た”.\n\nFinally, Yuu said, “Tomorrow, I will try explaining it to a friend,” and wrote four example sentences. Reading the sentences aloud showed him not only differences in form, but also meanings of time and negation. The teacher smiled and said, “When you imagine the situation where you will use it, conjugation becomes a tool for conversation instead of just an answer to memorize.”"
   },
   "vocabulary": [
-    {"id": "v1", "expression": "文", "reading": "ぶん", "part_of_speech": ["noun"], "meanings": {"zh-Hans": "句子；文章", "en": "sentence; text"}, "jlpt": "N4"},
-    {"id": "v2", "expression": "迷う", "reading": "まよう", "part_of_speech": ["verb"], "meanings": {"zh-Hans": "困惑；犹豫；迷路", "en": "to be confused; to hesitate; to get lost"}, "jlpt": "N3"},
-    {"id": "v3", "expression": "特別", "reading": "とくべつ", "part_of_speech": ["な-adjective", "noun"], "meanings": {"zh-Hans": "特别；特殊", "en": "special; particular"}, "jlpt": "N4"},
-    {"id": "v4", "expression": "付け加える", "reading": "つけくわえる", "part_of_speech": ["verb"], "meanings": {"zh-Hans": "补充；添加", "en": "to add; to append"}, "jlpt": "N2"},
-    {"id": "v5", "expression": "活用", "reading": "かつよう", "part_of_speech": ["noun", "suru verb"], "meanings": {"zh-Hans": "活用；词形变化", "en": "conjugation; practical use"}, "usage_notes": {"zh-Hans": "在日语学习中常指动词、形容词等词的词形变化。", "en": "In Japanese study, it often refers to changing the form of verbs, adjectives, and other words."}, "jlpt": "N2"}
+    {
+      "id": "v1",
+      "expression": "文",
+      "reading": "ぶん",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "句子；文章",
+        "en": "sentence; text"
+      },
+      "jlpt": "N4"
+    },
+    {
+      "id": "v2",
+      "expression": "迷う",
+      "reading": "まよう",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "困惑；犹豫；迷路",
+        "en": "to be confused; to hesitate; to get lost"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "v3",
+      "expression": "特別",
+      "reading": "とくべつ",
+      "part_of_speech": [
+        "な-adjective",
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "特别；特殊",
+        "en": "special; particular"
+      },
+      "jlpt": "N4"
+    },
+    {
+      "id": "v4",
+      "expression": "付け加える",
+      "reading": "つけくわえる",
+      "part_of_speech": [
+        "verb"
+      ],
+      "meanings": {
+        "zh-Hans": "补充；添加",
+        "en": "to add; to append"
+      },
+      "jlpt": "N2"
+    },
+    {
+      "id": "v5",
+      "expression": "活用",
+      "reading": "かつよう",
+      "part_of_speech": [
+        "noun",
+        "suru verb"
+      ],
+      "meanings": {
+        "zh-Hans": "活用；词形变化",
+        "en": "conjugation; practical use"
+      },
+      "usage_notes": {
+        "zh-Hans": "在日语学习中常指动词、形容词等词的词形变化。",
+        "en": "In Japanese study, it often refers to changing the form of verbs, adjectives, and other words."
+      },
+      "jlpt": "N2"
+    }
   ],
   "grammar": [
     {
       "id": "g1",
       "pattern": "动词て形",
-      "explanation": {"zh-Hans": "て形常用于连接动作、请求、进行时或表达许可等。不同类型的动词有不同的词尾变化。", "en": "The て form connects actions and is also used for requests, ongoing actions, permission, and more. The ending changes according to the verb type."},
-      "formation": {"zh-Hans": "五段动词根据词尾变化，如書く→書いて；一段动词去掉る后加て，如見る→見て。", "en": "For godan verbs, the ending changes, as in 書く→書いて; for ichidan verbs, remove る and add て, as in 見る→見て."},
-      "examples": [{"segments": [{"text": "本", "reading": "ほん"}, {"text": "を"}, {"text": "読", "reading": "よ"}, {"text": "んで、"}, {"text": "感想", "reading": "かんそう"}, {"text": "を"}, {"text": "書", "reading": "か"}, {"text": "く。"}], "translations": {"zh-Hans": "读完书后写感想。", "en": "Read a book and write an impression."}}],
+      "explanation": {
+        "zh-Hans": "て形常用于连接动作、请求、进行时或表达许可等。不同类型的动词有不同的词尾变化。",
+        "en": "The て form connects actions and is also used for requests, ongoing actions, permission, and more. The ending changes according to the verb type."
+      },
+      "formation": {
+        "zh-Hans": "五段动词根据词尾变化，如書く→書いて；一段动词去掉る后加て，如見る→見て。",
+        "en": "For godan verbs, the ending changes, as in 書く→書いて; for ichidan verbs, remove る and add て, as in 見る→見て."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "感想",
+              "reading": "かんそう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "读完书后写感想。",
+            "en": "Read a book and write an impression."
+          }
+        }
+      ],
       "jlpt": "N4"
     },
     {
       "id": "g2",
       "pattern": "动词ない形",
-      "explanation": {"zh-Hans": "ない形表示否定，说明不做某个动作。", "en": "The ない form expresses negation and says that an action is not performed."},
-      "formation": {"zh-Hans": "五段动词改为あ段后加ない；一段动词去掉る后加ない。", "en": "For godan verbs, change to the あ-row and add ない; for ichidan verbs, remove る and add ない."},
-      "examples": [{"segments": [{"text": "今日", "reading": "きょう"}, {"text": "は"}, {"text": "書", "reading": "か"}, {"text": "かない。"}], "translations": {"zh-Hans": "今天不写。", "en": "I will not write today."}}],
+      "explanation": {
+        "zh-Hans": "ない形表示否定，说明不做某个动作。",
+        "en": "The ない form expresses negation and says that an action is not performed."
+      },
+      "formation": {
+        "zh-Hans": "五段动词改为あ段后加ない；一段动词去掉る后加ない。",
+        "en": "For godan verbs, change to the あ-row and add ない; for ichidan verbs, remove る and add ない."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天不写。",
+            "en": "I will not write today."
+          }
+        }
+      ],
       "jlpt": "N4"
     },
     {
       "id": "g3",
       "pattern": "～と考える／～と覚えやすい",
-      "explanation": {"zh-Hans": "と考える表示把某事作为一种看法来思考；と覚えやすい表示按照这种方式更容易记住。", "en": "と考える presents something as a way of thinking, while と覚えやすい says it is easier to remember it in that way."},
-      "formation": {"zh-Hans": "普通形＋と考える；普通形＋と覚えやすい。", "en": "Plain form + と考える; plain form + と覚えやすい."},
-      "examples": [{"segments": [{"text": "動詞", "reading": "どうし"}, {"text": "を"}, {"text": "着替", "reading": "きが"}, {"text": "えると"}, {"text": "考", "reading": "かんが"}, {"text": "える。"}], "translations": {"zh-Hans": "把动词想成会换装的词。", "en": "Think of verbs as changing clothes."}}],
+      "explanation": {
+        "zh-Hans": "と考える表示把某事作为一种看法来思考；と覚えやすい表示按照这种方式更容易记住。",
+        "en": "と考える presents something as a way of thinking, while と覚えやすい says it is easier to remember it in that way."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋と考える；普通形＋と覚えやすい。",
+        "en": "Plain form + と考える; plain form + と覚えやすい."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "動詞",
+              "reading": "どうし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "着替",
+              "reading": "きが"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把动词想成会换装的词。",
+            "en": "Think of verbs as changing clothes."
+          }
+        }
+      ],
       "jlpt": "N3"
     },
     {
       "id": "g4",
       "pattern": "动词た形",
-      "explanation": {"zh-Hans": "た形表示已经完成的动作或过去发生的事情。", "en": "The た form expresses a completed action or something that happened in the past."},
-      "formation": {"zh-Hans": "五段动词的词尾按规则变化为た形，如書く→書いた；一段动词去掉る后加た，如見る→見た。", "en": "Change the godan ending according to its rule, as in 書く→書いた; for ichidan verbs, remove る and add た, as in 見る→見た."},
-      "examples": [{"segments": [{"text": "昨日", "reading": "きのう"}, {"text": "、"}, {"text": "手紙", "reading": "てがみ"}, {"text": "を"}, {"text": "書", "reading": "か"}, {"text": "いた。"}], "translations": {"zh-Hans": "昨天写了信。", "en": "I wrote a letter yesterday."}}],
+      "explanation": {
+        "zh-Hans": "た形表示已经完成的动作或过去发生的事情。",
+        "en": "The た form expresses a completed action or something that happened in the past."
+      },
+      "formation": {
+        "zh-Hans": "五段动词的词尾按规则变化为た形，如書く→書いた；一段动词去掉る后加た，如見る→見た。",
+        "en": "Change the godan ending according to its rule, as in 書く→書いた; for ichidan verbs, remove る and add た, as in 見る→見た."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "昨天写了信。",
+            "en": "I wrote a letter yesterday."
+          }
+        }
+      ],
       "jlpt": "N4"
     }
   ],
-  "metadata": {"source_type": "original", "notes": "架空の学習室で動詞の活用を練習する会話。"}
+  "metadata": {
+    "source_type": "original",
+    "notes": "架空の学習室で動詞の活用を練習する会話。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-25",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
 }

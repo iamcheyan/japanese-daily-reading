@@ -7,8 +7,31 @@
   "title": {
     "segments": [
       {
-        "text": "同じ道を歩くということ",
-        "reading": "おなじみちをあるくということ"
+        "text": "同",
+        "reading": "おな"
+      },
+      {
+        "text": "じ"
+      },
+      {
+        "text": "道",
+        "reading": "みち"
+      },
+      {
+        "text": "を"
+      },
+      {
+        "text": "歩",
+        "reading": "ある"
+      },
+      {
+        "text": "く"
+      },
+      {
+        "text": "という"
+      },
+      {
+        "text": "こと"
       }
     ],
     "translations": {
@@ -59,7 +82,10 @@
               "reading": "ある"
             },
             {
-              "text": "き、"
+              "text": "き"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "同",
@@ -78,7 +104,9 @@
             {
               "text": "支度",
               "reading": "したく",
-              "vocabulary_ids": ["shitaku"]
+              "vocabulary_ids": [
+                "shitaku"
+              ]
             },
             {
               "text": "を"
@@ -99,7 +127,9 @@
             {
               "text": "一見",
               "reading": "いっけん",
-              "vocabulary_ids": ["ikken"]
+              "vocabulary_ids": [
+                "ikken"
+              ]
             },
             {
               "text": "退屈",
@@ -113,7 +143,10 @@
               "reading": "おも"
             },
             {
-              "text": "える。"
+              "text": "える"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -138,7 +171,10 @@
               "text": "ぶ"
             },
             {
-              "text": "ことが"
+              "text": "こと"
+            },
+            {
+              "text": "が"
             },
             {
               "text": "少",
@@ -152,13 +188,25 @@
               "reading": "あさ"
             },
             {
-              "text": "には"
+              "text": "に"
+            },
+            {
+              "text": "は"
             },
             {
               "text": "、"
             },
             {
-              "text": "ほかのことに"
+              "text": "ほか"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "に"
             },
             {
               "text": "心",
@@ -186,7 +234,10 @@
               "reading": "う"
             },
             {
-              "text": "まれる。"
+              "text": "まれる"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -223,7 +274,10 @@
               "reading": "き"
             },
             {
-              "text": "め、"
+              "text": "め"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "湯",
@@ -241,7 +295,7 @@
             },
             {
               "text": "間",
-              "reading": "あいだ"
+              "reading": "ま"
             },
             {
               "text": "に"
@@ -265,7 +319,10 @@
               "reading": "そろ"
             },
             {
-              "text": "える。"
+              "text": "える"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -286,7 +343,9 @@
             {
               "text": "手順",
               "reading": "てじゅん",
-              "vocabulary_ids": ["tejun"]
+              "vocabulary_ids": [
+                "tejun"
+              ]
             },
             {
               "text": "が"
@@ -296,7 +355,16 @@
               "reading": "き"
             },
             {
-              "text": "まっていると"
+              "text": "まっ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "、"
@@ -324,7 +392,7 @@
             },
             {
               "text": "物",
-              "reading": "もの"
+              "reading": "ぶつ"
             },
             {
               "text": "を"
@@ -344,14 +412,19 @@
               "reading": "へ"
             },
             {
-              "text": "る。"
+              "text": "る"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
             "zh-Hans": "这些小步骤一旦固定下来，出门前临时找东西的时间就少了。",
             "en": "When these small steps are established, less time is spent looking for things just before going out."
           },
-          "grammar_ids": ["to-condition"]
+          "grammar_ids": [
+            "to-condition"
+          ]
         },
         {
           "id": "s5",
@@ -361,7 +434,13 @@
               "reading": "せつやく"
             },
             {
-              "text": "された"
+              "text": "さ"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "時間",
@@ -375,14 +454,26 @@
               "reading": "おお"
             },
             {
-              "text": "げさな"
+              "text": "げさ"
+            },
+            {
+              "text": "な"
             },
             {
               "text": "成果",
               "reading": "せいか"
             },
             {
-              "text": "ではない。"
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -430,7 +521,10 @@
               "reading": "つ"
             },
             {
-              "text": "いて"
+              "text": "い"
+            },
+            {
+              "text": "て"
             },
             {
               "text": "思",
@@ -444,7 +538,10 @@
               "reading": "だ"
             },
             {
-              "text": "したり"
+              "text": "し"
+            },
+            {
+              "text": "たり"
             },
             {
               "text": "、"
@@ -475,7 +572,10 @@
               "reading": "き"
             },
             {
-              "text": "づいたり"
+              "text": "づい"
+            },
+            {
+              "text": "たり"
             },
             {
               "text": "する"
@@ -483,17 +583,27 @@
             {
               "text": "余白",
               "reading": "よはく",
-              "vocabulary_ids": ["yohaku"]
+              "vocabulary_ids": [
+                "yohaku"
+              ]
             },
             {
-              "text": "になる。"
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
             "zh-Hans": "它成了一点余裕，让人出发前可以从容地想起今天的安排，或留意窗外的天气。",
             "en": "It becomes breathing room to calmly recall the day's plans before leaving, or notice the weather outside the window."
           },
-          "grammar_ids": ["tari-suru"]
+          "grammar_ids": [
+            "tari-suru"
+          ]
         },
         {
           "id": "s7",
@@ -506,8 +616,12 @@
               "text": "は"
             },
             {
-              "text": "一日",
-              "reading": "いちにち"
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "を"
@@ -531,7 +645,19 @@
               "reading": "しく"
             },
             {
-              "text": "みではない。"
+              "text": "み"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -547,19 +673,27 @@
               "reading": "つか"
             },
             {
-              "text": "れた"
+              "text": "れ"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "日",
               "reading": "ひ"
             },
             {
-              "text": "には"
+              "text": "に"
+            },
+            {
+              "text": "は"
             },
             {
               "text": "手順",
               "reading": "てじゅん",
-              "vocabulary_ids": ["tejun"]
+              "vocabulary_ids": [
+                "tejun"
+              ]
             },
             {
               "text": "を"
@@ -576,10 +710,19 @@
               "reading": "と"
             },
             {
-              "text": "ばしても"
+              "text": "ばし"
             },
             {
-              "text": "よいし"
+              "text": "て"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "よい"
+            },
+            {
+              "text": "し"
             },
             {
               "text": "、"
@@ -596,7 +739,10 @@
               "reading": "あ"
             },
             {
-              "text": "わせて"
+              "text": "わせ"
+            },
+            {
+              "text": "て"
             },
             {
               "text": "変",
@@ -606,17 +752,25 @@
               "text": "える"
             },
             {
-              "text": "ことも"
+              "text": "こと"
             },
             {
-              "text": "できる。"
+              "text": "も"
+            },
+            {
+              "text": "できる"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
             "zh-Hans": "疲惫的日子里，跳过一个步骤也可以，也可以根据情况调整。",
             "en": "On a tiring day, you can skip a step or change the routine to suit your circumstances."
           },
-          "grammar_ids": ["temo-yoi"]
+          "grammar_ids": [
+            "temo-yoi"
+          ]
         },
         {
           "id": "s9",
@@ -626,7 +780,13 @@
               "reading": "たいせつ"
             },
             {
-              "text": "なのは"
+              "text": "な"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "は"
             },
             {
               "text": "厳",
@@ -640,7 +800,13 @@
               "reading": "きそく"
             },
             {
-              "text": "ではなく"
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "なく"
             },
             {
               "text": "、"
@@ -650,7 +816,10 @@
               "reading": "まよ"
             },
             {
-              "text": "いを"
+              "text": "い"
+            },
+            {
+              "text": "を"
             },
             {
               "text": "減",
@@ -664,7 +833,10 @@
               "reading": "ささ"
             },
             {
-              "text": "えとして"
+              "text": "え"
+            },
+            {
+              "text": "として"
             },
             {
               "text": "使",
@@ -674,7 +846,13 @@
               "text": "う"
             },
             {
-              "text": "ことだ。"
+              "text": "こと"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -704,7 +882,10 @@
               "reading": "ま"
             },
             {
-              "text": "がり、"
+              "text": "がり"
+            },
+            {
+              "text": "、"
             },
             {
               "text": "同",
@@ -732,7 +913,10 @@
               "reading": "はじ"
             },
             {
-              "text": "まると"
+              "text": "まる"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "、"
@@ -757,7 +941,9 @@
             {
               "text": "足場",
               "reading": "あしば",
-              "vocabulary_ids": ["ashiba"]
+              "vocabulary_ids": [
+                "ashiba"
+              ]
             },
             {
               "text": "に"
@@ -781,7 +967,13 @@
               "reading": "むか"
             },
             {
-              "text": "えられる。"
+              "text": "え"
+            },
+            {
+              "text": "られる"
+            },
+            {
+              "text": "。"
             }
           ],
           "translations": {
@@ -797,18 +989,268 @@
     "en": "The habit of walking the same route and getting ready in the same order every morning may seem boring at first glance. But on mornings with fewer choices to make, there is room to direct one's attention elsewhere. Choose a place for the keys, and get your belongings together while the water boils. When these small steps are established, less time is spent looking for things just before going out. The time saved is no grand achievement. It becomes breathing room to calmly recall the day's plans before leaving, or notice the weather outside the window. A habit is not a mechanism for putting the day on autopilot. On a tiring day, you can skip a step or change the routine to suit your circumstances. What matters is not treating it as a strict rule, but using it as a support that reduces indecision. Turning the same corner and starting the morning to the same sounds, we can use that stability as a foothold to meet the day's changes."
   },
   "vocabulary": [
-    {"id": "shitaku", "expression": "支度", "reading": "したく", "part_of_speech": ["名詞", "サ変動詞"], "meanings": {"zh-Hans": "准备；预备", "en": "preparation; getting ready"}},
-    {"id": "ikken", "expression": "一見", "reading": "いっけん", "part_of_speech": ["副詞"], "meanings": {"zh-Hans": "乍看之下", "en": "at first glance"}},
-    {"id": "tejun", "expression": "手順", "reading": "てじゅん", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "步骤；程序", "en": "steps; procedure"}},
-    {"id": "yohaku", "expression": "余白", "reading": "よはく", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "空白；余裕", "en": "blank space; breathing room"}},
-    {"id": "ashiba", "expression": "足場", "reading": "あしば", "part_of_speech": ["名詞"], "meanings": {"zh-Hans": "立足点", "en": "foothold; foundation"}}
+    {
+      "id": "shitaku",
+      "expression": "支度",
+      "reading": "したく",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "准备；预备",
+        "en": "preparation; getting ready"
+      }
+    },
+    {
+      "id": "ikken",
+      "expression": "一見",
+      "reading": "いっけん",
+      "part_of_speech": [
+        "副詞"
+      ],
+      "meanings": {
+        "zh-Hans": "乍看之下",
+        "en": "at first glance"
+      }
+    },
+    {
+      "id": "tejun",
+      "expression": "手順",
+      "reading": "てじゅん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "步骤；程序",
+        "en": "steps; procedure"
+      }
+    },
+    {
+      "id": "yohaku",
+      "expression": "余白",
+      "reading": "よはく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "空白；余裕",
+        "en": "blank space; breathing room"
+      }
+    },
+    {
+      "id": "ashiba",
+      "expression": "足場",
+      "reading": "あしば",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "立足点",
+        "en": "foothold; foundation"
+      }
+    }
   ],
   "grammar": [
-    {"id": "to-condition", "pattern": "～と", "explanation": {"zh-Hans": "表示某种条件成立时自然出现的结果。", "en": "Expresses a natural result that follows when a condition is met."}, "formation": {"zh-Hans": "动词普通形非过去式＋と。", "en": "Non-past plain verb + と."}, "examples": [{"segments": [{"text": "手順", "reading": "てじゅん"}, {"text": "が"}, {"text": "決", "reading": "き"}, {"text": "まっていると、"}, {"text": "時間", "reading": "じかん"}, {"text": "が"}, {"text": "減", "reading": "へ"}, {"text": "る。"}], "translations": {"zh-Hans": "步骤固定下来，花费的时间就会减少。", "en": "When the steps are established, the time spent decreases."}}]},
-    {"id": "tari-suru", "pattern": "～たり～たりする", "explanation": {"zh-Hans": "列举几个有代表性的动作。", "en": "Lists representative actions without implying an exhaustive list."}, "formation": {"zh-Hans": "动词た形＋り，重复后接する。", "en": "Verb in the ta-form + り, repeated and followed by する."}, "examples": [{"segments": [{"text": "予定", "reading": "よてい"}, {"text": "を"}, {"text": "思", "reading": "おも"}, {"text": "い"}, {"text": "出", "reading": "だ"}, {"text": "したり、"}, {"text": "天気", "reading": "てんき"}, {"text": "に"}, {"text": "気", "reading": "き"}, {"text": "づいたりする。"}], "translations": {"zh-Hans": "想起安排，或留意天气。", "en": "Recall one's plans or notice the weather, among other things."}}]},
-    {"id": "temo-yoi", "pattern": "～てもよい", "explanation": {"zh-Hans": "表示许可或某事也可以。", "en": "Expresses permission or that an action is acceptable."}, "formation": {"zh-Hans": "动词て形＋もよい。", "en": "Verb in the te-form + もよい."}, "examples": [{"segments": [{"text": "一", "reading": "ひと"}, {"text": "つ"}, {"text": "飛", "reading": "と"}, {"text": "ばしてもよい。"}], "translations": {"zh-Hans": "跳过一个也可以。", "en": "It is fine to skip one."}}]}
+    {
+      "id": "to-condition",
+      "pattern": "～と",
+      "explanation": {
+        "zh-Hans": "表示某种条件成立时自然出现的结果。",
+        "en": "Expresses a natural result that follows when a condition is met."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形非过去式＋と。",
+        "en": "Non-past plain verb + と."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "手順",
+              "reading": "てじゅん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "まっ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "減",
+              "reading": "へ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "步骤固定下来，花费的时间就会减少。",
+            "en": "When the steps are established, the time spent decreases."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tari-suru",
+      "pattern": "～たり～たりする",
+      "explanation": {
+        "zh-Hans": "列举几个有代表性的动作。",
+        "en": "Lists representative actions without implying an exhaustive list."
+      },
+      "formation": {
+        "zh-Hans": "动词た形＋り，重复后接する。",
+        "en": "Verb in the ta-form + り, repeated and followed by する."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "予定",
+              "reading": "よてい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "たり"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "天気",
+              "reading": "てんき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "気",
+              "reading": "き"
+            },
+            {
+              "text": "づい"
+            },
+            {
+              "text": "たり"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "想起安排，或留意天气。",
+            "en": "Recall one's plans or notice the weather, among other things."
+          }
+        }
+      ]
+    },
+    {
+      "id": "temo-yoi",
+      "pattern": "～てもよい",
+      "explanation": {
+        "zh-Hans": "表示许可或某事也可以。",
+        "en": "Expresses permission or that an action is acceptable."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋もよい。",
+        "en": "Verb in the te-form + もよい."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "飛",
+              "reading": "と"
+            },
+            {
+              "text": "ばし"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "よい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "跳过一个也可以。",
+            "en": "It is fine to skip one."
+          }
+        }
+      ]
+    }
   ],
   "metadata": {
-    "source_type": "original"
+    "source_type": "original",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-25",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
   }
 }

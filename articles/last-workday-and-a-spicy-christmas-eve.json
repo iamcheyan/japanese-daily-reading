@@ -1,0 +1,1186 @@
+{
+  "schema_version": "1.0.0",
+  "id": "last-workday-and-a-spicy-christmas-eve",
+  "category": "diary",
+  "date": "2026-12-25",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "仕事納",
+        "reading": "しごとおさ",
+        "vocabulary_ids": [
+          "shigoto-osame"
+        ]
+      },
+      {
+        "text": "めの"
+      },
+      {
+        "text": "日",
+        "reading": "ひ"
+      },
+      {
+        "text": "に"
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "ったこと"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "仕事纳日（年终收工那天）想到的事",
+      "en": "Thoughts on the last workday of the year"
+    }
+  },
+  "summary": {
+    "ja": "クリスマスの朝、昨日の仕事納めに職場を去る同僚へ贈り物をしたことや、辛い料理で過ごしたイブの夜を振り返って書いた日記。",
+    "zh-Hans": "圣诞节早上写下的日记：记录昨天年终最后一个工作日给即将离职的同事送礼物，以及吃着麻辣料理度过的平安夜。",
+    "en": "A diary entry written on Christmas morning about giving a gift to a departing coworker on yesterday's last workday of the year, and a spicy Christmas Eve dinner."
+  },
+  "level": "N3",
+  "topics": [
+    "日记",
+    "仕事",
+    "年末",
+    "クリスマス",
+    "日常"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "クリスマス",
+              "vocabulary_ids": [
+                "christmas"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "のことを"
+            },
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れないうちに"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "いておく。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "圣诞节的早上，趁还没忘记，把昨天的事写下来。",
+            "en": "On Christmas morning, I am writing down what happened yesterday before I forget it."
+          },
+          "grammar_ids": [
+            "uchi-ni",
+            "te-oku"
+          ]
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "昨日",
+              "reading": "きのう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "今年",
+              "reading": "ことし"
+            },
+            {
+              "text": "最後",
+              "reading": "さいご"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "出勤日",
+              "reading": "しゅっきんび",
+              "vocabulary_ids": [
+                "shukkinbi"
+              ]
+            },
+            {
+              "text": "で、"
+            },
+            {
+              "text": "職場",
+              "reading": "しょくば",
+              "vocabulary_ids": [
+                "shokuba"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "去",
+              "reading": "さ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "同僚",
+              "reading": "どうりょう",
+              "vocabulary_ids": [
+                "douryou"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "プレゼント",
+              "vocabulary_ids": [
+                "present"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "渡",
+              "reading": "わた"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "昨天是今年最后一个上班日，我给即将离开公司的同事送了一份小礼物。",
+            "en": "Yesterday was my last workday of the year, and I gave a small present to a coworker who is leaving our workplace."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "text": "は、どうして"
+            },
+            {
+              "text": "辞",
+              "reading": "や",
+              "vocabulary_ids": [
+                "yameru"
+              ]
+            },
+            {
+              "text": "めるのか"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "いてみたかった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "其实我很想问问他为什么要辞职。",
+            "en": "To be honest, I wanted to ask him why he was quitting."
+          },
+          "grammar_ids": [
+            "te-miru"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "でも、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えて、やめておいた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不过，稍微想了想，还是没问。",
+            "en": "But after thinking about it for a moment, I decided not to."
+          },
+          "grammar_ids": [
+            "te-oku"
+          ]
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "というのは、"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "ては"
+            },
+            {
+              "text": "去",
+              "reading": "さ"
+            },
+            {
+              "text": "っていくものだし、いつか"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "去",
+              "reading": "さ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "側",
+              "reading": "がわ",
+              "vocabulary_ids": [
+                "gawa"
+              ]
+            },
+            {
+              "text": "になるかもしれない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "工作嘛，总是有人来、有人走，说不定哪天我自己也会成为离开的那一方。",
+            "en": "At work, people come and go, and someday I might be the one who leaves."
+          },
+          "grammar_ids": [
+            "kamoshirenai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "はどうかと"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "かれたとき、「"
+            },
+            {
+              "text": "特",
+              "reading": "とく"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "何",
+              "reading": "なに"
+            },
+            {
+              "text": "もないけど、ちょっと"
+            },
+            {
+              "text": "退屈",
+              "reading": "たいくつ",
+              "vocabulary_ids": [
+                "taikutsu"
+              ]
+            },
+            {
+              "text": "かな」と"
+            },
+            {
+              "text": "答",
+              "reading": "こた"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "之前他问我工作怎么样时，我回答说：“也没什么，就是有点无聊吧。”",
+            "en": "When he once asked me how work was going, I answered, \"Nothing special, but it's a little boring, I guess.\""
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "も「そうだね、もう"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "面白",
+              "reading": "おもしろ"
+            },
+            {
+              "text": "ければいいのに」と"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "っていた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他也笑着说：“是啊，要是再有意思一点就好了。”",
+            "en": "He laughed too and said, \"Yeah, it would be nice if it were a bit more interesting.\""
+          },
+          "grammar_ids": [
+            "ba-ii-noni"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "きっと"
+            },
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "面白",
+              "reading": "おもしろ"
+            },
+            {
+              "text": "いことを"
+            },
+            {
+              "text": "探",
+              "reading": "さが"
+            },
+            {
+              "text": "しに"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "くのだろう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他大概是去寻找有意思的事情了吧。",
+            "en": "He is probably going off to look for something interesting."
+          },
+          "grammar_ids": [
+            "noda-rou"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "ビザ",
+              "vocabulary_ids": [
+                "visa"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "心配",
+              "reading": "しんぱい"
+            },
+            {
+              "text": "をしなくていい"
+            },
+            {
+              "text": "地元",
+              "reading": "じもと",
+              "vocabulary_ids": [
+                "jimoto"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "が、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "うらやましく",
+              "vocabulary_ids": [
+                "urayamashii"
+              ]
+            },
+            {
+              "text": "もある。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不用为签证发愁的本地人，也让我有点羡慕。",
+            "en": "I also feel a little envious of local people who don't have to worry about visas."
+          },
+          "grammar_ids": [
+            "nakute-ii"
+          ]
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "しびれる",
+              "vocabulary_ids": [
+                "shibireru"
+              ]
+            },
+            {
+              "text": "ほど"
+            },
+            {
+              "text": "辛",
+              "reading": "から"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "クリスマスイブ",
+              "vocabulary_ids": [
+                "christmas-eve"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "祝",
+              "reading": "いわ"
+            },
+            {
+              "text": "い、おなかいっぱいになってから、"
+            },
+            {
+              "text": "今年",
+              "reading": "ことし"
+            },
+            {
+              "text": "もこうして"
+            },
+            {
+              "text": "終",
+              "reading": "お"
+            },
+            {
+              "text": "わっていくのだなと"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "晚上用麻辣得发麻的菜庆祝了平安夜，吃饱之后，我感到今年也就这样要结束了。",
+            "en": "In the evening I celebrated Christmas Eve with food so spicy it made my mouth go numb, and once I was full, I felt that this year, too, was coming to an end like this."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "圣诞节的早上，趁还没忘记，把昨天的事写下来。昨天是今年最后一个上班日，我给即将离开公司的同事送了一份小礼物。其实我很想问问他为什么要辞职。不过，稍微想了想，还是没问。工作嘛，总是有人来、有人走，说不定哪天我自己也会成为离开的那一方。之前他问我工作怎么样时，我回答说：“也没什么，就是有点无聊吧。”他也笑着说：“是啊，要是再有意思一点就好了。”他大概是去寻找有意思的事情了吧。不用为签证发愁的本地人，也让我有点羡慕。晚上用麻辣得发麻的菜庆祝了平安夜，吃饱之后，我感到今年也就这样要结束了。",
+    "en": "On Christmas morning, I am writing down what happened yesterday before I forget it. Yesterday was my last workday of the year, and I gave a small present to a coworker who is leaving our workplace. To be honest, I wanted to ask him why he was quitting. But after thinking about it for a moment, I decided not to. At work, people come and go, and someday I might be the one who leaves. When he once asked me how work was going, I answered, \"Nothing special, but it's a little boring, I guess.\" He laughed too and said, \"Yeah, it would be nice if it were a bit more interesting.\" He is probably going off to look for something interesting. I also feel a little envious of local people who don't have to worry about visas. In the evening I celebrated Christmas Eve with food so spicy it made my mouth go numb, and once I was full, I felt that this year, too, was coming to an end like this."
+  },
+  "vocabulary": [
+    {
+      "id": "shigoto-osame",
+      "expression": "仕事納め",
+      "reading": "しごとおさめ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "年末最后一个工作日；年终收工",
+        "en": "the last workday of the year"
+      },
+      "usage_notes": {
+        "zh-Hans": "日本企业通常在12月下旬迎来「仕事納め」，新年第一天上班叫「仕事始め」。",
+        "en": "Japanese companies usually have their 仕事納め in late December; the first workday of the new year is 仕事始め."
+      }
+    },
+    {
+      "id": "christmas",
+      "expression": "クリスマス",
+      "reading": "クリスマス",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "圣诞节",
+        "en": "Christmas"
+      },
+      "jlpt": "N4",
+      "loanword": {
+        "japanese_reading": "クリスマス",
+        "origin_status": "known",
+        "source_word": "Christmas",
+        "explanation": {
+          "zh-Hans": "来自英语 Christmas。",
+          "en": "From English Christmas."
+        },
+        "source_language": "en",
+        "source_pronunciation_ipa": "/ˈkrɪsməs/"
+      }
+    },
+    {
+      "id": "shukkinbi",
+      "expression": "出勤日",
+      "reading": "しゅっきんび",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "上班日；出勤的日子",
+        "en": "workday; a day one goes to work"
+      }
+    },
+    {
+      "id": "shokuba",
+      "expression": "職場",
+      "reading": "しょくば",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "工作单位；职场",
+        "en": "workplace"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "douryou",
+      "expression": "同僚",
+      "reading": "どうりょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "同事",
+        "en": "coworker; colleague"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "present",
+      "expression": "プレゼント",
+      "reading": "プレゼント",
+      "part_of_speech": [
+        "名詞",
+        "動詞・サ変"
+      ],
+      "meanings": {
+        "zh-Hans": "礼物；送礼",
+        "en": "present; gift"
+      },
+      "jlpt": "N4",
+      "loanword": {
+        "japanese_reading": "プレゼント",
+        "origin_status": "known",
+        "source_word": "present",
+        "explanation": {
+          "zh-Hans": "来自英语 present，在日语中主要指“礼物”。",
+          "en": "From English present; in Japanese it mainly means \"gift.\""
+        },
+        "source_language": "en",
+        "source_pronunciation_ipa": "/ˈprɛzənt/"
+      }
+    },
+    {
+      "id": "yameru",
+      "expression": "辞める",
+      "reading": "やめる",
+      "part_of_speech": [
+        "動詞・下一段"
+      ],
+      "meanings": {
+        "zh-Hans": "辞去（工作）；辞职",
+        "en": "to quit (a job); to resign"
+      },
+      "jlpt": "N3",
+      "usage_notes": {
+        "zh-Hans": "辞职、退学时写作「辞める」；停止某种行为时多写作「止める／やめる」。",
+        "en": "Written 辞める for quitting a job or school; for stopping an action it is usually 止める or やめる."
+      }
+    },
+    {
+      "id": "gawa",
+      "expression": "側",
+      "reading": "がわ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "一方；一侧",
+        "en": "side; the party on one side"
+      },
+      "jlpt": "N3",
+      "usage_notes": {
+        "zh-Hans": "「〜側」接在词后表示立场或角色，如「去る側」（离开的一方）。",
+        "en": "After a word or clause it shows a role or position, e.g. 去る側 \"the side that leaves.\""
+      }
+    },
+    {
+      "id": "taikutsu",
+      "expression": "退屈",
+      "reading": "たいくつ",
+      "part_of_speech": [
+        "名詞",
+        "形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "无聊；乏味",
+        "en": "boring; boredom"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "visa",
+      "expression": "ビザ",
+      "reading": "ビザ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "签证",
+        "en": "visa"
+      },
+      "loanword": {
+        "japanese_reading": "ビザ",
+        "origin_status": "uncertain",
+        "source_word": "visa",
+        "explanation": {
+          "zh-Hans": "对应外语 visa（英语、法语中均用此词）；具体借入语言不确定。正式说法为「査証（さしょう）」。",
+          "en": "Corresponds to the foreign word visa (used in both English and French); the exact source language is uncertain. The formal Japanese term is 査証 (さしょう)."
+        }
+      }
+    },
+    {
+      "id": "jimoto",
+      "expression": "地元",
+      "reading": "じもと",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "当地；本地",
+        "en": "local area; locals"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "urayamashii",
+      "expression": "羨ましい",
+      "reading": "うらやましい",
+      "part_of_speech": [
+        "形容詞"
+      ],
+      "meanings": {
+        "zh-Hans": "羡慕的",
+        "en": "envious"
+      },
+      "jlpt": "N3",
+      "usage_notes": {
+        "zh-Hans": "本文中写作假名「うらやましく」（连用形），后接「もある」表示“也有几分羡慕”。",
+        "en": "Written in kana here as うらやましく (adverbial form); with もある it means \"there is also some envy.\""
+      }
+    },
+    {
+      "id": "shibireru",
+      "expression": "痺れる",
+      "reading": "しびれる",
+      "part_of_speech": [
+        "動詞・下一段"
+      ],
+      "meanings": {
+        "zh-Hans": "发麻",
+        "en": "to go numb; to tingle"
+      },
+      "jlpt": "N2",
+      "usage_notes": {
+        "zh-Hans": "也用来形容麻辣味带来的麻感。",
+        "en": "Also used for the numbing sensation of Sichuan pepper (麻辣) flavors."
+      }
+    },
+    {
+      "id": "christmas-eve",
+      "expression": "クリスマスイブ",
+      "reading": "クリスマスイブ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "平安夜；圣诞夜",
+        "en": "Christmas Eve"
+      },
+      "loanword": {
+        "japanese_reading": "クリスマスイブ",
+        "origin_status": "known",
+        "source_word": "Christmas Eve",
+        "explanation": {
+          "zh-Hans": "来自英语 Christmas Eve。",
+          "en": "From English Christmas Eve."
+        },
+        "source_language": "en",
+        "source_pronunciation_ipa": "/ˌkrɪsməs ˈiːv/"
+      }
+    }
+  ],
+  "grammar": [
+    {
+      "id": "uchi-ni",
+      "pattern": "〜ないうちに",
+      "explanation": {
+        "zh-Hans": "表示“趁着还没……的时候”，在情况变化之前先做某事。",
+        "en": "\"Before something happens\": do something while a situation has not yet changed."
+      },
+      "formation": {
+        "zh-Hans": "动词ない形＋うちに。",
+        "en": "Verb nai-form + うちに."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "降",
+              "reading": "ふ"
+            },
+            {
+              "text": "らないうちに"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "ろう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "趁还没下雨回家吧。",
+            "en": "Let's go home before it starts raining."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "te-oku",
+      "pattern": "〜ておく",
+      "explanation": {
+        "zh-Hans": "表示事先做好准备，或有意保持某种状态。「やめておいた」表示“决定先不做”。",
+        "en": "Doing something in advance, or deliberately leaving things as they are; やめておいた means \"decided to hold off.\""
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おく。",
+        "en": "Verb te-form + おく."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "旅行",
+              "reading": "りょこう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "切符",
+              "reading": "きっぷ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "買",
+              "reading": "か"
+            },
+            {
+              "text": "っておく。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "旅行前先把票买好。",
+            "en": "I'll buy the tickets before the trip."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "te-miru",
+      "pattern": "〜てみる",
+      "explanation": {
+        "zh-Hans": "表示“试着做……”。「てみたかった」表示“曾想试着做”。",
+        "en": "\"Try doing\"; てみたかった means \"wanted to try doing.\""
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋みる。",
+        "en": "Verb te-form + みる."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "新",
+              "reading": "あたら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "ってみたい。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "想去新开的店看看。",
+            "en": "I want to try going to the new shop."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "kamoshirenai",
+      "pattern": "〜かもしれない",
+      "explanation": {
+        "zh-Hans": "表示可能性：“也许……；说不定……”。",
+        "en": "Expresses possibility: \"might; may.\""
+      },
+      "formation": {
+        "zh-Hans": "普通形＋かもしれない（な形容词、名词直接接）。",
+        "en": "Plain form + かもしれない (na-adjectives and nouns attach directly)."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "雪",
+              "reading": "ゆき"
+            },
+            {
+              "text": "かもしれない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明天说不定会下雪。",
+            "en": "It might snow tomorrow."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    },
+    {
+      "id": "ba-ii-noni",
+      "pattern": "〜ばいいのに",
+      "explanation": {
+        "zh-Hans": "表示愿望或遗憾：“要是……就好了”。",
+        "en": "Expresses a wish or regret: \"it would be nice if...\""
+      },
+      "formation": {
+        "zh-Hans": "动词・形容词的ば形＋いいのに。",
+        "en": "Ba-form of a verb or adjective + いいのに."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "もっと"
+            },
+            {
+              "text": "休",
+              "reading": "やす"
+            },
+            {
+              "text": "みが"
+            },
+            {
+              "text": "長",
+              "reading": "なが"
+            },
+            {
+              "text": "ければいいのに。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "假期再长一点就好了。",
+            "en": "I wish the holidays were longer."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "noda-rou",
+      "pattern": "〜のだろう",
+      "explanation": {
+        "zh-Hans": "表示对原因或情况的推测：“大概是……吧”。",
+        "en": "Expresses a guess about a situation or reason: \"probably; I suppose.\""
+      },
+      "formation": {
+        "zh-Hans": "普通形＋のだろう（口语多为「んだろう」）。",
+        "en": "Plain form + のだろう (んだろう in casual speech)."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電気",
+              "reading": "でんき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "消",
+              "reading": "き"
+            },
+            {
+              "text": "えている。もう"
+            },
+            {
+              "text": "寝",
+              "reading": "ね"
+            },
+            {
+              "text": "たのだろう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "灯关了，大概已经睡了吧。",
+            "en": "The lights are off. He must have gone to bed already."
+          }
+        }
+      ],
+      "jlpt": "N3"
+    },
+    {
+      "id": "nakute-ii",
+      "pattern": "〜なくていい",
+      "explanation": {
+        "zh-Hans": "表示“不必……；不用……”。",
+        "en": "\"Don't have to; no need to.\""
+      },
+      "formation": {
+        "zh-Hans": "动词ない形去い＋くていい。",
+        "en": "Verb nai-form, drop い, + くていい."
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "来",
+              "reading": "こ"
+            },
+            {
+              "text": "なくていいよ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明天不用早来哦。",
+            "en": "You don't have to come early tomorrow."
+          }
+        }
+      ],
+      "jlpt": "N4"
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "基于作者2026年12月24日（Asia/Tokyo）发布的公开原创推文改写的当日日记；省略了同事的身份等可识别细节。"
+  }
+}

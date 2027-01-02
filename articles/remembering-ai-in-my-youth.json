@@ -1,0 +1,2308 @@
+{
+  "schema_version": "1.0.0",
+  "id": "remembering-ai-in-my-youth",
+  "category": "diary",
+  "date": "2026-12-31",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "若",
+        "reading": "わか"
+      },
+      {
+        "text": "い"
+      },
+      {
+        "text": "ころ"
+      },
+      {
+        "text": "に"
+      },
+      {
+        "text": "AI"
+      },
+      {
+        "text": "が"
+      },
+      {
+        "text": "あっ"
+      },
+      {
+        "text": "たら"
+      },
+      {
+        "text": "、"
+      },
+      {
+        "text": "と"
+      },
+      {
+        "text": "思",
+        "reading": "おも"
+      },
+      {
+        "text": "い"
+      },
+      {
+        "text": "出",
+        "reading": "だ"
+      },
+      {
+        "text": "し"
+      },
+      {
+        "text": "て"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "回想起“如果年轻时就有AI”",
+      "en": "Remembering the thought of having AI when I was young"
+    }
+  },
+  "summary": {
+    "ja": "十二月三十一日に、以前の十二月二十九日の夜に考えたことを思い出した。若いころにAIの時代が来ていたらどうだったか、という想像と、人と比べるより暮らしへ目を向けたいという考えを振り返る。",
+    "zh-Hans": "12月31日，我想起了以前12月29日夜里所想的事。回顾了关于如果年轻时就迎来AI时代会怎样的想象，以及与其和别人比较，不如把目光放回生活的想法。",
+    "en": "On December 31, I remembered something I had thought about on the night of December 29. I look back on imagining what it would have been like if the age of AI had arrived when I was young, and on the thought of turning my attention back to everyday life rather than comparing myself with others."
+  },
+  "level": "N3",
+  "topics": [
+    "回忆",
+    "AI",
+    "暮らし",
+    "日常"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "以前",
+              "reading": "いぜん",
+              "vocabulary_ids": [
+                "izen"
+              ]
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "二十九日",
+              "reading": "にじゅうくにち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "夜",
+              "reading": "よる"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我想起了以前12月29日夜里所想的事情。",
+            "en": "I remembered what I had been thinking about on the night of December 29."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "もし"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "代",
+              "reading": "だい"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "代",
+              "reading": "だい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ころ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "AI",
+              "vocabulary_ids": [
+                "ai"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "時代",
+              "reading": "じだい",
+              "vocabulary_ids": [
+                "jidai"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "たら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "もっと"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "もの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "作",
+              "reading": "つく"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "違",
+              "reading": "ちが"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "人生",
+              "reading": "じんせい",
+              "vocabulary_ids": [
+                "jinsei"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "歩",
+              "reading": "あゆ"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "という"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "当时我想的是，如果在十几岁或二十多岁的时候，AI时代就已经到来，我是不是能创造出更多东西，走上不同的人生。",
+            "en": "The thought was that if the age of AI had already come when I was in my teens or twenties, I might have made more things and lived a different life."
+          },
+          "grammar_ids": [
+            "tara",
+            "nodewa-nai-ka"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "しかし"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "よく"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "結果",
+              "reading": "けっか",
+              "vocabulary_ids": [
+                "kekka"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "むしろ"
+            },
+            {
+              "text": "逆",
+              "reading": "ぎゃく"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "但是仔细想想，结果也许恰恰相反。",
+            "en": "But when I think it over, the result might have been the opposite."
+          },
+          "grammar_ids": [
+            "kamoshirenai"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "若",
+              "reading": "わか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ころ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "毎月",
+              "reading": "まいつき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "生活費",
+              "reading": "せいかつひ",
+              "vocabulary_ids": [
+                "seikatsuhi"
+              ]
+            },
+            {
+              "text": "さえ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "食事",
+              "reading": "しょくじ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "足",
+              "reading": "た"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "ほど"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "AI",
+              "vocabulary_ids": [
+                "ai"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "ける"
+            },
+            {
+              "text": "費用",
+              "reading": "ひよう",
+              "vocabulary_ids": [
+                "hiyou"
+              ]
+            },
+            {
+              "text": "など"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "せ"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "だろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "年轻时，每个月的生活费甚至不够吃饭，大概根本拿不出继续使用AI的费用。",
+            "en": "When I was young, even my monthly living expenses were barely enough for food, and I probably would not have been able to afford the cost of continuing to use AI."
+          },
+          "grammar_ids": [
+            "darou"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "あっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "コンピューター",
+              "vocabulary_ids": [
+                "konpyuutaa"
+              ]
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "熱意",
+              "reading": "ねつい",
+              "vocabulary_ids": [
+                "netsui"
+              ]
+            },
+            {
+              "text": "くらい"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我当时拥有的，不过是对计算机的一点热情。",
+            "en": "What I had was only a little enthusiasm for computers."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "けれども"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "熱意",
+              "reading": "ねつい",
+              "vocabulary_ids": [
+                "netsui"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "珍",
+              "reading": "めずら"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "もの"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "然而，那种热情并不是什么稀罕的东西。",
+            "en": "Yet that enthusiasm was not unusual."
+          }
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "お"
+            },
+            {
+              "text": "金",
+              "reading": "かね"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "かけれ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "せる"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "という"
+            },
+            {
+              "text": "自信",
+              "reading": "じしん",
+              "vocabulary_ids": [
+                "jishin"
+              ]
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我也没有自信认为，只要肯花钱，就一定能把投入赚回来。",
+            "en": "Nor was I confident that spending the money would let me earn it back."
+          },
+          "grammar_ids": [
+            "ba"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "今",
+              "reading": "いま"
+            },
+            {
+              "text": "でも"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "本業",
+              "reading": "ほんぎょう",
+              "vocabulary_ids": [
+                "hongyou"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ほか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "AI",
+              "vocabulary_ids": [
+                "ai"
+              ]
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "何",
+              "reading": "なに"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "稼",
+              "reading": "かせ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即便到了现在，我也并没有在本职工作之外靠AI赚到什么。",
+            "en": "Even now, it is not as if I have earned anything from AI outside my main job."
+          },
+          "grammar_ids": [
+            "wake-dewa-nai"
+          ]
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "若",
+              "reading": "わか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ころ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "出会",
+              "reading": "であ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "たら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "資源",
+              "reading": "しげん",
+              "vocabulary_ids": [
+                "shigen"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "同年代",
+              "reading": "どうねんだい",
+              "vocabulary_ids": [
+                "dounendai"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "離",
+              "reading": "はな"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果年轻时就遇上了AI，我也许会被拥有更多资源的同龄人甩在后面。",
+            "en": "If I had encountered it when I was young, I might have been left behind by peers who had more resources."
+          },
+          "grammar_ids": [
+            "tara",
+            "kamoshirenai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "そう"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "比",
+              "reading": "くら"
+            },
+            {
+              "text": "べる"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "目",
+              "reading": "め"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "暮",
+              "reading": "く",
+              "vocabulary_ids": [
+                "kurashi"
+              ]
+            },
+            {
+              "text": "らし"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这样想来，与其和别人比较，我更想把时间放回眼前的生活。",
+            "en": "Thinking that way, rather than comparing myself with others, I want to bring my time back to the life right in front of me."
+          },
+          "grammar_ids": [
+            "yori"
+          ]
+        },
+        {
+          "id": "s11",
+          "segments": [
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "差",
+              "reading": "さ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "なくなら"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "人与人之间的差距不会消失。",
+            "en": "The differences between people do not disappear."
+          }
+        },
+        {
+          "id": "s12",
+          "segments": [
+            {
+              "text": "だからこそ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "生活",
+              "reading": "せいかつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "よ"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "目",
+              "reading": "め"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "以前",
+              "reading": "いぜん",
+              "vocabulary_ids": [
+                "izen"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "正因为如此，我想把目光投向生活中那些小小的美好。以前的自己，就是这样想的。",
+            "en": "That is why I want to turn my eyes to the small good things in daily life. That is what my earlier self was thinking."
+          }
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "我想起了以前12月29日夜里所想的事情。当时我想的是，如果在十几岁或二十多岁的时候，AI时代就已经到来，我是不是能创造出更多东西，走上不同的人生。\n\n但是仔细想想，结果也许恰恰相反。年轻时，每个月的生活费甚至不够吃饭，大概根本拿不出继续使用AI的费用。\n\n我当时拥有的，不过是对计算机的一点热情。然而，那种热情并不是什么稀罕的东西。我也没有自信认为，只要肯花钱，就一定能把投入赚回来。\n\n即便到了现在，我也并没有在本职工作之外靠AI赚到什么。如果年轻时就遇上了AI，我也许会被拥有更多资源的同龄人甩在后面。\n\n这样想来，与其和别人比较，我更想把时间放回眼前的生活。人与人之间的差距不会消失。正因为如此，我想把目光投向生活中那些小小的美好。以前的自己，就是这样想的。",
+    "en": "I remembered what I had been thinking about on the night of December 29. The thought was that if the age of AI had already come when I was in my teens or twenties, I might have made more things and lived a different life.\n\nBut when I think it over, the result might have been the opposite. When I was young, even my monthly living expenses were barely enough for food, and I probably would not have been able to afford the cost of continuing to use AI.\n\nWhat I had was only a little enthusiasm for computers. Yet that enthusiasm was not unusual. Nor was I confident that spending the money would let me earn it back.\n\nEven now, it is not as if I have earned anything from AI outside my main job. If I had encountered it when I was young, I might have been left behind by peers who had more resources.\n\nThinking that way, rather than comparing myself with others, I want to bring my time back to the life right in front of me. The differences between people do not disappear. That is why I want to turn my eyes to the small good things in daily life. That is what my earlier self was thinking."
+  },
+  "vocabulary": [
+    {
+      "id": "izen",
+      "expression": "以前",
+      "reading": "いぜん",
+      "part_of_speech": [
+        "名詞",
+        "副詞"
+      ],
+      "meanings": {
+        "zh-Hans": "以前；过去",
+        "en": "before; formerly"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "以前",
+              "reading": "いぜん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "約束",
+              "reading": "やくそく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我想起了以前的约定。",
+            "en": "I remembered a promise from before."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jidai",
+      "expression": "時代",
+      "reading": "じだい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "时代",
+        "en": "era; age"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "時代",
+              "reading": "じだい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "調",
+              "reading": "しら"
+            },
+            {
+              "text": "べる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "了解这个时代的生活。",
+            "en": "I look into life in this era."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jinsei",
+      "expression": "人生",
+      "reading": "じんせい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "人生",
+        "en": "life; one's life"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "違",
+              "reading": "ちが"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "人生",
+              "reading": "じんせい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "想像",
+              "reading": "そうぞう"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "みる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "试着想象不同的人生。",
+            "en": "I try imagining a different life."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kekka",
+      "expression": "結果",
+      "reading": "けっか",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "结果",
+        "en": "result; outcome"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "結果",
+              "reading": "けっか"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "まだ"
+            },
+            {
+              "text": "わから"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "结果还不知道。",
+            "en": "The result is still unknown."
+          }
+        }
+      ]
+    },
+    {
+      "id": "seikatsuhi",
+      "expression": "生活費",
+      "reading": "せいかつひ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "生活费",
+        "en": "living expenses"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "毎月",
+              "reading": "まいつき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "生活",
+              "reading": "せいかつ"
+            },
+            {
+              "text": "費",
+              "reading": "ひ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "計算",
+              "reading": "けいさん"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "计算每个月的生活费。",
+            "en": "I calculate the monthly living expenses."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hiyou",
+      "expression": "費用",
+      "reading": "ひよう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "费用；开销",
+        "en": "cost; expense"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "費用",
+              "reading": "ひよう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "確",
+              "reading": "たし"
+            },
+            {
+              "text": "かめる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "先确认必要的费用。",
+            "en": "I check the necessary cost beforehand."
+          }
+        }
+      ]
+    },
+    {
+      "id": "netsui",
+      "expression": "熱意",
+      "reading": "ねつい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "热情；热忱",
+        "en": "enthusiasm; zeal"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "熱意",
+              "reading": "ねつい"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "有时仅凭热情并不能坚持下去。",
+            "en": "Sometimes enthusiasm alone is not enough to keep going."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jishin",
+      "expression": "自信",
+      "reading": "じしん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "自信",
+        "en": "confidence"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "自信",
+              "reading": "じしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "答",
+              "reading": "こた"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "充满自信地回答。",
+            "en": "I answer with confidence."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hongyou",
+      "expression": "本業",
+      "reading": "ほんぎょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "本职工作；主业",
+        "en": "main occupation; one's regular job"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "本業",
+              "reading": "ほんぎょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ほか"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "勉強",
+              "reading": "べんきょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "続",
+              "reading": "つづ"
+            },
+            {
+              "text": "ける"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在本职工作之外继续学习。",
+            "en": "I keep studying outside my main job."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dounendai",
+      "expression": "同年代",
+      "reading": "どうねんだい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "同龄人；同一年代的人",
+        "en": "people of the same generation or age"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "同年代",
+              "reading": "どうねんだい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "友人",
+              "reading": "ゆうじん"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "和同龄的朋友交谈。",
+            "en": "I talk with a friend of the same age."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shigen",
+      "expression": "資源",
+      "reading": "しげん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "资源",
+        "en": "resources"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "限",
+              "reading": "かぎ"
+            },
+            {
+              "text": "ら"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "資源",
+              "reading": "しげん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "珍惜有限的资源。",
+            "en": "I use limited resources with care."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kurashi",
+      "expression": "暮らし",
+      "reading": "くらし",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "生活；过日子",
+        "en": "daily life; living"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "想珍惜平静的生活。",
+            "en": "I want to value a quiet daily life."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "expression": "AI",
+      "reading": "エーアイ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "人工智能",
+        "en": "artificial intelligence"
+      },
+      "loanword": {
+        "japanese_reading": "エーアイ",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "AI",
+        "explanation": {
+          "zh-Hans": "英语 artificial intelligence 的缩写，日语中读作エーアイ，指人工智能。",
+          "en": "An abbreviation of English artificial intelligence, read エーアイ in Japanese."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "AI"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "質問",
+              "reading": "しつもん"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "みる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "试着向AI提问。",
+            "en": "I try asking AI a question."
+          }
+        }
+      ]
+    },
+    {
+      "id": "konpyuutaa",
+      "expression": "コンピューター",
+      "reading": "コンピューター",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "计算机；电脑",
+        "en": "computer"
+      },
+      "loanword": {
+        "japanese_reading": "コンピューター",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "computer",
+        "source_pronunciation_ipa": "/kəmˈpjuːtər/",
+        "explanation": {
+          "zh-Hans": "来自英语 computer，指计算机。",
+          "en": "From English computer."
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "コンピューター"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "起動",
+              "reading": "きどう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "启动电脑。",
+            "en": "I start the computer."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "tara",
+      "pattern": "〜たら",
+      "explanation": {
+        "zh-Hans": "表示假定或条件。本文用来设想年轻时如果已经进入AI时代会怎样。",
+        "en": "Marks a condition or supposition. Here it imagines what would have happened if the age of AI had already arrived when the writer was young."
+      },
+      "formation": {
+        "zh-Hans": "动词、形容词、名词的た形＋ら。",
+        "en": "Ta-form of a verb, adjective, or noun + ら."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "もし"
+            },
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "降",
+              "reading": "ふ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "たら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果下雨，我就待在家里。",
+            "en": "If it rains, I will stay home."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nodewa-nai-ka",
+      "pattern": "〜のではないか",
+      "explanation": {
+        "zh-Hans": "以委婉的疑问表示推测或想法，相当于“是不是……”。",
+        "en": "A tentative question that expresses a supposition, like “might it be that ...?”"
+      },
+      "formation": {
+        "zh-Hans": "普通形＋のではないか。",
+        "en": "Plain form + のではないか."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "もっと"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "来",
+              "reading": "き"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "是不是来得更早一些呢。",
+            "en": "Might it be that they came earlier?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "kamoshirenai",
+      "pattern": "〜かもしれない",
+      "explanation": {
+        "zh-Hans": "表示不确定的推测，相当于“也许”“可能”。",
+        "en": "Expresses an uncertain possibility, like “might” or “may”."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋かもしれない。名词和な形容词现在肯定时直接接かもしれない。",
+        "en": "Plain form + かもしれない. Nouns and na-adjectives attach directly in the plain present affirmative."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "間",
+              "reading": "ま"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "也许赶不上。",
+            "en": "We might not make it in time."
+          }
+        }
+      ]
+    },
+    {
+      "id": "darou",
+      "pattern": "〜だろう",
+      "explanation": {
+        "zh-Hans": "表示说话人的推测，相当于“大概……吧”。",
+        "en": "Expresses the speaker's conjecture, like “probably”."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋だろう。名词和な形容词现在肯定时直接接だろう。",
+        "en": "Plain form + だろう. Nouns and na-adjectives attach directly in the plain present affirmative."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "晴",
+              "reading": "は"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "だろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明天大概会晴吧。",
+            "en": "It will probably be sunny tomorrow."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ba",
+      "pattern": "〜ば",
+      "explanation": {
+        "zh-Hans": "表示条件，相当于“如果……就……”。本文用于“如果花钱”。",
+        "en": "Marks a condition, like “if”. Here it is used for “if one spends money”."
+      },
+      "formation": {
+        "zh-Hans": "动词假定形＋ば。一类动词词尾う段＋ば，二类动词词尾る→れば。",
+        "en": "Conditional stem + ば."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "あれ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "もう"
+            },
+            {
+              "text": "一度",
+              "reading": "いちど"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果有时间，我会再想一次。",
+            "en": "If I have time, I will think it over once more."
+          }
+        }
+      ]
+    },
+    {
+      "id": "wake-dewa-nai",
+      "pattern": "〜わけではない",
+      "explanation": {
+        "zh-Hans": "部分否定，表示“并不是……”。本文用来说明并没有在本职之外靠AI赚到钱。",
+        "en": "A partial negation meaning “it is not that ...”. Here it says the writer has not earned money from AI outside the main job."
+      },
+      "formation": {
+        "zh-Hans": "普通形＋わけではない。",
+        "en": "Plain form + わけではない."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "失敗",
+              "reading": "しっぱい"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "并不是失败了。",
+            "en": "It is not that I failed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "yori",
+      "pattern": "〜より",
+      "explanation": {
+        "zh-Hans": "表示比较的基准，相当于“比……”“与其……”。本文表示与其和别人比较。",
+        "en": "Marks the basis of comparison, like “rather than” or “than”. Here it means rather than comparing oneself with others."
+      },
+      "formation": {
+        "zh-Hans": "名词＋より；动词辞书形＋より。",
+        "en": "Noun + より; dictionary form + より."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "比起电车，我更想走路去。",
+            "en": "Rather than taking the train, I want to go on foot."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "created_at": "2026-12-30T23:31:59Z",
+    "source_type": "original",
+    "notes": "基于作者2026年12月29日（Asia/Tokyo）发布的公开原创推文改写的回忆短文；省略了对话对象、出身地和具体金额等细节。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-31",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}

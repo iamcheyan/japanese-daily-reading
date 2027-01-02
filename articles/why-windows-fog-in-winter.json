@@ -1,0 +1,2197 @@
+{
+  "schema_version": "1.0.0",
+  "id": "why-windows-fog-in-winter",
+  "category": "science",
+  "date": "2026-12-26",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "冬",
+        "reading": "ふゆ"
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "窓",
+        "reading": "まど"
+      },
+      {
+        "text": "が"
+      },
+      {
+        "text": "曇",
+        "reading": "くも"
+      },
+      {
+        "text": "る"
+      },
+      {
+        "text": "理由",
+        "reading": "りゆう"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "冬天窗户起雾的原因",
+      "en": "Why windows fog up in winter"
+    }
+  },
+  "summary": {
+    "ja": "寒い朝に窓の内側へ水滴がつく結露の仕組みと、湿度や温度差との関係、そして拭き取りや換気といった日常の対策を説明する。",
+    "zh-Hans": "说明寒冷早晨窗户内侧出现水滴的结露原理、它与湿度和温差的关系，以及擦拭、通风等日常对策。",
+    "en": "An explanation of condensation, the droplets that form inside windows on cold mornings, how humidity and temperature differences cause it, and everyday measures such as wiping and ventilation."
+  },
+  "level": "N3",
+  "topics": [
+    "科学",
+    "結露",
+    "湿度",
+    "冬の暮らし"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "寒",
+              "reading": "さむ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "ガラス"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "内側",
+              "reading": "うちがわ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "細",
+              "reading": "こま"
+            },
+            {
+              "text": "かい"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "粒",
+              "reading": "つぶ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "つい"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "寒冷的早晨，窗玻璃内侧有时会附着细小的水珠。",
+            "en": "On a cold morning, tiny droplets of water sometimes form on the inside of a windowpane."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "これ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "結露",
+              "reading": "けつろ",
+              "vocabulary_ids": [
+                "ketsuro"
+              ]
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "呼",
+              "reading": "よ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "部屋",
+              "reading": "へや"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "含",
+              "reading": "ふく"
+            },
+            {
+              "text": "ま"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "水蒸気",
+              "reading": "すいじょうき",
+              "vocabulary_ids": [
+                "suijouki"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "冷",
+              "reading": "つめ"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "ガラス"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "触",
+              "reading": "ふ"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "起",
+              "reading": "お"
+            },
+            {
+              "text": "こる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这叫做结露，是房间空气中的水蒸气接触冰冷的玻璃、重新变回水而引起的。",
+            "en": "This is called condensation, and it happens when water vapor in the room air touches the cold glass and turns back into water."
+          },
+          "grammar_ids": [
+            "koto-de"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "温度",
+              "reading": "おんど"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "高",
+              "reading": "たか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ほど"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "水蒸気",
+              "reading": "すいじょうき",
+              "vocabulary_ids": [
+                "suijouki"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "含",
+              "reading": "ふく"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "できる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "空气温度越高，能容纳的水蒸气就越多。",
+            "en": "The warmer the air is, the more water vapor it can hold."
+          },
+          "grammar_ids": [
+            "hodo"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "ため"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "暖房",
+              "reading": "だんぼう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "暖",
+              "reading": "あたた"
+            },
+            {
+              "text": "まっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "部屋",
+              "reading": "へや"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "近",
+              "reading": "ちか"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "急",
+              "reading": "きゅう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "冷",
+              "reading": "ひ"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "含",
+              "reading": "ふく"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "きれ"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "分",
+              "reading": "ぶん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "水滴",
+              "reading": "すいてき",
+              "vocabulary_ids": [
+                "suiteki"
+              ]
+            },
+            {
+              "text": "として"
+            },
+            {
+              "text": "現",
+              "reading": "あらわ"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "因此，被暖气加热的房间空气在窗边突然变冷时，容纳不下的部分就会以水滴的形式出现。",
+            "en": "So when air warmed by heating suddenly cools near a window, the part it can no longer hold appears as droplets."
+          }
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "たり"
+            },
+            {
+              "text": "洗濯",
+              "reading": "せんたく"
+            },
+            {
+              "text": "物",
+              "reading": "ぶつ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "室内",
+              "reading": "しつない"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "干",
+              "reading": "ほ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "たり"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "湿度",
+              "reading": "しつど",
+              "vocabulary_ids": [
+                "shitsudo"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "上",
+              "reading": "あ"
+            },
+            {
+              "text": "げる"
+            },
+            {
+              "text": "原因",
+              "reading": "げんいん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "做饭、把洗好的衣服晾在室内，也会成为湿度上升的原因。",
+            "en": "Cooking and drying laundry indoors can also raise the humidity."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "結露",
+              "reading": "けつろ",
+              "vocabulary_ids": [
+                "ketsuro"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "そのまま"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おく"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "窓",
+              "reading": "まど",
+              "vocabulary_ids": [
+                "madowaku"
+              ]
+            },
+            {
+              "text": "枠",
+              "reading": "わく"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "カビ",
+              "vocabulary_ids": [
+                "kabi"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "生",
+              "reading": "は"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "やすく"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "如果对结露置之不理，窗框上就容易长霉。",
+            "en": "If condensation is left as it is, mold tends to grow on the window frame."
+          },
+          "grammar_ids": [
+            "yasuku-naru"
+          ]
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "水滴",
+              "reading": "すいてき",
+              "vocabulary_ids": [
+                "suiteki"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "拭",
+              "reading": "ふ",
+              "vocabulary_ids": [
+                "fukitoru"
+              ]
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
+            },
+            {
+              "text": "でも"
+            },
+            {
+              "text": "換気",
+              "reading": "かんき",
+              "vocabulary_ids": [
+                "kanki"
+              ]
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "部屋",
+              "reading": "へや"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "湿",
+              "reading": "しめ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "乾",
+              "reading": "かわ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "空気",
+              "reading": "くうき"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "替",
+              "reading": "か"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "られる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "早上擦掉水滴，哪怕短时间通风换气，也能把房间里潮湿的空气换成外面干燥的空气。",
+            "en": "Wiping off the droplets in the morning and airing the room, even briefly, replaces the damp indoor air with dry air from outside."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "ただし"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "湿度",
+              "reading": "しつど",
+              "vocabulary_ids": [
+                "shitsudo"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "高",
+              "reading": "たか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ため"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "換気",
+              "reading": "かんき",
+              "vocabulary_ids": [
+                "kanki"
+              ]
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "十分",
+              "reading": "じゅうぶん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "場合",
+              "reading": "ばあい"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "不过，下雨天室外湿度高，有时光靠通风换气并不够。",
+            "en": "On a rainy day, however, the humidity outside is high, so ventilation alone may not be enough."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "曇",
+              "reading": "くも"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "外",
+              "reading": "そと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "温度",
+              "reading": "おんど",
+              "vocabulary_ids": [
+                "ondosa"
+              ]
+            },
+            {
+              "text": "差",
+              "reading": "さ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きい"
+            },
+            {
+              "text": "という"
+            },
+            {
+              "text": "合図",
+              "reading": "あいず",
+              "vocabulary_ids": [
+                "aizu"
+              ]
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "窗户起雾，也是室内外温差很大的一个信号。",
+            "en": "A fogged window is also a sign that the temperature difference between inside and outside is large."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "仕組",
+              "reading": "しく",
+              "vocabulary_ids": [
+                "shikumi"
+              ]
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "知",
+              "reading": "し"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "拭",
+              "reading": "ふ"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "換気",
+              "reading": "かんき",
+              "vocabulary_ids": [
+                "kanki"
+              ]
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "暖房",
+              "reading": "だんぼう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "方",
+              "reading": "かた"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見直",
+              "reading": "みなお"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "といった"
+            },
+            {
+              "text": "対策",
+              "reading": "たいさく",
+              "vocabulary_ids": [
+                "taisaku"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "状況",
+              "reading": "じょうきょう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "わせ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "選",
+              "reading": "えら"
+            },
+            {
+              "text": "べる"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "了解了其中的原理，就能根据情况选择擦拭、通风、调整暖气用法等对策。",
+            "en": "Once you understand how it works, you can choose measures such as wiping, ventilating, or rethinking how you use the heating, depending on the situation."
+          },
+          "grammar_ids": [
+            "to-itta",
+            "you-ni-naru"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "寒冷的早晨，窗玻璃内侧有时会附着细小的水珠。这叫做结露，是房间空气中的水蒸气接触冰冷的玻璃、重新变回水而引起的。\n\n空气温度越高，能容纳的水蒸气就越多。因此，被暖气加热的房间空气在窗边突然变冷时，容纳不下的部分就会以水滴的形式出现。做饭、把洗好的衣服晾在室内，也会成为湿度上升的原因。\n\n如果对结露置之不理，窗框上就容易长霉。早上擦掉水滴，哪怕短时间通风换气，也能把房间里潮湿的空气换成外面干燥的空气。不过，下雨天室外湿度高，有时光靠通风换气并不够。\n\n窗户起雾，也是室内外温差很大的一个信号。了解了其中的原理，就能根据情况选择擦拭、通风、调整暖气用法等对策。",
+    "en": "On a cold morning, tiny droplets of water sometimes form on the inside of a windowpane. This is called condensation, and it happens when water vapor in the room air touches the cold glass and turns back into water.\n\nThe warmer the air is, the more water vapor it can hold. So when air warmed by heating suddenly cools near a window, the part it can no longer hold appears as droplets. Cooking and drying laundry indoors can also raise the humidity.\n\nIf condensation is left as it is, mold tends to grow on the window frame. Wiping off the droplets in the morning and airing the room, even briefly, replaces the damp indoor air with dry air from outside. On a rainy day, however, the humidity outside is high, so ventilation alone may not be enough.\n\nA fogged window is also a sign that the temperature difference between inside and outside is large. Once you understand how it works, you can choose measures such as wiping, ventilating, or rethinking how you use the heating, depending on the situation."
+  },
+  "vocabulary": [
+    {
+      "id": "ketsuro",
+      "expression": "結露",
+      "reading": "けつろ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "结露；凝结水",
+        "en": "condensation"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "冬",
+              "reading": "ふゆ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "結露",
+              "reading": "けつろ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "でき"
+            },
+            {
+              "text": "やすい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "冬天窗户容易结露。",
+            "en": "Condensation forms easily on windows in winter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "suijouki",
+      "expression": "水蒸気",
+      "reading": "すいじょうき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "水蒸气",
+        "en": "water vapor"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "お"
+            },
+            {
+              "text": "湯",
+              "reading": "ゆ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "水蒸気",
+              "reading": "すいじょうき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "上",
+              "reading": "あ"
+            },
+            {
+              "text": "がる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "热水会冒出水蒸气。",
+            "en": "Water vapor rises from hot water."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shitsudo",
+      "expression": "湿度",
+      "reading": "しつど",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "湿度",
+        "en": "humidity"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "湿度",
+              "reading": "しつど"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "高",
+              "reading": "たか"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "蒸",
+              "reading": "む"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "暑",
+              "reading": "あつ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天湿度高，闷热。",
+            "en": "The humidity is high today, so it feels muggy."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ondosa",
+      "expression": "温度差",
+      "reading": "おんどさ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "温差",
+        "en": "temperature difference"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "室内",
+              "reading": "しつない"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "室外",
+              "reading": "しつがい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "温度",
+              "reading": "おんど"
+            },
+            {
+              "text": "差",
+              "reading": "さ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "室内外温差很大。",
+            "en": "There is a large temperature difference between indoors and outdoors."
+          }
+        }
+      ]
+    },
+    {
+      "id": "suiteki",
+      "expression": "水滴",
+      "reading": "すいてき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "水滴",
+        "en": "droplet of water"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "葉",
+              "reading": "は"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "上",
+              "reading": "うえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "水滴",
+              "reading": "すいてき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "光",
+              "reading": "ひか"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "叶子上的水滴闪闪发亮。",
+            "en": "Droplets of water are glistening on the leaf."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kanki",
+      "expression": "換気",
+      "reading": "かんき",
+      "part_of_speech": [
+        "名詞",
+        "サ行変格活用の動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "通风换气",
+        "en": "ventilation"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "料理",
+              "reading": "りょうり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "あと"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "換気",
+              "reading": "かんき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "しよ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "做完饭后通风换气吧。",
+            "en": "Let us air out the room after cooking."
+          }
+        }
+      ]
+    },
+    {
+      "id": "madowaku",
+      "expression": "窓枠",
+      "reading": "まどわく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "窗框",
+        "en": "window frame"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "枠",
+              "reading": "わく"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "汚",
+              "reading": "よご"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "布",
+              "reading": "ぬの"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "拭",
+              "reading": "ふ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "用布擦了窗框上的污渍。",
+            "en": "I wiped the dirt off the window frame with a cloth."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kabi",
+      "expression": "カビ",
+      "reading": "カビ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "霉菌；霉",
+        "en": "mold"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "湿",
+              "reading": "しめ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "場所",
+              "reading": "ばしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "カビ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "生",
+              "reading": "は"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "やすい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "潮湿的地方容易长霉。",
+            "en": "Mold grows easily in damp places."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fukitoru",
+      "expression": "拭き取る",
+      "reading": "ふきとる",
+      "part_of_speech": [
+        "他動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "擦掉；拭去",
+        "en": "to wipe off"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "テーブル"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "水",
+              "reading": "みず"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "拭",
+              "reading": "ふ"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把桌上的水擦掉了。",
+            "en": "I wiped the water off the table."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shikumi",
+      "expression": "仕組み",
+      "reading": "しくみ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "机制；原理；结构",
+        "en": "mechanism; how something works"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "機械",
+              "reading": "きかい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "仕組",
+              "reading": "しく"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "説明",
+              "reading": "せつめい"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "ください"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "请说明这台机器的原理。",
+            "en": "Please explain how this machine works."
+          }
+        }
+      ]
+    },
+    {
+      "id": "taisaku",
+      "expression": "対策",
+      "reading": "たいさく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "对策；应对措施",
+        "en": "countermeasure; measure"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "暑",
+              "reading": "あつ"
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "対策",
+              "reading": "たいさく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おく"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "事先想好应对炎热的措施。",
+            "en": "I will think of measures against the heat in advance."
+          }
+        }
+      ]
+    },
+    {
+      "id": "aizu",
+      "expression": "合図",
+      "reading": "あいず",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "信号；暗号",
+        "en": "signal; sign"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "上",
+              "reading": "あ"
+            },
+            {
+              "text": "げ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "合図",
+              "reading": "あいず"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "送",
+              "reading": "おく"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "举起手发出了信号。",
+            "en": "I raised my hand to give a signal."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "koto-de",
+      "pattern": "〜ことで",
+      "explanation": {
+        "zh-Hans": "表示原因或手段：因为做了某事而产生某种结果，或通过某事实现某事。",
+        "en": "Expresses a cause or means: because of doing something, or by doing something."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形（多为辞书形、た形）＋ことで。",
+        "en": "Plain form of a verb (often dictionary or ta-form) + ことで."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "ずつ"
+            },
+            {
+              "text": "練習",
+              "reading": "れんしゅう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "ずつ"
+            },
+            {
+              "text": "話",
+              "reading": "はな"
+            },
+            {
+              "text": "せる"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "通过每天一点点练习，渐渐能开口说了。",
+            "en": "By practicing a little every day, I gradually became able to speak."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hodo",
+      "pattern": "〜ほど",
+      "explanation": {
+        "zh-Hans": "表示程度随之变化：越……越……。常与「〜ば〜ほど」或形容词连用形搭配。",
+        "en": "Shows that one thing changes in degree with another: the more..., the more..."
+      },
+      "formation": {
+        "zh-Hans": "形容词连用形／动词普通形＋ほど。",
+        "en": "Adjective stem or plain verb form + ほど."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "練習",
+              "reading": "れんしゅう"
+            },
+            {
+              "text": "すれ"
+            },
+            {
+              "text": "ば"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "ほど"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "上手",
+              "reading": "じょうず"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "越练习就越熟练。",
+            "en": "The more you practice, the better you get."
+          }
+        }
+      ]
+    },
+    {
+      "id": "yasuku-naru",
+      "pattern": "〜やすくなる",
+      "explanation": {
+        "zh-Hans": "表示变得容易发生某种状态或动作。",
+        "en": "To become prone to, or to become easier for something to happen."
+      },
+      "formation": {
+        "zh-Hans": "动词连用形＋やすくなる。",
+        "en": "Verb stem (masu-form without ます) + やすくなる."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "風邪",
+              "reading": "かぜ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "ひき"
+            },
+            {
+              "text": "やすく"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "疲倦时容易感冒。",
+            "en": "When you are tired, you become more likely to catch a cold."
+          }
+        }
+      ]
+    },
+    {
+      "id": "to-itta",
+      "pattern": "〜といった",
+      "explanation": {
+        "zh-Hans": "举例说明：像……这样的……。列举几个例子来概括后面的名词。",
+        "en": "Gives examples: such as...; listing examples that characterize the following noun."
+      },
+      "formation": {
+        "zh-Hans": "名词或动词普通形并列＋といった＋名词。",
+        "en": "Nouns or plain verb forms listed, + といった + noun."
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "映画",
+              "reading": "えいが"
+            },
+            {
+              "text": "といった"
+            },
+            {
+              "text": "楽",
+              "reading": "たの"
+            },
+            {
+              "text": "しみ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "増",
+              "reading": "ふ"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "像读书、看电影这样的乐趣增加了。",
+            "en": "I have gained more pleasures such as books and films."
+          }
+        }
+      ]
+    },
+    {
+      "id": "you-ni-naru",
+      "pattern": "〜ようになる",
+      "explanation": {
+        "zh-Hans": "表示状态的变化：变得能够……，或开始形成某种习惯、状态。",
+        "en": "Expresses a change of state: to become able to, or to come to be in a new state or habit."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形／可能形＋ようになる。",
+        "en": "Dictionary or potential form of a verb + ようになる."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "最近",
+              "reading": "さいきん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "朝",
+              "reading": "あさ"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "起",
+              "reading": "お"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "られる"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "最近变得能早起了。",
+            "en": "Recently I have become able to get up early."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "自行创作的科普短文，未使用聊天内容。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-26",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}

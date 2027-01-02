@@ -1,0 +1,2358 @@
+{
+  "schema_version": "1.0.0",
+  "id": "advantages-that-cannot-be-carried",
+  "date": "2026-12-30",
+  "category": "diary",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "持",
+        "reading": "も"
+      },
+      {
+        "text": "っ"
+      },
+      {
+        "text": "て"
+      },
+      {
+        "text": "いけ"
+      },
+      {
+        "text": "ない"
+      },
+      {
+        "text": "利点",
+        "reading": "りてん",
+        "vocabulary_ids": [
+          "riten"
+        ]
+      },
+      {
+        "text": "について"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "无法一并带走的优势",
+      "en": "On advantages that cannot be carried over"
+    }
+  },
+  "summary": {
+    "ja": "十二月三十日の日記。今日の未明に、母国で持っている利点は別の国へ全部持っていけるわけではないと考えたことを書いた。それまでの環境によって、移った先での感じ方が違うことにも触れている。",
+    "zh-Hans": "12月30日的日记。写下今天凌晨想到的一件事：一个人在母国拥有的优势，并不能全部带到另一个国家。也写到，此前的环境不同，到了新的地方后的感受也会不同。",
+    "en": "A diary entry for December 30. It records a thought from early this morning: the advantages a person has in their home country cannot all be carried to another country. It also notes that how life feels after moving depends on the environment one came from."
+  },
+  "level": "N3",
+  "topics": [
+    "日记",
+    "暮らし",
+    "母国",
+    "日常"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "三十日",
+              "reading": "さんじゅうにち"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "未明",
+              "reading": "みめい",
+              "vocabulary_ids": [
+                "mimei"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "国",
+              "reading": "くに"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "移",
+              "reading": "うつ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らす"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "について"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき",
+              "vocabulary_ids": [
+                "nikki"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おく"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天是12月30日。把今天凌晨关于移居另一个国家生活的思考写进日记。",
+            "en": "Today is December 30. I will write down in my diary what I thought, in the early hours, about moving to another country to live."
+          },
+          "grammar_ids": [
+            "te-oku"
+          ]
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "母国",
+              "reading": "ぼこく",
+              "vocabulary_ids": [
+                "bokoku"
+              ]
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "利点",
+              "reading": "りてん",
+              "vocabulary_ids": [
+                "riten"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "別",
+              "reading": "べつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "国",
+              "reading": "くに"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "そのまま"
+            },
+            {
+              "text": "全部",
+              "reading": "ぜんぶ"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いける"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一个人在母国拥有的优势，并不能原样全部带到另一个国家。",
+            "en": "The advantages a person has in their home country cannot all be carried over, just as they are, to another country."
+          },
+          "grammar_ids": [
+            "wake-dewa-nai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "もともと"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "社会的",
+              "reading": "しゃかいてき"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "資源",
+              "reading": "しげん",
+              "vocabulary_ids": [
+                "shigen"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "にとって"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "国境",
+              "reading": "こっきょう",
+              "vocabulary_ids": [
+                "kokkyou"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "越",
+              "reading": "こ"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らす"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "これ"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "利点",
+              "reading": "りてん",
+              "vocabulary_ids": [
+                "riten"
+              ]
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "便利",
+              "reading": "べんり",
+              "vocabulary_ids": [
+                "benri"
+              ]
+            },
+            {
+              "text": "さ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "いくつ"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "失",
+              "reading": "うしな"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "つながる"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "对于原本就拥有许多社会资源的人来说，跨越国境生活，也许意味着失去此前的许多优势和便利。",
+            "en": "For someone who already has many social resources, living across a border may mean losing a number of the advantages and conveniences they had until then."
+          },
+          "grammar_ids": [
+            "nitotte",
+            "kamoshirenai"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "たとえば"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きな"
+            },
+            {
+              "text": "都市",
+              "reading": "とし",
+              "vocabulary_ids": [
+                "toshi"
+              ]
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "生",
+              "reading": "う"
+            },
+            {
+              "text": "まれ"
+            },
+            {
+              "text": "育",
+              "reading": "そだ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "ほど"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "移",
+              "reading": "うつ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "失",
+              "reading": "うしな"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "もの"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "られる"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "だろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "比如，越是在大城市出生和长大的人，越可能觉得迁居之后失去的东西更多。",
+            "en": "For example, the more someone was born and raised in a large city, the more they may feel they have lost after moving."
+          },
+          "grammar_ids": [
+            "hodo",
+            "darou"
+          ]
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "一方",
+              "reading": "いっぽう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "母国",
+              "reading": "ぼこく",
+              "vocabulary_ids": [
+                "bokoku"
+              ]
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "それほど"
+            },
+            {
+              "text": "楽",
+              "reading": "らく"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "にとって"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "移",
+              "reading": "うつ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "先",
+              "reading": "さき"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ほう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "過",
+              "reading": "す"
+            },
+            {
+              "text": "ごし"
+            },
+            {
+              "text": "やすく"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "られる"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "だろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "另一方面，对于在母国生活得并不那么轻松的人来说，也可能觉得迁居之后的生活更好过。",
+            "en": "On the other hand, for someone whose life in their home country was not especially easy, life after moving may feel easier."
+          },
+          "grammar_ids": [
+            "nitotte",
+            "darou"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "土地",
+              "reading": "とち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らし"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "それ"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "環境",
+              "reading": "かんきょう",
+              "vocabulary_ids": [
+                "kankyou"
+              ]
+            },
+            {
+              "text": "によって"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "日々",
+              "reading": "ひび"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "方",
+              "reading": "かた"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きく"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使生活在同一片土地上，此前的环境不同，日常的感受也会有很大差别。",
+            "en": "Even when people live in the same place, the way everyday life feels can differ greatly depending on the environment they came from."
+          },
+          "grammar_ids": [
+            "niyotte"
+          ]
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "どちら"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "正",
+              "reading": "ただ"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "決",
+              "reading": "き"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "没有必要判定哪一种感受才是正确的。",
+            "en": "There is no need to decide which feeling is the correct one."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "ただ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "実感",
+              "reading": "じっかん",
+              "vocabulary_ids": [
+                "jikkan"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ほか"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "経験",
+              "reading": "けいけん",
+              "vocabulary_ids": [
+                "keiken"
+              ]
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "尺度",
+              "reading": "しゃくど",
+              "vocabulary_ids": [
+                "shakudo"
+              ]
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "測",
+              "reading": "はか"
+            },
+            {
+              "text": "ら"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "只是，我想尽量不用和别人的经历相同的尺度，去衡量自己的真实感受。",
+            "en": "Still, I want to avoid measuring my own lived feeling by the same yardstick as someone else’s experience."
+          },
+          "grammar_ids": [
+            "you-ni-suru"
+          ]
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "違",
+              "reading": "ちが"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "丁寧",
+              "reading": "ていねい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おき"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天，我想仔细看看这种差异。",
+            "en": "Today, I want to look carefully at that difference."
+          },
+          "grammar_ids": [
+            "te-oku"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "今天是12月30日。把今天凌晨关于移居另一个国家生活的思考写进日记。一个人在母国拥有的优势，并不能原样全部带到另一个国家。对于原本就拥有许多社会资源的人来说，跨越国境生活，也许意味着失去此前的许多优势和便利。比如，越是在大城市出生和长大的人，越可能觉得迁居之后失去的东西更多。另一方面，对于在母国生活得并不那么轻松的人来说，也可能觉得迁居之后的生活更好过。即使生活在同一片土地上，此前的环境不同，日常的感受也会有很大差别。没有必要判定哪一种感受才是正确的。只是，我想尽量不用和别人的经历相同的尺度，去衡量自己的真实感受。今天，我想仔细看看这种差异。",
+    "en": "Today is December 30. I will write down in my diary what I thought, in the early hours, about moving to another country to live. The advantages a person has in their home country cannot all be carried over, just as they are, to another country. For someone who already has many social resources, living across a border may mean losing a number of the advantages and conveniences they had until then. For example, the more someone was born and raised in a large city, the more they may feel they have lost after moving. On the other hand, for someone whose life in their home country was not especially easy, life after moving may feel easier. Even when people live in the same place, the way everyday life feels can differ greatly depending on the environment they came from. There is no need to decide which feeling is the correct one. Still, I want to avoid measuring my own lived feeling by the same yardstick as someone else’s experience. Today, I want to look carefully at that difference."
+  },
+  "vocabulary": [
+    {
+      "id": "nikki",
+      "expression": "日記",
+      "reading": "にっき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "日记",
+        "en": "diary"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おく"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把今天的想法写进日记。",
+            "en": "I write down today’s thoughts in my diary."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mimei",
+      "expression": "未明",
+      "reading": "みめい",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "凌晨，天还没亮的时候",
+        "en": "the early hours before dawn"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "未明",
+              "reading": "みめい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "目",
+              "reading": "め"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "覚",
+              "reading": "さ"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えごと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "凌晨醒来，想了些事情。",
+            "en": "I woke in the early hours and thought about something."
+          }
+        }
+      ]
+    },
+    {
+      "id": "riten",
+      "expression": "利点",
+      "reading": "りてん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "优点，优势",
+        "en": "advantage, merit"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "利点",
+              "reading": "りてん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "場所",
+              "reading": "ばしょ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "移",
+              "reading": "うつ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "失",
+              "reading": "うしな"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "もの"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "やすい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "从优势较多的地方迁走时，失去的东西也容易显现出来。",
+            "en": "When you move away from a place with many advantages, what you lose is also easy to see."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bokoku",
+      "expression": "母国",
+      "reading": "ぼこく",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "祖国，母国",
+        "en": "home country, mother country"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "母国",
+              "reading": "ぼこく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "離",
+              "reading": "はな"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "別",
+              "reading": "べつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "国",
+              "reading": "くに"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "暮",
+              "reading": "く"
+            },
+            {
+              "text": "らし"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "离开母国，在另一个国家生活。",
+            "en": "I live in another country, away from my home country."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shigen",
+      "expression": "資源",
+      "reading": "しげん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "资源",
+        "en": "resources"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "社会",
+              "reading": "しゃかい"
+            },
+            {
+              "text": "的",
+              "reading": "てき"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "資源",
+              "reading": "しげん"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "つながり"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "含",
+              "reading": "ふく"
+            },
+            {
+              "text": "ま"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "社会资源也包括与人的联系。",
+            "en": "Social resources also include connections with other people."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kokkyou",
+      "expression": "国境",
+      "reading": "こっきょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "国境，国界",
+        "en": "national border"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "国境",
+              "reading": "こっきょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "越",
+              "reading": "こ"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "習慣",
+              "reading": "しゅうかん"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "越过国境，语言和习惯也会改变。",
+            "en": "When you cross a national border, language and customs change as well."
+          }
+        }
+      ]
+    },
+    {
+      "id": "benri",
+      "expression": "便利",
+      "reading": "べんり",
+      "part_of_speech": [
+        "名詞",
+        "形容動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "方便，便利",
+        "en": "convenience, convenient"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "便利",
+              "reading": "べんり"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "制度",
+              "reading": "せいど"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "別",
+              "reading": "べつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "国",
+              "reading": "くに"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "方便的制度，到了另一个国家有时却用不上。",
+            "en": "A convenient system sometimes cannot be used in another country."
+          }
+        }
+      ]
+    },
+    {
+      "id": "toshi",
+      "expression": "都市",
+      "reading": "とし",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "都市，城市",
+        "en": "city"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "大",
+              "reading": "おお"
+            },
+            {
+              "text": "きな"
+            },
+            {
+              "text": "都市",
+              "reading": "とし"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "選択肢",
+              "reading": "せんたくし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "大城市里，工作的选择更多。",
+            "en": "Large cities have many choices of work."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kankyou",
+      "expression": "環境",
+      "reading": "かんきょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "环境",
+        "en": "environment, surroundings"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "それ"
+            },
+            {
+              "text": "まで"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "環境",
+              "reading": "かんきょう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "今",
+              "reading": "いま"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "方",
+              "reading": "かた"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "影響",
+              "reading": "えいきょう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "此前的环境会影响现在的感受方式。",
+            "en": "The environment one came from affects how things feel now."
+          }
+        }
+      ]
+    },
+    {
+      "id": "jikkan",
+      "expression": "実感",
+      "reading": "じっかん",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "真实感受，切身感受",
+        "en": "lived feeling, real sense"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "実感",
+              "reading": "じっかん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "急着把自己的真实感受说成语言。",
+            "en": "I hurry to put my own lived feeling into words."
+          }
+        }
+      ]
+    },
+    {
+      "id": "keiken",
+      "expression": "経験",
+      "reading": "けいけん",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "经验，经历",
+        "en": "experience"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "経験",
+              "reading": "けいけん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "違",
+              "reading": "ちが"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "丁寧",
+              "reading": "ていねい"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "仔细听经历不同的人讲述。",
+            "en": "I listen carefully to someone whose experience is different."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shakudo",
+      "expression": "尺度",
+      "reading": "しゃくど",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "尺度，衡量标准",
+        "en": "yardstick, measure"
+      },
+      "jlpt": "N1",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "尺度",
+              "reading": "しゃくど"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "比",
+              "reading": "くら"
+            },
+            {
+              "text": "べる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "違",
+              "reading": "ちが"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "なく"
+            },
+            {
+              "text": "なる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "用同一个尺度比较，差异就会看不见。",
+            "en": "If you compare things by the same yardstick, the differences can disappear from view."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-oku",
+      "pattern": "〜ておく",
+      "explanation": {
+        "zh-Hans": "表示为以后做准备而事先做某事，或把某种状态保持下去。",
+        "en": "Doing something in advance for later, or leaving a state as it is."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おく。",
+        "en": "Verb te-form + おく."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "日記",
+              "reading": "にっき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おく"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "先把日记写下来。",
+            "en": "I write the diary down in advance."
+          }
+        }
+      ]
+    },
+    {
+      "id": "wake-dewa-nai",
+      "pattern": "〜わけではない",
+      "explanation": {
+        "zh-Hans": "表示并非完全如此，对某种判断做部分否定。",
+        "en": "Indicates that something is not entirely the case; a partial negation."
+      },
+      "formation": {
+        "zh-Hans": "动词・形容词普通形＋わけではない。名词＋というわけではない。",
+        "en": "Plain form of a verb or adjective + わけではない. Noun + というわけではない."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "全部",
+              "reading": "ぜんぶ"
+            },
+            {
+              "text": "持",
+              "reading": "も"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いける"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "并不是全部都能带走。",
+            "en": "It is not the case that everything can be carried over."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nitotte",
+      "pattern": "〜にとって",
+      "explanation": {
+        "zh-Hans": "表示从某人的立场或角度来看。",
+        "en": "Marks the person or standpoint from whose perspective something is judged."
+      },
+      "formation": {
+        "zh-Hans": "名词＋にとって。",
+        "en": "Noun + にとって."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "初",
+              "reading": "はじ"
+            },
+            {
+              "text": "めて"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "にとって"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "説明",
+              "reading": "せつめい"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "必要",
+              "reading": "ひつよう"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "对于第一次接触的人来说，需要说明。",
+            "en": "For someone doing it for the first time, an explanation is necessary."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kamoshirenai",
+      "pattern": "〜かもしれない",
+      "explanation": {
+        "zh-Hans": "表示推测，意为“也许、可能”。",
+        "en": "Expresses a possibility: “might” or “may”."
+      },
+      "formation": {
+        "zh-Hans": "动词・形容词普通形＋かもしれない。名词・形容动词词干＋かもしれない。",
+        "en": "Plain form + かもしれない. Noun or na-adjective stem + かもしれない."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "準備",
+              "reading": "じゅんび"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "也许会忘记准备。",
+            "en": "I might forget the preparations."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hodo",
+      "pattern": "〜ほど",
+      "explanation": {
+        "zh-Hans": "表示程度。前后呼应时，表示程度越高，后面的情况越明显。",
+        "en": "Indicates degree. When used correlatively, a higher degree makes the following situation more pronounced."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形・い形容词＋ほど。名词＋ほど。",
+        "en": "Plain verb or i-adjective + ほど. Noun + ほど."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "努力",
+              "reading": "どりょく"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "ほど"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "結果",
+              "reading": "けっか"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "やすい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "越是努力过的人，越容易出成果。",
+            "en": "The more someone has made an effort, the more easily results tend to appear."
+          }
+        }
+      ]
+    },
+    {
+      "id": "darou",
+      "pattern": "〜だろう",
+      "explanation": {
+        "zh-Hans": "表示推测，语气比「でしょう」更随意。",
+        "en": "Expresses conjecture, in a less formal tone than でしょう."
+      },
+      "formation": {
+        "zh-Hans": "动词・形容词普通形＋だろう。名词・形容动词词干＋だろう。",
+        "en": "Plain form + だろう. Noun or na-adjective stem + だろう."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "晴",
+              "reading": "は"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "だろ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "明天大概会放晴吧。",
+            "en": "It will probably clear up tomorrow."
+          }
+        }
+      ]
+    },
+    {
+      "id": "niyotte",
+      "pattern": "〜によって",
+      "explanation": {
+        "zh-Hans": "表示依据、原因或因情况不同而变化。",
+        "en": "Indicates a basis, a cause, or variation depending on circumstances."
+      },
+      "formation": {
+        "zh-Hans": "名词＋によって。",
+        "en": "Noun + によって."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "季節",
+              "reading": "きせつ"
+            },
+            {
+              "text": "によって"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "景色",
+              "reading": "けしき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "景色因季节而不同。",
+            "en": "The scenery changes depending on the season."
+          }
+        }
+      ]
+    },
+    {
+      "id": "you-ni-suru",
+      "pattern": "〜ようにする",
+      "explanation": {
+        "zh-Hans": "表示为了达到某种状态而努力或留意去做。",
+        "en": "Trying or taking care to bring about a certain state."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形・ない形＋ようにする。",
+        "en": "Dictionary form or nai-form of a verb + ようにする."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "たい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我想尽量不要忘记。",
+            "en": "I want to make sure I do not forget."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "基于作者2026年12月30日（Asia/Tokyo）发布的公开原创推文改写的当日日记；省略了对话对象和具体城市等可识别细节。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-30",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}

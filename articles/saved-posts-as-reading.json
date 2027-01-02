@@ -1,0 +1,2405 @@
+{
+  "schema_version": "1.0.0",
+  "id": "saved-posts-as-reading",
+  "date": "2026-12-27",
+  "category": "diary",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "保存",
+        "reading": "ほぞん",
+        "vocabulary_ids": [
+          "hozon"
+        ]
+      },
+      {
+        "text": "し"
+      },
+      {
+        "text": "て"
+      },
+      {
+        "text": "おい"
+      },
+      {
+        "text": "た"
+      },
+      {
+        "text": "投稿",
+        "reading": "とうこう",
+        "vocabulary_ids": [
+          "toukou"
+        ]
+      },
+      {
+        "text": "を"
+      },
+      {
+        "text": "、"
+      },
+      {
+        "text": "読",
+        "reading": "よ",
+        "vocabulary_ids": [
+          "yomimono"
+        ]
+      },
+      {
+        "text": "み"
+      },
+      {
+        "text": "物",
+        "reading": "もの",
+        "vocabulary_ids": [
+          "yomimono"
+        ]
+      },
+      {
+        "text": "に"
+      },
+      {
+        "text": "する"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "把保存的帖子变成读物",
+      "en": "Turning saved posts into reading material"
+    }
+  },
+  "summary": {
+    "ja": "十二月二十七日に、以前の十二月二十五日のことを思い出した。保存しておいた技術の投稿を解説の文章にし、小さな読み物の機器へ届くのを待つ流れについて書いた。",
+    "zh-Hans": "12月27日，想起了以前12月25日的事。写下把保存的技术帖子做成讲解文章，并等待它送到小型阅读设备上的流程。",
+    "en": "On December 27, I recalled December 25. I wrote about the flow of turning saved technical posts into explanatory pieces and waiting for them to reach a small reading device."
+  },
+  "level": "N3",
+  "topics": [
+    "回忆",
+    "ブックマーク",
+    "読書",
+    "日常"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "二十七日",
+              "reading": "にじゅうしちにち"
+            },
+            {
+              "text": "。"
+            },
+            {
+              "text": "以前",
+              "reading": "いぜん",
+              "vocabulary_ids": [
+                "izen"
+              ]
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "十二月",
+              "reading": "じゅうにがつ"
+            },
+            {
+              "text": "二十五日",
+              "reading": "にじゅうごにち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ここ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "残",
+              "reading": "のこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おく"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天是12月27日。我想起以前在12月25日写下的事，把它记在这里。",
+            "en": "Today is December 27. I recall something I wrote earlier, on December 25, and leave it here."
+          },
+          "grammar_ids": [
+            "te-oku"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "日",
+              "reading": "ひ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "道具",
+              "reading": "どうぐ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "取",
+              "reading": "と",
+              "vocabulary_ids": [
+                "torie"
+              ]
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "柄",
+              "reading": "え",
+              "vocabulary_ids": [
+                "torie"
+              ]
+            },
+            {
+              "text": "について"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那一天，我在想某个工具的长处。",
+            "en": "That day, I was thinking about the strong point of a certain tool."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "ほか"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "点",
+              "reading": "てん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "物足",
+              "reading": "ものた",
+              "vocabulary_ids": [
+                "monotarinai"
+              ]
+            },
+            {
+              "text": "りなく"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "投稿",
+              "reading": "とうこう",
+              "vocabulary_ids": [
+                "toukou"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "集",
+              "reading": "あつ"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "流",
+              "reading": "なが",
+              "vocabulary_ids": [
+                "nagare"
+              ]
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "生活",
+              "reading": "せいかつ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "感",
+              "reading": "かん"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使在其他方面有所不足，我也觉得，唯独把帖子收集起来阅读的这套流程，很适合我的生活。",
+            "en": "Even if it was lacking in other respects, I felt that the flow of gathering posts and reading them, at least, suited my life."
+          },
+          "grammar_ids": [
+            "noda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "保存",
+              "reading": "ほぞん",
+              "vocabulary_ids": [
+                "hozon"
+              ]
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おい"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "投稿",
+              "reading": "とうこう",
+              "vocabulary_ids": [
+                "toukou"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "中",
+              "reading": "なか"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "技術",
+              "reading": "ぎじゅつ",
+              "vocabulary_ids": [
+                "gijutsu"
+              ]
+            },
+            {
+              "text": "について"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "もの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "一",
+              "reading": "ひと"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "選",
+              "reading": "えら"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "もらう"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "每天，我让它从保存下来的帖子中，选出一篇关于技术的内容。",
+            "en": "Every day, I have it choose one post about technology from the posts I have saved."
+          },
+          "grammar_ids": [
+            "te-morau"
+          ]
+        },
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "それ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "あと"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "返",
+              "reading": "かえ"
+            },
+            {
+              "text": "せる"
+            },
+            {
+              "text": "解説",
+              "reading": "かいせつ",
+              "vocabulary_ids": [
+                "kaisetsu"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "文章",
+              "reading": "ぶんしょう",
+              "vocabulary_ids": [
+                "bunshou"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "もらい"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "記録",
+              "reading": "きろく"
+            },
+            {
+              "text": "用",
+              "reading": "よう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "場所",
+              "reading": "ばしょ"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "送",
+              "reading": "おく"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "もらう"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我让它把那篇内容写成之后可以重读的讲解文章，并发送到我用来记录的地方。",
+            "en": "I have it turn that into an explanatory piece I can reread later, and send it to the place where I keep my records."
+          },
+          "grammar_ids": [
+            "te-morau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "sentences": [
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "読",
+              "reading": "よ",
+              "vocabulary_ids": [
+                "yomimono"
+              ]
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "物",
+              "reading": "もの",
+              "vocabulary_ids": [
+                "yomimono"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "機器",
+              "reading": "きき",
+              "vocabulary_ids": [
+                "kiki"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "いつも"
+            },
+            {
+              "text": "つながっ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那台小小的阅读设备，并不是一直联网的。",
+            "en": "The small reading device is not always connected."
+          },
+          "grammar_ids": [
+            "wake-dewa-nai"
+          ]
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "だから"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "機器",
+              "reading": "きき",
+              "vocabulary_ids": [
+                "kiki"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ネット",
+              "vocabulary_ids": [
+                "netto"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "つながっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "とき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "文章",
+              "reading": "ぶんしょう",
+              "vocabulary_ids": [
+                "bunshou"
+              ]
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "手元",
+              "reading": "てもと",
+              "vocabulary_ids": [
+                "temoto"
+              ]
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "待",
+              "reading": "ま"
+            },
+            {
+              "text": "つ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "所以，我等着设备联网时，那篇文章送到手边。",
+            "en": "So I wait for that piece to reach me when the device connects to the network."
+          },
+          "grammar_ids": [
+            "toki-ni"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "sentences": [
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "画面",
+              "reading": "がめん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "あと"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "落",
+              "reading": "お",
+              "vocabulary_ids": [
+                "ochitsuku"
+              ]
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "着",
+              "reading": "つ",
+              "vocabulary_ids": [
+                "ochitsuku"
+              ]
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "める"
+            },
+            {
+              "text": "形",
+              "reading": "かたち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おく"
+            },
+            {
+              "text": "ほう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "合",
+              "reading": "あ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "比起在屏幕前匆匆阅读，把它整理成之后可以静下心来读的形式，更适合我。",
+            "en": "Rather than reading in a hurry in front of a screen, putting it into a form I can read calmly later suits me better."
+          },
+          "grammar_ids": [
+            "yori-hou-ga",
+            "te-oku"
+          ]
+        },
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "保存",
+              "reading": "ほぞん",
+              "vocabulary_ids": [
+                "hozon"
+              ]
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "埋",
+              "reading": "うず",
+              "vocabulary_ids": [
+                "umoreru"
+              ]
+            },
+            {
+              "text": "もれ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "しまう"
+            },
+            {
+              "text": "投稿",
+              "reading": "とうこう",
+              "vocabulary_ids": [
+                "toukou"
+              ]
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "こうして"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "度",
+              "reading": "ど"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "やすい"
+            },
+            {
+              "text": "解説",
+              "reading": "かいせつ",
+              "vocabulary_ids": [
+                "kaisetsu"
+              ]
+            },
+            {
+              "text": "として"
+            },
+            {
+              "text": "戻",
+              "reading": "もど"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "くる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "那些如果只是保存起来就会被埋没的帖子，也会这样再次以易读的讲解形式回到我这里。",
+            "en": "Posts that would be buried if they were only saved also come back to me this way, once, as easy-to-read explanations."
+          },
+          "grammar_ids": [
+            "dake-dewa"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "今天是12月27日。我想起以前在12月25日写下的事，把它记在这里。\n\n那一天，我在想某个工具的长处。即使在其他方面有所不足，我也觉得，唯独把帖子收集起来阅读的这套流程，很适合我的生活。\n\n每天，我让它从保存下来的帖子中，选出一篇关于技术的内容。我让它把那篇内容写成之后可以重读的讲解文章，并发送到我用来记录的地方。\n\n那台小小的阅读设备，并不是一直联网的。所以，我等着设备联网时，那篇文章送到手边。\n\n比起在屏幕前匆匆阅读，把它整理成之后可以静下心来读的形式，更适合我。那些如果只是保存起来就会被埋没的帖子，也会这样再次以易读的讲解形式回到我这里。",
+    "en": "Today is December 27. I recall something I wrote earlier, on December 25, and leave it here.\n\nThat day, I was thinking about the strong point of a certain tool. Even if it was lacking in other respects, I felt that the flow of gathering posts and reading them, at least, suited my life.\n\nEvery day, I have it choose one post about technology from the posts I have saved. I have it turn that into an explanatory piece I can reread later, and send it to the place where I keep my records.\n\nThe small reading device is not always connected. So I wait for that piece to reach me when the device connects to the network.\n\nRather than reading in a hurry in front of a screen, putting it into a form I can read calmly later suits me better. Posts that would be buried if they were only saved also come back to me this way, once, as easy-to-read explanations."
+  },
+  "vocabulary": [
+    {
+      "id": "hozon",
+      "expression": "保存",
+      "reading": "ほぞん",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "保存",
+        "en": "saving; keeping"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "保存",
+              "reading": "ほぞん"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おい"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "資料",
+              "reading": "しりょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "返",
+              "reading": "かえ"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "重读保存下来的资料。",
+            "en": "I reread the materials I saved."
+          }
+        }
+      ]
+    },
+    {
+      "id": "toukou",
+      "expression": "投稿",
+      "reading": "とうこう",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "投稿；帖子",
+        "en": "a post; posting"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "投稿",
+              "reading": "とうこう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "技術",
+              "reading": "ぎじゅつ"
+            },
+            {
+              "text": "について"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这篇帖子写的是技术。",
+            "en": "This post is about technology."
+          }
+        }
+      ]
+    },
+    {
+      "id": "yomimono",
+      "expression": "読み物",
+      "reading": "よみもの",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "读物；阅读材料",
+        "en": "reading material"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "読",
+              "reading": "よ"
+            },
+            {
+              "text": "む"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在电车上读短篇读物。",
+            "en": "I read a short piece on the train."
+          }
+        }
+      ]
+    },
+    {
+      "id": "izen",
+      "expression": "以前",
+      "reading": "いぜん",
+      "part_of_speech": [
+        "名詞",
+        "副詞"
+      ],
+      "meanings": {
+        "zh-Hans": "以前",
+        "en": "before; earlier"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "以前",
+              "reading": "いぜん"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じ"
+            },
+            {
+              "text": "道",
+              "reading": "みち"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "以前走过同一条路。",
+            "en": "I have walked the same road before."
+          }
+        }
+      ]
+    },
+    {
+      "id": "torie",
+      "expression": "取り柄",
+      "reading": "とりえ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "长处；可取之处",
+        "en": "a merit; a redeeming point"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "せる"
+            },
+            {
+              "text": "取",
+              "reading": "と"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "柄",
+              "reading": "え"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他有能让人平静下来的长处。",
+            "en": "He has the merit of being able to calm people."
+          }
+        }
+      ]
+    },
+    {
+      "id": "monotarinai",
+      "expression": "物足りない",
+      "reading": "ものたりない",
+      "part_of_speech": [
+        "形容詞"
+      ],
+      "meanings": {
+        "zh-Hans": "不够；有所欠缺",
+        "en": "unsatisfying; not quite enough"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "この"
+            },
+            {
+              "text": "説明",
+              "reading": "せつめい"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "物足",
+              "reading": "ものた"
+            },
+            {
+              "text": "りない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这个说明有点不够。",
+            "en": "This explanation is a little unsatisfying."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nagare",
+      "expression": "流れ",
+      "reading": "ながれ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "流程；流向",
+        "en": "flow; sequence"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "作業",
+              "reading": "さぎょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "流",
+              "reading": "なが"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "确认工作流程。",
+            "en": "I check the flow of the work."
+          }
+        }
+      ]
+    },
+    {
+      "id": "gijutsu",
+      "expression": "技術",
+      "reading": "ぎじゅつ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "技术",
+        "en": "technology; technique"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "技術",
+              "reading": "ぎじゅつ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "好",
+              "reading": "す"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我喜欢听技术方面的话题。",
+            "en": "I like listening to talk about technology."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kaisetsu",
+      "expression": "解説",
+      "reading": "かいせつ",
+      "part_of_speech": [
+        "名詞",
+        "サ変動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "解说；讲解",
+        "en": "explanation; commentary"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "先生",
+              "reading": "せんせい"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "解説",
+              "reading": "かいせつ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "かり"
+            },
+            {
+              "text": "やすい"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "老师的讲解很容易懂。",
+            "en": "The teacher's explanation is easy to understand."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bunshou",
+      "expression": "文章",
+      "reading": "ぶんしょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "文章",
+        "en": "a piece of writing; text"
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "文章",
+              "reading": "ぶんしょう"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "每天写短文章。",
+            "en": "I write a short text every day."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kiki",
+      "expression": "機器",
+      "reading": "きき",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "机器；设备",
+        "en": "device; equipment"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "機器",
+              "reading": "きき"
+            },
+            {
+              "text": "でも"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "える"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "旧设备也能使用。",
+            "en": "Even an old device can be used."
+          }
+        }
+      ]
+    },
+    {
+      "id": "netto",
+      "expression": "ネット",
+      "reading": "ネット",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "网络；互联网",
+        "en": "the internet; the net"
+      },
+      "loanword": {
+        "japanese_reading": "ネット",
+        "origin_status": "known",
+        "source_language": "en",
+        "source_word": "net",
+        "explanation": {
+          "zh-Hans": "来自英语 net，是 internet 的略称，指互联网。",
+          "en": "From English “net,” a short form of “internet.”"
+        }
+      },
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "ネット"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "つながる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "通知",
+              "reading": "つうち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一连上网，通知就到了。",
+            "en": "When it connects to the net, a notification arrives."
+          }
+        }
+      ]
+    },
+    {
+      "id": "temoto",
+      "expression": "手元",
+      "reading": "てもと",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "手头；身边",
+        "en": "at hand; close by"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "手元",
+              "reading": "てもと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "開",
+              "reading": "ひら"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "打开手边的书。",
+            "en": "I open the book at hand."
+          }
+        }
+      ]
+    },
+    {
+      "id": "umoreru",
+      "expression": "埋もれる",
+      "reading": "うずもれる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "被埋没；被淹没",
+        "en": "to be buried; to be lost among other things"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "古",
+              "reading": "ふる"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "引",
+              "reading": "ひ"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "奥",
+              "reading": "おく"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "埋",
+              "reading": "うず"
+            },
+            {
+              "text": "もれ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "旧信埋在抽屉深处。",
+            "en": "An old letter was buried at the back of the drawer."
+          }
+        }
+      ]
+    },
+    {
+      "id": "ochitsuku",
+      "expression": "落ち着く",
+      "reading": "おちつく",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "平静下来；沉下心",
+        "en": "to calm down; to settle"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "お"
+            },
+            {
+              "text": "茶",
+              "reading": "ちゃ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "飲",
+              "reading": "の"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "喝杯茶，让自己静下来。",
+            "en": "I drink tea and calm down."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-oku",
+      "pattern": "〜ておく",
+      "explanation": {
+        "zh-Hans": "表示为以后做准备而事先做某事，或把某种状态保持下去。",
+        "en": "Doing something in advance for later, or leaving something in a certain state."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋おく。",
+        "en": "Verb te-form + おく."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "うち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "日記",
+              "reading": "にっき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "おく"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "趁还没忘记，先把日记写下来。",
+            "en": "I write the diary down before I forget."
+          }
+        }
+      ]
+    },
+    {
+      "id": "noda",
+      "pattern": "〜のだ",
+      "explanation": {
+        "zh-Hans": "用于说明原因、背景或强调说话人的判断。书面语中常用「のだ」。",
+        "en": "Used to explain a reason or background, or to emphasize the speaker's judgment. のだ is common in writing."
+      },
+      "formation": {
+        "zh-Hans": "动词・い形容词普通形＋のだ；名词・な形容词＋なのだ。",
+        "en": "Plain form of a verb or i-adjective + のだ; noun or na-adjective + なのだ."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "休",
+              "reading": "やす"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天是休息日（说明情况）。",
+            "en": "Today is a day off."
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-morau",
+      "pattern": "〜てもらう",
+      "explanation": {
+        "zh-Hans": "表示请别人为自己做某事，或得到别人的帮助。",
+        "en": "Having someone do something for you, or receiving someone's help."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋もらう。",
+        "en": "Verb te-form + もらう."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "友達",
+              "reading": "ともだち"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "写真",
+              "reading": "しゃしん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "送",
+              "reading": "おく"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "もらう"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "请朋友把照片发给我。",
+            "en": "I have a friend send me a photo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "wake-dewa-nai",
+      "pattern": "〜わけではない",
+      "explanation": {
+        "zh-Hans": "表示并非完全如此，带有部分否定的语气。",
+        "en": "It is not necessarily the case; a partial negation."
+      },
+      "formation": {
+        "zh-Hans": "动词・形容词普通形＋わけではない；名词＋というわけではない。",
+        "en": "Plain form + わけではない."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "毎日",
+              "reading": "まいにち"
+            },
+            {
+              "text": "運動",
+              "reading": "うんどう"
+            },
+            {
+              "text": "する"
+            },
+            {
+              "text": "わけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "并不是每天都运动。",
+            "en": "It is not that I exercise every day."
+          }
+        }
+      ]
+    },
+    {
+      "id": "toki-ni",
+      "pattern": "〜ときに",
+      "explanation": {
+        "zh-Hans": "表示某事发生的时间或场合。",
+        "en": "Indicates the time or occasion when something happens."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形／名词＋の／な形容词＋な＋ときに。",
+        "en": "Plain form, noun + の, or na-adjective + な, followed by ときに."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "とき"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "手",
+              "reading": "て"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "洗",
+              "reading": "あら"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "回到家的时候洗手。",
+            "en": "I wash my hands when I get home."
+          }
+        }
+      ]
+    },
+    {
+      "id": "yori-hou-ga",
+      "pattern": "〜より〜ほうが",
+      "explanation": {
+        "zh-Hans": "用于比较，表示后者比前者更……。",
+        "en": "Used for comparison: the latter is more ... than the former."
+      },
+      "formation": {
+        "zh-Hans": "名词／动词普通形＋より、名词／动词普通形＋ほうが。",
+        "en": "Noun or plain verb + より, then noun or plain verb + ほうが."
+      },
+      "jlpt": "N4",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "より"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "ほう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "好",
+              "reading": "す"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "比起坐电车去，我更喜欢走路。",
+            "en": "I prefer walking to going by train."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dake-dewa",
+      "pattern": "〜だけでは",
+      "explanation": {
+        "zh-Hans": "表示仅凭这一点还不够，后面常接否定或不足的结果。",
+        "en": "Only doing that is not enough; often followed by a negative or insufficient result."
+      },
+      "formation": {
+        "zh-Hans": "动词普通形／名词＋だけでは。",
+        "en": "Plain verb or noun + だけでは."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "覚",
+              "reading": "おぼ"
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "られ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "只看一遍是记不住的。",
+            "en": "Just looking at it once is not enough to remember it."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "基于作者2026年12月25日（Asia/Tokyo）发布的公开原创推文改写的回忆短文；省略了产品名称、链接和设备细节。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-27",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}

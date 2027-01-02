@@ -1,0 +1,1280 @@
+{
+  "schema_version": "1.0.0",
+  "id": "anything-is-fine-tonight",
+  "date": "2026-12-24",
+  "category": "story",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "「"
+      },
+      {
+        "text": "何",
+        "reading": "なん"
+      },
+      {
+        "text": "でもいいよ」と"
+      },
+      {
+        "text": "言",
+        "reading": "い"
+      },
+      {
+        "text": "える"
+      },
+      {
+        "text": "夜",
+        "reading": "よる"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "能说出“什么都可以”的夜晚",
+      "en": "The Night I Learned to Say “Anything Is Fine”"
+    }
+  },
+  "summary": {
+    "ja": "夕食の店選びで「何でもいいよ」と言った主人公が、任せる言葉に自分の希望を添える大切さに気づく短い物語。",
+    "zh-Hans": "主人公在选晚饭店时说了“什么都可以”，由此领悟到在把决定交给别人时，也要添上自己的希望。",
+    "en": "A short story about saying “anything is fine” when choosing a restaurant, and learning to add your own preference when leaving a decision to someone else."
+  },
+  "level": "N3",
+  "topics": [
+    "日常",
+    "会話",
+    "食事",
+    "仕事"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "仕事",
+              "reading": "しごと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "後",
+              "reading": "あと"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "同僚",
+              "reading": "どうりょう",
+              "vocabulary_ids": [
+                "douryou"
+              ]
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "駅前",
+              "reading": "えきまえ"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "夕食",
+              "reading": "ゆうしょく"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "探",
+              "reading": "さが"
+            },
+            {
+              "text": "していた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "下班后，我和同事在车站前寻找吃晚饭的店。",
+            "en": "After work, I was looking for a place to have dinner with a colleague in front of the station."
+          }
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "和食",
+              "reading": "わしょく"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "中華",
+              "reading": "ちゅうか"
+            },
+            {
+              "text": "、どっちがいい？」と"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "かれて、"
+            },
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "はいつものように"
+            },
+            {
+              "text": "答",
+              "reading": "こた"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他问我“日式和中式，你想吃哪个？”，我像往常一样回答。",
+            "en": "Asked whether I preferred Japanese or Chinese food, I answered as I always did."
+          }
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "何",
+              "reading": "なん",
+              "vocabulary_ids": [
+                "nandemo-ii"
+              ]
+            },
+            {
+              "text": "でもいいよ。"
+            },
+            {
+              "text": "君",
+              "reading": "きみ"
+            },
+            {
+              "text": "のおすすめに"
+            },
+            {
+              "text": "任",
+              "reading": "まか",
+              "vocabulary_ids": [
+                "makaseru"
+              ]
+            },
+            {
+              "text": "せるよ」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“什么都可以哦。交给你推荐的就好。”",
+            "en": "“Anything is fine. I'll leave it to your recommendation.”"
+          },
+          "grammar_ids": [
+            "nandemo-ii",
+            "ni-makaseru"
+          ]
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "すると"
+            },
+            {
+              "text": "同僚",
+              "reading": "どうりょう",
+              "vocabulary_ids": [
+                "douryou"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "って、「"
+            },
+            {
+              "text": "本当",
+              "reading": "ほんとう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "でもいいの？」と"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "返",
+              "reading": "かえ"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "同事笑了笑，反问道：“真的什么都可以吗？”",
+            "en": "My colleague smiled a little and asked back, “Is anything really fine?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "私",
+              "reading": "わたし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "相手",
+              "reading": "あいて"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "困",
+              "reading": "こま",
+              "vocabulary_ids": [
+                "komaraseru"
+              ]
+            },
+            {
+              "text": "らせたくなくて、そう"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "ったつもりだった。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我本意是不想让对方为难，才那样说的。",
+            "en": "I had said it because I did not want to put the other person on the spot."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "でも、"
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "でもいいという"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "時々",
+              "reading": "ときどき"
+            },
+            {
+              "text": "「"
+            },
+            {
+              "text": "興味",
+              "reading": "きょうみ",
+              "vocabulary_ids": [
+                "kyoumi"
+              ]
+            },
+            {
+              "text": "がない」とも"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "こえてしまう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "但是，“什么都可以”这句话，有时也会听起来像是“没兴趣”。",
+            "en": "But the words “anything is fine” can sometimes sound like “I'm not interested.”"
+          },
+          "grammar_ids": [
+            "te-shimau"
+          ]
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "そこで、「"
+            },
+            {
+              "text": "辛",
+              "reading": "から",
+              "vocabulary_ids": [
+                "karai"
+              ]
+            },
+            {
+              "text": "いもの"
+            },
+            {
+              "text": "以外",
+              "reading": "いがい",
+              "vocabulary_ids": [
+                "igai"
+              ]
+            },
+            {
+              "text": "なら"
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "でもいいよ。"
+            },
+            {
+              "text": "君",
+              "reading": "きみ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "行",
+              "reading": "い"
+            },
+            {
+              "text": "きたい"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "選",
+              "reading": "えら"
+            },
+            {
+              "text": "んで」と"
+            },
+            {
+              "text": "言",
+              "reading": "い",
+              "vocabulary_ids": [
+                "iinaosu"
+              ]
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "直",
+              "reading": "なお"
+            },
+            {
+              "text": "した。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "于是我改口说：“只要不是辣的，什么都可以。你选一家你想去的店吧。”",
+            "en": "So I rephrased it: “Anything is fine as long as it isn't spicy. Pick a place you want to go to.”"
+          },
+          "grammar_ids": [
+            "igai-nara",
+            "nandemo-ii"
+          ]
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "同僚",
+              "reading": "どうりょう",
+              "vocabulary_ids": [
+                "douryou"
+              ]
+            },
+            {
+              "text": "はうなずいて、"
+            },
+            {
+              "text": "静",
+              "reading": "しず"
+            },
+            {
+              "text": "かな"
+            },
+            {
+              "text": "定食屋",
+              "reading": "ていしょくや",
+              "vocabulary_ids": [
+                "teishokuya"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "提案",
+              "reading": "ていあん"
+            },
+            {
+              "text": "してくれた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "同事点点头，提议去一家安静的定食店。",
+            "en": "My colleague nodded and suggested a quiet set-meal restaurant."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "翌日",
+              "reading": "よくじつ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "会議",
+              "reading": "かいぎ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "昼食",
+              "reading": "ちゅうしょく"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "注文",
+              "reading": "ちゅうもん",
+              "vocabulary_ids": [
+                "chuumon"
+              ]
+            },
+            {
+              "text": "するとき、"
+            },
+            {
+              "text": "上司",
+              "reading": "じょうし",
+              "vocabulary_ids": [
+                "joushi"
+              ]
+            },
+            {
+              "text": "にも"
+            },
+            {
+              "text": "同",
+              "reading": "おな"
+            },
+            {
+              "text": "じことを"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "かれた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "第二天订会议午餐时，上司也问了我同样的问题。",
+            "en": "The next day, when ordering lunch for a meeting, my boss asked me the same thing."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "今度",
+              "reading": "こんど"
+            },
+            {
+              "text": "は「"
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "でもいいですよ」とだけ"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "わず、「お"
+            },
+            {
+              "text": "任",
+              "reading": "まか",
+              "vocabulary_ids": [
+                "makaseru"
+              ]
+            },
+            {
+              "text": "せします。"
+            },
+            {
+              "text": "温",
+              "reading": "あたた"
+            },
+            {
+              "text": "かいものがうれしいです」と"
+            },
+            {
+              "text": "伝",
+              "reading": "つた"
+            },
+            {
+              "text": "えた。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "这次我没有只说“什么都可以”，而是告诉他：“交给您决定就好。如果是热乎的，我会很高兴。”",
+            "en": "This time, instead of only saying “anything is fine,” I said, “I'll leave it to you. Something warm would make me happy.”"
+          },
+          "grammar_ids": [
+            "o-makase-shimasu"
+          ]
+        },
+        {
+          "id": "s11",
+          "segments": [
+            {
+              "text": "任",
+              "reading": "まか",
+              "vocabulary_ids": [
+                "makaseru"
+              ]
+            },
+            {
+              "text": "せることは、"
+            },
+            {
+              "text": "考",
+              "reading": "かんが"
+            },
+            {
+              "text": "えることをやめることではない。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "把决定交给别人，并不等于停止思考。",
+            "en": "Leaving a decision to someone else does not mean stopping thinking."
+          }
+        },
+        {
+          "id": "s12",
+          "segments": [
+            {
+              "text": "相手",
+              "reading": "あいて"
+            },
+            {
+              "text": "への"
+            },
+            {
+              "text": "信頼",
+              "reading": "しんらい",
+              "vocabulary_ids": [
+                "shinrai"
+              ]
+            },
+            {
+              "text": "に、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "希望",
+              "reading": "きぼう",
+              "vocabulary_ids": [
+                "kibou"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "添",
+              "reading": "そ",
+              "vocabulary_ids": [
+                "soeru"
+              ]
+            },
+            {
+              "text": "える。それだけで、"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "はずっと"
+            },
+            {
+              "text": "温",
+              "reading": "あたた"
+            },
+            {
+              "text": "かくなる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在对对方的信任里，稍微添上自己的希望。仅仅这样，话语就会温暖许多。",
+            "en": "Add a little of your own preference to your trust in the other person. With just that, your words become much warmer."
+          },
+          "grammar_ids": [
+            "dake-de"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "下班后，我和同事在车站前寻找吃晚饭的店。他问我“日式和中式，你想吃哪个？”，我像往常一样回答。“什么都可以哦。交给你推荐的就好。”同事笑了笑，反问道：“真的什么都可以吗？”\n我本意是不想让对方为难，才那样说的。但是，“什么都可以”这句话，有时也会听起来像是“没兴趣”。于是我改口说：“只要不是辣的，什么都可以。你选一家你想去的店吧。”同事点点头，提议去一家安静的定食店。\n第二天订会议午餐时，上司也问了我同样的问题。这次我没有只说“什么都可以”，而是告诉他：“交给您决定就好。如果是热乎的，我会很高兴。”把决定交给别人，并不等于停止思考。在对对方的信任里，稍微添上自己的希望。仅仅这样，话语就会温暖许多。",
+    "en": "After work, I was looking for a place to have dinner with a colleague in front of the station. Asked whether I preferred Japanese or Chinese food, I answered as I always did. “Anything is fine. I'll leave it to your recommendation.” My colleague smiled a little and asked back, “Is anything really fine?”\nI had said it because I did not want to put the other person on the spot. But the words “anything is fine” can sometimes sound like “I'm not interested.” So I rephrased it: “Anything is fine as long as it isn't spicy. Pick a place you want to go to.” My colleague nodded and suggested a quiet set-meal restaurant.\nThe next day, when ordering lunch for a meeting, my boss asked me the same thing. This time, instead of only saying “anything is fine,” I said, “I'll leave it to you. Something warm would make me happy.” Leaving a decision to someone else does not mean stopping thinking. Add a little of your own preference to your trust in the other person. With just that, your words become much warmer."
+  },
+  "vocabulary": [
+    {
+      "id": "douryou",
+      "expression": "同僚",
+      "reading": "どうりょう",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "同事",
+        "en": "colleague"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "nandemo-ii",
+      "expression": "何でもいい",
+      "reading": "なんでもいい",
+      "part_of_speech": [
+        "expression"
+      ],
+      "meanings": {
+        "zh-Hans": "什么都可以；无所谓",
+        "en": "anything is fine"
+      },
+      "usage_notes": {
+        "zh-Hans": "对朋友可说「何でもいいよ」，礼貌说法是「何でもいいですよ」；但只说这一句有时显得没兴趣，最好补充理由或喜好。",
+        "en": "Casual: 何でもいいよ. Polite: 何でもいいですよ. On its own it can sound indifferent, so adding a reason or preference helps."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "飲",
+              "reading": "の"
+            },
+            {
+              "text": "み"
+            },
+            {
+              "text": "物",
+              "reading": "もの"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "でもいいですよ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "饮料什么都可以。",
+            "en": "Any drink is fine."
+          }
+        }
+      ]
+    },
+    {
+      "id": "makaseru",
+      "expression": "任せる",
+      "reading": "まかせる",
+      "part_of_speech": [
+        "verb (ichidan, transitive)"
+      ],
+      "meanings": {
+        "zh-Hans": "交给；委托；听凭",
+        "en": "to leave (a decision) to someone; to entrust"
+      },
+      "usage_notes": {
+        "zh-Hans": "「任せるよ」是亲近说法，表示“交给你了”；对上司等用谦逊说法「お任せします」。",
+        "en": "任せるよ is casual, meaning “I'll leave it to you”; お任せします is the humble form for a boss or client."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "君",
+              "reading": "きみ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "任",
+              "reading": "まか"
+            },
+            {
+              "text": "せるよ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "店就交给你选了。",
+            "en": "I'll leave the choice of restaurant to you."
+          }
+        }
+      ]
+    },
+    {
+      "id": "komaraseru",
+      "expression": "困らせる",
+      "reading": "こまらせる",
+      "part_of_speech": [
+        "verb (ichidan, transitive)"
+      ],
+      "meanings": {
+        "zh-Hans": "使为难",
+        "en": "to trouble; to put someone on the spot"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "kyoumi",
+      "expression": "興味",
+      "reading": "きょうみ",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "兴趣",
+        "en": "interest"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "karai",
+      "expression": "辛い",
+      "reading": "からい",
+      "part_of_speech": [
+        "i-adjective"
+      ],
+      "meanings": {
+        "zh-Hans": "辣的",
+        "en": "spicy; hot"
+      },
+      "jlpt": "N5"
+    },
+    {
+      "id": "igai",
+      "expression": "以外",
+      "reading": "いがい",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "以外；除……之外",
+        "en": "other than; except"
+      },
+      "jlpt": "N4"
+    },
+    {
+      "id": "iinaosu",
+      "expression": "言い直す",
+      "reading": "いいなおす",
+      "part_of_speech": [
+        "verb (godan, transitive)"
+      ],
+      "meanings": {
+        "zh-Hans": "改口重说",
+        "en": "to rephrase; to say again differently"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "teishokuya",
+      "expression": "定食屋",
+      "reading": "ていしょくや",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "定食店（供应套餐的餐馆）",
+        "en": "set-meal restaurant"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "chuumon",
+      "expression": "注文",
+      "reading": "ちゅうもん",
+      "part_of_speech": [
+        "noun",
+        "suru-verb"
+      ],
+      "meanings": {
+        "zh-Hans": "点餐；订购",
+        "en": "order (food or goods)"
+      },
+      "jlpt": "N4"
+    },
+    {
+      "id": "joushi",
+      "expression": "上司",
+      "reading": "じょうし",
+      "part_of_speech": [
+        "noun"
+      ],
+      "meanings": {
+        "zh-Hans": "上司",
+        "en": "boss; superior"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "shinrai",
+      "expression": "信頼",
+      "reading": "しんらい",
+      "part_of_speech": [
+        "noun",
+        "suru-verb"
+      ],
+      "meanings": {
+        "zh-Hans": "信任",
+        "en": "trust"
+      },
+      "jlpt": "N2"
+    },
+    {
+      "id": "kibou",
+      "expression": "希望",
+      "reading": "きぼう",
+      "part_of_speech": [
+        "noun",
+        "suru-verb"
+      ],
+      "meanings": {
+        "zh-Hans": "希望；愿望",
+        "en": "hope; wish; preference"
+      },
+      "jlpt": "N3"
+    },
+    {
+      "id": "soeru",
+      "expression": "添える",
+      "reading": "そえる",
+      "part_of_speech": [
+        "verb (ichidan, transitive)"
+      ],
+      "meanings": {
+        "zh-Hans": "添加；附上",
+        "en": "to add; to attach"
+      },
+      "jlpt": "N2"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "nandemo-ii",
+      "pattern": "何でもいい（よ／ですよ）",
+      "explanation": {
+        "zh-Hans": "表示任何选择都可以、无所谓。对朋友用「何でもいいよ」，礼貌场合用「何でもいいですよ」。只说这一句可能显得冷淡，补上喜好更自然。",
+        "en": "Means any option is fine. Casual: 何でもいいよ; polite: 何でもいいですよ. Alone it can sound indifferent, so adding a preference is more natural."
+      },
+      "formation": {
+        "zh-Hans": "何でも＋いい（よ／ですよ）。",
+        "en": "何でも + いい (よ / ですよ)."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "食",
+              "reading": "た"
+            },
+            {
+              "text": "べる？」「"
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "でもいいよ」"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“吃什么？”“什么都可以。”",
+            "en": "“What shall we eat?” “Anything is fine.”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ni-makaseru",
+      "pattern": "〜に任せる",
+      "explanation": {
+        "zh-Hans": "把选择或事情交给对方决定，带有信任对方的语气，如「君に任せるよ」。",
+        "en": "To leave a choice or task to someone, expressing trust, as in 君に任せるよ (I'll leave it to you)."
+      },
+      "formation": {
+        "zh-Hans": "人＋に＋任せる。",
+        "en": "Person + に + 任せる."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "今日",
+              "reading": "きょう"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "店",
+              "reading": "みせ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "君",
+              "reading": "きみ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "任",
+              "reading": "まか"
+            },
+            {
+              "text": "せるよ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今天的店就交给你选了。",
+            "en": "I'll leave today's restaurant choice to you."
+          }
+        }
+      ]
+    },
+    {
+      "id": "igai-nara",
+      "pattern": "〜以外なら",
+      "explanation": {
+        "zh-Hans": "表示“只要不是……就可以”，用来在说“什么都可以”时划出一个例外条件。",
+        "en": "Means “as long as it is not …”, setting one exception when saying anything is fine."
+      },
+      "formation": {
+        "zh-Hans": "名词＋以外なら。",
+        "en": "Noun + 以外なら."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "辛",
+              "reading": "から"
+            },
+            {
+              "text": "いもの"
+            },
+            {
+              "text": "以外",
+              "reading": "いがい"
+            },
+            {
+              "text": "なら、"
+            },
+            {
+              "text": "何",
+              "reading": "なん"
+            },
+            {
+              "text": "でもいいよ。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "只要不是辣的，什么都可以。",
+            "en": "Anything is fine as long as it isn't spicy."
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-shimau",
+      "pattern": "〜てしまう",
+      "explanation": {
+        "zh-Hans": "表示事情不由自主地发生，或带有遗憾语气；文中「聞こえてしまう」指“不免听起来像……”。",
+        "en": "Indicates something happens unintentionally or regrettably; 聞こえてしまう means “it ends up sounding like …”."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋しまう。",
+        "en": "Verb te-form + しまう."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "短",
+              "reading": "みじか"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "返事",
+              "reading": "へんじ"
+            },
+            {
+              "text": "は、"
+            },
+            {
+              "text": "冷",
+              "reading": "つめ"
+            },
+            {
+              "text": "たく"
+            },
+            {
+              "text": "聞",
+              "reading": "き"
+            },
+            {
+              "text": "こえてしまう。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "简短的回复不免听起来很冷淡。",
+            "en": "A short reply can end up sounding cold."
+          }
+        }
+      ]
+    },
+    {
+      "id": "o-makase-shimasu",
+      "pattern": "お任せします",
+      "explanation": {
+        "zh-Hans": "「任せる」的谦逊说法，用于对上司、客户等表示“交给您决定”。",
+        "en": "The humble form of 任せる, used with a boss or client to say “I'll leave it to you.”"
+      },
+      "formation": {
+        "zh-Hans": "お＋动词ます形去ます＋します。",
+        "en": "お + verb stem (masu-form minus ます) + します."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "昼食",
+              "reading": "ちゅうしょく"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "注文",
+              "reading": "ちゅうもん"
+            },
+            {
+              "text": "はお"
+            },
+            {
+              "text": "任",
+              "reading": "まか"
+            },
+            {
+              "text": "せします。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "午餐的订购就交给您了。",
+            "en": "I'll leave the lunch order to you."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dake-de",
+      "pattern": "〜だけで",
+      "explanation": {
+        "zh-Hans": "表示“仅仅这样就……”，强调小小的改变带来的效果。",
+        "en": "Means “just by doing …”, emphasizing the effect of a small change."
+      },
+      "formation": {
+        "zh-Hans": "名词／动词辞书形＋だけで。",
+        "en": "Noun / dictionary-form verb + だけで."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "一言",
+              "reading": "ひとこと"
+            },
+            {
+              "text": "添",
+              "reading": "そ"
+            },
+            {
+              "text": "えるだけで、"
+            },
+            {
+              "text": "印象",
+              "reading": "いんしょう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "変",
+              "reading": "か"
+            },
+            {
+              "text": "わる。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "仅仅多说一句，印象就会改变。",
+            "en": "Just adding one word changes the impression."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "mixed",
+    "notes": "虚構の日常の物語。学習表現をもとに新たに創作した。"
+  }
+}

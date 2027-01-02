@@ -54,7 +54,10 @@
               "reading": "としょかん"
             },
             {
-              "text": "には"
+              "text": "に"
+            },
+            {
+              "text": "は"
             },
             {
               "text": "、"
@@ -88,7 +91,10 @@
               "text": "が"
             },
             {
-              "text": "あった"
+              "text": "あっ"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -119,8 +125,12 @@
               "text": "、"
             },
             {
-              "text": "一年",
-              "reading": "いちねん"
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "年",
+              "reading": "ねん"
             },
             {
               "text": "の"
@@ -140,8 +150,15 @@
               "text": "の"
             },
             {
-              "text": "言い方",
-              "reading": "いいかた"
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "方",
+              "reading": "かた"
             },
             {
               "text": "を"
@@ -154,7 +171,16 @@
               "text": "える"
             },
             {
-              "text": "ことにした"
+              "text": "こと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -203,19 +229,28 @@
               "text": "、"
             },
             {
-              "text": "みっつ"
+              "text": "みっ"
+            },
+            {
+              "text": "つ"
             },
             {
               "text": "、"
             },
             {
-              "text": "よっつ"
+              "text": "よっ"
+            },
+            {
+              "text": "つ"
             },
             {
               "text": "、"
             },
             {
-              "text": "いつつ"
+              "text": "い"
+            },
+            {
+              "text": "つつ"
             },
             {
               "text": "、"
@@ -227,28 +262,40 @@
               "text": "、"
             },
             {
-              "text": "ななつ"
+              "text": "な"
+            },
+            {
+              "text": "なつ"
             },
             {
               "text": "、"
             },
             {
-              "text": "やっつ"
+              "text": "やっ"
+            },
+            {
+              "text": "つ"
             },
             {
               "text": "、"
             },
             {
-              "text": "ここのつ"
+              "text": "ここ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "つ"
             },
             {
               "text": "、"
-            },
-            {
-              "text": "とお"
             },
             {
               "text": "と"
+            },
+            {
+              "text": "おと"
             },
             {
               "text": "順番",
@@ -262,7 +309,10 @@
               "reading": "い"
             },
             {
-              "text": "れた"
+              "text": "れ"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -277,8 +327,14 @@
           "id": "s4",
           "segments": [
             {
-              "text": "友だちは",
-              "reading": "ともだちは"
+              "text": "友",
+              "reading": "とも"
+            },
+            {
+              "text": "だち"
+            },
+            {
+              "text": "は"
             },
             {
               "text": "ひとり"
@@ -293,57 +349,89 @@
               "text": "、"
             },
             {
-              "text": "三人",
-              "reading": "さんにん"
+              "text": "三",
+              "reading": "さん"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
             },
             {
               "text": "、"
             },
             {
-              "text": "四人",
-              "reading": "よにん"
+              "text": "四",
+              "reading": "よん"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
             },
             {
               "text": "、"
             },
             {
-              "text": "五人",
-              "reading": "ごにん"
+              "text": "五",
+              "reading": "ご"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
             },
             {
               "text": "、"
             },
             {
-              "text": "六人",
-              "reading": "ろくにん"
+              "text": "六",
+              "reading": "ろく"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
             },
             {
               "text": "、"
             },
             {
-              "text": "七人",
-              "reading": "しちにん"
+              "text": "七",
+              "reading": "なな"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
             },
             {
               "text": "、"
             },
             {
-              "text": "八人",
-              "reading": "はちにん"
+              "text": "八",
+              "reading": "はち"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
             },
             {
               "text": "、"
             },
             {
-              "text": "九人",
-              "reading": "きゅうにん"
+              "text": "九",
+              "reading": "きゅう"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
             },
             {
               "text": "、"
             },
             {
-              "text": "十人",
-              "reading": "じゅうにん"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
             },
             {
               "text": "と"
@@ -353,10 +441,16 @@
               "reading": "ふ"
             },
             {
-              "text": "えて"
+              "text": "え"
             },
             {
-              "text": "いった"
+              "text": "て"
+            },
+            {
+              "text": "いっ"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -379,7 +473,10 @@
               "text": "カレンダー"
             },
             {
-              "text": "には"
+              "text": "に"
+            },
+            {
+              "text": "は"
             },
             {
               "text": "一月",
@@ -470,7 +567,13 @@
               "reading": "なら"
             },
             {
-              "text": "んでいる"
+              "text": "ん"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "いる"
             },
             {
               "text": "。"
@@ -485,8 +588,12 @@
           "id": "s6",
           "segments": [
             {
-              "text": "一年",
-              "reading": "いちねん"
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "年",
+              "reading": "ねん"
             },
             {
               "text": "の"
@@ -499,218 +606,466 @@
               "text": "は"
             },
             {
-              "text": "一日",
-              "reading": "ついたち"
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "二日",
-              "reading": "ふつか"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "三日",
-              "reading": "みっか"
+              "text": "三",
+              "reading": "さん"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "四日",
-              "reading": "よっか"
+              "text": "四",
+              "reading": "よん"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "五日",
-              "reading": "いつか"
+              "text": "五",
+              "reading": "ご"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "六日",
-              "reading": "むいか"
+              "text": "六",
+              "reading": "ろく"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "七日",
-              "reading": "なのか"
+              "text": "七",
+              "reading": "なな"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "八日",
-              "reading": "ようか"
+              "text": "八",
+              "reading": "はち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "九日",
-              "reading": "ここのか"
+              "text": "九",
+              "reading": "きゅう"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "十日",
-              "reading": "とおか"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "十一日",
-              "reading": "じゅういちにち"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "十二日",
-              "reading": "じゅうににち"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "十三日",
-              "reading": "じゅうさんにち"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "三",
+              "reading": "さん"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "十四日",
-              "reading": "じゅうよっか"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "四",
+              "reading": "よん"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "十五日",
-              "reading": "じゅうごにち"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "五",
+              "reading": "ご"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "十六日",
-              "reading": "じゅうろくにち"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "六",
+              "reading": "ろく"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "十七日",
-              "reading": "じゅうしちにち"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "七",
+              "reading": "なな"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "十八日",
-              "reading": "じゅうはちにち"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "八",
+              "reading": "はち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "十九日",
-              "reading": "じゅうくにち"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "九",
+              "reading": "きゅう"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "二十日",
-              "reading": "はつか"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "二十一日",
-              "reading": "にじゅういちにち"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "二十二日",
-              "reading": "にじゅうににち"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "二十三日",
-              "reading": "にじゅうさんにち"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "三",
+              "reading": "さん"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "二十四日",
-              "reading": "にじゅうよっか"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "四",
+              "reading": "よん"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "二十五日",
-              "reading": "にじゅうごにち"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "五",
+              "reading": "ご"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "二十六日",
-              "reading": "にじゅうろくにち"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "六",
+              "reading": "ろく"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "二十七日",
-              "reading": "にじゅうしちにち"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "七",
+              "reading": "なな"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "二十八日",
-              "reading": "にじゅうはちにち"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "八",
+              "reading": "はち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "二十九日",
-              "reading": "にじゅうくにち"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "九",
+              "reading": "きゅう"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "三十日",
-              "reading": "さんじゅうにち"
+              "text": "三",
+              "reading": "さん"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "、"
             },
             {
-              "text": "三十一日",
-              "reading": "さんじゅういちにち"
+              "text": "三",
+              "reading": "さん"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "と"
@@ -744,8 +1099,12 @@
               "reading": "いちがつ"
             },
             {
-              "text": "一日",
-              "reading": "ついたち"
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
@@ -765,7 +1124,10 @@
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -789,8 +1151,16 @@
               "reading": "にがつ"
             },
             {
-              "text": "十四日",
-              "reading": "じゅうよっか"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "四",
+              "reading": "よん"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
@@ -803,15 +1173,22 @@
               "text": "を"
             },
             {
-              "text": "二枚",
-              "reading": "にまい"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "枚",
+              "reading": "まい"
             },
             {
               "text": "集",
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -835,8 +1212,12 @@
               "reading": "さんがつ"
             },
             {
-              "text": "三日",
-              "reading": "みっか"
+              "text": "三",
+              "reading": "さん"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
@@ -849,15 +1230,22 @@
               "text": "を"
             },
             {
-              "text": "三本",
-              "reading": "さんぼん"
+              "text": "三",
+              "reading": "さん"
+            },
+            {
+              "text": "本",
+              "reading": "ほん"
             },
             {
               "text": "集",
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -881,29 +1269,43 @@
               "reading": "しがつ"
             },
             {
-              "text": "四日",
-              "reading": "よっか"
+              "text": "四",
+              "reading": "よん"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
             },
             {
-              "text": "友だち",
-              "reading": "ともだち"
+              "text": "友",
+              "reading": "とも"
+            },
+            {
+              "text": "だち"
             },
             {
               "text": "を"
             },
             {
-              "text": "四人",
-              "reading": "よにん"
+              "text": "四",
+              "reading": "よん"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
             },
             {
               "text": "集",
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -927,8 +1329,12 @@
               "reading": "ごがつ"
             },
             {
-              "text": "五日",
-              "reading": "いつか"
+              "text": "五",
+              "reading": "ご"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
@@ -941,15 +1347,22 @@
               "text": "を"
             },
             {
-              "text": "五個",
-              "reading": "ごこ"
+              "text": "五",
+              "reading": "ご"
+            },
+            {
+              "text": "個",
+              "reading": "こ"
             },
             {
               "text": "集",
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -973,29 +1386,47 @@
               "reading": "ろくがつ"
             },
             {
-              "text": "六日",
-              "reading": "むいか"
+              "text": "六",
+              "reading": "ろく"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
             },
             {
-              "text": "雨の音",
-              "reading": "あめのおと"
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "音",
+              "reading": "おと"
             },
             {
               "text": "を"
             },
             {
-              "text": "六時間",
-              "reading": "ろくじかん"
+              "text": "六",
+              "reading": "ろく"
+            },
+            {
+              "text": "時間",
+              "reading": "じかん"
             },
             {
               "text": "集",
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -1019,8 +1450,12 @@
               "reading": "しちがつ"
             },
             {
-              "text": "七日",
-              "reading": "なのか"
+              "text": "七",
+              "reading": "なな"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
@@ -1033,15 +1468,22 @@
               "text": "を"
             },
             {
-              "text": "七人",
-              "reading": "しちにん"
+              "text": "七",
+              "reading": "なな"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
             },
             {
               "text": "集",
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -1065,8 +1507,12 @@
               "reading": "はちがつ"
             },
             {
-              "text": "八日",
-              "reading": "ようか"
+              "text": "八",
+              "reading": "はち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
@@ -1079,15 +1525,22 @@
               "text": "を"
             },
             {
-              "text": "八個",
-              "reading": "はっこ"
+              "text": "八",
+              "reading": "はち"
+            },
+            {
+              "text": "個",
+              "reading": "こ"
             },
             {
               "text": "集",
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -1111,29 +1564,46 @@
               "reading": "くがつ"
             },
             {
-              "text": "九日",
-              "reading": "ここのか"
+              "text": "九",
+              "reading": "きゅう"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
             },
             {
-              "text": "落ち葉",
-              "reading": "おちば"
+              "text": "落",
+              "reading": "お"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "葉",
+              "reading": "ば"
             },
             {
               "text": "を"
             },
             {
-              "text": "九つ",
-              "reading": "ここのつ"
+              "text": "九",
+              "reading": "ここの"
+            },
+            {
+              "text": "つ"
             },
             {
               "text": "集",
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -1157,29 +1627,44 @@
               "reading": "じゅうがつ"
             },
             {
-              "text": "十日",
-              "reading": "とおか"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
             },
             {
-              "text": "収穫祭",
-              "reading": "しゅうかくさい"
+              "text": "収穫",
+              "reading": "しゅうかく"
+            },
+            {
+              "text": "祭",
+              "reading": "さい"
             },
             {
               "text": "を"
             },
             {
-              "text": "十人",
-              "reading": "よみ"
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
             },
             {
               "text": "集",
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -1203,29 +1688,43 @@
               "reading": "じゅういちがつ"
             },
             {
-              "text": "二十日",
-              "reading": "はつか"
+              "text": "二",
+              "reading": "に"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
             },
             {
-              "text": "灯り",
-              "reading": "あかり"
+              "text": "灯",
+              "reading": "あか"
+            },
+            {
+              "text": "り"
             },
             {
               "text": "を"
             },
             {
               "text": "十",
-              "reading": "とお"
+              "reading": "じゅう"
             },
             {
               "text": "集",
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -1249,8 +1748,20 @@
               "reading": "じゅうにがつ"
             },
             {
-              "text": "三十一日",
-              "reading": "さんじゅういちにち"
+              "text": "三",
+              "reading": "さん"
+            },
+            {
+              "text": "十",
+              "reading": "じゅう"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
             },
             {
               "text": "に"
@@ -1263,15 +1774,22 @@
               "text": "を"
             },
             {
-              "text": "一年",
-              "reading": "いちねん"
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "年",
+              "reading": "ねん"
             },
             {
               "text": "集",
               "reading": "あつ"
             },
             {
-              "text": "めた"
+              "text": "め"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -1311,7 +1829,10 @@
               "reading": "おぼ"
             },
             {
-              "text": "えると"
+              "text": "える"
+            },
+            {
+              "text": "と"
             },
             {
               "text": "、"
@@ -1324,8 +1845,15 @@
               "text": "の"
             },
             {
-              "text": "思い出",
-              "reading": "おもいで"
+              "text": "思",
+              "reading": "おも"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "出",
+              "reading": "で"
             },
             {
               "text": "まで"
@@ -1335,7 +1863,10 @@
               "reading": "もど"
             },
             {
-              "text": "って"
+              "text": "っ"
+            },
+            {
+              "text": "て"
             },
             {
               "text": "くる"
@@ -1351,7 +1882,10 @@
               "reading": "わら"
             },
             {
-              "text": "った"
+              "text": "っ"
+            },
+            {
+              "text": "た"
             },
             {
               "text": "。"
@@ -1446,7 +1980,16 @@
               "text": "える"
             },
             {
-              "text": "ことにした"
+              "text": "こと"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
             }
           ],
           "translations": {
@@ -1459,6 +2002,18 @@
     }
   ],
   "metadata": {
-    "source_type": "original"
+    "source_type": "original",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-25",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
   }
 }

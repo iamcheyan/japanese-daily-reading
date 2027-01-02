@@ -1,0 +1,2445 @@
+{
+  "schema_version": "1.0.0",
+  "id": "a-letter-without-an-addressee",
+  "category": "fiction",
+  "date": "2026-12-29",
+  "language": "ja",
+  "title": {
+    "segments": [
+      {
+        "text": "宛名",
+        "reading": "あてな",
+        "vocabulary_ids": [
+          "atena"
+        ]
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "ない"
+      },
+      {
+        "text": "手紙",
+        "reading": "てがみ"
+      },
+      {
+        "text": "と"
+      },
+      {
+        "text": "、"
+      },
+      {
+        "text": "年末",
+        "reading": "ねんまつ",
+        "vocabulary_ids": [
+          "nenmatsu"
+        ]
+      },
+      {
+        "text": "の"
+      },
+      {
+        "text": "郵便",
+        "reading": "ゆうびん"
+      },
+      {
+        "text": "局",
+        "reading": "きょく"
+      }
+    ],
+    "translations": {
+      "zh-Hans": "没有收件人姓名的信与年末的邮局",
+      "en": "A Letter Without an Addressee and the Year-End Post Office"
+    }
+  },
+  "summary": {
+    "ja": "年末の郵便局で、宛名のない封筒が見つかる。閉店間際に慌てて現れた老人と、その手紙をめぐる小さな物語。",
+    "zh-Hans": "年末的邮局里发现了一个没有收件人姓名的信封。临近关门时匆匆赶来的老人，与这封信之间的小故事。",
+    "en": "An envelope with no addressee turns up at a year-end post office. A small story about the elderly man who hurries in just before closing, and his letter."
+  },
+  "level": "N3",
+  "topics": [
+    "郵便",
+    "年末",
+    "物語"
+  ],
+  "paragraphs": [
+    {
+      "id": "p1",
+      "sentences": [
+        {
+          "id": "s1",
+          "segments": [
+            {
+              "text": "年末",
+              "reading": "ねんまつ",
+              "vocabulary_ids": [
+                "nenmatsu"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "郵便",
+              "reading": "ゆうびん"
+            },
+            {
+              "text": "局",
+              "reading": "きょく"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "夕方",
+              "reading": "ゆうがた"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "列",
+              "reading": "れつ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "途切",
+              "reading": "とぎ",
+              "vocabulary_ids": [
+                "togireru"
+              ]
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "年末的邮局即使到了傍晚，排队的人也没有断过。",
+            "en": "At the post office at year-end, the line of people never broke, even into the evening."
+          },
+          "grammar_ids": [
+            "te-mo"
+          ]
+        },
+        {
+          "id": "s2",
+          "segments": [
+            {
+              "text": "年賀状",
+              "reading": "ねんがじょう",
+              "vocabulary_ids": [
+                "nengajou"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "す"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "送",
+              "reading": "おく"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "人",
+              "reading": "ひと"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "それぞれ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "急",
+              "reading": "いそ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "寄贺年卡的人、寄包裹的人，每个人看起来都很匆忙。",
+            "en": "People sending New Year's cards and people mailing parcels all seemed to be in a hurry."
+          },
+          "grammar_ids": [
+            "you-da"
+          ]
+        },
+        {
+          "id": "s3",
+          "segments": [
+            {
+              "text": "窓口",
+              "reading": "まどぐち"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "奥",
+              "reading": "おく"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "働",
+              "reading": "はたら"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "佐藤",
+              "reading": "さとう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "宛名",
+              "reading": "あてな",
+              "vocabulary_ids": [
+                "atena"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "封筒",
+              "reading": "ふうとう",
+              "vocabulary_ids": [
+                "fuutou"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "つけ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "在柜台后面工作的佐藤发现了一个没有写收件人姓名的信封。",
+            "en": "Sato, who worked behind the counter, found an envelope with no addressee written on it."
+          }
+        },
+        {
+          "id": "s4",
+          "segments": [
+            {
+              "text": "中身",
+              "reading": "なかみ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "られ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "ので"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "差出人",
+              "reading": "さしだしにん",
+              "vocabulary_ids": [
+                "sashidashinin"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "住所",
+              "reading": "じゅうしょ"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "から"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "まま"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "保管",
+              "reading": "ほかん",
+              "vocabulary_ids": [
+                "hokan"
+              ]
+            },
+            {
+              "text": "箱",
+              "reading": "ばこ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れる"
+            },
+            {
+              "text": "しか"
+            },
+            {
+              "text": "なかっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "因为不能打开里面的内容，在不知道寄件人地址的情况下，只能把它放进保管箱。",
+            "en": "Since she could not open it, and did not know the sender's address either, she had no choice but to put it in the storage box."
+          },
+          "grammar_ids": [
+            "shika-nai",
+            "mama"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "sentences": [
+        {
+          "id": "s5",
+          "segments": [
+            {
+              "text": "閉店",
+              "reading": "へいてん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "前",
+              "reading": "まえ"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "人",
+              "reading": "にん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "老人",
+              "reading": "ろうじん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "慌",
+              "reading": "あわ",
+              "vocabulary_ids": [
+                "awateru"
+              ]
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "入",
+              "reading": "はい"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "关门前不久，一位老人匆匆走了进来。",
+            "en": "Shortly before closing, an elderly man hurried in."
+          }
+        },
+        {
+          "id": "s6",
+          "segments": [
+            {
+              "text": "「"
+            },
+            {
+              "text": "孫",
+              "reading": "まご"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "住所",
+              "reading": "じゅうしょ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "出",
+              "reading": "だ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "しまっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "ん"
+            },
+            {
+              "text": "です"
+            },
+            {
+              "text": "」"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "“我给孙子的信，忘了写地址就寄出去了。”",
+            "en": "\"I sent a letter to my grandson and forgot to write the address.\""
+          },
+          "grammar_ids": [
+            "te-shimau"
+          ]
+        },
+        {
+          "id": "s7",
+          "segments": [
+            {
+              "text": "佐藤",
+              "reading": "さとう"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "封筒",
+              "reading": "ふうとう",
+              "vocabulary_ids": [
+                "fuutou"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "見",
+              "reading": "み"
+            },
+            {
+              "text": "せる"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "老人",
+              "reading": "ろうじん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "ほっと"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "顔",
+              "reading": "かお"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "笑",
+              "reading": "わら"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "佐藤把信封给他看，老人露出了松了一口气的笑容。",
+            "en": "When Sato showed him the envelope, the old man smiled with relief."
+          }
+        },
+        {
+          "id": "s8",
+          "segments": [
+            {
+              "text": "封筒",
+              "reading": "ふうとう",
+              "vocabulary_ids": [
+                "fuutou"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "隅",
+              "reading": "すみ",
+              "vocabulary_ids": [
+                "sumi"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "星",
+              "reading": "ほし"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "絵",
+              "reading": "え"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "あっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "ので"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "自分",
+              "reading": "じぶん"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "もの"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "と"
+            },
+            {
+              "text": "すぐ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "分",
+              "reading": "わ"
+            },
+            {
+              "text": "かっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "そう"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "据说因为信封角落画着一颗小星星，他马上就认出是自己的。",
+            "en": "He said he recognized it at once because of the small star drawn in the corner of the envelope."
+          },
+          "grammar_ids": [
+            "sou-da-hearsay"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "sentences": [
+        {
+          "id": "s9",
+          "segments": [
+            {
+              "text": "老人",
+              "reading": "ろうじん"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "その"
+            },
+            {
+              "text": "場",
+              "reading": "ば"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "住所",
+              "reading": "じゅうしょ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "き"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "丁寧",
+              "reading": "ていねい",
+              "vocabulary_ids": [
+                "teinei"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "お"
+            },
+            {
+              "text": "礼",
+              "reading": "れい"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "言",
+              "reading": "い"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "老人当场写上地址，郑重地道了谢，然后回去了。",
+            "en": "The old man wrote the address on the spot, thanked her politely, and went home."
+          }
+        },
+        {
+          "id": "s10",
+          "segments": [
+            {
+              "text": "忙",
+              "reading": "いそが"
+            },
+            {
+              "text": "しい"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "日",
+              "reading": "にち"
+            },
+            {
+              "text": "だっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "佐藤",
+              "reading": "さとう"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "少",
+              "reading": "すこ"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "だけ"
+            },
+            {
+              "text": "心",
+              "reading": "こころ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "温",
+              "reading": "あたた"
+            },
+            {
+              "text": "かく"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "虽然是忙碌的一天，佐藤心里却感到了一点温暖。",
+            "en": "It had been a busy day, but Sato felt a small warmth in her heart."
+          }
+        },
+        {
+          "id": "s11",
+          "segments": [
+            {
+              "text": "手紙",
+              "reading": "てがみ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "はず"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "場所",
+              "reading": "ばしょ"
+            },
+            {
+              "text": "へ"
+            },
+            {
+              "text": "向",
+              "reading": "む"
+            },
+            {
+              "text": "かう"
+            },
+            {
+              "text": "途中",
+              "reading": "とちゅう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "誰",
+              "reading": "だれ"
+            },
+            {
+              "text": "か"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "思",
+              "reading": "おも",
+              "vocabulary_ids": [
+                "omoiyari"
+              ]
+            },
+            {
+              "text": "いやり"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "支",
+              "reading": "ささ",
+              "vocabulary_ids": [
+                "sasaeru"
+              ]
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "られ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一封信在前往它本应到达的地方的途中，或许也得到了某个人的体贴与守护。",
+            "en": "Perhaps a letter, on its way to where it is meant to arrive, is also supported by someone's kindness."
+          },
+          "grammar_ids": [
+            "hazu-da",
+            "kamoshirenai"
+          ]
+        }
+      ]
+    }
+  ],
+  "translations": {
+    "zh-Hans": "年末的邮局即使到了傍晚，排队的人也没有断过。寄贺年卡的人、寄包裹的人，每个人看起来都很匆忙。在柜台后面工作的佐藤发现了一个没有写收件人姓名的信封。因为不能打开里面的内容，在不知道寄件人地址的情况下，只能把它放进保管箱。关门前不久，一位老人匆匆走了进来。“我给孙子的信，忘了写地址就寄出去了。”佐藤把信封给他看，老人露出了松了一口气的笑容。据说因为信封角落画着一颗小星星，他马上就认出是自己的。老人当场写上地址，郑重地道了谢，然后回去了。虽然是忙碌的一天，佐藤心里却感到了一点温暖。一封信在前往它本应到达的地方的途中，或许也得到了某个人的体贴与守护。",
+    "en": "At the post office at year-end, the line of people never broke, even into the evening. People sending New Year's cards and people mailing parcels all seemed to be in a hurry. Sato, who worked behind the counter, found an envelope with no addressee written on it. Since she could not open it, and did not know the sender's address either, she had no choice but to put it in the storage box. Shortly before closing, an elderly man hurried in. \"I sent a letter to my grandson and forgot to write the address.\" When Sato showed him the envelope, the old man smiled with relief. He said he recognized it at once because of the small star drawn in the corner of the envelope. The old man wrote the address on the spot, thanked her politely, and went home. It had been a busy day, but Sato felt a small warmth in her heart. Perhaps a letter, on its way to where it is meant to arrive, is also supported by someone's kindness."
+  },
+  "vocabulary": [
+    {
+      "id": "nenmatsu",
+      "expression": "年末",
+      "reading": "ねんまつ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "年末、年底",
+        "en": "year-end"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "年末",
+              "reading": "ねんまつ",
+              "vocabulary_ids": [
+                "nenmatsu"
+              ]
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "一",
+              "reading": "いち"
+            },
+            {
+              "text": "年",
+              "reading": "ねん"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "振",
+              "reading": "ふ"
+            },
+            {
+              "text": "り"
+            },
+            {
+              "text": "返",
+              "reading": "かえ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "こと"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "多",
+              "reading": "おお"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "年末时，家人常常一起回顾这一年。",
+            "en": "At year-end, families often look back on the year together."
+          }
+        }
+      ]
+    },
+    {
+      "id": "togireru",
+      "expression": "途切れる",
+      "reading": "とぎれる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "中断、断续",
+        "en": "to be interrupted; to break off"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "話",
+              "reading": "はなし"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "途切",
+              "reading": "とぎ",
+              "vocabulary_ids": [
+                "togireru"
+              ]
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "ゆっくり"
+            },
+            {
+              "text": "説明",
+              "reading": "せつめい"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "为了不让谈话中断，我慢慢地做了说明。",
+            "en": "I explained slowly so the conversation would not break off."
+          }
+        }
+      ]
+    },
+    {
+      "id": "nengajou",
+      "expression": "年賀状",
+      "reading": "ねんがじょう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "贺年卡",
+        "en": "New Year's card"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "今年",
+              "reading": "ことし"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "年賀状",
+              "reading": "ねんがじょう",
+              "vocabulary_ids": [
+                "nengajou"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "今年我早早写好了贺年卡。",
+            "en": "This year I wrote my New Year's cards early."
+          }
+        }
+      ]
+    },
+    {
+      "id": "atena",
+      "expression": "宛名",
+      "reading": "あてな",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "收件人姓名（地址）",
+        "en": "addressee's name"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "封筒",
+              "reading": "ふうとう"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "宛名",
+              "reading": "あてな",
+              "vocabulary_ids": [
+                "atena"
+              ]
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "書",
+              "reading": "か"
+            },
+            {
+              "text": "く"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "忘",
+              "reading": "わす"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "ください"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "请不要忘记在信封上写收件人姓名。",
+            "en": "Please don't forget to write the addressee's name on the envelope."
+          }
+        }
+      ]
+    },
+    {
+      "id": "fuutou",
+      "expression": "封筒",
+      "reading": "ふうとう",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "信封",
+        "en": "envelope"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "大切",
+              "reading": "たいせつ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "書類",
+              "reading": "しょるい"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "封筒",
+              "reading": "ふうとう",
+              "vocabulary_ids": [
+                "fuutou"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "入",
+              "reading": "い"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "渡",
+              "reading": "わた"
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我把重要文件装进信封后交给了对方。",
+            "en": "I put the important documents in an envelope and handed them over."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sashidashinin",
+      "expression": "差出人",
+      "reading": "さしだしにん",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "寄件人",
+        "en": "sender"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "差出人",
+              "reading": "さしだしにん",
+              "vocabulary_ids": [
+                "sashidashinin"
+              ]
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "名前",
+              "reading": "なまえ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "荷物",
+              "reading": "にもつ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "届",
+              "reading": "とど"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "收到了一件没有寄件人姓名的包裹。",
+            "en": "A parcel arrived with no sender's name on it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hokan",
+      "expression": "保管",
+      "reading": "ほかん",
+      "part_of_speech": [
+        "名詞",
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "保管、保存",
+        "en": "storage; safekeeping"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "パスポート"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "安全",
+              "reading": "あんぜん"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "場所",
+              "reading": "ばしょ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "保管",
+              "reading": "ほかん",
+              "vocabulary_ids": [
+                "hokan"
+              ]
+            },
+            {
+              "text": "し"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "护照保管在安全的地方。",
+            "en": "I keep my passport stored in a safe place."
+          }
+        }
+      ]
+    },
+    {
+      "id": "awateru",
+      "expression": "慌てる",
+      "reading": "あわてる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "慌张、匆忙",
+        "en": "to hurry; to panic"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "電車",
+              "reading": "でんしゃ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "遅",
+              "reading": "おく"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "そう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "慌",
+              "reading": "あわ",
+              "vocabulary_ids": [
+                "awateru"
+              ]
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "ず"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "確認",
+              "reading": "かくにん"
+            },
+            {
+              "text": "しよ"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使快赶不上电车，也不要慌，先确认一下。",
+            "en": "Even if you might miss the train, don't panic—check first."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sumi",
+      "expression": "隅",
+      "reading": "すみ",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "角落",
+        "en": "corner"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "部屋",
+              "reading": "へや"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "隅",
+              "reading": "すみ",
+              "vocabulary_ids": [
+                "sumi"
+              ]
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "小",
+              "reading": "ちい"
+            },
+            {
+              "text": "さな"
+            },
+            {
+              "text": "本棚",
+              "reading": "ほんだな"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "房间角落里有一个小书架。",
+            "en": "There is a small bookshelf in the corner of the room."
+          }
+        }
+      ]
+    },
+    {
+      "id": "teinei",
+      "expression": "丁寧",
+      "reading": "ていねい",
+      "part_of_speech": [
+        "な形容詞",
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "礼貌、郑重、细致",
+        "en": "polite; careful"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "誰",
+              "reading": "だれ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "対",
+              "reading": "たい"
+            },
+            {
+              "text": "して"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "丁寧",
+              "reading": "ていねい",
+              "vocabulary_ids": [
+                "teinei"
+              ]
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "言葉",
+              "reading": "ことば"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "使",
+              "reading": "つか"
+            },
+            {
+              "text": "う"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他对任何人都使用礼貌的语言。",
+            "en": "He speaks politely to everyone."
+          }
+        }
+      ]
+    },
+    {
+      "id": "omoiyari",
+      "expression": "思いやり",
+      "reading": "おもいやり",
+      "part_of_speech": [
+        "名詞"
+      ],
+      "meanings": {
+        "zh-Hans": "体贴、关怀",
+        "en": "consideration; kindness"
+      },
+      "jlpt": "N2",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "思",
+              "reading": "おも",
+              "vocabulary_ids": [
+                "omoiyari"
+              ]
+            },
+            {
+              "text": "いやり"
+            },
+            {
+              "text": "の"
+            },
+            {
+              "text": "ある"
+            },
+            {
+              "text": "一言",
+              "reading": "ひとこと"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "気持",
+              "reading": "きも"
+            },
+            {
+              "text": "ち"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "楽",
+              "reading": "らく"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "なっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "一句体贴的话让心情轻松了许多。",
+            "en": "One considerate word made me feel much better."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sasaeru",
+      "expression": "支える",
+      "reading": "ささえる",
+      "part_of_speech": [
+        "動詞"
+      ],
+      "meanings": {
+        "zh-Hans": "支撑、支持",
+        "en": "to support"
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "家族",
+              "reading": "かぞく"
+            },
+            {
+              "text": "や"
+            },
+            {
+              "text": "友人",
+              "reading": "ゆうじん"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "困難",
+              "reading": "こんなん"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "時期",
+              "reading": "じき"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "支",
+              "reading": "ささ",
+              "vocabulary_ids": [
+                "sasaeru"
+              ]
+            },
+            {
+              "text": "え"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "くれ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "家人和朋友在我困难的时期支持了我。",
+            "en": "My family and friends supported me through a difficult time."
+          }
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "te-mo",
+      "pattern": "〜ても",
+      "explanation": {
+        "zh-Hans": "表示“即使……也……”，后项不受前项影响。",
+        "en": "Even if / even though; the second clause holds regardless."
+      },
+      "formation": {
+        "zh-Hans": "动词て形、形容词て形＋も；名词、な形容词＋でも。",
+        "en": "Te-form + も; nouns and na-adjectives take でも."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "雨",
+              "reading": "あめ"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "降",
+              "reading": "ふ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "も"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "予定",
+              "reading": "よてい"
+            },
+            {
+              "text": "どおり"
+            },
+            {
+              "text": "出",
+              "reading": "で"
+            },
+            {
+              "text": "かけ"
+            },
+            {
+              "text": "ます"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "即使下雨，我也会按计划出门。",
+            "en": "Even if it rains, I'll go out as planned."
+          }
+        }
+      ]
+    },
+    {
+      "id": "you-da",
+      "pattern": "〜ようだ",
+      "explanation": {
+        "zh-Hans": "根据观察推测“好像……、似乎……”。",
+        "en": "Seems / appears, based on observation."
+      },
+      "formation": {
+        "zh-Hans": "动词、形容词普通形＋ようだ；名词＋のようだ；な形容词＋なようだ。",
+        "en": "Plain form + ようだ; nouns take のようだ, na-adjectives なようだ."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "疲",
+              "reading": "つか"
+            },
+            {
+              "text": "れ"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "よう"
+            },
+            {
+              "text": "で"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "早",
+              "reading": "はや"
+            },
+            {
+              "text": "め"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "っ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他看起来很累，早早回去了。",
+            "en": "He seemed tired and went home early."
+          }
+        }
+      ]
+    },
+    {
+      "id": "shika-nai",
+      "pattern": "〜しかない",
+      "explanation": {
+        "zh-Hans": "表示别无选择，“只能……”。",
+        "en": "No choice but to do something."
+      },
+      "formation": {
+        "zh-Hans": "动词辞书形＋しかない。",
+        "en": "Dictionary form + しかない."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "バス"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "ので"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "歩",
+              "reading": "ある"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "帰",
+              "reading": "かえ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "しか"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "没有公交车，只能走路回家。",
+            "en": "There's no bus, so I have no choice but to walk home."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mama",
+      "pattern": "〜まま",
+      "explanation": {
+        "zh-Hans": "表示保持某种状态不变，“就那样……”。",
+        "en": "While remaining in a state; as-is."
+      },
+      "formation": {
+        "zh-Hans": "动词た形／ない形＋まま；名词＋のまま。",
+        "en": "Ta-form / nai-form + まま; nouns take のまま."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "窓",
+              "reading": "まど"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "開",
+              "reading": "あ"
+            },
+            {
+              "text": "け"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "まま"
+            },
+            {
+              "text": "寝",
+              "reading": "ね"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "しまっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "开着窗户就睡着了。",
+            "en": "I fell asleep with the window open."
+          }
+        }
+      ]
+    },
+    {
+      "id": "te-shimau",
+      "pattern": "〜てしまう",
+      "explanation": {
+        "zh-Hans": "表示动作完成，或带有遗憾、后悔的语气。",
+        "en": "Completion, often with regret."
+      },
+      "formation": {
+        "zh-Hans": "动词て形＋しまう。",
+        "en": "Te-form + しまう."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "大事",
+              "reading": "だいじ"
+            },
+            {
+              "text": "な"
+            },
+            {
+              "text": "メモ"
+            },
+            {
+              "text": "を"
+            },
+            {
+              "text": "なくし"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "しまっ"
+            },
+            {
+              "text": "た"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "我把重要的便条弄丢了。",
+            "en": "I lost an important note."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sou-da-hearsay",
+      "pattern": "〜そうだ（伝聞）",
+      "explanation": {
+        "zh-Hans": "转述听到的信息，“据说……、听说……”。",
+        "en": "Hearsay: I hear that / it is said that."
+      },
+      "formation": {
+        "zh-Hans": "动词、形容词、名词普通形＋そうだ。",
+        "en": "Plain form + そうだ."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "明日",
+              "reading": "あした"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "雪",
+              "reading": "ゆき"
+            },
+            {
+              "text": "が"
+            },
+            {
+              "text": "降",
+              "reading": "ふ"
+            },
+            {
+              "text": "る"
+            },
+            {
+              "text": "そう"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "据说明天会下雪。",
+            "en": "I hear it will snow tomorrow."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hazu-da",
+      "pattern": "〜はずだ",
+      "explanation": {
+        "zh-Hans": "根据理由推断“应该……、理应……”。",
+        "en": "Should be the case, based on reasoning."
+      },
+      "formation": {
+        "zh-Hans": "动词、形容词普通形＋はずだ；名词、な形容词＋なはずだ。",
+        "en": "Plain form + はずだ; nouns and na-adjectives take なはずだ."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "彼",
+              "reading": "かれ"
+            },
+            {
+              "text": "は"
+            },
+            {
+              "text": "もう"
+            },
+            {
+              "text": "家",
+              "reading": "いえ"
+            },
+            {
+              "text": "に"
+            },
+            {
+              "text": "着",
+              "reading": "つ"
+            },
+            {
+              "text": "い"
+            },
+            {
+              "text": "て"
+            },
+            {
+              "text": "いる"
+            },
+            {
+              "text": "はず"
+            },
+            {
+              "text": "だ"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "他应该已经到家了。",
+            "en": "He should be home by now."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kamoshirenai",
+      "pattern": "〜かもしれない",
+      "explanation": {
+        "zh-Hans": "表示可能性，“也许……、可能……”。",
+        "en": "Might / may; expresses possibility."
+      },
+      "formation": {
+        "zh-Hans": "动词、形容词、名词普通形＋かもしれない。",
+        "en": "Plain form + かもしれない."
+      },
+      "jlpt": "N3",
+      "examples": [
+        {
+          "segments": [
+            {
+              "text": "その"
+            },
+            {
+              "text": "方法",
+              "reading": "ほうほう"
+            },
+            {
+              "text": "なら"
+            },
+            {
+              "text": "、"
+            },
+            {
+              "text": "うまく"
+            },
+            {
+              "text": "いく"
+            },
+            {
+              "text": "かも"
+            },
+            {
+              "text": "しれ"
+            },
+            {
+              "text": "ない"
+            },
+            {
+              "text": "。"
+            }
+          ],
+          "translations": {
+            "zh-Hans": "用那个方法的话，也许能顺利。",
+            "en": "That approach might work."
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_type": "original",
+    "notes": "自行创作的虚构故事，未使用聊天内容。",
+    "furigana_review": {
+      "tool": "kuromoji@0.1.2",
+      "human_reviewed": true,
+      "reviewed_at": "2026-12-29",
+      "checks": [
+        "readings",
+        "word-boundaries",
+        "okurigana-and-particles",
+        "names-and-numbers",
+        "context-and-inflection"
+      ]
+    }
+  }
+}
